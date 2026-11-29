@@ -8809,6 +8809,979 @@
       "episode_date": "2026-11-28",
       "skipped": "same picks as b-5779-894d-0ea41afd8a09",
       "games": []
+    },
+    "2-5b8f-8111-b910552f7c71": {
+      "title": "College Basketball Best Bets For November 28th - Spread & Moneyline Betting Picks | TCE Trims (Ep. 1272)",
+      "episode_date": "2026-11-28",
+      "skipped": "same picks as b-5779-894d-0ea41afd8a09",
+      "games": []
+    },
+    "c-5d90-9321-b7893a8f7fe8": {
+      "title": "College Basketball Picks For November 29th - NCAA Basketball Banter & Best Bets (Ep. 1273)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/11/29/college-basketball-picks-for-november-29th-ncaa-basketball-banter-best-bets-ep-1273/",
+      "episode_date": "2026-11-29",
+      "hosts": [
+        "Colby",
+        "Mac",
+        "Huff"
+      ],
+      "processed_utc": "2026-11-29T11:29:57+00:00",
+      "games": [
+        {
+          "date": "2026-11-29",
+          "away": "Colgate",
+          "home": "Merrimack",
+          "pick": "Colgate",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "ML",
+          "quote": "[1:05:14] Colby 'I will bet Colgate'; Mac 'You locking it? I am'; Huff 'give me Colgate on the Moneyline'; [1:05:52] 'Triple lock'"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Radford",
+          "home": "UMass Lowell",
+          "pick": "Radford",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Huff"
+          ],
+          "line": "+1.5",
+          "quote": "[1:08:23] Huff 'I like Radford here as well too. I'll bet.' 'There you go, double lock... Getting one and a half'; Mac no bet"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Dayton",
+          "home": "Memphis",
+          "pick": "Dayton",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Huff"
+          ],
+          "line": "+7",
+          "quote": "[1:11:09] Mac 'I'm locking up... Dayton lock, sprinkle some on the money line'; Huff 'I could be convinced'; [1:11:51] 'lock on the Dayton Flyers'; Colby leaned Memphis, no bet"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Rice",
+          "home": "Arkansas St.",
+          "pick": "Arkansas St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Huff"
+          ],
+          "line": "-6.5",
+          "quote": "[1:14:39] Huff 'Ark State minus six and a half' 'You going in on this at a lock? Yep'; Mac 'Give me Ark State'; lock battle vs Colby on Rice +6.5"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Utah St.",
+          "home": "New Mexico",
+          "pick": "New Mexico",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "+1.5",
+          "quote": "[1:15:48] 'Triple lock New Mexico at the pit'; also top locks for all three"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Quinnipiac",
+          "home": "Yale",
+          "pick": "Quinnipiac",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "+9.5",
+          "quote": "[1:22:06] 'Triple lock, the aqueduct here'"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Davidson",
+          "home": "Florida Atlantic",
+          "pick": "Florida Atlantic",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Huff"
+          ],
+          "line": "+2.5",
+          "quote": "[1:26:18] 'Double lock for Mac and Huff on FAU'; Colby Davidson no bet"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Milwaukee",
+          "home": "Oregon St.",
+          "pick": "Milwaukee",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+19.5",
+          "quote": "[1:29:07] 'I got to take 19 and a half in Milwaukee. Lock.' 'Bart Lundy lock. Absolutely.'; Huff 'Give me Milwaukee as well' (no lock call)"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Tennessee St.",
+          "home": "Oklahoma St.",
+          "pick": "Tennessee St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+24.5",
+          "quote": "[1:32:01] 'Lock it up' / 'I'll do it too'; Huff 'I'll take Tennessee State, I'm not going to bet it'; 'double lock on the Tigers'"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Eastern Washington",
+          "home": "Wyoming",
+          "pick": "Eastern Washington",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "+13.5",
+          "quote": "[1:33:45] 'Triple lock E-Dub'"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Florida St.",
+          "home": "West Florida",
+          "pick": "West Florida",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Huff"
+          ],
+          "line": "+27.5",
+          "quote": "[1:34:55] 'That's the double lock for Mac and Huff on the Argos'"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Maryland Eastern Shore",
+          "home": "Longwood",
+          "pick": "Maryland Eastern Shore",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "+14",
+          "quote": "[1:38:33] 'Triple lock Eastern Shore'"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Western Carolina",
+          "home": "Charlotte",
+          "pick": "Western Carolina",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "",
+          "quote": "[1:39:30] 'Triple lock these Catamounts'"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Saint Louis",
+          "home": "South Florida",
+          "pick": "Saint Louis",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "-5.5",
+          "quote": "[1:41:15] 'Mac, you taking these Billikens?' 'I'll take the Billikens too' 'Triple lock'"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Boise St.",
+          "home": "North Dakota St.",
+          "pick": "North Dakota St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "+10.5",
+          "quote": "[1:42:46] 'triple lock... 10 and a half' (Bison)"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Portland",
+          "home": "Stanford",
+          "pick": "Portland",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "+16.5",
+          "quote": "[1:44:38] 'the triple lock on the Pilots'; Huff top lock"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "William & Mary",
+          "home": "James Madison",
+          "pick": "William & Mary",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "+6.5",
+          "quote": "[1:47:37] 'Let's go triple' (W&M); Colby ML top play"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Tarleton St.",
+          "home": "Texas Southern",
+          "pick": "Tarleton St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "-6.5",
+          "quote": "[1:54:30] 'Triple lock... Tarleton State... lay it six and a half'; Colby top lock"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Grambling St.",
+          "home": "Southern Miss",
+          "pick": "Grambling St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "+8.5",
+          "quote": "[1:56:02] 'let's go Grambling State triple lock'"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Nicholls St.",
+          "home": "Texas St.",
+          "pick": "Nicholls St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "+20",
+          "quote": "[1:59:26] 'Triple lock. The Colonels of Nicholls'"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Fresno St.",
+          "home": "South Dakota St.",
+          "pick": "South Dakota St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "+2.5",
+          "quote": "[2:02:06] 'Triple lock... South Dakota State getting two and a half'; top locks for all three"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Drake",
+          "home": "North Texas",
+          "pick": "North Texas",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "-1.5",
+          "quote": "[2:03:25] 'Triple lock North Texas'"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Norfolk St.",
+          "home": "Washington",
+          "pick": "Norfolk St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Huff"
+          ],
+          "line": "+23.5",
+          "quote": "[2:04:06] 'I will lock up Norfolk State' / Huff 'I was going to stay off of it, but God, I love peer pressure... Let's go' (+23.5)"
+        },
+        {
+          "date": "2026-11-29",
+          "away": "Incarnate Word",
+          "home": "Grand Canyon",
+          "pick": "Incarnate Word",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+32.5",
+          "quote": "[2:05:23] 'Double lock for me and Mac on UIW, 32 and a half'; Huff no bet"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Colgate at Merrimack",
+          "host": "Colby",
+          "team": "Colgate",
+          "lock": true,
+          "quote": "[1:05:14] Colby 'I will bet Colgate'; Mac 'You locking it? I am'; Huff 'give me Colgate on the Moneyline'; [1:05:52] 'Triple lock'"
+        },
+        {
+          "game": "Colgate at Merrimack",
+          "host": "Mac",
+          "team": "Colgate",
+          "lock": true,
+          "quote": "[1:05:14] Colby 'I will bet Colgate'; Mac 'You locking it? I am'; Huff 'give me Colgate on the Moneyline'; [1:05:52] 'Triple lock'"
+        },
+        {
+          "game": "Colgate at Merrimack",
+          "host": "Huff",
+          "team": "Colgate",
+          "lock": true,
+          "quote": "[1:05:14] Colby 'I will bet Colgate'; Mac 'You locking it? I am'; Huff 'give me Colgate on the Moneyline'; [1:05:52] 'Triple lock'"
+        },
+        {
+          "game": "Radford at UMass Lowell",
+          "host": "Colby",
+          "team": "Radford",
+          "lock": true,
+          "quote": "[1:08:23] Huff 'I like Radford here as well too. I'll bet.' 'There you go, double lock... Getting one and a half'; Mac no bet"
+        },
+        {
+          "game": "Radford at UMass Lowell",
+          "host": "Huff",
+          "team": "Radford",
+          "lock": true,
+          "quote": "[1:08:23] Huff 'I like Radford here as well too. I'll bet.' 'There you go, double lock... Getting one and a half'; Mac no bet"
+        },
+        {
+          "game": "Dayton at Memphis",
+          "host": "Mac",
+          "team": "Dayton",
+          "lock": true,
+          "quote": "[1:11:09] Mac 'I'm locking up... Dayton lock, sprinkle some on the money line'; Huff 'I could be convinced'; [1:11:51] 'lock on the Dayton Flyers'; Colby leaned Memphis, no bet"
+        },
+        {
+          "game": "Dayton at Memphis",
+          "host": "Huff",
+          "team": "Dayton",
+          "lock": true,
+          "quote": "[1:11:09] Mac 'I'm locking up... Dayton lock, sprinkle some on the money line'; Huff 'I could be convinced'; [1:11:51] 'lock on the Dayton Flyers'; Colby leaned Memphis, no bet"
+        },
+        {
+          "game": "Rice at Arkansas St.",
+          "host": "Mac",
+          "team": "Arkansas St.",
+          "lock": true,
+          "quote": "[1:14:39] Huff 'Ark State minus six and a half' 'You going in on this at a lock? Yep'; Mac 'Give me Ark State'; lock battle vs Colby on Rice +6.5"
+        },
+        {
+          "game": "Rice at Arkansas St.",
+          "host": "Huff",
+          "team": "Arkansas St.",
+          "lock": true,
+          "quote": "[1:14:39] Huff 'Ark State minus six and a half' 'You going in on this at a lock? Yep'; Mac 'Give me Ark State'; lock battle vs Colby on Rice +6.5"
+        },
+        {
+          "game": "Utah St. at New Mexico",
+          "host": "Colby",
+          "team": "New Mexico",
+          "lock": true,
+          "quote": "[1:15:48] 'Triple lock New Mexico at the pit'; also top locks for all three"
+        },
+        {
+          "game": "Utah St. at New Mexico",
+          "host": "Mac",
+          "team": "New Mexico",
+          "lock": true,
+          "quote": "[1:15:48] 'Triple lock New Mexico at the pit'; also top locks for all three"
+        },
+        {
+          "game": "Utah St. at New Mexico",
+          "host": "Huff",
+          "team": "New Mexico",
+          "lock": true,
+          "quote": "[1:15:48] 'Triple lock New Mexico at the pit'; also top locks for all three"
+        },
+        {
+          "game": "Quinnipiac at Yale",
+          "host": "Colby",
+          "team": "Quinnipiac",
+          "lock": true,
+          "quote": "[1:22:06] 'Triple lock, the aqueduct here'"
+        },
+        {
+          "game": "Quinnipiac at Yale",
+          "host": "Mac",
+          "team": "Quinnipiac",
+          "lock": true,
+          "quote": "[1:22:06] 'Triple lock, the aqueduct here'"
+        },
+        {
+          "game": "Quinnipiac at Yale",
+          "host": "Huff",
+          "team": "Quinnipiac",
+          "lock": true,
+          "quote": "[1:22:06] 'Triple lock, the aqueduct here'"
+        },
+        {
+          "game": "Davidson at Florida Atlantic",
+          "host": "Mac",
+          "team": "Florida Atlantic",
+          "lock": true,
+          "quote": "[1:26:18] 'Double lock for Mac and Huff on FAU'; Colby Davidson no bet"
+        },
+        {
+          "game": "Davidson at Florida Atlantic",
+          "host": "Huff",
+          "team": "Florida Atlantic",
+          "lock": true,
+          "quote": "[1:26:18] 'Double lock for Mac and Huff on FAU'; Colby Davidson no bet"
+        },
+        {
+          "game": "Milwaukee at Oregon St.",
+          "host": "Colby",
+          "team": "Milwaukee",
+          "lock": true,
+          "quote": "[1:29:07] 'I got to take 19 and a half in Milwaukee. Lock.' 'Bart Lundy lock. Absolutely.'; Huff 'Give me Milwaukee as well' (no lock call)"
+        },
+        {
+          "game": "Milwaukee at Oregon St.",
+          "host": "Mac",
+          "team": "Milwaukee",
+          "lock": true,
+          "quote": "[1:29:07] 'I got to take 19 and a half in Milwaukee. Lock.' 'Bart Lundy lock. Absolutely.'; Huff 'Give me Milwaukee as well' (no lock call)"
+        },
+        {
+          "game": "Tennessee St. at Oklahoma St.",
+          "host": "Colby",
+          "team": "Tennessee St.",
+          "lock": true,
+          "quote": "[1:32:01] 'Lock it up' / 'I'll do it too'; Huff 'I'll take Tennessee State, I'm not going to bet it'; 'double lock on the Tigers'"
+        },
+        {
+          "game": "Tennessee St. at Oklahoma St.",
+          "host": "Mac",
+          "team": "Tennessee St.",
+          "lock": true,
+          "quote": "[1:32:01] 'Lock it up' / 'I'll do it too'; Huff 'I'll take Tennessee State, I'm not going to bet it'; 'double lock on the Tigers'"
+        },
+        {
+          "game": "Eastern Washington at Wyoming",
+          "host": "Colby",
+          "team": "Eastern Washington",
+          "lock": true,
+          "quote": "[1:33:45] 'Triple lock E-Dub'"
+        },
+        {
+          "game": "Eastern Washington at Wyoming",
+          "host": "Mac",
+          "team": "Eastern Washington",
+          "lock": true,
+          "quote": "[1:33:45] 'Triple lock E-Dub'"
+        },
+        {
+          "game": "Eastern Washington at Wyoming",
+          "host": "Huff",
+          "team": "Eastern Washington",
+          "lock": true,
+          "quote": "[1:33:45] 'Triple lock E-Dub'"
+        },
+        {
+          "game": "Florida St. at West Florida",
+          "host": "Mac",
+          "team": "West Florida",
+          "lock": true,
+          "quote": "[1:34:55] 'That's the double lock for Mac and Huff on the Argos'"
+        },
+        {
+          "game": "Florida St. at West Florida",
+          "host": "Huff",
+          "team": "West Florida",
+          "lock": true,
+          "quote": "[1:34:55] 'That's the double lock for Mac and Huff on the Argos'"
+        },
+        {
+          "game": "Maryland Eastern Shore at Longwood",
+          "host": "Colby",
+          "team": "Maryland Eastern Shore",
+          "lock": true,
+          "quote": "[1:38:33] 'Triple lock Eastern Shore'"
+        },
+        {
+          "game": "Maryland Eastern Shore at Longwood",
+          "host": "Mac",
+          "team": "Maryland Eastern Shore",
+          "lock": true,
+          "quote": "[1:38:33] 'Triple lock Eastern Shore'"
+        },
+        {
+          "game": "Maryland Eastern Shore at Longwood",
+          "host": "Huff",
+          "team": "Maryland Eastern Shore",
+          "lock": true,
+          "quote": "[1:38:33] 'Triple lock Eastern Shore'"
+        },
+        {
+          "game": "Western Carolina at Charlotte",
+          "host": "Colby",
+          "team": "Western Carolina",
+          "lock": true,
+          "quote": "[1:39:30] 'Triple lock these Catamounts'"
+        },
+        {
+          "game": "Western Carolina at Charlotte",
+          "host": "Mac",
+          "team": "Western Carolina",
+          "lock": true,
+          "quote": "[1:39:30] 'Triple lock these Catamounts'"
+        },
+        {
+          "game": "Western Carolina at Charlotte",
+          "host": "Huff",
+          "team": "Western Carolina",
+          "lock": true,
+          "quote": "[1:39:30] 'Triple lock these Catamounts'"
+        },
+        {
+          "game": "Saint Louis at South Florida",
+          "host": "Colby",
+          "team": "Saint Louis",
+          "lock": true,
+          "quote": "[1:41:15] 'Mac, you taking these Billikens?' 'I'll take the Billikens too' 'Triple lock'"
+        },
+        {
+          "game": "Saint Louis at South Florida",
+          "host": "Mac",
+          "team": "Saint Louis",
+          "lock": true,
+          "quote": "[1:41:15] 'Mac, you taking these Billikens?' 'I'll take the Billikens too' 'Triple lock'"
+        },
+        {
+          "game": "Saint Louis at South Florida",
+          "host": "Huff",
+          "team": "Saint Louis",
+          "lock": true,
+          "quote": "[1:41:15] 'Mac, you taking these Billikens?' 'I'll take the Billikens too' 'Triple lock'"
+        },
+        {
+          "game": "Boise St. at North Dakota St.",
+          "host": "Colby",
+          "team": "North Dakota St.",
+          "lock": true,
+          "quote": "[1:42:46] 'triple lock... 10 and a half' (Bison)"
+        },
+        {
+          "game": "Boise St. at North Dakota St.",
+          "host": "Mac",
+          "team": "North Dakota St.",
+          "lock": true,
+          "quote": "[1:42:46] 'triple lock... 10 and a half' (Bison)"
+        },
+        {
+          "game": "Boise St. at North Dakota St.",
+          "host": "Huff",
+          "team": "North Dakota St.",
+          "lock": true,
+          "quote": "[1:42:46] 'triple lock... 10 and a half' (Bison)"
+        },
+        {
+          "game": "Portland at Stanford",
+          "host": "Colby",
+          "team": "Portland",
+          "lock": true,
+          "quote": "[1:44:38] 'the triple lock on the Pilots'; Huff top lock"
+        },
+        {
+          "game": "Portland at Stanford",
+          "host": "Mac",
+          "team": "Portland",
+          "lock": true,
+          "quote": "[1:44:38] 'the triple lock on the Pilots'; Huff top lock"
+        },
+        {
+          "game": "Portland at Stanford",
+          "host": "Huff",
+          "team": "Portland",
+          "lock": true,
+          "quote": "[1:44:38] 'the triple lock on the Pilots'; Huff top lock"
+        },
+        {
+          "game": "William & Mary at James Madison",
+          "host": "Colby",
+          "team": "William & Mary",
+          "lock": true,
+          "quote": "[1:47:37] 'Let's go triple' (W&M); Colby ML top play"
+        },
+        {
+          "game": "William & Mary at James Madison",
+          "host": "Mac",
+          "team": "William & Mary",
+          "lock": true,
+          "quote": "[1:47:37] 'Let's go triple' (W&M); Colby ML top play"
+        },
+        {
+          "game": "William & Mary at James Madison",
+          "host": "Huff",
+          "team": "William & Mary",
+          "lock": true,
+          "quote": "[1:47:37] 'Let's go triple' (W&M); Colby ML top play"
+        },
+        {
+          "game": "Tarleton St. at Texas Southern",
+          "host": "Colby",
+          "team": "Tarleton St.",
+          "lock": true,
+          "quote": "[1:54:30] 'Triple lock... Tarleton State... lay it six and a half'; Colby top lock"
+        },
+        {
+          "game": "Tarleton St. at Texas Southern",
+          "host": "Mac",
+          "team": "Tarleton St.",
+          "lock": true,
+          "quote": "[1:54:30] 'Triple lock... Tarleton State... lay it six and a half'; Colby top lock"
+        },
+        {
+          "game": "Tarleton St. at Texas Southern",
+          "host": "Huff",
+          "team": "Tarleton St.",
+          "lock": true,
+          "quote": "[1:54:30] 'Triple lock... Tarleton State... lay it six and a half'; Colby top lock"
+        },
+        {
+          "game": "Grambling St. at Southern Miss",
+          "host": "Colby",
+          "team": "Grambling St.",
+          "lock": true,
+          "quote": "[1:56:02] 'let's go Grambling State triple lock'"
+        },
+        {
+          "game": "Grambling St. at Southern Miss",
+          "host": "Mac",
+          "team": "Grambling St.",
+          "lock": true,
+          "quote": "[1:56:02] 'let's go Grambling State triple lock'"
+        },
+        {
+          "game": "Grambling St. at Southern Miss",
+          "host": "Huff",
+          "team": "Grambling St.",
+          "lock": true,
+          "quote": "[1:56:02] 'let's go Grambling State triple lock'"
+        },
+        {
+          "game": "Nicholls St. at Texas St.",
+          "host": "Colby",
+          "team": "Nicholls St.",
+          "lock": true,
+          "quote": "[1:59:26] 'Triple lock. The Colonels of Nicholls'"
+        },
+        {
+          "game": "Nicholls St. at Texas St.",
+          "host": "Mac",
+          "team": "Nicholls St.",
+          "lock": true,
+          "quote": "[1:59:26] 'Triple lock. The Colonels of Nicholls'"
+        },
+        {
+          "game": "Nicholls St. at Texas St.",
+          "host": "Huff",
+          "team": "Nicholls St.",
+          "lock": true,
+          "quote": "[1:59:26] 'Triple lock. The Colonels of Nicholls'"
+        },
+        {
+          "game": "Fresno St. at South Dakota St.",
+          "host": "Colby",
+          "team": "South Dakota St.",
+          "lock": true,
+          "quote": "[2:02:06] 'Triple lock... South Dakota State getting two and a half'; top locks for all three"
+        },
+        {
+          "game": "Fresno St. at South Dakota St.",
+          "host": "Mac",
+          "team": "South Dakota St.",
+          "lock": true,
+          "quote": "[2:02:06] 'Triple lock... South Dakota State getting two and a half'; top locks for all three"
+        },
+        {
+          "game": "Fresno St. at South Dakota St.",
+          "host": "Huff",
+          "team": "South Dakota St.",
+          "lock": true,
+          "quote": "[2:02:06] 'Triple lock... South Dakota State getting two and a half'; top locks for all three"
+        },
+        {
+          "game": "Drake at North Texas",
+          "host": "Colby",
+          "team": "North Texas",
+          "lock": true,
+          "quote": "[2:03:25] 'Triple lock North Texas'"
+        },
+        {
+          "game": "Drake at North Texas",
+          "host": "Mac",
+          "team": "North Texas",
+          "lock": true,
+          "quote": "[2:03:25] 'Triple lock North Texas'"
+        },
+        {
+          "game": "Drake at North Texas",
+          "host": "Huff",
+          "team": "North Texas",
+          "lock": true,
+          "quote": "[2:03:25] 'Triple lock North Texas'"
+        },
+        {
+          "game": "Norfolk St. at Washington",
+          "host": "Colby",
+          "team": "Norfolk St.",
+          "lock": true,
+          "quote": "[2:04:06] 'I will lock up Norfolk State' / Huff 'I was going to stay off of it, but God, I love peer pressure... Let's go' (+23.5)"
+        },
+        {
+          "game": "Norfolk St. at Washington",
+          "host": "Mac",
+          "team": "Norfolk St.",
+          "lock": true,
+          "quote": "[2:04:06] 'I will lock up Norfolk State' / Huff 'I was going to stay off of it, but God, I love peer pressure... Let's go' (+23.5)"
+        },
+        {
+          "game": "Norfolk St. at Washington",
+          "host": "Huff",
+          "team": "Norfolk St.",
+          "lock": true,
+          "quote": "[2:04:06] 'I will lock up Norfolk State' / Huff 'I was going to stay off of it, but God, I love peer pressure... Let's go' (+23.5)"
+        },
+        {
+          "game": "Incarnate Word at Grand Canyon",
+          "host": "Colby",
+          "team": "Incarnate Word",
+          "lock": true,
+          "quote": "[2:05:23] 'Double lock for me and Mac on UIW, 32 and a half'; Huff no bet"
+        },
+        {
+          "game": "Incarnate Word at Grand Canyon",
+          "host": "Mac",
+          "team": "Incarnate Word",
+          "lock": true,
+          "quote": "[2:05:23] 'Double lock for me and Mac on UIW, 32 and a half'; Huff no bet"
+        },
+        {
+          "game": "Maine at Niagara",
+          "host": "Mac",
+          "team": "Niagara",
+          "lock": true,
+          "quote": "[1:04:15] 'Mac is locking up Niagara'"
+        },
+        {
+          "game": "Maine at Niagara",
+          "host": "Colby",
+          "team": "Maine",
+          "lock": false,
+          "quote": "[1:03:30] 'I will take the black bears'"
+        },
+        {
+          "game": "Maine at Niagara",
+          "host": "Huff",
+          "team": "Maine",
+          "lock": false,
+          "quote": "[1:04:02] 'I'll pick Maine, but no bet'"
+        },
+        {
+          "game": "Loyola Chicago at Massachusetts",
+          "host": "Mac",
+          "team": "Massachusetts",
+          "lock": true,
+          "quote": "[1:07:24] 'McIntosh locking up the Minutemen'"
+        },
+        {
+          "game": "Loyola Chicago at Massachusetts",
+          "host": "Huff",
+          "team": "Massachusetts",
+          "lock": false,
+          "quote": "[1:06:55] 'I'll take UMass plus the point' (no lock call)"
+        },
+        {
+          "game": "Loyola Chicago at Massachusetts",
+          "host": "Colby",
+          "team": "Massachusetts",
+          "lock": false,
+          "quote": "[1:07:26] 'I'll take the Minutemen for the record. No bet'"
+        },
+        {
+          "game": "Rice at Arkansas St.",
+          "host": "Colby",
+          "team": "Rice",
+          "lock": true,
+          "quote": "[1:14:01] 'Lock me up Rice plus six and a half' (lock battle)"
+        },
+        {
+          "game": "Dartmouth at Appalachian St.",
+          "host": "Mac",
+          "team": "Dartmouth",
+          "lock": true,
+          "quote": "[1:09:48] 'Lock it up Dartmouth'"
+        },
+        {
+          "game": "Dartmouth at Appalachian St.",
+          "host": "Colby",
+          "team": "Dartmouth",
+          "lock": false,
+          "quote": "[1:08:50] 'Give me the points. No bet'"
+        },
+        {
+          "game": "Vermont at Hofstra",
+          "host": "Huff",
+          "team": "Vermont",
+          "lock": true,
+          "quote": "[1:31:12] 'Huff going in on Becker's bunch, the Catamounts' (+1.5)"
+        },
+        {
+          "game": "Vermont at Hofstra",
+          "host": "Colby",
+          "team": "Vermont",
+          "lock": false,
+          "quote": "[1:30:33] 'Give me Vermont'"
+        },
+        {
+          "game": "Hampton at American",
+          "host": "Mac",
+          "team": "Hampton",
+          "lock": true,
+          "quote": "[1:46:11] 'I'll lock up Hampton' (lock battle)"
+        },
+        {
+          "game": "Hampton at American",
+          "host": "Huff",
+          "team": "American",
+          "lock": true,
+          "quote": "[1:46:39] 'I'll battle you here. Let's go American'"
+        },
+        {
+          "game": "Hampton at American",
+          "host": "Colby",
+          "team": "Hampton",
+          "lock": false,
+          "quote": "[1:46:10] 'I'll take Hampton. No bet'"
+        },
+        {
+          "game": "UTSA at SIU Edwardsville",
+          "host": "Mac",
+          "team": "UTSA",
+          "lock": true,
+          "quote": "[1:48:44] 'Mac locking up the Roadrunners'"
+        },
+        {
+          "game": "UTSA at SIU Edwardsville",
+          "host": "Colby",
+          "team": "SIU Edwardsville",
+          "lock": false,
+          "quote": "[1:48:27] 'I'll take Edwardsville. No bet'"
+        },
+        {
+          "game": "Lipscomb at Ohio St.",
+          "host": "Huff",
+          "team": "Lipscomb",
+          "lock": true,
+          "quote": "[2:00:45] 'lock it up, Lipscomb and the points' (+24.5)"
+        },
+        {
+          "game": "Lipscomb at Ohio St.",
+          "host": "Colby",
+          "team": "Ohio St.",
+          "lock": false,
+          "quote": "[2:00:05] 'I'm not going to bet it. I'll just lay it'"
+        },
+        {
+          "game": "West Georgia at USC Upstate",
+          "host": "Huff",
+          "team": "USC Upstate",
+          "lock": false,
+          "quote": "[1:20:14] 'I'll take them on the Moneyline' (no lock call)"
+        },
+        {
+          "game": "Howard at Charleston",
+          "host": "Colby",
+          "team": "Howard",
+          "lock": false,
+          "quote": "[1:28:16] 'Give me Howard' (no lock call)"
+        },
+        {
+          "game": "Howard at Charleston",
+          "host": "Mac",
+          "team": "Howard",
+          "lock": false,
+          "quote": "[1:28:17] 'I'll take Howard too'"
+        },
+        {
+          "game": "Canisius at Illinois Chicago",
+          "host": "Colby",
+          "team": "Canisius",
+          "lock": false,
+          "quote": "[1:13:19] 'I will take Canisius. No bet'"
+        },
+        {
+          "game": "Central Connecticut at Fairfield",
+          "host": "Colby",
+          "team": "Central Connecticut",
+          "lock": false,
+          "quote": "[1:17:05] 'give me the points' no bet"
+        },
+        {
+          "game": "Davidson at Florida Atlantic",
+          "host": "Colby",
+          "team": "Davidson",
+          "lock": false,
+          "quote": "[1:25:35] 'I'm going to take Davidson... no bet'"
+        },
+        {
+          "game": "Utah St. at New Mexico",
+          "host": "Huff",
+          "team": "New Mexico",
+          "lock": true,
+          "quote": "[2:07:34] top lock 'triple New Mexico'"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
