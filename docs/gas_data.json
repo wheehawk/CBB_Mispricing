@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T16:00+00:00",
+ "generated_utc": "2026-11-29T19:08+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -72,15 +72,15 @@
      "conf": "WCC",
      "arena": "Chiles Center, Portland, OR",
      "ratings": {
-      "AdjEM": -5.1035,
+      "AdjEM": -5.1042,
       "RankAdjEM": 210,
-      "AdjOE": 106.569,
+      "AdjOE": 106.478,
       "RankAdjOE": 205,
-      "AdjDE": 111.673,
+      "AdjDE": 111.582,
       "RankAdjDE": 240,
-      "AdjTempo": 70.0018,
-      "RankAdjTempo": 97,
-      "SOS": -2.1679,
+      "AdjTempo": 69.9172,
+      "RankAdjTempo": 98,
+      "SOS": -2.1666,
       "RankSOS": 223,
       "Luck": 0.003
      },
@@ -119,8 +119,8 @@
       "AvgHgt": 77.61,
       "AvgHgtRank": 151,
       "HgtEff": -0.42,
-      "Exp": 1.5876,
-      "ExpRank": 140,
+      "Exp": 2.14,
+      "ExpRank": 110,
       "Bench": 30.54,
       "Continuity": 0.2151
      }
@@ -133,15 +133,15 @@
      "conf": "ACC",
      "arena": "Maples Pavilion, Stanford, CA",
      "ratings": {
-      "AdjEM": 9.8077,
+      "AdjEM": 9.8071,
       "RankAdjEM": 91,
-      "AdjOE": 112.099,
+      "AdjOE": 112.008,
       "RankAdjOE": 112,
-      "AdjDE": 102.291,
+      "AdjDE": 102.201,
       "RankAdjDE": 70,
-      "AdjTempo": 65.2716,
+      "AdjTempo": 65.1871,
       "RankAdjTempo": 334,
-      "SOS": -0.0653,
+      "SOS": -0.0683,
       "RankSOS": 179,
       "Luck": -0.0903
      },
@@ -180,196 +180,10 @@
       "AvgHgt": 78.47,
       "AvgHgtRank": 40,
       "HgtEff": 0.54,
-      "Exp": 1.4644,
-      "ExpRank": 161,
+      "Exp": 1.42,
+      "ExpRank": 316,
       "Bench": 30.51,
       "Continuity": 0.1144
-     }
-    }
-   },
-   "players": null
-  },
-  {
-   "id": "bb502e0e547e35d840d2acffd8e4f7dd",
-   "priority": [
-    0,
-    1
-   ],
-   "date": "2026-11-29",
-   "tip_et": "Sun Nov 29, 12:00 PM ET",
-   "away": "Colgate",
-   "home": "Merrimack",
-   "neutral": true,
-   "venue": {
-    "name": "David S. Mack Sports and Exhibition Complex",
-    "city": "Hempstead, NY",
-    "neutral": true,
-    "tv": [
-     "FloSports"
-    ],
-    "note": "The Island Invitational"
-   },
-   "home_arena_kenpom": "Hammel Court, North Andover, MA",
-   "pick": {
-    "team": "Colgate",
-    "team_bold": "\ud835\udc02\ud835\udc28\ud835\udc25\ud835\udc20\ud835\udc1a\ud835\udc2d\ud835\udc1e",
-    "side": "away",
-    "market_line": 1.0,
-    "best": [
-     1.5,
-     -110,
-     "BetMGM"
-    ]
-   },
-   "models": {
-    "torvik_line": -1.7,
-    "torvik_edge": 2.7,
-    "kenpom_line": -1.0,
-    "kenpom_edge": 2.0,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 130.2,
-    "kenpom_total": 131.0,
-    "market_total": null,
-    "torvik_tempo": 61.5,
-    "kenpom_tempo": 62.0,
-    "kenpom_home_win_prob": 46.0
-   },
-   "flagged": true,
-   "star": false,
-   "podcast": {
-    "category": "3/3 lock",
-    "side": "away",
-    "team": "Colgate",
-    "hosts": [
-     "Colby",
-     "Mac",
-     "Huff"
-    ],
-    "line": "ML",
-    "label": "3/3 lock: Colgate"
-   },
-   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
-   "teams": {
-    "away": {
-     "name": "Colgate",
-     "kenpom_url": "https://kenpom.com/team.php?team=Colgate",
-     "record": "4-4",
-     "coach": "Matt Langel",
-     "conf": "PL",
-     "arena": "Cotterell Court, Hamilton, NY",
-     "ratings": {
-      "AdjEM": -1.7371,
-      "RankAdjEM": 168,
-      "AdjOE": 106.569,
-      "RankAdjOE": 204,
-      "AdjDE": 108.306,
-      "RankAdjDE": 154,
-      "AdjTempo": 67.2109,
-      "RankAdjTempo": 270,
-      "SOS": 5.2062,
-      "RankSOS": 79,
-      "Luck": -0.1094
-     },
-     "four_factors": {
-      "eFG_Pct": 49.5979,
-      "RankeFG_Pct": 225,
-      "TO_Pct": 17.1701,
-      "RankTO_Pct": 151,
-      "OR_Pct": 32.4324,
-      "RankOR_Pct": 166,
-      "FT_Rate": 16.3539,
-      "RankFT_Rate": 365,
-      "DeFG_Pct": 47.1671,
-      "RankDeFG_Pct": 73,
-      "DTO_Pct": 13.6351,
-      "RankDTO_Pct": 342,
-      "DOR_Pct": 30.7692,
-      "RankDOR_Pct": 148,
-      "DFT_Rate": 32.8612,
-      "RankDFT_Rate": 112
-     },
-     "shooting": {
-      "FG3Pct": 32.5301,
-      "RankFG3Pct": 193,
-      "FG2Pct": 50.2415,
-      "FTPct": 54.0984,
-      "F3GRate": 44.504,
-      "RankF3GRate": 107,
-      "OppFG3Pct": 29.8013,
-      "RankOppFG3Pct": 76,
-      "BlockPct": 6.4356,
-      "StlRate": 0.0556,
-      "ARate": 62.0253
-     },
-     "size": {
-      "AvgHgt": 77.3,
-      "AvgHgtRank": 207,
-      "HgtEff": -0.04,
-      "Exp": 1.3158,
-      "ExpRank": 189,
-      "Bench": 27.23,
-      "Continuity": 0.4895
-     }
-    },
-    "home": {
-     "name": "Merrimack",
-     "kenpom_url": "https://kenpom.com/team.php?team=Merrimack",
-     "record": "3-4",
-     "coach": "Joe Gallo",
-     "conf": "MC",
-     "arena": "Hammel Court, North Andover, MA",
-     "ratings": {
-      "AdjEM": -3.7109,
-      "RankAdjEM": 194,
-      "AdjOE": 104.891,
-      "RankAdjOE": 236,
-      "AdjDE": 108.602,
-      "RankAdjDE": 163,
-      "AdjTempo": 62.4767,
-      "RankAdjTempo": 364,
-      "SOS": -3.4345,
-      "RankSOS": 249,
-      "Luck": -0.026
-     },
-     "four_factors": {
-      "eFG_Pct": 50.5435,
-      "RankeFG_Pct": 198,
-      "TO_Pct": 16.0942,
-      "RankTO_Pct": 97,
-      "OR_Pct": 27.2727,
-      "RankOR_Pct": 296,
-      "FT_Rate": 26.9022,
-      "RankFT_Rate": 333,
-      "DeFG_Pct": 49.729,
-      "RankDeFG_Pct": 135,
-      "DTO_Pct": 23.9046,
-      "RankDTO_Pct": 17,
-      "DOR_Pct": 46.1538,
-      "RankDOR_Pct": 365,
-      "DFT_Rate": 32.5203,
-      "RankDFT_Rate": 104
-     },
-     "shooting": {
-      "FG3Pct": 35.7143,
-      "RankFG3Pct": 88,
-      "FG2Pct": 48,
-      "FTPct": 65.6566,
-      "F3GRate": 45.6522,
-      "RankF3GRate": 82,
-      "OppFG3Pct": 31.9149,
-      "RankOppFG3Pct": 148,
-      "BlockPct": 13.1579,
-      "StlRate": 0.1325,
-      "ARate": 50.641
-     },
-     "size": {
-      "AvgHgt": 76.03,
-      "AvgHgtRank": 354,
-      "HgtEff": -0.85,
-      "Exp": 1.7065,
-      "ExpRank": 111,
-      "Bench": 27.87,
-      "Continuity": 0.1839
      }
     }
    },
@@ -400,18 +214,18 @@
     "team": "West Florida",
     "team_bold": "\ud835\udc16\ud835\udc1e\ud835\udc2c\ud835\udc2d \ud835\udc05\ud835\udc25\ud835\udc28\ud835\udc2b\ud835\udc22\ud835\udc1d\ud835\udc1a",
     "side": "away",
-    "market_line": 25.0,
+    "market_line": 24.5,
     "best": [
-     25.5,
-     -110,
+     24.5,
+     -102,
      "FanDuel"
     ]
    },
    "models": {
     "torvik_line": 22.3,
-    "torvik_edge": 2.7,
+    "torvik_edge": 2.2,
     "kenpom_line": 23.0,
-    "kenpom_edge": 2.0,
+    "kenpom_edge": 1.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 153.3,
     "kenpom_total": 155.0,
@@ -443,15 +257,15 @@
      "conf": "ASun",
      "arena": "UWF FIeld House, Pensacola, FL",
      "ratings": {
-      "AdjEM": -15.5358,
+      "AdjEM": -15.5365,
       "RankAdjEM": 335,
-      "AdjOE": 101.327,
+      "AdjOE": 101.236,
       "RankAdjOE": 302,
-      "AdjDE": 116.863,
+      "AdjDE": 116.772,
       "RankAdjDE": 345,
-      "AdjTempo": 68.3067,
-      "RankAdjTempo": 204,
-      "SOS": -5.9655,
+      "AdjTempo": 68.2222,
+      "RankAdjTempo": 205,
+      "SOS": -5.9623,
       "RankSOS": 308,
       "Luck": -0.1997
      },
@@ -459,7 +273,7 @@
       "eFG_Pct": 47.8134,
       "RankeFG_Pct": 263,
       "TO_Pct": 17.2294,
-      "RankTO_Pct": 155,
+      "RankTO_Pct": 154,
       "OR_Pct": 31.0502,
       "RankOR_Pct": 206,
       "FT_Rate": 40.8163,
@@ -475,11 +289,11 @@
      },
      "shooting": {
       "FG3Pct": 34.3558,
-      "RankFG3Pct": 131,
+      "RankFG3Pct": 130,
       "FG2Pct": 44.4444,
       "FTPct": 76.4286,
       "F3GRate": 47.5219,
-      "RankF3GRate": 52,
+      "RankF3GRate": 53,
       "OppFG3Pct": 31.0345,
       "RankOppFG3Pct": 112,
       "BlockPct": 4.3478,
@@ -490,8 +304,8 @@
       "AvgHgt": 76.37,
       "AvgHgtRank": 332,
       "HgtEff": -1.28,
-      "Exp": 0.5624,
-      "ExpRank": 342,
+      "Exp": 2.65,
+      "ExpRank": 9,
       "Bench": 37.39,
       "Continuity": 0
      }
@@ -504,15 +318,15 @@
      "conf": "ACC",
      "arena": "Donald L. Tucker Center, Tallahassee, FL",
      "ratings": {
-      "AdjEM": 16.7108,
+      "AdjEM": 16.7069,
       "RankAdjEM": 49,
-      "AdjOE": 117.779,
+      "AdjOE": 117.686,
       "RankAdjOE": 51,
-      "AdjDE": 101.068,
+      "AdjDE": 100.98,
       "RankAdjDE": 53,
-      "AdjTempo": 71.3798,
+      "AdjTempo": 71.2862,
       "RankAdjTempo": 51,
-      "SOS": -10.6225,
+      "SOS": -10.6249,
       "RankSOS": 355,
       "Luck": -0.0566
      },
@@ -520,7 +334,7 @@
       "eFG_Pct": 52.2892,
       "RankeFG_Pct": 138,
       "TO_Pct": 15.9697,
-      "RankTO_Pct": 90,
+      "RankTO_Pct": 91,
       "OR_Pct": 44.5833,
       "RankOR_Pct": 5,
       "FT_Rate": 57.3494,
@@ -532,7 +346,7 @@
       "DOR_Pct": 23.8462,
       "RankDOR_Pct": 12,
       "DFT_Rate": 30.8824,
-      "RankDFT_Rate": 83
+      "RankDFT_Rate": 84
      },
      "shooting": {
       "FG3Pct": 27.8146,
@@ -551,8 +365,8 @@
       "AvgHgt": 79.53,
       "AvgHgtRank": 5,
       "HgtEff": 2.07,
-      "Exp": 1.6774,
-      "ExpRank": 121,
+      "Exp": 1.48,
+      "ExpRank": 307,
       "Bench": 36.34,
       "Continuity": 0.0782
      }
