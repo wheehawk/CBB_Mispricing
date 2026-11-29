@@ -1,6 +1,378 @@
 {
- "generated_utc": "2026-11-29T03:41+00:00",
+ "generated_utc": "2026-11-29T11:30+00:00",
  "max_games": 15,
  "omitted": 0,
- "games": []
+ "games": [
+  {
+   "id": "0bbc7d3691b970ab8f64500e6a2a9e9a",
+   "priority": [
+    0,
+    0
+   ],
+   "date": "2026-11-29",
+   "tip_et": "Sun Nov 29, 4:00 PM ET",
+   "away": "Portland",
+   "home": "Stanford",
+   "neutral": false,
+   "venue": {
+    "name": "Maples Pavilion",
+    "city": "Stanford, CA",
+    "neutral": false,
+    "tv": [
+     "ACCNX"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Maples Pavilion, Stanford, CA",
+   "pick": {
+    "team": "Portland",
+    "team_bold": "\ud835\udc0f\ud835\udc28\ud835\udc2b\ud835\udc2d\ud835\udc25\ud835\udc1a\ud835\udc27\ud835\udc1d",
+    "side": "away",
+    "market_line": 16.8,
+    "best": [
+     17.5,
+     -127,
+     "BetRivers"
+    ]
+   },
+   "models": {
+    "torvik_line": 13.3,
+    "torvik_edge": 3.4,
+    "kenpom_line": 13.0,
+    "kenpom_edge": 3.8,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 143.8,
+    "kenpom_total": 145.0,
+    "market_total": null,
+    "torvik_tempo": 67.1,
+    "kenpom_tempo": 67.0,
+    "kenpom_home_win_prob": 88.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "away",
+    "team": "Portland",
+    "hosts": [
+     "Colby",
+     "Mac",
+     "Huff"
+    ],
+    "line": "+16.5",
+    "label": "3/3 lock: Portland"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Portland",
+     "kenpom_url": "https://kenpom.com/team.php?team=Portland",
+     "record": "4-4",
+     "coach": "Shantay Legans",
+     "conf": "WCC",
+     "arena": "Chiles Center, Portland, OR",
+     "ratings": {
+      "AdjEM": -5.1035,
+      "RankAdjEM": 210,
+      "AdjOE": 106.569,
+      "RankAdjOE": 205,
+      "AdjDE": 111.673,
+      "RankAdjDE": 240,
+      "AdjTempo": 70.0018,
+      "RankAdjTempo": 97,
+      "SOS": -2.1679,
+      "RankSOS": 223,
+      "Luck": 0.003
+     },
+     "four_factors": {
+      "eFG_Pct": 53.9275,
+      "RankeFG_Pct": 93,
+      "TO_Pct": 19.0724,
+      "RankTO_Pct": 247,
+      "OR_Pct": 20.4301,
+      "RankOR_Pct": 360,
+      "FT_Rate": 47.1299,
+      "RankFT_Rate": 35,
+      "DeFG_Pct": 50.8557,
+      "RankDeFG_Pct": 174,
+      "DTO_Pct": 14.4152,
+      "RankDTO_Pct": 326,
+      "DOR_Pct": 32.9114,
+      "RankDOR_Pct": 217,
+      "DFT_Rate": 27.1394,
+      "RankDFT_Rate": 33
+     },
+     "shooting": {
+      "FG3Pct": 32.2835,
+      "RankFG3Pct": 199,
+      "FG2Pct": 57.3529,
+      "FTPct": 67.9487,
+      "F3GRate": 38.3686,
+      "RankF3GRate": 239,
+      "OppFG3Pct": 32.5301,
+      "RankOppFG3Pct": 172,
+      "BlockPct": 4.9383,
+      "StlRate": 0.0532,
+      "ARate": 54.4304
+     },
+     "size": {
+      "AvgHgt": 77.61,
+      "AvgHgtRank": 151,
+      "HgtEff": -0.42,
+      "Exp": 1.5876,
+      "ExpRank": 140,
+      "Bench": 30.54,
+      "Continuity": 0.2151
+     }
+    },
+    "home": {
+     "name": "Stanford",
+     "kenpom_url": "https://kenpom.com/team.php?team=Stanford",
+     "record": "5-3",
+     "coach": "Kyle Smith",
+     "conf": "ACC",
+     "arena": "Maples Pavilion, Stanford, CA",
+     "ratings": {
+      "AdjEM": 9.8077,
+      "RankAdjEM": 91,
+      "AdjOE": 112.099,
+      "RankAdjOE": 112,
+      "AdjDE": 102.291,
+      "RankAdjDE": 70,
+      "AdjTempo": 65.2716,
+      "RankAdjTempo": 334,
+      "SOS": -0.0653,
+      "RankSOS": 179,
+      "Luck": -0.0903
+     },
+     "four_factors": {
+      "eFG_Pct": 51.3015,
+      "RankeFG_Pct": 168,
+      "TO_Pct": 16.8851,
+      "RankTO_Pct": 135,
+      "OR_Pct": 31.3725,
+      "RankOR_Pct": 198,
+      "FT_Rate": 31.2364,
+      "RankFT_Rate": 277,
+      "DeFG_Pct": 48.3945,
+      "RankDeFG_Pct": 107,
+      "DTO_Pct": 19.1117,
+      "RankDTO_Pct": 110,
+      "DOR_Pct": 29.5455,
+      "RankDOR_Pct": 109,
+      "DFT_Rate": 36.9266,
+      "RankDFT_Rate": 202
+     },
+     "shooting": {
+      "FG3Pct": 29.4118,
+      "RankFG3Pct": 285,
+      "FG2Pct": 56.2044,
+      "FTPct": 78.4722,
+      "F3GRate": 40.564,
+      "RankF3GRate": 190,
+      "OppFG3Pct": 30.3448,
+      "RankOppFG3Pct": 93,
+      "BlockPct": 8.9347,
+      "StlRate": 0.1206,
+      "ARate": 52.6316
+     },
+     "size": {
+      "AvgHgt": 78.47,
+      "AvgHgtRank": 40,
+      "HgtEff": 0.54,
+      "Exp": 1.4644,
+      "ExpRank": 161,
+      "Bench": 30.51,
+      "Continuity": 0.1144
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "652a93442380127cc898265d2aa9ff65",
+   "priority": [
+    1,
+    0
+   ],
+   "date": "2026-11-29",
+   "tip_et": "Sun Nov 29, 3:00 PM ET",
+   "away": "West Florida",
+   "home": "Florida St.",
+   "neutral": true,
+   "venue": {
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola, FL",
+    "neutral": true,
+    "tv": [
+     "ACCNX"
+    ],
+    "note": "Battle at the Bay"
+   },
+   "home_arena_kenpom": "Donald L. Tucker Center, Tallahassee, FL",
+   "pick": {
+    "team": "West Florida",
+    "team_bold": "\ud835\udc16\ud835\udc1e\ud835\udc2c\ud835\udc2d \ud835\udc05\ud835\udc25\ud835\udc28\ud835\udc2b\ud835\udc22\ud835\udc1d\ud835\udc1a",
+    "side": "away",
+    "market_line": 27.5,
+    "best": [
+     27.5,
+     -110,
+     "BetMGM"
+    ]
+   },
+   "models": {
+    "torvik_line": 22.3,
+    "torvik_edge": 5.2,
+    "kenpom_line": 23.0,
+    "kenpom_edge": 4.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 153.3,
+    "kenpom_total": 155.0,
+    "market_total": null,
+    "torvik_tempo": 70.6,
+    "kenpom_tempo": 71.0,
+    "kenpom_home_win_prob": 98.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "West Florida",
+    "hosts": [
+     "Mac",
+     "Huff"
+    ],
+    "line": "+27.5",
+    "label": "2/3 lock: West Florida"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "West Florida",
+     "kenpom_url": "https://kenpom.com/team.php?team=West+Florida",
+     "record": "3-5",
+     "coach": "Tanner Smith",
+     "conf": "ASun",
+     "arena": "UWF FIeld House, Pensacola, FL",
+     "ratings": {
+      "AdjEM": -15.5358,
+      "RankAdjEM": 335,
+      "AdjOE": 101.327,
+      "RankAdjOE": 302,
+      "AdjDE": 116.863,
+      "RankAdjDE": 345,
+      "AdjTempo": 68.3067,
+      "RankAdjTempo": 204,
+      "SOS": -5.9655,
+      "RankSOS": 308,
+      "Luck": -0.1997
+     },
+     "four_factors": {
+      "eFG_Pct": 47.8134,
+      "RankeFG_Pct": 263,
+      "TO_Pct": 17.2294,
+      "RankTO_Pct": 155,
+      "OR_Pct": 31.0502,
+      "RankOR_Pct": 206,
+      "FT_Rate": 40.8163,
+      "RankFT_Rate": 113,
+      "DeFG_Pct": 52.6316,
+      "RankDeFG_Pct": 239,
+      "DTO_Pct": 20.1414,
+      "RankDTO_Pct": 71,
+      "DOR_Pct": 34.8958,
+      "RankDOR_Pct": 268,
+      "DFT_Rate": 47.3684,
+      "RankDFT_Rate": 319
+     },
+     "shooting": {
+      "FG3Pct": 34.3558,
+      "RankFG3Pct": 131,
+      "FG2Pct": 44.4444,
+      "FTPct": 76.4286,
+      "F3GRate": 47.5219,
+      "RankF3GRate": 52,
+      "OppFG3Pct": 31.0345,
+      "RankOppFG3Pct": 112,
+      "BlockPct": 4.3478,
+      "StlRate": 0.1141,
+      "ARate": 57.3529
+     },
+     "size": {
+      "AvgHgt": 76.37,
+      "AvgHgtRank": 332,
+      "HgtEff": -1.28,
+      "Exp": 0.5624,
+      "ExpRank": 342,
+      "Bench": 37.39,
+      "Continuity": 0
+     }
+    },
+    "home": {
+     "name": "Florida St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Florida+St.",
+     "record": "6-1",
+     "coach": "Luke Loucks",
+     "conf": "ACC",
+     "arena": "Donald L. Tucker Center, Tallahassee, FL",
+     "ratings": {
+      "AdjEM": 16.7108,
+      "RankAdjEM": 49,
+      "AdjOE": 117.779,
+      "RankAdjOE": 51,
+      "AdjDE": 101.068,
+      "RankAdjDE": 53,
+      "AdjTempo": 71.3798,
+      "RankAdjTempo": 51,
+      "SOS": -10.6225,
+      "RankSOS": 355,
+      "Luck": -0.0566
+     },
+     "four_factors": {
+      "eFG_Pct": 52.2892,
+      "RankeFG_Pct": 138,
+      "TO_Pct": 15.9697,
+      "RankTO_Pct": 90,
+      "OR_Pct": 44.5833,
+      "RankOR_Pct": 5,
+      "FT_Rate": 57.3494,
+      "RankFT_Rate": 4,
+      "DeFG_Pct": 47.6716,
+      "RankDeFG_Pct": 91,
+      "DTO_Pct": 18.964,
+      "RankDTO_Pct": 120,
+      "DOR_Pct": 23.8462,
+      "RankDOR_Pct": 12,
+      "DFT_Rate": 30.8824,
+      "RankDFT_Rate": 83
+     },
+     "shooting": {
+      "FG3Pct": 27.8146,
+      "RankFG3Pct": 311,
+      "FG2Pct": 58.3333,
+      "FTPct": 81.9328,
+      "F3GRate": 36.3855,
+      "RankF3GRate": 282,
+      "OppFG3Pct": 34.0541,
+      "RankOppFG3Pct": 231,
+      "BlockPct": 10.3139,
+      "StlRate": 0.1238,
+      "ARate": 51.5306
+     },
+     "size": {
+      "AvgHgt": 79.53,
+      "AvgHgtRank": 5,
+      "HgtEff": 2.07,
+      "Exp": 1.6774,
+      "ExpRank": 121,
+      "Bench": 36.34,
+      "Continuity": 0.0782
+     }
+    }
+   },
+   "players": null
+  }
+ ]
 }
