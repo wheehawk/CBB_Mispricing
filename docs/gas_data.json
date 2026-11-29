@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T11:30+00:00",
+ "generated_utc": "2026-11-29T16:00+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -28,18 +28,18 @@
     "team": "Portland",
     "team_bold": "\ud835\udc0f\ud835\udc28\ud835\udc2b\ud835\udc2d\ud835\udc25\ud835\udc1a\ud835\udc27\ud835\udc1d",
     "side": "away",
-    "market_line": 16.8,
+    "market_line": 16.5,
     "best": [
-     17.5,
-     -127,
-     "BetRivers"
+     17.0,
+     -115,
+     "Bovada"
     ]
    },
    "models": {
     "torvik_line": 13.3,
-    "torvik_edge": 3.4,
+    "torvik_edge": 3.2,
     "kenpom_line": 13.0,
-    "kenpom_edge": 3.8,
+    "kenpom_edge": 3.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 143.8,
     "kenpom_total": 145.0,
@@ -190,10 +190,196 @@
    "players": null
   },
   {
+   "id": "bb502e0e547e35d840d2acffd8e4f7dd",
+   "priority": [
+    0,
+    1
+   ],
+   "date": "2026-11-29",
+   "tip_et": "Sun Nov 29, 12:00 PM ET",
+   "away": "Colgate",
+   "home": "Merrimack",
+   "neutral": true,
+   "venue": {
+    "name": "David S. Mack Sports and Exhibition Complex",
+    "city": "Hempstead, NY",
+    "neutral": true,
+    "tv": [
+     "FloSports"
+    ],
+    "note": "The Island Invitational"
+   },
+   "home_arena_kenpom": "Hammel Court, North Andover, MA",
+   "pick": {
+    "team": "Colgate",
+    "team_bold": "\ud835\udc02\ud835\udc28\ud835\udc25\ud835\udc20\ud835\udc1a\ud835\udc2d\ud835\udc1e",
+    "side": "away",
+    "market_line": 1.0,
+    "best": [
+     1.5,
+     -110,
+     "BetMGM"
+    ]
+   },
+   "models": {
+    "torvik_line": -1.7,
+    "torvik_edge": 2.7,
+    "kenpom_line": -1.0,
+    "kenpom_edge": 2.0,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 130.2,
+    "kenpom_total": 131.0,
+    "market_total": null,
+    "torvik_tempo": 61.5,
+    "kenpom_tempo": 62.0,
+    "kenpom_home_win_prob": 46.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "away",
+    "team": "Colgate",
+    "hosts": [
+     "Colby",
+     "Mac",
+     "Huff"
+    ],
+    "line": "ML",
+    "label": "3/3 lock: Colgate"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Colgate",
+     "kenpom_url": "https://kenpom.com/team.php?team=Colgate",
+     "record": "4-4",
+     "coach": "Matt Langel",
+     "conf": "PL",
+     "arena": "Cotterell Court, Hamilton, NY",
+     "ratings": {
+      "AdjEM": -1.7371,
+      "RankAdjEM": 168,
+      "AdjOE": 106.569,
+      "RankAdjOE": 204,
+      "AdjDE": 108.306,
+      "RankAdjDE": 154,
+      "AdjTempo": 67.2109,
+      "RankAdjTempo": 270,
+      "SOS": 5.2062,
+      "RankSOS": 79,
+      "Luck": -0.1094
+     },
+     "four_factors": {
+      "eFG_Pct": 49.5979,
+      "RankeFG_Pct": 225,
+      "TO_Pct": 17.1701,
+      "RankTO_Pct": 151,
+      "OR_Pct": 32.4324,
+      "RankOR_Pct": 166,
+      "FT_Rate": 16.3539,
+      "RankFT_Rate": 365,
+      "DeFG_Pct": 47.1671,
+      "RankDeFG_Pct": 73,
+      "DTO_Pct": 13.6351,
+      "RankDTO_Pct": 342,
+      "DOR_Pct": 30.7692,
+      "RankDOR_Pct": 148,
+      "DFT_Rate": 32.8612,
+      "RankDFT_Rate": 112
+     },
+     "shooting": {
+      "FG3Pct": 32.5301,
+      "RankFG3Pct": 193,
+      "FG2Pct": 50.2415,
+      "FTPct": 54.0984,
+      "F3GRate": 44.504,
+      "RankF3GRate": 107,
+      "OppFG3Pct": 29.8013,
+      "RankOppFG3Pct": 76,
+      "BlockPct": 6.4356,
+      "StlRate": 0.0556,
+      "ARate": 62.0253
+     },
+     "size": {
+      "AvgHgt": 77.3,
+      "AvgHgtRank": 207,
+      "HgtEff": -0.04,
+      "Exp": 1.3158,
+      "ExpRank": 189,
+      "Bench": 27.23,
+      "Continuity": 0.4895
+     }
+    },
+    "home": {
+     "name": "Merrimack",
+     "kenpom_url": "https://kenpom.com/team.php?team=Merrimack",
+     "record": "3-4",
+     "coach": "Joe Gallo",
+     "conf": "MC",
+     "arena": "Hammel Court, North Andover, MA",
+     "ratings": {
+      "AdjEM": -3.7109,
+      "RankAdjEM": 194,
+      "AdjOE": 104.891,
+      "RankAdjOE": 236,
+      "AdjDE": 108.602,
+      "RankAdjDE": 163,
+      "AdjTempo": 62.4767,
+      "RankAdjTempo": 364,
+      "SOS": -3.4345,
+      "RankSOS": 249,
+      "Luck": -0.026
+     },
+     "four_factors": {
+      "eFG_Pct": 50.5435,
+      "RankeFG_Pct": 198,
+      "TO_Pct": 16.0942,
+      "RankTO_Pct": 97,
+      "OR_Pct": 27.2727,
+      "RankOR_Pct": 296,
+      "FT_Rate": 26.9022,
+      "RankFT_Rate": 333,
+      "DeFG_Pct": 49.729,
+      "RankDeFG_Pct": 135,
+      "DTO_Pct": 23.9046,
+      "RankDTO_Pct": 17,
+      "DOR_Pct": 46.1538,
+      "RankDOR_Pct": 365,
+      "DFT_Rate": 32.5203,
+      "RankDFT_Rate": 104
+     },
+     "shooting": {
+      "FG3Pct": 35.7143,
+      "RankFG3Pct": 88,
+      "FG2Pct": 48,
+      "FTPct": 65.6566,
+      "F3GRate": 45.6522,
+      "RankF3GRate": 82,
+      "OppFG3Pct": 31.9149,
+      "RankOppFG3Pct": 148,
+      "BlockPct": 13.1579,
+      "StlRate": 0.1325,
+      "ARate": 50.641
+     },
+     "size": {
+      "AvgHgt": 76.03,
+      "AvgHgtRank": 354,
+      "HgtEff": -0.85,
+      "Exp": 1.7065,
+      "ExpRank": 111,
+      "Bench": 27.87,
+      "Continuity": 0.1839
+     }
+    }
+   },
+   "players": null
+  },
+  {
    "id": "652a93442380127cc898265d2aa9ff65",
    "priority": [
     1,
-    0
+    1
    ],
    "date": "2026-11-29",
    "tip_et": "Sun Nov 29, 3:00 PM ET",
@@ -214,18 +400,18 @@
     "team": "West Florida",
     "team_bold": "\ud835\udc16\ud835\udc1e\ud835\udc2c\ud835\udc2d \ud835\udc05\ud835\udc25\ud835\udc28\ud835\udc2b\ud835\udc22\ud835\udc1d\ud835\udc1a",
     "side": "away",
-    "market_line": 27.5,
+    "market_line": 25.0,
     "best": [
-     27.5,
+     25.5,
      -110,
-     "BetMGM"
+     "FanDuel"
     ]
    },
    "models": {
     "torvik_line": 22.3,
-    "torvik_edge": 5.2,
+    "torvik_edge": 2.7,
     "kenpom_line": 23.0,
-    "kenpom_edge": 4.5,
+    "kenpom_edge": 2.0,
     "kenpom_source": "FanMatch",
     "torvik_total": 153.3,
     "kenpom_total": 155.0,
@@ -235,7 +421,7 @@
     "kenpom_home_win_prob": 98.0
    },
    "flagged": true,
-   "star": true,
+   "star": false,
    "podcast": {
     "category": "2/3 lock",
     "side": "away",
