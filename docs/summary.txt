@@ -1,218 +1,58 @@
 🏀 CBB SCREENER · Sat Nov 28
-18 plays · 8 with podcast lock · 0 conf home dogs
+8 plays · 0 with podcast lock · 0 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-🔥 TOP PLAYS — models + podcast lock
-────────────────────────
-𝐍𝐞𝐰 𝐌𝐞𝐱𝐢𝐜𝐨 𝐒𝐭. -3.5
-   vs Denver (home) · Sat 3:00 PM
-   Best -3.5 (-112) BetRivers
-   Torvik -5.0 (edge 1.5)
-   KenPom -6.0 (edge 2.5)
-   🎙 Podcast AGREES: 3/3 lock New Mexico St.
-
-𝐂𝐡𝐢𝐜𝐚𝐠𝐨 𝐒𝐭. +13.5
-   at Bradley · Sat 2:00 PM
-   Best +14 (-106) LowVig.ag
-   Torvik +10.9 (edge 2.6)
-   KenPom +11.0 (edge 2.5)
-   🎙 Podcast AGREES: 2/3 lock Chicago St.
-
-𝐅𝐮𝐫𝐦𝐚𝐧 -7.5
-   vs Austin Peay (home) · Sat 4:00 PM
-   Best -7 (-106) LowVig.ag
-   Torvik -9.1 (edge 1.6)
-   KenPom -9.0 (edge 1.5)
-   🎙 Podcast AGREES: 2/3 lock Furman
-
-𝐃𝐞𝐥𝐚𝐰𝐚𝐫𝐞 +6
-   at Stony Brook · Sat 4:00 PM
-   Best +6.5 (-114) FanDuel
-   Torvik +4.2 (edge 1.8)
-   KenPom +2.0 (edge 4.0)
-   🎙 Podcast AGREES: 2/3 lock Delaware
-
-𝐍𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐀𝐫𝐢𝐳𝐨𝐧𝐚 +6.5
-   at Cal St. Bakersfield · Sat 5:00 PM
-   Best +7 (-108) LowVig.ag
-   Torvik +4.5 (edge 2.0)
-   KenPom +5.0 (edge 1.5)
-   🎙 Podcast AGREES: 2/3 lock Northern Arizona
-
-★ 𝐁𝐞𝐭𝐡𝐮𝐧𝐞 𝐂𝐨𝐨𝐤𝐦𝐚𝐧 +9.5
-   at San Francisco · Sat 7:00 PM
-   Best +9.5 (-102) FanDuel
-   Torvik +2.4 (edge 7.1)
-   KenPom +4.0 (edge 5.5)
-   🎙 Podcast AGREES: 2/3 lock Bethune Cookman
-
-𝐌𝐨𝐧𝐦𝐨𝐮𝐭𝐡 +4.5
-   vs Saint Joseph's (home) · Sat 7:00 PM
-   Best +4.5 (-110) BetUS
-   Torvik +2.1 (edge 2.4)
-   KenPom +2.0 (edge 2.5)
-   🎙 Podcast AGREES: 2/3 lock Monmouth
-
-𝐒𝐨𝐮𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐒𝐭. +17.5
-   at Duquesne · Sat 7:30 PM
-   Best +17.5 (-102) FanDuel
-   Torvik +15.3 (edge 2.2)
-   KenPom +16.0 (edge 1.5)
-   🎙 Podcast AGREES: 2/3 lock South Carolina St.
-
-────────────────────────
-📊 OTHER PLAYS (10)
+📊 PLAYS (8)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐌𝐚𝐫𝐢𝐬𝐭 +22.5
-   at George Mason · Sat 2:00 PM
-   Best +22.5 (-110) Bovada
-   Torvik +16.5 (edge 6.0)
-   KenPom +16.0 (edge 6.5)
+★ 𝐖𝐞𝐬𝐭 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 +28
+   vs Florida St. (neutral) · Sun 3:00 PM
+   Best +28.5 (-110) BetMGM
+   Torvik +22.5 (edge 5.5)
+   KenPom +23.1 (edge 4.9)
 
-★ 𝐏𝐫𝐚𝐢𝐫𝐢𝐞 𝐕𝐢𝐞𝐰 𝐀&𝐌 +33
-   at Iowa · Sat 2:00 PM
-   Best +33.5 (-112) BetRivers
-   Torvik +28.1 (edge 4.7)
-   KenPom +25.0 (edge 7.8)
+★ 𝐏𝐨𝐫𝐭𝐥𝐚𝐧𝐝 +17
+   at Stanford · Sun 4:00 PM
+   Best +17.5 (-110) FanDuel
+   Torvik +13.1 (edge 3.9)
+   KenPom +12.9 (edge 4.1)
 
-★ 𝐔𝐌𝐊𝐂 -2
-   vs Southeast Missouri St. (home) · Sat 3:00 PM
-   Best -1.5 (-112) BetRivers
-   Torvik -5.7 (edge 3.7)
-   KenPom -5.0 (edge 3.0)
-   🎙 Podcast OPPOSES: 2/3 lock Southeast Missouri St.
+𝐀𝐩𝐩𝐚𝐥𝐚𝐜𝐡𝐢𝐚𝐧 𝐒𝐭. -9
+   vs Dartmouth (home) · Sun 1:00 PM
+   Best -9 (-101) LowVig.ag
+   Torvik -12.6 (edge 3.3)
+   KenPom -11.9 (edge 2.6)
 
-★ 𝐂𝐚𝐥 𝐒𝐭. 𝐅𝐮𝐥𝐥𝐞𝐫𝐭𝐨𝐧 -10.5
-   vs Weber St. (home) · Sat 5:00 PM
-   Best -10 (-110) BetUS
-   Torvik -15.2 (edge 4.7)
-   KenPom -14.0 (edge 3.5)
+𝐇𝐨𝐰𝐚𝐫𝐝 +8.5
+   at Charleston · Sun 2:00 PM
+   Best +9 (-106) LowVig.ag
+   Torvik +6.2 (edge 2.3)
+   KenPom +6.3 (edge 2.2)
 
-𝐓𝐫𝐨𝐲 +5.5
-   at Chattanooga · Sat 2:00 PM
-   Best +5.5 (-110) FanDuel
-   Torvik +3.1 (edge 2.4)
-   KenPom +2.0 (edge 3.5)
-   🎙 Podcast OPPOSES: 2/3 lock Chattanooga
+𝐇𝐨𝐥𝐲 𝐂𝐫𝐨𝐬𝐬 +4.5
+   vs New Hampshire (home) · Sun 2:00 PM
+   Best +4.5 (-106) LowVig.ag
+   Torvik +2.8 (edge 1.7)
+   KenPom +2.1 (edge 2.4)
 
-𝐔𝐍𝐋𝐕 -10.5
-   vs UT Rio Grande Valley (home) · Sat 3:00 PM
-   Best -10.5 (-106) LowVig.ag
-   Torvik -12.3 (edge 1.8)
-   KenPom -12.0 (edge 1.5)
+𝐓𝐞𝐧𝐧𝐞𝐬𝐬𝐞𝐞 𝐒𝐭. +24.5
+   at Oklahoma St. · Sun 3:00 PM
+   Best +24.5 (-111) LowVig.ag
+   Torvik +22.9 (edge 1.6)
+   KenPom +22.7 (edge 1.8)
 
-𝐁𝐮𝐟𝐟𝐚𝐥𝐨 +5
-   vs Towson (neutral) · Sat 3:30 PM
-   Best +5 (-110) LowVig.ag
-   Torvik +1.6 (edge 3.1)
-   KenPom +2.0 (edge 2.8)
-   🎙 Podcast OPPOSES: 3/3 lock Towson
+𝐌𝐨𝐫𝐞𝐡𝐞𝐚𝐝 𝐒𝐭. +13.5
+   at East Tennessee St. · Sun 4:00 PM
+   Best +13.5 (-106) LowVig.ag
+   Torvik +12.0 (edge 1.5)
+   KenPom +10.6 (edge 2.9)
 
-𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐊𝐞𝐧𝐭𝐮𝐜𝐤𝐲 +6
-   vs Tennessee Tech (home) · Sat 4:00 PM
-   Best +6.5 (-120) FanDuel
-   Torvik +3.1 (edge 2.6)
-   KenPom +4.0 (edge 1.8)
-   🎙 Podcast OPPOSES: 2/3 lock Tennessee Tech
-
-𝐍𝐨𝐫𝐭𝐡 𝐃𝐚𝐤𝐨𝐭𝐚 𝐒𝐭. +5
-   vs Drake (neutral) · Sat 6:00 PM
-   Best +5 (-110) BetUS
-   Torvik +2.0 (edge 2.7)
-   KenPom +3.0 (edge 1.8)
-
-𝐂𝐫𝐞𝐢𝐠𝐡𝐭𝐨𝐧 +6
-   vs Louisville (neutral) · Sat 10:30 PM
-   Best +6.5 (-105) DraftKings
-   Torvik +3.5 (edge 2.7)
-   KenPom +2.0 (edge 4.2)
-   🎙 Podcast OPPOSES: 3/3 lock Louisville
-
-────────────────────────
-🎙 PODCAST LOCKS (27)
-────────────────────────
-3/3 lock: Central Connecticut -0.5
-   Sat 2:00 PM · models: Torvik +2.1, KenPom +0.5
-
-3/3 lock: Marshall -7
-   Sat 2:00 PM · models: Torvik +2.2, KenPom +1.0
-
-3/3 lock: Air Force -2.5
-   Sat 3:00 PM · models: Torvik +0.1, KenPom -0.5
-
-3/3 lock: New Mexico St. -3.5
-   Sat 3:00 PM · ✅ models agree
-
-3/3 lock: Boise St. -5.5
-   Sat 3:30 PM · models: Torvik +1.2, KenPom +3.5
-
-3/3 lock: Towson -5
-   Sat 3:30 PM · ❌ models on other side
-
-3/3 lock: Utah Valley -5.5
-   Sat 4:00 PM · models: Torvik +4.6, KenPom +0.5
-
-3/3 lock: Bucknell +14
-   Sat 6:00 PM · models: Torvik -1.2, KenPom +0.0
-
-3/3 lock: Louisville -6
-   Sat 10:30 PM · ❌ models on other side
-
-2/3 lock: Chicago St. +13.5
-   Sat 2:00 PM · ✅ models agree
-
-2/3 lock: Chattanooga -5.5
-   Sat 2:00 PM · ❌ models on other side
-
-2/3 lock: Georgia Southern -1.5
-   Sat 2:00 PM · models: Torvik -4.1, KenPom -0.5
-
-2/3 lock: Manhattan +1.5
-   Sat 2:00 PM · models: Torvik -1.8, KenPom +2.5
-
-2/3 lock: Northern Illinois -10.5
-   Sat 3:00 PM · models: Torvik -2.1, KenPom +0.5
-
-2/3 lock: UNC Wilmington -4
-   Sat 3:00 PM · models: Torvik +0.7, KenPom +0.8
-
-2/3 lock: Southeast Missouri St. +2
-   Sat 3:00 PM · ❌ models on other side
-
-2/3 lock: Furman -7.5
-   Sat 4:00 PM · ✅ models agree
-
-2/3 lock: Delaware +6
-   Sat 4:00 PM · ✅ models agree
-
-2/3 lock: Tennessee Tech -6
-   Sat 4:00 PM · ❌ models on other side
-
-2/3 lock: Northern Arizona +6.5
-   Sat 5:00 PM · ✅ models agree
-
-2/3 lock: South Dakota St. -1.5
-   Sat 6:00 PM · models: Torvik -1.4, KenPom -0.5
-
-2/3 lock: Rider +6.5
-   Sat 7:00 PM · models: Torvik -1.5, KenPom -0.5
-
-2/3 lock: Bethune Cookman +9.5
-   Sat 7:00 PM · ✅ models agree
-
-2/3 lock: Monmouth +4.5
-   Sat 7:00 PM · ✅ models agree
-
-2/3 lock: South Carolina St. +17.5
-   Sat 7:30 PM · ✅ models agree
-
-2/3 lock: Minnesota -6
-   Sat 8:00 PM · models: Torvik -0.2, KenPom +4.8
-
-2/3 lock: Loyola Marymount +2
-   Sat 10:00 PM · models: Torvik +2.4, KenPom +0.0
+𝐓𝐞𝐱𝐚𝐬 𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 +6.5
+   vs Tarleton St. (home) · Sun 4:00 PM
+   Best +6.5 (-110) DraftKings
+   Torvik +4.4 (edge 2.1)
+   KenPom +3.4 (edge 3.1)
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (0)
@@ -252,4 +92,5 @@ Yesterday: 12-12 · -1.09u
 ✅ San Diego St. +8.5 (75-78)
 
 Notes:
-• Unmatched game: N Colorado Bears at San Diego Toreros (add to data/aliases.json if needed)
+• Unmatched game: Canisius Golden Griffins at UIC Flames (add to data/aliases.json if needed)
+• Unmatched game: West Georgia Wolves at South Carolina Upstate Spartans (add to data/aliases.json if needed)
