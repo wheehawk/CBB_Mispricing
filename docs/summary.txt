@@ -1,124 +1,46 @@
 🏀 CBB SCREENER · Sun Nov 29
-9 plays · 2 with podcast lock · 0 conf home dogs
+6 plays · 0 with podcast lock · 0 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-🔥 TOP PLAYS — models + podcast lock
-────────────────────────
-★ 𝐏𝐨𝐫𝐭𝐥𝐚𝐧𝐝 +16.5
-   at Stanford · Sun 4:00 PM
-   Best +17 (-115) Bovada
-   Torvik +13.3 (edge 3.2)
-   KenPom +13.0 (edge 3.5)
-   🎙 Podcast AGREES: 3/3 lock Portland
-
-𝐖𝐞𝐬𝐭 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 +24.5
-   vs Florida St. (neutral) · Sun 3:00 PM
-   Best +24.5 (-102) FanDuel
-   Torvik +22.3 (edge 2.2)
-   KenPom +23.0 (edge 1.5)
-   🎙 Podcast AGREES: 2/3 lock West Florida
-
-────────────────────────
-📊 OTHER PLAYS (7)
+📊 PLAYS (6)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐑𝐢𝐝𝐞𝐫 +43.5
+★ 𝐑𝐢𝐝𝐞𝐫 +44.5
    at Connecticut · Mon 6:30 PM
-   Best +43.5 (-106) LowVig.ag
-   Torvik +38.1 (edge 5.4)
-   KenPom +33.6 (edge 9.9)
+   Best +44.5 (-106) LowVig.ag
+   Torvik +38.1 (edge 6.4)
+   KenPom +34.0 (edge 10.5)
 
-★ 𝐖𝐢𝐜𝐡𝐢𝐭𝐚 𝐒𝐭. -19.5
-   vs Southeast Missouri St. (home) · Mon 7:30 PM
-   Best -19.5 (-115) DraftKings
-   Torvik -23.0 (edge 3.5)
-   KenPom -23.2 (edge 3.7)
+★ 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 𝐀&𝐌 +25
+   at Kennesaw St. · Mon 7:00 PM
+   Best +25.5 (-110) FanDuel
+   Torvik +20.9 (edge 4.1)
+   KenPom +20.0 (edge 5.0)
 
 ★ 𝐌𝐨𝐧𝐭𝐚𝐧𝐚 +23.5
    at Arizona St. · Mon 9:00 PM
    Best +23.5 (-106) LowVig.ag
    Torvik +18.3 (edge 5.2)
-   KenPom +16.3 (edge 7.2)
+   KenPom +16.0 (edge 7.5)
 
-𝐁𝐫𝐲𝐚𝐧𝐭 +1.5
-   vs Iona (home) · Sun 4:00 PM
-   Best +1.5 (-118) FanDuel
-   Torvik -1.2 (edge 2.7)
-   KenPom -1.0 (edge 2.5)
+𝐁𝐢𝐧𝐠𝐡𝐚𝐦𝐭𝐨𝐧 +3.5
+   at Fairleigh Dickinson · Mon 7:00 PM
+   Best +3.5 (-110) DraftKings
+   Torvik +1.8 (edge 1.7)
+   KenPom +2.0 (edge 1.5)
 
-𝐉𝐚𝐦𝐞𝐬 𝐌𝐚𝐝𝐢𝐬𝐨𝐧 -5.5
-   vs William & Mary (home) · Sun 4:00 PM
-   Best -5.5 (-104) BetRivers
-   Torvik -7.3 (edge 1.8)
-   KenPom -8.0 (edge 2.5)
-   🎙 Podcast OPPOSES: 3/3 lock William & Mary
-
-𝐍𝐞𝐰 𝐎𝐫𝐥𝐞𝐚𝐧𝐬 +3
-   vs Florida Gulf Coast (home) · Sun 5:00 PM
-   Best +3.5 (-114) DraftKings
-   Torvik -1.4 (edge 4.4)
-   KenPom +1.0 (edge 2.0)
+𝐖𝐢𝐜𝐡𝐢𝐭𝐚 𝐒𝐭. -20
+   vs Southeast Missouri St. (home) · Mon 7:30 PM
+   Best -18.5 (-110) BetUS
+   Torvik -23.0 (edge 3.0)
+   KenPom -23.0 (edge 3.0)
 
 𝐌𝐨𝐧𝐭𝐚𝐧𝐚 𝐒𝐭. -4.5
    at South Dakota · Mon 8:00 PM
    Best -4.5 (-106) LowVig.ag
    Torvik -6.1 (edge 1.6)
    KenPom -7.0 (edge 2.5)
-
-────────────────────────
-🎙 PODCAST LOCKS (17)
-────────────────────────
-3/3 lock: Western Carolina +10.5
-   Sun 3:00 PM · models: Torvik -1.4, KenPom -1.5
-
-3/3 lock: Eastern Washington +13
-   Sun 3:00 PM · models: Torvik +1.4, KenPom +3.0
-
-3/3 lock: Maryland Eastern Shore +14.5
-   Sun 3:00 PM · models: Torvik +0.9, KenPom +2.5
-
-3/3 lock: Saint Louis -6
-   Sun 3:30 PM · models: Torvik -1.1, KenPom -0.8
-
-3/3 lock: North Dakota St. +12
-   Sun 4:00 PM · models: Torvik +0.2, KenPom -4.0
-
-3/3 lock: Grambling St. +7.5
-   Sun 4:00 PM · models: Torvik -1.1, KenPom +0.5
-
-3/3 lock: William & Mary +5.5
-   Sun 4:00 PM · ❌ models on other side
-
-3/3 lock: Portland +16.5
-   Sun 4:00 PM · ✅ models agree
-
-3/3 lock: Tarleton St. -4
-   Sun 4:00 PM · models: Torvik +0.5, KenPom -1.0
-
-3/3 lock: Nicholls St. +18.5
-   Sun 5:00 PM · models: Torvik -0.3, KenPom -0.5
-
-3/3 lock: South Dakota St. +2
-   Sun 6:00 PM · models: Torvik -4.9, KenPom -1.0
-
-3/3 lock: North Texas -1
-   Sun 6:30 PM · models: Torvik -0.1, KenPom -0.2
-
-3/3 lock: Norfolk St. +22.5
-   Sun 7:30 PM · models: Torvik -4.4, KenPom +1.5
-
-2/3 lock: Milwaukee +17.5
-   Sun 2:30 PM · models: Torvik -2.2, KenPom -0.5
-
-2/3 lock: West Florida +24.5
-   Sun 3:00 PM · ✅ models agree
-
-2/3 lock: Tennessee St. +23.5
-   Sun 3:00 PM · models: Torvik +0.8, KenPom -0.5
-
-2/3 lock: Incarnate Word +30.5
-   Sun 8:00 PM · models: Torvik -1.1, KenPom +2.5
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (0)
