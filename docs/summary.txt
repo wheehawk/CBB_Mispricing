@@ -6,38 +6,38 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 📊 PLAYS (6)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐑𝐢𝐝𝐞𝐫 +45
+★ 𝐑𝐢𝐝𝐞𝐫 +44
    at Connecticut · Mon 6:30 PM
-   Best +45.5 (-110) BetMGM
-   Torvik +38.0 (edge 7.0)
-   KenPom +34.0 (edge 11.0)
+   Best +44.5 (-108) DraftKings
+   Torvik +38.0 (edge 6.2)
+   KenPom +34.0 (edge 10.2)
 
-★ 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 𝐀&𝐌 +26
+★ 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 𝐀&𝐌 +25
    at Kennesaw St. · Mon 7:00 PM
-   Best +26.5 (-117) DraftKings
-   Torvik +21.1 (edge 4.9)
-   KenPom +20.0 (edge 6.0)
+   Best +25.5 (-116) DraftKings
+   Torvik +21.1 (edge 3.7)
+   KenPom +20.0 (edge 4.8)
    🎙 Podcast OPPOSES: 2/2 agree Kennesaw St.
 
-★ 𝐖𝐢𝐜𝐡𝐢𝐭𝐚 𝐒𝐭. -19.5
-   vs Southeast Missouri St. (home) · Mon 7:30 PM
-   Best -19.5 (-112) DraftKings
-   Torvik -23.1 (edge 3.6)
-   KenPom -23.0 (edge 3.5)
-   🎙 Podcast OPPOSES: 2/2 agree Southeast Missouri St.
-
-★ 𝐌𝐨𝐧𝐭𝐚𝐧𝐚 +23
+★ 𝐌𝐨𝐧𝐭𝐚𝐧𝐚 +22
    at Arizona St. · Mon 9:00 PM
-   Best +23.5 (-106) DraftKings
-   Torvik +18.2 (edge 5.1)
-   KenPom +16.0 (edge 7.2)
+   Best +22.5 (-110) FanDuel
+   Torvik +18.2 (edge 4.1)
+   KenPom +16.0 (edge 6.2)
    🎙 Podcast OPPOSES: 2/2 agree Arizona St.
 
 𝐁𝐢𝐧𝐠𝐡𝐚𝐦𝐭𝐨𝐧 +3.5
    at Fairleigh Dickinson · Mon 7:00 PM
-   Best +3.5 (-110) DraftKings
+   Best +3.5 (-105) FanDuel
    Torvik +1.7 (edge 1.8)
    KenPom +2.0 (edge 1.5)
+
+𝐖𝐢𝐜𝐡𝐢𝐭𝐚 𝐒𝐭. -20.5
+   vs Southeast Missouri St. (home) · Mon 7:30 PM
+   Best -20.5 (-105) Bovada
+   Torvik -23.1 (edge 2.6)
+   KenPom -23.0 (edge 2.5)
+   🎙 Podcast OPPOSES: 2/2 agree Southeast Missouri St.
 
 𝐌𝐨𝐧𝐭𝐚𝐧𝐚 𝐒𝐭. -4.5
    at South Dakota · Mon 8:00 PM
@@ -48,19 +48,19 @@ Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 🎙 PODCAST LOCKS (5)
 ────────────────────────
-2/2 agree: Kennesaw St. -26
+2/2 agree: Kennesaw St. -25
    Mon 7:00 PM · ❌ models on other side
 
-2/2 agree: Southeast Missouri St. +19.5
+2/2 agree: Southeast Missouri St. +20.5
    Mon 7:30 PM · ❌ models on other side
 
-2/2 agree: Evansville -8.5
-   Mon 8:00 PM · models: Torvik -0.7, KenPom -0.5
+2/2 agree: Evansville -7.5
+   Mon 8:00 PM · models: Torvik +0.3, KenPom +0.5
 
 2/2 agree: Missouri St. -7.5
    Mon 8:00 PM · models: Torvik -1.2, KenPom +0.5
 
-2/2 agree: Arizona St. -23
+2/2 agree: Arizona St. -22
    Mon 9:00 PM · ❌ models on other side
 
 ────────────────────────
