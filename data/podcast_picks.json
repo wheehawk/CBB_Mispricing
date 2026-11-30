@@ -9788,6 +9788,232 @@
       "episode_date": "2026-11-29",
       "skipped": "same picks as c-5d90-9321-b7893a8f7fe8",
       "games": []
+    },
+    "c-5c2b-a4fb-6b974909896e": {
+      "title": "College Basketball Picks For November 30th - NCAA Basketball Banter & Best Bets (Ep. 1276)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/11/29/college-basketball-picks-for-november-30th-ncaa-basketball-banter-best-bets-ep-1276/",
+      "episode_date": "2026-11-30",
+      "hosts": [
+        "Mac",
+        "Noah Benick"
+      ],
+      "processed_utc": "2026-11-30T11:21:03+00:00",
+      "games": [
+        {
+          "date": "2026-11-30",
+          "away": "Florida A&M",
+          "home": "Kennesaw St.",
+          "pick": "Kennesaw St.",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah Benick"
+          ],
+          "line": "-24.5",
+          "quote": "[0:33:54] Benick 'I'll take the Owls and I'll lay it'; Mac 'all right double lock'; 'grab your 24 and a halfs'"
+        },
+        {
+          "date": "2026-11-30",
+          "away": "Southeast Missouri St.",
+          "home": "Wichita St.",
+          "pick": "Southeast Missouri St.",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah Benick"
+          ],
+          "line": "+19.5",
+          "quote": "[0:36:05] 'fade the girlfriend spot... Double lock'; [0:49:33] Mac best bet 'lock up SEMO in the points'; [0:51:30] Benick favorite play 'plus 19 and a half on SEMO'"
+        },
+        {
+          "date": "2026-11-30",
+          "away": "Lindenwood",
+          "home": "Missouri St.",
+          "pick": "Missouri St.",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah Benick"
+          ],
+          "line": "-7.5",
+          "quote": "[0:42:23] 'Missouri State bounce back at home... laying it'; [0:42:30] 'I'll lock with you Missouri State'"
+        },
+        {
+          "date": "2026-11-30",
+          "away": "Chicago St.",
+          "home": "Evansville",
+          "pick": "Evansville",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah Benick"
+          ],
+          "line": "-7.5",
+          "quote": "[0:43:49] 'we should fade [Chicago St.]... double lock'; [0:44:24] 'We're in agreement lockstep'"
+        },
+        {
+          "date": "2026-11-30",
+          "away": "Montana",
+          "home": "Arizona St.",
+          "pick": "Arizona St.",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah Benick"
+          ],
+          "line": "-23.5",
+          "quote": "[0:48:18] 'double lock Sun Devils in Tempe'; [0:49:47] Mac best bet 'Arizona State laying the big number'; [0:52:29] Benick 'lay the big number with Arizona State minus 23 and a half'"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Rider at Connecticut",
+          "host": "Mac",
+          "team": "Rider",
+          "lock": false,
+          "quote": "[0:29:18] 'I'll take Rider, but I'm not betting this'"
+        },
+        {
+          "game": "Rider at Connecticut",
+          "host": "Noah Benick",
+          "team": "Connecticut",
+          "lock": false,
+          "quote": "[0:29:30] 'I will take UConn pretty confidently' / 'no, not getting there' on locking"
+        },
+        {
+          "game": "Binghamton at Fairleigh Dickinson",
+          "host": "Mac",
+          "team": "Fairleigh Dickinson",
+          "lock": false,
+          "quote": "[0:30:44] 'I think Fair Dick's a little better... I will not lose money on them laying points though' (unclear)"
+        },
+        {
+          "game": "Binghamton at Fairleigh Dickinson",
+          "host": "Noah Benick",
+          "team": "Fairleigh Dickinson",
+          "lock": true,
+          "quote": "[0:31:00] 'I'll lock it... Give me Fair Dick laying 3 and a [half]' (speaker attribution uncertain; no double-lock call)"
+        },
+        {
+          "game": "Florida A&M at Kennesaw St.",
+          "host": "Mac",
+          "team": "Kennesaw St.",
+          "lock": true,
+          "quote": "[0:34:00] 'double lock'"
+        },
+        {
+          "game": "Florida A&M at Kennesaw St.",
+          "host": "Noah Benick",
+          "team": "Kennesaw St.",
+          "lock": true,
+          "quote": "[0:33:54] 'I'll take the Owls and I'll lay it'"
+        },
+        {
+          "game": "Southeast Missouri St. at Wichita St.",
+          "host": "Mac",
+          "team": "Southeast Missouri St.",
+          "lock": true,
+          "quote": "[0:49:33] best bet 'lock up SEMO in the points' +19.5"
+        },
+        {
+          "game": "Southeast Missouri St. at Wichita St.",
+          "host": "Noah Benick",
+          "team": "Southeast Missouri St.",
+          "lock": true,
+          "quote": "[0:51:30] favorite play +19.5, ML sprinkle 20-1"
+        },
+        {
+          "game": "Washington St. at Murray St.",
+          "host": "Mac",
+          "team": "Washington St.",
+          "lock": true,
+          "quote": "[0:38:27] 'Give me Wazoo in the points'; lock battle"
+        },
+        {
+          "game": "Washington St. at Murray St.",
+          "host": "Noah Benick",
+          "team": "Murray St.",
+          "lock": true,
+          "quote": "[0:40:20] 'lock battle... on the Racers' -10.5; best bet [0:51:35]"
+        },
+        {
+          "game": "Lindenwood at Missouri St.",
+          "host": "Mac",
+          "team": "Missouri St.",
+          "lock": true,
+          "quote": "[0:42:23] 'Missouri State bounce back at home... laying it'"
+        },
+        {
+          "game": "Lindenwood at Missouri St.",
+          "host": "Noah Benick",
+          "team": "Missouri St.",
+          "lock": true,
+          "quote": "[0:42:30] 'I'll lock with you Missouri State'"
+        },
+        {
+          "game": "Chicago St. at Evansville",
+          "host": "Mac",
+          "team": "Evansville",
+          "lock": true,
+          "quote": "[0:43:49] 'double lock'"
+        },
+        {
+          "game": "Chicago St. at Evansville",
+          "host": "Noah Benick",
+          "team": "Evansville",
+          "lock": true,
+          "quote": "[0:44:24] 'We're in agreement lockstep'"
+        },
+        {
+          "game": "Western Illinois at Houston Christian",
+          "host": "Mac",
+          "team": "Western Illinois",
+          "lock": false,
+          "quote": "[0:45:10] 'I think I like Western Illinois... did not bet this game'"
+        },
+        {
+          "game": "Western Illinois at Houston Christian",
+          "host": "Noah Benick",
+          "team": "Houston Christian",
+          "lock": false,
+          "quote": "[0:45:22] 'taking Houston Christian here, but I don't love it'"
+        },
+        {
+          "game": "Montana St. at South Dakota",
+          "host": "Mac",
+          "team": "South Dakota",
+          "lock": true,
+          "quote": "[0:46:09] 'give me the Coyotes... lock'; best bet [0:49:57] South Dakota +170 ML"
+        },
+        {
+          "game": "Montana St. at South Dakota",
+          "host": "Noah Benick",
+          "team": "Montana St.",
+          "lock": false,
+          "quote": "[0:47:02] 'I'll take the Bobcats... not betting'"
+        },
+        {
+          "game": "Montana at Arizona St.",
+          "host": "Mac",
+          "team": "Arizona St.",
+          "lock": true,
+          "quote": "[0:48:12] 'I had this one too'; best bet -23.5"
+        },
+        {
+          "game": "Montana at Arizona St.",
+          "host": "Noah Benick",
+          "team": "Arizona St.",
+          "lock": true,
+          "quote": "[0:47:34] 'this is my other lock'; best bet -23.5"
+        }
+      ],
+      "unmatched": []
+    },
+    "4-5922-af0d-e70e825b05dd": {
+      "title": "College Basketball Best Bets For November 29th - Spread & Moneyline Betting Picks | TCE Trims (Ep. 1275)",
+      "episode_date": "2026-11-29",
+      "skipped": "same picks as c-5d90-9321-b7893a8f7fe8",
+      "games": []
     }
   }
 }
