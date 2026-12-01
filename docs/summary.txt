@@ -1,72 +1,100 @@
 🏀 CBB SCREENER · Mon Nov 30
-6 plays · 0 with podcast lock · 0 conf home dogs
+11 plays · 0 with podcast lock · 1 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (6)
+📊 PLAYS (11)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐑𝐢𝐝𝐞𝐫 +44
-   at Connecticut · Mon 6:30 PM
-   Best +44.5 (-108) DraftKings
-   Torvik +38.0 (edge 6.2)
-   KenPom +34.0 (edge 10.2)
-
-★ 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 𝐀&𝐌 +25
-   at Kennesaw St. · Mon 7:00 PM
-   Best +25.5 (-116) DraftKings
-   Torvik +21.1 (edge 3.7)
-   KenPom +20.0 (edge 4.8)
-   🎙 Podcast OPPOSES: 2/2 agree Kennesaw St.
-
-★ 𝐌𝐨𝐧𝐭𝐚𝐧𝐚 +22
+★ 𝐌𝐨𝐧𝐭𝐚𝐧𝐚 +21
    at Arizona St. · Mon 9:00 PM
-   Best +22.5 (-110) FanDuel
-   Torvik +18.2 (edge 4.1)
-   KenPom +16.0 (edge 6.2)
+   Best +21.5 (-113) DraftKings
+   Torvik +18.2 (edge 3.1)
+   KenPom +16.0 (edge 5.2)
    🎙 Podcast OPPOSES: 2/2 agree Arizona St.
 
-𝐁𝐢𝐧𝐠𝐡𝐚𝐦𝐭𝐨𝐧 +3.5
-   at Fairleigh Dickinson · Mon 7:00 PM
-   Best +3.5 (-105) FanDuel
-   Torvik +1.7 (edge 1.8)
-   KenPom +2.0 (edge 1.5)
+★ 𝐂𝐨𝐥𝐮𝐦𝐛𝐢𝐚 +28.5
+   at St. John's · Tue 6:30 PM
+   Best +28.5 (-101) LowVig.ag
+   Torvik +20.9 (edge 7.6)
+   KenPom +20.9 (edge 7.6)
 
-𝐖𝐢𝐜𝐡𝐢𝐭𝐚 𝐒𝐭. -20.5
+★ 𝐀𝐛𝐢𝐥𝐞𝐧𝐞 𝐂𝐡𝐫𝐢𝐬𝐭𝐢𝐚𝐧 +5.5
+   vs Pepperdine (home) · Tue 8:00 PM
+   Best +5.5 (-106) LowVig.ag
+   Torvik +2.2 (edge 3.3)
+   KenPom +1.4 (edge 4.1)
+
+★ 𝐍𝐨𝐫𝐭𝐡𝐰𝐞𝐬𝐭𝐞𝐫𝐧 +6.5
+   vs Wisconsin (home) · Tue 9:00 PM
+   Best +7.5 (-120) FanDuel
+   Torvik +0.7 (edge 5.8)
+   KenPom +2.5 (edge 4.0)
+
+★ 𝐎𝐫𝐞𝐠𝐨𝐧 +12
+   at UCLA · Tue 10:00 PM
+   Best +12.5 (-110) DraftKings
+   Torvik +8.6 (edge 3.6)
+   KenPom +8.8 (edge 3.4)
+
+𝐖𝐢𝐜𝐡𝐢𝐭𝐚 𝐒𝐭. -20
    vs Southeast Missouri St. (home) · Mon 7:30 PM
-   Best -20.5 (-105) Bovada
-   Torvik -23.1 (edge 2.6)
-   KenPom -23.0 (edge 2.5)
+   Best -19.5 (-108) BetRivers
+   Torvik -23.1 (edge 2.8)
+   KenPom -23.0 (edge 2.8)
    🎙 Podcast OPPOSES: 2/2 agree Southeast Missouri St.
 
 𝐌𝐨𝐧𝐭𝐚𝐧𝐚 𝐒𝐭. -4.5
    at South Dakota · Mon 8:00 PM
-   Best -4.5 (-106) LowVig.ag
+   Best -4.5 (-108) LowVig.ag
    Torvik -6.2 (edge 1.7)
    KenPom -7.0 (edge 2.5)
 
-────────────────────────
-🎙 PODCAST LOCKS (5)
-────────────────────────
-2/2 agree: Kennesaw St. -25
-   Mon 7:00 PM · ❌ models on other side
+𝐓𝐞𝐧𝐧𝐞𝐬𝐬𝐞𝐞 -6
+   vs Florida St. (home) · Tue 7:00 PM
+   Best -5.5 (-114) FanDuel
+   Torvik -9.9 (edge 3.9)
+   KenPom -7.7 (edge 1.7)
 
-2/2 agree: Southeast Missouri St. +20.5
+𝐑𝐮𝐭𝐠𝐞𝐫𝐬 +11.5
+   at Indiana · Tue 8:00 PM
+   Best +11.5 (-105) BetRivers
+   Torvik +10.0 (edge 1.5)
+   KenPom +7.7 (edge 3.8)
+
+𝐍𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐈𝐨𝐰𝐚 +33
+   at Kansas · Tue 8:00 PM
+   Best +33 (-101) LowVig.ag
+   Torvik +29.6 (edge 3.4)
+   KenPom +30.1 (edge 2.9)
+
+𝐒𝐚𝐧 𝐃𝐢𝐞𝐠𝐨 -6.5
+   vs Hawaii (home) · Tue 9:30 PM
+   Best -6.5 (+100) BetRivers
+   Torvik -9.8 (edge 3.3)
+   KenPom -8.2 (edge 1.7)
+
+────────────────────────
+🎙 PODCAST LOCKS (4)
+────────────────────────
+2/2 agree: Southeast Missouri St. +20
    Mon 7:30 PM · ❌ models on other side
 
-2/2 agree: Evansville -7.5
-   Mon 8:00 PM · models: Torvik +0.3, KenPom +0.5
+2/2 agree: Evansville -8
+   Mon 8:00 PM · models: Torvik -0.2, KenPom -0.0
 
-2/2 agree: Missouri St. -7.5
-   Mon 8:00 PM · models: Torvik -1.2, KenPom +0.5
+2/2 agree: Missouri St. -8.5
+   Mon 8:00 PM · models: Torvik -2.2, KenPom -0.5
 
-2/2 agree: Arizona St. -22
+2/2 agree: Arizona St. -21
    Mon 9:00 PM · ❌ models on other side
 
 ────────────────────────
-🏠 CONF GAMES, HOME UNDERDOG (0)
+🏠 CONF GAMES, HOME UNDERDOG (1)
 ────────────────────────
-None on today's slate.
+Wisconsin at Northwestern (B10)
+   Tue 9:00 PM · Northwestern +6.5
+   ML: Wisconsin -300 / Northwestern +240
 
 ────────────────────────
 📈 RESULTS
@@ -89,3 +117,5 @@ Yesterday: 6-7 · -1.55u
 ✅ Bryant +1.5 (72-83)
 ❌ James Madison -5.5 (86-90) · 🎙 vs 3/3 lock
 
+Notes:
+• Unmatched game: Arkansas-Little Rock Trojans at Jacksonville St Gamecocks (add to data/aliases.json if needed)
