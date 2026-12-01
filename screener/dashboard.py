@@ -192,6 +192,10 @@ def text_summary(rows: list[dict], picks: list[dict], cfg: dict, now: dt.datetim
     gas_ps = [p for p in graded if p["game_date"] >= gsince and p.get("podcast") and not p["podcast"].startswith("vs ")]
     out.append(f"Since {sd}: {rec(recent)}")
     out.append(f"GAS games since {gsd}: {rec(gas_ps)}")
+    for cat in ("3/3 lock", "2/2 agree", "2/3 lock"):  # GAS split by podcast agreement
+        cps = [p for p in gas_ps if p["podcast"] == cat]
+        if cps:
+            out.append(f"   {cat}: {rec(cps)}")
     if yd:
         yw = sum(p["status"] == "win" for p in yd); yl = sum(p["status"] == "loss" for p in yd)
         out.append(f"Yesterday: {yw}-{yl} · {sum(float(p['units']) for p in yd):+.2f}u")
