@@ -1,8 +1,194 @@
 {
- "generated_utc": "2026-12-01T11:43+00:00",
+ "generated_utc": "2026-12-01T16:05+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
+  {
+   "id": "b0377bc563803c081aaf332f10cf2ed4",
+   "priority": [
+    0,
+    1
+   ],
+   "date": "2026-12-01",
+   "tip_et": "Tue Dec 1, 7:00 PM ET",
+   "away": "Florida St.",
+   "home": "Tennessee",
+   "neutral": false,
+   "venue": {
+    "name": "Food City Center",
+    "city": "Knoxville, TN",
+    "neutral": false,
+    "tv": [
+     "ESPN2"
+    ],
+    "note": "SEC/ACC Men's Challenge"
+   },
+   "home_arena_kenpom": "Thompson Boling Arena, Knoxville, TN",
+   "pick": {
+    "team": "Tennessee",
+    "team_bold": "\ud835\udc13\ud835\udc1e\ud835\udc27\ud835\udc27\ud835\udc1e\ud835\udc2c\ud835\udc2c\ud835\udc1e\ud835\udc1e",
+    "side": "home",
+    "market_line": -5.5,
+    "best": [
+     -5.5,
+     -105,
+     "FanDuel"
+    ]
+   },
+   "models": {
+    "torvik_line": -10.0,
+    "torvik_edge": 4.5,
+    "kenpom_line": -7.0,
+    "kenpom_edge": 1.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 149.2,
+    "kenpom_total": 149.0,
+    "market_total": null,
+    "torvik_tempo": 70.2,
+    "kenpom_tempo": 70.0,
+    "kenpom_home_win_prob": 75.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "home",
+    "team": "Tennessee",
+    "hosts": [
+     "Colby",
+     "Mac",
+     "Noah Benick"
+    ],
+    "line": "-5.5",
+    "label": "3/3 lock: Tennessee"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Florida St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Florida+St.",
+     "record": "7-1",
+     "coach": "Luke Loucks",
+     "conf": "ACC",
+     "arena": "Donald L. Tucker Center, Tallahassee, FL",
+     "ratings": {
+      "AdjEM": 16.6194,
+      "RankAdjEM": 49,
+      "AdjOE": 118.568,
+      "RankAdjOE": 46,
+      "AdjDE": 101.948,
+      "RankAdjDE": 66,
+      "AdjTempo": 70.8968,
+      "RankAdjTempo": 62,
+      "SOS": -11.6521,
+      "RankSOS": 358,
+      "Luck": -0.055
+     },
+     "four_factors": {
+      "eFG_Pct": 55.361,
+      "RankeFG_Pct": 59,
+      "TO_Pct": 17.788,
+      "RankTO_Pct": 187,
+      "OR_Pct": 45.7031,
+      "RankOR_Pct": 4,
+      "FT_Rate": 58.4245,
+      "RankFT_Rate": 1,
+      "DeFG_Pct": 47.8448,
+      "RankDeFG_Pct": 92,
+      "DTO_Pct": 17.9641,
+      "RankDTO_Pct": 163,
+      "DOR_Pct": 23.3898,
+      "RankDOR_Pct": 7,
+      "DFT_Rate": 32.1121,
+      "RankDFT_Rate": 102
+     },
+     "shooting": {
+      "FG3Pct": 31.5789,
+      "RankFG3Pct": 224,
+      "FG2Pct": 60.1399,
+      "FTPct": 80.8989,
+      "F3GRate": 37.4179,
+      "RankF3GRate": 259,
+      "OppFG3Pct": 34.5794,
+      "RankOppFG3Pct": 244,
+      "BlockPct": 11.2,
+      "StlRate": 0.118,
+      "ARate": 52.6549
+     },
+     "size": {
+      "AvgHgt": 79.47,
+      "AvgHgtRank": 6,
+      "HgtEff": 2.07,
+      "Exp": 1.6753,
+      "ExpRank": 120,
+      "Bench": 37.89,
+      "Continuity": 0.081
+     }
+    },
+    "home": {
+     "name": "Tennessee",
+     "kenpom_url": "https://kenpom.com/team.php?team=Tennessee",
+     "record": "7-1",
+     "coach": "Rick Barnes",
+     "conf": "SEC",
+     "arena": "Thompson Boling Arena, Knoxville, TN",
+     "ratings": {
+      "AdjEM": 22.4727,
+      "RankAdjEM": 25,
+      "AdjOE": 116.052,
+      "RankAdjOE": 67,
+      "AdjDE": 93.579,
+      "RankAdjDE": 7,
+      "AdjTempo": 67.4726,
+      "RankAdjTempo": 242,
+      "SOS": 4.4472,
+      "RankSOS": 84,
+      "Luck": 0.0993
+     },
+     "four_factors": {
+      "eFG_Pct": 53.8549,
+      "RankeFG_Pct": 96,
+      "TO_Pct": 20.4326,
+      "RankTO_Pct": 301,
+      "OR_Pct": 33.1984,
+      "RankOR_Pct": 148,
+      "FT_Rate": 36.7347,
+      "RankFT_Rate": 161,
+      "DeFG_Pct": 35.5212,
+      "RankDeFG_Pct": 1,
+      "DTO_Pct": 16.6354,
+      "RankDTO_Pct": 229,
+      "DOR_Pct": 35.8839,
+      "RankDOR_Pct": 287,
+      "DFT_Rate": 33.7838,
+      "RankDFT_Rate": 136
+     },
+     "shooting": {
+      "FG3Pct": 31.9767,
+      "RankFG3Pct": 213,
+      "FG2Pct": 57.6208,
+      "FTPct": 72.8395,
+      "F3GRate": 39.0023,
+      "RankF3GRate": 224,
+      "OppFG3Pct": 24.6575,
+      "RankOppFG3Pct": 6,
+      "BlockPct": 15.0502,
+      "StlRate": 0.0814,
+      "ARate": 60.4762
+     },
+     "size": {
+      "AvgHgt": 77.84,
+      "AvgHgtRank": 113,
+      "HgtEff": -0.05,
+      "Exp": 2.3176,
+      "ExpRank": 32,
+      "Bench": 34.85,
+      "Continuity": 0.0953
+     }
+    }
+   },
+   "players": null
+  },
   {
    "id": "72719a69c8038d00d959990c8c1d82a9",
    "priority": [
@@ -28,18 +214,18 @@
     "team": "Abilene Christian",
     "team_bold": "\ud835\udc00\ud835\udc1b\ud835\udc22\ud835\udc25\ud835\udc1e\ud835\udc27\ud835\udc1e \ud835\udc02\ud835\udc21\ud835\udc2b\ud835\udc22\ud835\udc2c\ud835\udc2d\ud835\udc22\ud835\udc1a\ud835\udc27",
     "side": "home",
-    "market_line": 5.0,
+    "market_line": 4.5,
     "best": [
-     5.5,
-     -118,
-     "BetRivers"
+     4.5,
+     -106,
+     "LowVig.ag"
     ]
    },
    "models": {
     "torvik_line": 2.4,
-    "torvik_edge": 2.6,
+    "torvik_edge": 2.1,
     "kenpom_line": 2.0,
-    "kenpom_edge": 3.0,
+    "kenpom_edge": 2.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 157.9,
     "kenpom_total": 158.0,
@@ -217,8 +403,8 @@
     "market_line": 12.5,
     "best": [
      12.5,
-     -113,
-     "DraftKings"
+     -112,
+     "LowVig.ag"
     ]
    },
    "models": {
@@ -400,18 +586,18 @@
     "team": "San Diego",
     "team_bold": "\ud835\udc12\ud835\udc1a\ud835\udc27 \ud835\udc03\ud835\udc22\ud835\udc1e\ud835\udc20\ud835\udc28",
     "side": "home",
-    "market_line": -5.2,
+    "market_line": -5.5,
     "best": [
      -5.0,
-     -101,
+     -106,
      "LowVig.ag"
     ]
    },
    "models": {
     "torvik_line": -9.8,
-    "torvik_edge": 4.6,
+    "torvik_edge": 4.3,
     "kenpom_line": -7.0,
-    "kenpom_edge": 1.8,
+    "kenpom_edge": 1.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 144.1,
     "kenpom_total": 143.0,
@@ -586,18 +772,18 @@
     "team": "Columbia",
     "team_bold": "\ud835\udc02\ud835\udc28\ud835\udc25\ud835\udc2e\ud835\udc26\ud835\udc1b\ud835\udc22\ud835\udc1a",
     "side": "away",
-    "market_line": 28.0,
+    "market_line": 26.5,
     "best": [
-     28.5,
-     -105,
-     "BetRivers"
+     27.0,
+     -110,
+     "Bovada"
     ]
    },
    "models": {
     "torvik_line": 20.9,
-    "torvik_edge": 7.1,
+    "torvik_edge": 5.6,
     "kenpom_line": 21.0,
-    "kenpom_edge": 7.0,
+    "kenpom_edge": 5.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 155.1,
     "kenpom_total": 153.0,
@@ -771,18 +957,18 @@
     "team": "Northwestern",
     "team_bold": "\ud835\udc0d\ud835\udc28\ud835\udc2b\ud835\udc2d\ud835\udc21\ud835\udc30\ud835\udc1e\ud835\udc2c\ud835\udc2d\ud835\udc1e\ud835\udc2b\ud835\udc27",
     "side": "home",
-    "market_line": 6.5,
+    "market_line": 6.2,
     "best": [
-     7.0,
-     -122,
-     "LowVig.ag"
+     6.5,
+     -113,
+     "BetRivers"
     ]
    },
    "models": {
     "torvik_line": 0.6,
-    "torvik_edge": 5.9,
+    "torvik_edge": 5.6,
     "kenpom_line": 3.0,
-    "kenpom_edge": 3.5,
+    "kenpom_edge": 3.2,
     "kenpom_source": "FanMatch",
     "torvik_total": 134.8,
     "kenpom_total": 137.0,
@@ -958,9 +1144,9 @@
     "side": "away",
     "market_line": 11.5,
     "best": [
-     12.5,
-     -113,
-     "BetRivers"
+     11.5,
+     -109,
+     "LowVig.ag"
     ]
    },
    "models": {
