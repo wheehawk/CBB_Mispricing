@@ -10610,6 +10610,377 @@
       "episode_date": "2026-12-01",
       "skipped": "same picks as c-5c50-b768-f0e5691b2d5e",
       "games": []
+    },
+    "0-59d2-ba8e-26bfd46dd40b": {
+      "title": "College Basketball Picks For December 2nd - NCAA Basketball Banter & Best Bets (Ep. 1282)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/02/college-basketball-picks-for-december-2nd-ncaa-basketball-banter-best-bets-ep-1282/",
+      "episode_date": "2026-12-02",
+      "hosts": [
+        "Moneyline Mac",
+        "Beanie (B Nick)"
+      ],
+      "processed_utc": "2026-12-02T11:33:27Z",
+      "games": [
+        {
+          "date": "2026-12-02",
+          "away": "UMass Lowell",
+          "home": "Georgetown",
+          "pick": "Georgetown",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Beanie (B Nick)"
+          ],
+          "line": "-19.5",
+          "quote": "[0:50:07] 'This is my first lock of the day' ... [0:50:47] 'double lock'"
+        },
+        {
+          "date": "2026-12-02",
+          "away": "Maryland Eastern Shore",
+          "home": "Stony Brook",
+          "pick": "Maryland Eastern Shore",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Beanie (B Nick)"
+          ],
+          "line": "+20",
+          "quote": "[0:53:57] '20 points is absurd for stony brook dude. We're locking this' ... [0:55:19] 'double lock'"
+        },
+        {
+          "date": "2026-12-02",
+          "away": "West Florida",
+          "home": "South Florida",
+          "pick": "West Florida",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Beanie (B Nick)"
+          ],
+          "line": "+17",
+          "quote": "[0:58:35] 'I'll lock up west for' ... [0:58:53] 'Come on double lock'"
+        },
+        {
+          "date": "2026-12-02",
+          "away": "Toledo",
+          "home": "Ohio",
+          "pick": "Toledo",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Beanie (B Nick)"
+          ],
+          "line": "+3.5 / ML +145",
+          "quote": "[1:06:00] 'I like the strength this trend that's strong. Let's double lock it. Yeah'"
+        },
+        {
+          "date": "2026-12-02",
+          "away": "Northern Kentucky",
+          "home": "Oakland",
+          "pick": "Oakland",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Beanie (B Nick)"
+          ],
+          "line": "-5.5",
+          "quote": "[1:20:19] 'I'm walking up oakland' ... [1:20:39] 'let's double lock this'"
+        },
+        {
+          "date": "2026-12-02",
+          "away": "Kentucky",
+          "home": "Virginia",
+          "pick": "Kentucky",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Beanie (B Nick)"
+          ],
+          "line": "+13.5",
+          "quote": "[1:27:36] 'I agree kentucky was a lock of mine coming in'; Mac best bets [1:58:57] 'I will take kentucky in the big number'"
+        },
+        {
+          "date": "2026-12-02",
+          "away": "Vanderbilt",
+          "home": "Notre Dame",
+          "pick": "Notre Dame",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Beanie (B Nick)"
+          ],
+          "line": "home dog",
+          "quote": "[1:29:24] 'Give me shishberries a home dog. I'm betting it' / 'Double lot. Yep'"
+        },
+        {
+          "date": "2026-12-02",
+          "away": "Louisiana Tech",
+          "home": "Texas St.",
+          "pick": "Louisiana Tech",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Beanie (B Nick)"
+          ],
+          "line": "+12.5",
+          "quote": "[1:33:21] 'I will lock up Louisiana Tech' ... [1:33:45] 'This is latte all day' (double-lock music [1:34:15]); Beanie best bet [1:59:25]"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "UMass Lowell at Georgetown",
+          "host": "Moneyline Mac",
+          "team": "Georgetown",
+          "lock": true,
+          "quote": "[0:50:07] 'This is my first lock of the day' ... [0:50:47] 'double lock'"
+        },
+        {
+          "game": "UMass Lowell at Georgetown",
+          "host": "Beanie (B Nick)",
+          "team": "Georgetown",
+          "lock": true,
+          "quote": "[0:50:07] 'This is my first lock of the day' ... [0:50:47] 'double lock'"
+        },
+        {
+          "game": "Maryland Eastern Shore at Stony Brook",
+          "host": "Moneyline Mac",
+          "team": "Maryland Eastern Shore",
+          "lock": true,
+          "quote": "[0:53:57] '20 points is absurd for stony brook dude. We're locking this' ... [0:"
+        },
+        {
+          "game": "Maryland Eastern Shore at Stony Brook",
+          "host": "Beanie (B Nick)",
+          "team": "Maryland Eastern Shore",
+          "lock": true,
+          "quote": "[0:53:57] '20 points is absurd for stony brook dude. We're locking this' ... [0:"
+        },
+        {
+          "game": "West Florida at South Florida",
+          "host": "Moneyline Mac",
+          "team": "West Florida",
+          "lock": true,
+          "quote": "[0:58:35] 'I'll lock up west for' ... [0:58:53] 'Come on double lock'"
+        },
+        {
+          "game": "West Florida at South Florida",
+          "host": "Beanie (B Nick)",
+          "team": "West Florida",
+          "lock": true,
+          "quote": "[0:58:35] 'I'll lock up west for' ... [0:58:53] 'Come on double lock'"
+        },
+        {
+          "game": "Toledo at Ohio",
+          "host": "Moneyline Mac",
+          "team": "Toledo",
+          "lock": true,
+          "quote": "[1:06:00] 'I like the strength this trend that's strong. Let's double lock it. Y"
+        },
+        {
+          "game": "Toledo at Ohio",
+          "host": "Beanie (B Nick)",
+          "team": "Toledo",
+          "lock": true,
+          "quote": "[1:06:00] 'I like the strength this trend that's strong. Let's double lock it. Y"
+        },
+        {
+          "game": "Northern Kentucky at Oakland",
+          "host": "Moneyline Mac",
+          "team": "Oakland",
+          "lock": true,
+          "quote": "[1:20:19] 'I'm walking up oakland' ... [1:20:39] 'let's double lock this'"
+        },
+        {
+          "game": "Northern Kentucky at Oakland",
+          "host": "Beanie (B Nick)",
+          "team": "Oakland",
+          "lock": true,
+          "quote": "[1:20:19] 'I'm walking up oakland' ... [1:20:39] 'let's double lock this'"
+        },
+        {
+          "game": "Kentucky at Virginia",
+          "host": "Moneyline Mac",
+          "team": "Kentucky",
+          "lock": true,
+          "quote": "[1:27:36] 'I agree kentucky was a lock of mine coming in'; Mac best bets [1:58:5"
+        },
+        {
+          "game": "Kentucky at Virginia",
+          "host": "Beanie (B Nick)",
+          "team": "Kentucky",
+          "lock": true,
+          "quote": "[1:27:36] 'I agree kentucky was a lock of mine coming in'; Mac best bets [1:58:5"
+        },
+        {
+          "game": "Vanderbilt at Notre Dame",
+          "host": "Moneyline Mac",
+          "team": "Notre Dame",
+          "lock": true,
+          "quote": "[1:29:24] 'Give me shishberries a home dog. I'm betting it' / 'Double lot. Yep'"
+        },
+        {
+          "game": "Vanderbilt at Notre Dame",
+          "host": "Beanie (B Nick)",
+          "team": "Notre Dame",
+          "lock": true,
+          "quote": "[1:29:24] 'Give me shishberries a home dog. I'm betting it' / 'Double lot. Yep'"
+        },
+        {
+          "game": "Louisiana Tech at Texas St.",
+          "host": "Moneyline Mac",
+          "team": "Louisiana Tech",
+          "lock": true,
+          "quote": "[1:33:21] 'I will lock up Louisiana Tech' ... [1:33:45] 'This is latte all day' "
+        },
+        {
+          "game": "Louisiana Tech at Texas St.",
+          "host": "Beanie (B Nick)",
+          "team": "Louisiana Tech",
+          "lock": true,
+          "quote": "[1:33:21] 'I will lock up Louisiana Tech' ... [1:33:45] 'This is latte all day' "
+        },
+        {
+          "game": "UMBC at Army",
+          "host": "Moneyline Mac",
+          "team": "Army",
+          "lock": true,
+          "quote": "best bets [1:58:46] 'army in the early window lay the points'"
+        },
+        {
+          "game": "UMBC at Army",
+          "host": "Beanie (B Nick)",
+          "team": "Army",
+          "lock": false,
+          "quote": "[0:46:12] 'I think they cover army wins' (lock was on the under)"
+        },
+        {
+          "game": "Massachusetts at Eastern Michigan",
+          "host": "Moneyline Mac",
+          "team": "Massachusetts",
+          "lock": true,
+          "quote": "best bets [1:58:50] 'You mass ... get two and a half'"
+        },
+        {
+          "game": "Massachusetts at Eastern Michigan",
+          "host": "Beanie (B Nick)",
+          "team": "Eastern Michigan",
+          "lock": false,
+          "quote": "[0:51:59] 'my pick is EMU'"
+        },
+        {
+          "game": "Alabama at Miami FL",
+          "host": "Moneyline Mac",
+          "team": "Alabama",
+          "lock": true,
+          "quote": "best bets dog [1:59:03] 'roll tide roll' +6.5"
+        },
+        {
+          "game": "Pacific at Nevada",
+          "host": "Beanie (B Nick)",
+          "team": "Pacific",
+          "lock": true,
+          "quote": "best bets [2:00:09] 'pacific plus 11 and a half'"
+        },
+        {
+          "game": "Pacific at Nevada",
+          "host": "Moneyline Mac",
+          "team": "Pacific",
+          "lock": false,
+          "quote": "[1:53:38] 'All right, I'm in on pacific' (no explicit lock)"
+        },
+        {
+          "game": "California at Utah",
+          "host": "Beanie (B Nick)",
+          "team": "California",
+          "lock": true,
+          "quote": "lock battle [1:44:53]; best bets [2:00:42]"
+        },
+        {
+          "game": "California at Utah",
+          "host": "Moneyline Mac",
+          "team": "Utah",
+          "lock": true,
+          "quote": "lock battle [1:44:56] 'Come on the utes all the way'"
+        },
+        {
+          "game": "George Mason at High Point",
+          "host": "Moneyline Mac",
+          "team": "George Mason",
+          "lock": true,
+          "quote": "lock battle [1:15:06]"
+        },
+        {
+          "game": "George Mason at High Point",
+          "host": "Beanie (B Nick)",
+          "team": "High Point",
+          "lock": true,
+          "quote": "lock battle [1:15:06]"
+        },
+        {
+          "game": "Florida Atlantic at FIU",
+          "host": "Beanie (B Nick)",
+          "team": "Florida Atlantic",
+          "lock": true,
+          "quote": "lock battle [1:25:26]"
+        },
+        {
+          "game": "Florida Atlantic at FIU",
+          "host": "Moneyline Mac",
+          "team": "FIU",
+          "lock": true,
+          "quote": "lock battle [1:25:26]"
+        },
+        {
+          "game": "Ohio St. at Nebraska",
+          "host": "Moneyline Mac",
+          "team": "Nebraska",
+          "lock": true,
+          "quote": "lock battle [1:42:17]"
+        },
+        {
+          "game": "Ohio St. at Nebraska",
+          "host": "Beanie (B Nick)",
+          "team": "Ohio St.",
+          "lock": true,
+          "quote": "lock battle [1:42:17] 'i'll take the buck ass'"
+        },
+        {
+          "game": "Holy Cross at Northeastern",
+          "host": "Beanie (B Nick)",
+          "team": "Holy Cross",
+          "lock": true,
+          "quote": "[1:17:18] 'I will lock up holy cross'"
+        },
+        {
+          "game": "Holy Cross at Northeastern",
+          "host": "Moneyline Mac",
+          "team": "Northeastern",
+          "lock": false,
+          "quote": "[1:17:36] 'I'm taking northeastern'"
+        },
+        {
+          "game": "Central Michigan at Miami OH",
+          "host": "(one host)",
+          "team": "Central Michigan",
+          "lock": true,
+          "quote": "[1:10:03] 'I will lock up central michigan' ... 'single bet'"
+        },
+        {
+          "game": "Fresno St. at Santa Clara",
+          "host": "(one host)",
+          "team": "Santa Clara",
+          "lock": true,
+          "quote": "[1:54:34] 'Locking up the Broncos' ... 'single lock'"
+        },
+        {
+          "game": "Valparaiso at Illinois Chicago",
+          "host": "(one host)",
+          "team": "Valparaiso",
+          "lock": true,
+          "quote": "[1:22:07] 'Lockin up Valpo' (other: agree, no bet)"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
