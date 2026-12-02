@@ -1,6 +1,193 @@
 {
- "generated_utc": "2026-12-02T08:46+00:00",
+ "generated_utc": "2026-12-02T11:34+00:00",
  "max_games": 15,
  "omitted": 0,
- "games": []
+ "games": [
+  {
+   "id": "bd9b3a82467c5f4d4ad71f10c55f788c",
+   "priority": [
+    2,
+    0
+   ],
+   "date": "2026-12-02",
+   "tip_et": "Wed Dec 2, 6:31 PM ET",
+   "away": "Maryland Eastern Shore",
+   "home": "Stony Brook",
+   "neutral": false,
+   "venue": {
+    "name": "Stony Brook Arena",
+    "city": "Stony Brook, NY",
+    "neutral": false,
+    "tv": [
+     "FloSports",
+     "SNY"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Stony Brook Arena, Stony Brook, NY",
+   "pick": {
+    "team": "Maryland Eastern Shore",
+    "team_bold": "\ud835\udc0c\ud835\udc1a\ud835\udc2b\ud835\udc32\ud835\udc25\ud835\udc1a\ud835\udc27\ud835\udc1d \ud835\udc04\ud835\udc1a\ud835\udc2c\ud835\udc2d\ud835\udc1e\ud835\udc2b\ud835\udc27 \ud835\udc12\ud835\udc21\ud835\udc28\ud835\udc2b\ud835\udc1e",
+    "side": "away",
+    "market_line": 18.5,
+    "best": [
+     19.5,
+     -107,
+     "BetRivers"
+    ]
+   },
+   "models": {
+    "torvik_line": 15.0,
+    "torvik_edge": 3.5,
+    "kenpom_line": 13.0,
+    "kenpom_edge": 5.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 129.2,
+    "kenpom_total": 133.0,
+    "market_total": null,
+    "torvik_tempo": 63.3,
+    "kenpom_tempo": 64.0,
+    "kenpom_home_win_prob": 88.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/2 agree",
+    "side": "away",
+    "team": "Maryland Eastern Shore",
+    "hosts": [
+     "Moneyline Mac",
+     "Beanie (B Nick)"
+    ],
+    "line": "+20",
+    "label": "2/2 agree: Maryland Eastern Shore"
+   },
+   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
+   "teams": {
+    "away": {
+     "name": "Maryland Eastern Shore",
+     "kenpom_url": "https://kenpom.com/team.php?team=Maryland+Eastern+Shore",
+     "record": "2-8",
+     "coach": "Cleo Hill",
+     "conf": "MEAC",
+     "arena": "Hytche Athletic Center, Princess Anne, MD",
+     "ratings": {
+      "AdjEM": -21.9384,
+      "RankAdjEM": 360,
+      "AdjOE": 92.6838,
+      "RankAdjOE": 360,
+      "AdjDE": 114.622,
+      "RankAdjDE": 307,
+      "AdjTempo": 65.3089,
+      "RankAdjTempo": 328,
+      "SOS": 9.4848,
+      "RankSOS": 38,
+      "Luck": -0.0361
+     },
+     "four_factors": {
+      "eFG_Pct": 41.8793,
+      "RankeFG_Pct": 351,
+      "TO_Pct": 21.0671,
+      "RankTO_Pct": 326,
+      "OR_Pct": 26.2976,
+      "RankOR_Pct": 305,
+      "FT_Rate": 28.7703,
+      "RankFT_Rate": 310,
+      "DeFG_Pct": 53.9503,
+      "RankDeFG_Pct": 279,
+      "DTO_Pct": 18.41,
+      "RankDTO_Pct": 148,
+      "DOR_Pct": 38.6719,
+      "RankDOR_Pct": 337,
+      "DFT_Rate": 41.7607,
+      "RankDFT_Rate": 283
+     },
+     "shooting": {
+      "FG3Pct": 28.6713,
+      "RankFG3Pct": 310,
+      "FG2Pct": 41.3194,
+      "FTPct": 67.7419,
+      "F3GRate": 33.1787,
+      "RankF3GRate": 330,
+      "OppFG3Pct": 33.1707,
+      "RankOppFG3Pct": 199,
+      "BlockPct": 10.084,
+      "StlRate": 0.1044,
+      "ARate": 50.625
+     },
+     "size": {
+      "AvgHgt": 77.01,
+      "AvgHgtRank": 263,
+      "HgtEff": -0.06,
+      "Exp": 0.2926,
+      "ExpRank": 361,
+      "Bench": 31.87,
+      "Continuity": 0.0686
+     }
+    },
+    "home": {
+     "name": "Stony Brook",
+     "kenpom_url": "https://kenpom.com/team.php?team=Stony+Brook",
+     "record": "5-2",
+     "coach": "Geno Ford",
+     "conf": "CAA",
+     "arena": "Stony Brook Arena, Stony Brook, NY",
+     "ratings": {
+      "AdjEM": -4.9666,
+      "RankAdjEM": 213,
+      "AdjOE": 105.675,
+      "RankAdjOE": 216,
+      "AdjDE": 110.641,
+      "RankAdjDE": 213,
+      "AdjTempo": 66.1507,
+      "RankAdjTempo": 303,
+      "SOS": -5.1506,
+      "RankSOS": 293,
+      "Luck": 0.0853
+     },
+     "four_factors": {
+      "eFG_Pct": 48.1343,
+      "RankeFG_Pct": 263,
+      "TO_Pct": 13.426,
+      "RankTO_Pct": 14,
+      "OR_Pct": 22.6744,
+      "RankOR_Pct": 352,
+      "FT_Rate": 39.5522,
+      "RankFT_Rate": 120,
+      "DeFG_Pct": 52.6316,
+      "RankDeFG_Pct": 238,
+      "DTO_Pct": 20.2951,
+      "RankDTO_Pct": 63,
+      "DOR_Pct": 29.1925,
+      "RankDOR_Pct": 95,
+      "DFT_Rate": 27.0677,
+      "RankDFT_Rate": 34
+     },
+     "shooting": {
+      "FG3Pct": 26.8908,
+      "RankFG3Pct": 341,
+      "FG2Pct": 54.3624,
+      "FTPct": 71.6981,
+      "F3GRate": 44.403,
+      "RankF3GRate": 106,
+      "OppFG3Pct": 40.678,
+      "RankOppFG3Pct": 357,
+      "BlockPct": 11.4865,
+      "StlRate": 0.0843,
+      "ARate": 51.3274
+     },
+     "size": {
+      "AvgHgt": 77.31,
+      "AvgHgtRank": 206,
+      "HgtEff": -0.73,
+      "Exp": 1.7356,
+      "ExpRank": 106,
+      "Bench": 28,
+      "Continuity": 0.2613
+     }
+    }
+   },
+   "players": null
+  }
+ ]
 }
