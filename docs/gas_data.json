@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T11:34+00:00",
+ "generated_utc": "2026-12-02T15:55+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -7,7 +7,7 @@
    "id": "bd9b3a82467c5f4d4ad71f10c55f788c",
    "priority": [
     2,
-    0
+    1
    ],
    "date": "2026-12-02",
    "tip_et": "Wed Dec 2, 6:31 PM ET",
@@ -29,18 +29,18 @@
     "team": "Maryland Eastern Shore",
     "team_bold": "\ud835\udc0c\ud835\udc1a\ud835\udc2b\ud835\udc32\ud835\udc25\ud835\udc1a\ud835\udc27\ud835\udc1d \ud835\udc04\ud835\udc1a\ud835\udc2c\ud835\udc2d\ud835\udc1e\ud835\udc2b\ud835\udc27 \ud835\udc12\ud835\udc21\ud835\udc28\ud835\udc2b\ud835\udc1e",
     "side": "away",
-    "market_line": 18.5,
+    "market_line": 17.5,
     "best": [
-     19.5,
-     -107,
-     "BetRivers"
+     17.5,
+     -102,
+     "FanDuel"
     ]
    },
    "models": {
     "torvik_line": 15.0,
-    "torvik_edge": 3.5,
+    "torvik_edge": 2.5,
     "kenpom_line": 13.0,
-    "kenpom_edge": 5.5,
+    "kenpom_edge": 4.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 129.2,
     "kenpom_total": 133.0,
@@ -50,7 +50,7 @@
     "kenpom_home_win_prob": 88.0
    },
    "flagged": true,
-   "star": true,
+   "star": false,
    "podcast": {
     "category": "2/2 agree",
     "side": "away",
