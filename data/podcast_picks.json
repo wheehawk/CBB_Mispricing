@@ -10993,6 +10993,528 @@
       "episode_date": "2026-12-02",
       "skipped": "same picks as 0-59d2-ba8e-26bfd46dd40b",
       "games": []
+    },
+    "3-5597-a075-ddea49421f61": {
+      "title": "College Basketball Picks For December 3rd - NCAA Basketball Banter & Best Bets (Ep. 1285)",
+      "url": "https://www.sportsgamblingpodcast.com",
+      "episode_date": "2026-12-03",
+      "hosts": [
+        "Colby (moderator)",
+        "Moneyline Mac",
+        "Beanie (B Nick)"
+      ],
+      "processed_utc": "2026-12-03T11:23:19Z",
+      "games": [
+        {
+          "date": "2026-12-03",
+          "away": "James Madison",
+          "home": "Elon",
+          "pick": "James Madison",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac"
+          ],
+          "line": "",
+          "quote": "[0:52:54] 'I'll lock up Jamie' ... 'I'll go with you. Lock it up' ... [0:53:28] 'Don't lock on the Dukes'; Beanie took Elon, no confidence"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "South Dakota",
+          "home": "North Florida",
+          "pick": "North Florida",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac",
+            "Beanie (B Nick)"
+          ],
+          "line": "-1.5",
+          "quote": "[0:57:24] 'I will lay the one and a half. I will lock it up' ... [0:58:12] 'Quadruple lock with the North Florida Ospreys'"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "Northern Illinois",
+          "home": "Green Bay",
+          "pick": "Northern Illinois",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac"
+          ],
+          "line": "+1.5",
+          "quote": "[1:05:05] 'I'll bet. I'm going in' ... [1:05:25] 'Double lock on a Husky'; Beanie picked Green Bay"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "UC Davis",
+          "home": "North Dakota St.",
+          "pick": "North Dakota St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac"
+          ],
+          "line": "-4.5",
+          "quote": "[1:06:57] 'I'm locking up North Dakota state' ... [1:07:09] 'Double lock'; Beanie staying away"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "Montana",
+          "home": "Northern Arizona",
+          "pick": "Montana",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac"
+          ],
+          "line": "+2.5",
+          "quote": "[1:07:52] 'Montana thrives' ... [1:08:31] 'Double lock the Griz'; Beanie picks Montana, no bet"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "Washington St.",
+          "home": "Southern Illinois",
+          "pick": "Southern Illinois",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac",
+            "Beanie (B Nick)"
+          ],
+          "line": "-1.5",
+          "quote": "[1:11:36] 'Yeah, there's a triple. One and a half and home'; Beanie best bet #3 Southern Illinois [1:38:24]"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "Missouri St.",
+          "home": "Arkansas St.",
+          "pick": "Missouri St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac"
+          ],
+          "line": "+10.5",
+          "quote": "[1:13:38] 'I'll lock up Missouri State' ... [1:14:13] 'Double lock on the Bears'; Beanie on Arkansas St., no bet"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "Idaho",
+          "home": "Northern Colorado",
+          "pick": "Northern Colorado",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac"
+          ],
+          "line": "-1.5",
+          "quote": "[1:15:54] 'No Co let's go' ... [1:16:00] 'Lock battle' (Beanie locked Idaho)"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "Grambling St.",
+          "home": "Howard",
+          "pick": "Grambling St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac"
+          ],
+          "line": "+9.5",
+          "quote": "[1:20:30] 'Yeah, Grambling lock' ... [1:20:35] 'Give me the nine and a half double'; Beanie 'No bet, but I am taking Grambling'"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "Idaho St.",
+          "home": "Southern Utah",
+          "pick": "Southern Utah",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac",
+            "Beanie (B Nick)"
+          ],
+          "line": "-2.5",
+          "quote": "[1:21:46] 'I will bet Southern Utah minus two and a half' ... 'Double lock'; best bets: Colby [1:35:57] and Beanie [1:37:58] 'Give me the Thunderbirds'"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "UC Santa Barbara",
+          "home": "Cal St. Bakersfield",
+          "pick": "Cal St. Bakersfield",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac"
+          ],
+          "line": "+10.5",
+          "quote": "[1:23:42] 'I will bet Bakersfield plus 10 and a half' ... [1:24:42] 'Double lock on Bakersfield plus 10 and a half'; Beanie no bet"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "Eastern Washington",
+          "home": "Portland St.",
+          "pick": "Portland St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Beanie (B Nick)",
+            "Colby (moderator)"
+          ],
+          "line": "-4.5",
+          "quote": "[1:26:15] 'I am going to lock it' (Beanie, Portland St.) ... [1:26:27] 'I will jump in on this' (Colby)"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "UC Riverside",
+          "home": "UC Irvine",
+          "pick": "UC Riverside",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac"
+          ],
+          "line": "",
+          "quote": "[1:29:12] 'Double lock on UCR from Macintosh and Dougie'; Beanie 'Highlander covers, no bet'"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "Cal Poly",
+          "home": "Cal St. Northridge",
+          "pick": "Cal St. Northridge",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac"
+          ],
+          "line": "-3.5",
+          "quote": "[1:29:44] 'Lay the three and a half with Northridge' ... [1:30:00] 'I'll lock up Northridge with you'; Beanie played the over only"
+        },
+        {
+          "date": "2026-12-03",
+          "away": "Sacramento St.",
+          "home": "Cal St. Fullerton",
+          "pick": "Sacramento St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby (moderator)",
+            "Moneyline Mac"
+          ],
+          "line": "",
+          "quote": "[1:33:41] 'I'll join with Sac State' ... [1:33:47] 'double lock'; Beanie picked Fullerton"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "James Madison at Elon",
+          "host": "Colby (moderator)",
+          "team": "James Madison",
+          "lock": true,
+          "quote": "[0:52:54] 'I'll lock up Jamie' ... 'I'll go with you. Lock it up' ... [0:53:28] 'Don't lock on the Dukes'; Beanie took Elon, no confidence"
+        },
+        {
+          "game": "James Madison at Elon",
+          "host": "Moneyline Mac",
+          "team": "James Madison",
+          "lock": true,
+          "quote": "[0:52:54] 'I'll lock up Jamie' ... 'I'll go with you. Lock it up' ... [0:53:28] 'Don't lock on the Dukes'; Beanie took Elon, no confidence"
+        },
+        {
+          "game": "South Dakota at North Florida",
+          "host": "Colby (moderator)",
+          "team": "North Florida",
+          "lock": true,
+          "quote": "[0:57:24] 'I will lay the one and a half. I will lock it up' ... [0:58:12] 'Quadruple lock with the North Florida Ospreys'"
+        },
+        {
+          "game": "South Dakota at North Florida",
+          "host": "Moneyline Mac",
+          "team": "North Florida",
+          "lock": true,
+          "quote": "[0:57:24] 'I will lay the one and a half. I will lock it up' ... [0:58:12] 'Quadruple lock with the North Florida Ospreys'"
+        },
+        {
+          "game": "South Dakota at North Florida",
+          "host": "Beanie (B Nick)",
+          "team": "North Florida",
+          "lock": true,
+          "quote": "[0:57:24] 'I will lay the one and a half. I will lock it up' ... [0:58:12] 'Quadruple lock with the North Florida Ospreys'"
+        },
+        {
+          "game": "Northern Illinois at Green Bay",
+          "host": "Colby (moderator)",
+          "team": "Northern Illinois",
+          "lock": true,
+          "quote": "[1:05:05] 'I'll bet. I'm going in' ... [1:05:25] 'Double lock on a Husky'; Beanie picked Green Bay"
+        },
+        {
+          "game": "Northern Illinois at Green Bay",
+          "host": "Moneyline Mac",
+          "team": "Northern Illinois",
+          "lock": true,
+          "quote": "[1:05:05] 'I'll bet. I'm going in' ... [1:05:25] 'Double lock on a Husky'; Beanie picked Green Bay"
+        },
+        {
+          "game": "UC Davis at North Dakota St.",
+          "host": "Colby (moderator)",
+          "team": "North Dakota St.",
+          "lock": true,
+          "quote": "[1:06:57] 'I'm locking up North Dakota state' ... [1:07:09] 'Double lock'; Beanie staying away"
+        },
+        {
+          "game": "UC Davis at North Dakota St.",
+          "host": "Moneyline Mac",
+          "team": "North Dakota St.",
+          "lock": true,
+          "quote": "[1:06:57] 'I'm locking up North Dakota state' ... [1:07:09] 'Double lock'; Beanie staying away"
+        },
+        {
+          "game": "Montana at Northern Arizona",
+          "host": "Colby (moderator)",
+          "team": "Montana",
+          "lock": true,
+          "quote": "[1:07:52] 'Montana thrives' ... [1:08:31] 'Double lock the Griz'; Beanie picks Montana, no bet"
+        },
+        {
+          "game": "Montana at Northern Arizona",
+          "host": "Moneyline Mac",
+          "team": "Montana",
+          "lock": true,
+          "quote": "[1:07:52] 'Montana thrives' ... [1:08:31] 'Double lock the Griz'; Beanie picks Montana, no bet"
+        },
+        {
+          "game": "Washington St. at Southern Illinois",
+          "host": "Colby (moderator)",
+          "team": "Southern Illinois",
+          "lock": true,
+          "quote": "[1:11:36] 'Yeah, there's a triple. One and a half and home'; Beanie best bet #3 Southern Illinois [1:38:24]"
+        },
+        {
+          "game": "Washington St. at Southern Illinois",
+          "host": "Moneyline Mac",
+          "team": "Southern Illinois",
+          "lock": true,
+          "quote": "[1:11:36] 'Yeah, there's a triple. One and a half and home'; Beanie best bet #3 Southern Illinois [1:38:24]"
+        },
+        {
+          "game": "Washington St. at Southern Illinois",
+          "host": "Beanie (B Nick)",
+          "team": "Southern Illinois",
+          "lock": true,
+          "quote": "[1:11:36] 'Yeah, there's a triple. One and a half and home'; Beanie best bet #3 Southern Illinois [1:38:24]"
+        },
+        {
+          "game": "Missouri St. at Arkansas St.",
+          "host": "Colby (moderator)",
+          "team": "Missouri St.",
+          "lock": true,
+          "quote": "[1:13:38] 'I'll lock up Missouri State' ... [1:14:13] 'Double lock on the Bears'; Beanie on Arkansas St., no bet"
+        },
+        {
+          "game": "Missouri St. at Arkansas St.",
+          "host": "Moneyline Mac",
+          "team": "Missouri St.",
+          "lock": true,
+          "quote": "[1:13:38] 'I'll lock up Missouri State' ... [1:14:13] 'Double lock on the Bears'; Beanie on Arkansas St., no bet"
+        },
+        {
+          "game": "Idaho at Northern Colorado",
+          "host": "Colby (moderator)",
+          "team": "Northern Colorado",
+          "lock": true,
+          "quote": "[1:15:54] 'No Co let's go' ... [1:16:00] 'Lock battle' (Beanie locked Idaho)"
+        },
+        {
+          "game": "Idaho at Northern Colorado",
+          "host": "Moneyline Mac",
+          "team": "Northern Colorado",
+          "lock": true,
+          "quote": "[1:15:54] 'No Co let's go' ... [1:16:00] 'Lock battle' (Beanie locked Idaho)"
+        },
+        {
+          "game": "Grambling St. at Howard",
+          "host": "Colby (moderator)",
+          "team": "Grambling St.",
+          "lock": true,
+          "quote": "[1:20:30] 'Yeah, Grambling lock' ... [1:20:35] 'Give me the nine and a half double'; Beanie 'No bet, but I am taking Grambling'"
+        },
+        {
+          "game": "Grambling St. at Howard",
+          "host": "Moneyline Mac",
+          "team": "Grambling St.",
+          "lock": true,
+          "quote": "[1:20:30] 'Yeah, Grambling lock' ... [1:20:35] 'Give me the nine and a half double'; Beanie 'No bet, but I am taking Grambling'"
+        },
+        {
+          "game": "Idaho St. at Southern Utah",
+          "host": "Colby (moderator)",
+          "team": "Southern Utah",
+          "lock": true,
+          "quote": "[1:21:46] 'I will bet Southern Utah minus two and a half' ... 'Double lock'; best bets: Colby [1:35:57] and Beanie [1:37:58] 'Give me the Thunderbirds'"
+        },
+        {
+          "game": "Idaho St. at Southern Utah",
+          "host": "Moneyline Mac",
+          "team": "Southern Utah",
+          "lock": true,
+          "quote": "[1:21:46] 'I will bet Southern Utah minus two and a half' ... 'Double lock'; best bets: Colby [1:35:57] and Beanie [1:37:58] 'Give me the Thunderbirds'"
+        },
+        {
+          "game": "Idaho St. at Southern Utah",
+          "host": "Beanie (B Nick)",
+          "team": "Southern Utah",
+          "lock": true,
+          "quote": "[1:21:46] 'I will bet Southern Utah minus two and a half' ... 'Double lock'; best bets: Colby [1:35:57] and Beanie [1:37:58] 'Give me the Thunderbirds'"
+        },
+        {
+          "game": "UC Santa Barbara at Cal St. Bakersfield",
+          "host": "Colby (moderator)",
+          "team": "Cal St. Bakersfield",
+          "lock": true,
+          "quote": "[1:23:42] 'I will bet Bakersfield plus 10 and a half' ... [1:24:42] 'Double lock on Bakersfield plus 10 and a half'; Beanie no bet"
+        },
+        {
+          "game": "UC Santa Barbara at Cal St. Bakersfield",
+          "host": "Moneyline Mac",
+          "team": "Cal St. Bakersfield",
+          "lock": true,
+          "quote": "[1:23:42] 'I will bet Bakersfield plus 10 and a half' ... [1:24:42] 'Double lock on Bakersfield plus 10 and a half'; Beanie no bet"
+        },
+        {
+          "game": "Eastern Washington at Portland St.",
+          "host": "Beanie (B Nick)",
+          "team": "Portland St.",
+          "lock": true,
+          "quote": "[1:26:15] 'I am going to lock it' (Beanie, Portland St.) ... [1:26:27] 'I will jump in on this' (Colby)"
+        },
+        {
+          "game": "Eastern Washington at Portland St.",
+          "host": "Colby (moderator)",
+          "team": "Portland St.",
+          "lock": true,
+          "quote": "[1:26:15] 'I am going to lock it' (Beanie, Portland St.) ... [1:26:27] 'I will jump in on this' (Colby)"
+        },
+        {
+          "game": "UC Riverside at UC Irvine",
+          "host": "Colby (moderator)",
+          "team": "UC Riverside",
+          "lock": true,
+          "quote": "[1:29:12] 'Double lock on UCR from Macintosh and Dougie'; Beanie 'Highlander covers, no bet'"
+        },
+        {
+          "game": "UC Riverside at UC Irvine",
+          "host": "Moneyline Mac",
+          "team": "UC Riverside",
+          "lock": true,
+          "quote": "[1:29:12] 'Double lock on UCR from Macintosh and Dougie'; Beanie 'Highlander covers, no bet'"
+        },
+        {
+          "game": "Cal Poly at Cal St. Northridge",
+          "host": "Colby (moderator)",
+          "team": "Cal St. Northridge",
+          "lock": true,
+          "quote": "[1:29:44] 'Lay the three and a half with Northridge' ... [1:30:00] 'I'll lock up Northridge with you'; Beanie played the over only"
+        },
+        {
+          "game": "Cal Poly at Cal St. Northridge",
+          "host": "Moneyline Mac",
+          "team": "Cal St. Northridge",
+          "lock": true,
+          "quote": "[1:29:44] 'Lay the three and a half with Northridge' ... [1:30:00] 'I'll lock up Northridge with you'; Beanie played the over only"
+        },
+        {
+          "game": "Sacramento St. at Cal St. Fullerton",
+          "host": "Colby (moderator)",
+          "team": "Sacramento St.",
+          "lock": true,
+          "quote": "[1:33:41] 'I'll join with Sac State' ... [1:33:47] 'double lock'; Beanie picked Fullerton"
+        },
+        {
+          "game": "Sacramento St. at Cal St. Fullerton",
+          "host": "Moneyline Mac",
+          "team": "Sacramento St.",
+          "lock": true,
+          "quote": "[1:33:41] 'I'll join with Sac State' ... [1:33:47] 'double lock'; Beanie picked Fullerton"
+        },
+        {
+          "game": "Princeton at Vermont",
+          "host": "Colby (moderator)",
+          "team": "Vermont",
+          "lock": true,
+          "quote": "[0:50:47] 'Lock me up these Catamounts'"
+        },
+        {
+          "game": "Princeton at Vermont",
+          "host": "Moneyline Mac",
+          "team": "Vermont",
+          "lock": false,
+          "quote": "[0:51:18] 'Let's go Vermont' (agreement, no explicit lock)"
+        },
+        {
+          "game": "Princeton at Vermont",
+          "host": "Beanie (B Nick)",
+          "team": "Vermont",
+          "lock": false,
+          "quote": "[0:51:36] 'I am going to pick Vermont, but I am not going to bet it'"
+        },
+        {
+          "game": "James Madison at Elon",
+          "host": "Beanie (B Nick)",
+          "team": "Elon",
+          "lock": false,
+          "quote": "[0:53:28] 'I will take Elon. No confidence behind it'"
+        },
+        {
+          "game": "Coppin St. at VCU",
+          "host": "Moneyline Mac",
+          "team": "Coppin St.",
+          "lock": true,
+          "quote": "[1:01:50] 'I'll bet it. Give me Coppin' ... [1:03:51] 'Mac lock it up Coppin State'"
+        },
+        {
+          "game": "Idaho at Northern Colorado",
+          "host": "Beanie (B Nick)",
+          "team": "Idaho",
+          "lock": true,
+          "quote": "[1:16:51] 'They win. Lock you said right? Yep. Battle'"
+        },
+        {
+          "game": "Wright St. at Milwaukee",
+          "host": "Moneyline Mac",
+          "team": "Milwaukee",
+          "lock": true,
+          "quote": "[1:18:50] 'Yeah, I'm locking up Milwaukee. This is a battle'"
+        },
+        {
+          "game": "Wright St. at Milwaukee",
+          "host": "Beanie (B Nick)",
+          "team": "Wright St.",
+          "lock": false,
+          "quote": "[1:19:16] 'I'm going to stay away then. No action for me'"
+        },
+        {
+          "game": "Utah Valley at Long Beach St.",
+          "host": "Colby (moderator)",
+          "team": "Utah Valley",
+          "lock": true,
+          "quote": "[1:28:04] 'I'll lock this fucking thing up' (Mac took Long Beach, no bet)"
+        },
+        {
+          "game": "Cal Baptist at UC San Diego",
+          "host": "Beanie (B Nick)",
+          "team": "UC San Diego",
+          "lock": true,
+          "quote": "[1:34:37] 'I am going to take UC San Diego and I'm going to lock it up'"
+        },
+        {
+          "game": "Binghamton at Le Moyne",
+          "host": "unclear",
+          "team": "Le Moyne",
+          "lock": true,
+          "quote": "[0:56:28] 'I like LaMoyne and I'm going to bet it'"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
