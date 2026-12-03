@@ -1,9 +1,9 @@
 🏀 CBB SCREENER · Thu Dec 3
-3 plays · 0 with podcast lock · 4 conf home dogs
+4 plays · 0 with podcast lock · 4 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (3)
+📊 PLAYS (4)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +31.5
@@ -17,6 +17,13 @@ Both models 1.5+ off · ★ = both 3+
    Best +37.5 (-110) FanDuel
    Torvik +34.5 (edge 2.5)
    KenPom +31.0 (edge 6.0)
+
+𝐔𝐂 𝐒𝐚𝐧𝐭𝐚 𝐁𝐚𝐫𝐛𝐚𝐫𝐚 -9.5
+   at Cal St. Bakersfield · Thu 9:30 PM
+   Best -9.5 (-108) LowVig.ag
+   Torvik -12.6 (edge 3.1)
+   KenPom -11.0 (edge 1.5)
+   🎙 Podcast OPPOSES: 2/3 lock Cal St. Bakersfield
 
 𝐂𝐚𝐥 𝐏𝐨𝐥𝐲 +4.5
    at Cal St. Northridge · Thu 10:00 PM
@@ -41,7 +48,7 @@ Both models 1.5+ off · ★ = both 3+
    Thu 7:00 PM · models: Torvik +0.8, KenPom +1.5
 
 2/3 lock: Northern Illinois +2
-   Thu 7:30 PM · models: Torvik +0.2, KenPom +4.0
+   Thu 7:30 PM · models: Torvik -0.0, KenPom +3.8
 
 2/3 lock: Missouri St. +10.5
    Thu 8:00 PM · models: Torvik +1.0, KenPom +2.5
@@ -55,8 +62,8 @@ Both models 1.5+ off · ★ = both 3+
 2/3 lock: North Dakota St. -4.5
    Thu 8:00 PM · models: Torvik +0.5, KenPom -2.5
 
-2/3 lock: Cal St. Bakersfield +10
-   Thu 9:30 PM · models: Torvik -2.6, KenPom -1.0
+2/3 lock: Cal St. Bakersfield +9.5
+   Thu 9:30 PM · ❌ models on other side
 
 2/3 lock: Sacramento St. +6.5
    Thu 10:00 PM · models: Torvik +2.0, KenPom -0.5
@@ -75,15 +82,15 @@ Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 Wright St. at Milwaukee (Horz)
    Thu 8:00 PM · Milwaukee +3.5
-   ML: Wright St. -176 / Milwaukee +150
+   ML: Wright St. -177 / Milwaukee +150
 
 UT Rio Grande Valley at Nicholls St. (Slnd)
    Thu 8:00 PM · Nicholls St. +1.5
-   ML: UT Rio Grande Valley -120 / Nicholls St. +100
+   ML: UT Rio Grande Valley -125 / Nicholls St. +105
 
 UC Santa Barbara at Cal St. Bakersfield (BW)
-   Thu 9:30 PM · Cal St. Bakersfield +10
-   ML: UC Santa Barbara -565 / Cal St. Bakersfield +420
+   Thu 9:30 PM · Cal St. Bakersfield +9.5
+   ML: UC Santa Barbara -525 / Cal St. Bakersfield +400
 
 Utah Valley at Long Beach St. (BW)
    Thu 10:00 PM · Long Beach St. +6.5
