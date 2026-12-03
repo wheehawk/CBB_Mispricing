@@ -1,28 +1,44 @@
 🏀 CBB SCREENER · Thu Dec 3
-6 plays · 0 with podcast lock · 4 conf home dogs
+7 plays · 1 with podcast lock · 4 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (6)
+🔥 TOP PLAYS — models + podcast lock
+────────────────────────
+★ 𝐍𝐨𝐫𝐭𝐡 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 +1
+   vs South Dakota (home) · Thu 7:00 PM
+   Best +1.5 (-125) BetMGM
+   Torvik -5.9 (edge 6.9)
+   KenPom -2.0 (edge 3.0)
+   🎙 Podcast AGREES: 3/3 lock North Florida
+
+────────────────────────
+📊 OTHER PLAYS (6)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +31
-   at VCU · Thu 7:00 PM
-   Best +31.5 (-110) FanDuel
-   Torvik +26.7 (edge 4.3)
-   KenPom +25.0 (edge 6.0)
-
-𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐥𝐥𝐢𝐧𝐨𝐢𝐬 +37
+★ 𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐥𝐥𝐢𝐧𝐨𝐢𝐬 +37.5
    at Indiana · Thu 6:00 PM
    Best +37.5 (-110) FanDuel
-   Torvik +34.5 (edge 2.5)
-   KenPom +31.0 (edge 6.0)
+   Torvik +34.5 (edge 3.0)
+   KenPom +31.0 (edge 6.5)
 
-𝐍𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐀𝐫𝐢𝐳𝐨𝐧𝐚 -1
+★ 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +30.5
+   at VCU · Thu 7:00 PM
+   Best +30.5 (-106) LowVig.ag
+   Torvik +26.7 (edge 3.8)
+   KenPom +25.0 (edge 5.5)
+
+★ 𝐇𝐚𝐫𝐯𝐚𝐫𝐝 +32.5
+   at Duke · Fri 7:00 PM
+   Best +32.5 (-110) FanDuel
+   Torvik +26.4 (edge 6.1)
+   KenPom +27.5 (edge 5.0)
+
+𝐍𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐀𝐫𝐢𝐳𝐨𝐧𝐚 -1.5
    vs Montana (home) · Thu 8:00 PM
-   Best -1 (-106) LowVig.ag
-   Torvik -3.3 (edge 2.3)
-   KenPom -4.0 (edge 3.0)
+   Best -1 (-110) BetUS
+   Torvik -3.3 (edge 1.8)
+   KenPom -4.0 (edge 2.5)
    🎙 Podcast OPPOSES: 2/3 lock Montana
 
 𝐍𝐢𝐜𝐡𝐨𝐥𝐥𝐬 𝐒𝐭. +2.5
@@ -31,28 +47,21 @@ Both models 1.5+ off · ★ = both 3+
    Torvik -0.1 (edge 2.6)
    KenPom +1.0 (edge 1.5)
 
-𝐔𝐂 𝐒𝐚𝐧𝐭𝐚 𝐁𝐚𝐫𝐛𝐚𝐫𝐚 -8.5
+𝐔𝐂 𝐒𝐚𝐧𝐭𝐚 𝐁𝐚𝐫𝐛𝐚𝐫𝐚 -9.5
    at Cal St. Bakersfield · Thu 9:30 PM
-   Best -8.5 (-110) BetUS
-   Torvik -12.6 (edge 4.1)
-   KenPom -11.0 (edge 2.5)
+   Best -9.5 (-103) LowVig.ag
+   Torvik -12.6 (edge 3.1)
+   KenPom -11.0 (edge 1.5)
    🎙 Podcast OPPOSES: 2/3 lock Cal St. Bakersfield
-
-𝐂𝐚𝐥 𝐏𝐨𝐥𝐲 +4.5
-   at Cal St. Northridge · Thu 10:00 PM
-   Best +5.5 (-130) BetRivers
-   Torvik +2.4 (edge 2.1)
-   KenPom +3.0 (edge 1.5)
-   🎙 Podcast OPPOSES: 2/3 lock Cal St. Northridge
 
 ────────────────────────
 🎙 PODCAST LOCKS (14)
 ────────────────────────
-3/3 lock: North Florida -1.5
-   Thu 7:00 PM · models: Torvik +4.4, KenPom +0.5
+3/3 lock: North Florida +1
+   Thu 7:00 PM · ✅ models agree
 
-3/3 lock: Southern Illinois +1
-   Thu 8:00 PM · models: Torvik +1.2, KenPom -3.0
+3/3 lock: Southern Illinois +2
+   Thu 8:00 PM · models: Torvik +2.2, KenPom -2.0
 
 3/3 lock: Southern Utah -2.5
    Thu 8:30 PM · models: Torvik +2.0, KenPom +0.5
@@ -66,29 +75,29 @@ Both models 1.5+ off · ★ = both 3+
 2/3 lock: Missouri St. +10.5
    Thu 8:00 PM · models: Torvik +1.0, KenPom +2.5
 
-2/3 lock: Grambling St. +9.5
-   Thu 8:00 PM · models: Torvik -3.9, KenPom +0.5
+2/3 lock: Grambling St. +8.5
+   Thu 8:00 PM · models: Torvik -4.9, KenPom -0.5
 
-2/3 lock: Montana +1
+2/3 lock: Montana +1.5
    Thu 8:00 PM · ❌ models on other side
 
-2/3 lock: North Dakota St. -4.5
-   Thu 8:00 PM · models: Torvik +0.5, KenPom -2.5
+2/3 lock: North Dakota St. -5
+   Thu 8:00 PM · models: Torvik +0.0, KenPom -3.0
 
-2/3 lock: Cal St. Bakersfield +8.5
+2/3 lock: Cal St. Bakersfield +9.5
    Thu 9:30 PM · ❌ models on other side
 
-2/3 lock: Sacramento St. +7
-   Thu 10:00 PM · models: Torvik +2.5, KenPom +0.0
+2/3 lock: Sacramento St. +6.5
+   Thu 10:00 PM · models: Torvik +2.0, KenPom -0.5
 
-2/3 lock: Cal St. Northridge -4.5
-   Thu 10:00 PM · ❌ models on other side
+2/3 lock: Cal St. Northridge -4
+   Thu 10:00 PM · models: Torvik -1.6, KenPom -1.0
 
 2/3 lock: Portland St. -5
    Thu 10:00 PM · models: Torvik +1.0, KenPom -2.0
 
-2/3 lock: UC Riverside +10
-   Thu 10:00 PM · models: Torvik -2.3, KenPom +0.0
+2/3 lock: UC Riverside +9.5
+   Thu 10:00 PM · models: Torvik -2.8, KenPom -0.5
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (4)
@@ -99,15 +108,15 @@ Wright St. at Milwaukee (Horz)
 
 UT Rio Grande Valley at Nicholls St. (Slnd)
    Thu 8:00 PM · Nicholls St. +2.5
-   ML: UT Rio Grande Valley -142 / Nicholls St. +120
+   ML: UT Rio Grande Valley -142 / Nicholls St. +122
 
 UC Santa Barbara at Cal St. Bakersfield (BW)
-   Thu 9:30 PM · Cal St. Bakersfield +8.5
-   ML: UC Santa Barbara -460 / Cal St. Bakersfield +350
+   Thu 9:30 PM · Cal St. Bakersfield +9.5
+   ML: UC Santa Barbara -500 / Cal St. Bakersfield +375
 
 Utah Valley at Long Beach St. (BW)
-   Thu 10:00 PM · Long Beach St. +6.5
-   ML: Utah Valley -285 / Long Beach St. +230
+   Thu 10:00 PM · Long Beach St. +7
+   ML: Utah Valley -298 / Long Beach St. +240
 
 ────────────────────────
 📈 RESULTS
