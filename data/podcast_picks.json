@@ -11515,6 +11515,344 @@
         }
       ],
       "unmatched": []
+    },
+    "9-5061-888f-5085b79a62ee": {
+      "title": "College Basketball Best Bets For December 3rd - Spread & Moneyline Betting Picks | TCE Trims (Ep. 1287)",
+      "episode_date": "2026-12-03",
+      "skipped": "same picks as 3-5597-a075-ddea49421f61",
+      "games": []
+    },
+    "7-542d-83ee-38534a88cab9": {
+      "title": "College Basketball Picks For December 4th - NCAA Basketball Banter & Best Bets (Ep. 1288)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/04/college-basketball-picks-for-december-4th-ncaa-basketball-banter-best-bets-ep-1288/",
+      "episode_date": "2026-12-04",
+      "hosts": [
+        "Colby (moderator)",
+        "Beanie (B Nick)"
+      ],
+      "processed_utc": "2026-12-04T11:26:19Z",
+      "games": [
+        {
+          "date": "2026-12-04",
+          "away": "Brown",
+          "home": "Bryant",
+          "pick": "Bryant",
+          "category": "2/2 agree",
+          "hosts": [
+            "Colby (moderator)",
+            "Beanie (B Nick)"
+          ],
+          "line": "-2.5",
+          "quote": "[1:07:58] 'I think Bryant is the play' ... [1:08:32] 'Double lock them, Bryant' ... [1:09:47] 'I'm on Bryant here... double lock'"
+        },
+        {
+          "date": "2026-12-04",
+          "away": "Rider",
+          "home": "Canisius",
+          "pick": "Canisius",
+          "category": "2/2 agree",
+          "hosts": [
+            "Colby (moderator)",
+            "Beanie (B Nick)"
+          ],
+          "line": "-2.5",
+          "quote": "[1:25:37] 'I think we should bet Canisius' 'I already have. I'm with you' ... [1:26:26] 'double lock on the Golden Griffins'"
+        },
+        {
+          "date": "2026-12-04",
+          "away": "Connecticut",
+          "home": "Illinois",
+          "pick": "Illinois",
+          "category": "2/2 agree",
+          "hosts": [
+            "Colby (moderator)",
+            "Beanie (B Nick)"
+          ],
+          "line": "-4.5",
+          "quote": "[1:35:47] 'I'm going to bet the Illini' ... [1:36:47] 'Double lock the Illini' ... [1:37:01] 'that's a double lock on the Illini'"
+        },
+        {
+          "date": "2026-12-04",
+          "away": "Sacred Heart",
+          "home": "Marist",
+          "pick": "Marist",
+          "category": "2/2 agree",
+          "hosts": [
+            "Colby (moderator)",
+            "Beanie (B Nick)"
+          ],
+          "line": "-3.5",
+          "quote": "[1:39:28] 'Marist laying three and a half, lock up Marist' ... [1:40:42] 'double lock the Red Foxes'"
+        },
+        {
+          "date": "2026-12-04",
+          "away": "Florida A&M",
+          "home": "Norfolk St.",
+          "pick": "Norfolk St.",
+          "category": "2/2 agree",
+          "hosts": [
+            "Colby (moderator)",
+            "Beanie (B Nick)"
+          ],
+          "line": "-5.5",
+          "quote": "[1:50:16] 'I'm betting Norfolk' 'I'm on Spartans with you' ... [1:51:00] 'Double lock on Norfolk State'"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Brown at Bryant",
+          "host": "Colby (moderator)",
+          "team": "Bryant",
+          "lock": true,
+          "quote": "[1:07:58] 'I think Bryant is the play' ... [1:08:32] 'Double lock them, Bryant' ... [1:09:47] 'I'm on Bryant here... double lock'"
+        },
+        {
+          "game": "Brown at Bryant",
+          "host": "Beanie (B Nick)",
+          "team": "Bryant",
+          "lock": true,
+          "quote": "[1:07:58] 'I think Bryant is the play' ... [1:08:32] 'Double lock them, Bryant' ... [1:09:47] 'I'm on Bryant here... double lock'"
+        },
+        {
+          "game": "Rider at Canisius",
+          "host": "Colby (moderator)",
+          "team": "Canisius",
+          "lock": true,
+          "quote": "[1:25:37] 'I think we should bet Canisius' 'I already have. I'm with you' ... [1:26:26] 'double lock on the Golden Griffins'"
+        },
+        {
+          "game": "Rider at Canisius",
+          "host": "Beanie (B Nick)",
+          "team": "Canisius",
+          "lock": true,
+          "quote": "[1:25:37] 'I think we should bet Canisius' 'I already have. I'm with you' ... [1:26:26] 'double lock on the Golden Griffins'"
+        },
+        {
+          "game": "Connecticut at Illinois",
+          "host": "Colby (moderator)",
+          "team": "Illinois",
+          "lock": true,
+          "quote": "[1:35:47] 'I'm going to bet the Illini' ... [1:36:47] 'Double lock the Illini' ... [1:37:01] 'that's a double lock on the Illini'"
+        },
+        {
+          "game": "Connecticut at Illinois",
+          "host": "Beanie (B Nick)",
+          "team": "Illinois",
+          "lock": true,
+          "quote": "[1:35:47] 'I'm going to bet the Illini' ... [1:36:47] 'Double lock the Illini' ... [1:37:01] 'that's a double lock on the Illini'"
+        },
+        {
+          "game": "Sacred Heart at Marist",
+          "host": "Colby (moderator)",
+          "team": "Marist",
+          "lock": true,
+          "quote": "[1:39:28] 'Marist laying three and a half, lock up Marist' ... [1:40:42] 'double lock the Red Foxes'"
+        },
+        {
+          "game": "Sacred Heart at Marist",
+          "host": "Beanie (B Nick)",
+          "team": "Marist",
+          "lock": true,
+          "quote": "[1:39:28] 'Marist laying three and a half, lock up Marist' ... [1:40:42] 'double lock the Red Foxes'"
+        },
+        {
+          "game": "Florida A&M at Norfolk St.",
+          "host": "Colby (moderator)",
+          "team": "Norfolk St.",
+          "lock": true,
+          "quote": "[1:50:16] 'I'm betting Norfolk' 'I'm on Spartans with you' ... [1:51:00] 'Double lock on Norfolk State'"
+        },
+        {
+          "game": "Florida A&M at Norfolk St.",
+          "host": "Beanie (B Nick)",
+          "team": "Norfolk St.",
+          "lock": true,
+          "quote": "[1:50:16] 'I'm betting Norfolk' 'I'm on Spartans with you' ... [1:51:00] 'Double lock on Norfolk State'"
+        },
+        {
+          "game": "Grambling St. at Tennessee St.",
+          "host": "Beanie (B Nick)",
+          "team": "Tennessee St.",
+          "lock": true,
+          "quote": "[1:13:20] 'I'm betting the Tigers' ... 'Benic's going to lock up the Tigers' (solo)"
+        },
+        {
+          "game": "Grambling St. at Tennessee St.",
+          "host": "Colby (moderator)",
+          "team": "Grambling St.",
+          "lock": false,
+          "quote": "[1:14:02] 'I'm going to pick Grambling for the record' (no bet)"
+        },
+        {
+          "game": "Columbia at New Haven",
+          "host": "Colby (moderator)",
+          "team": "Columbia",
+          "lock": false,
+          "quote": "[1:15:23] 'I do think Columbia is the right side' (no bet)"
+        },
+        {
+          "game": "Columbia at New Haven",
+          "host": "Beanie (B Nick)",
+          "team": "Columbia",
+          "lock": false,
+          "quote": "[1:15:25] 'I agree' (no bet)"
+        },
+        {
+          "game": "Mount St. Mary's at Niagara",
+          "host": "Colby (moderator)",
+          "team": "Mount St. Mary's",
+          "lock": false,
+          "quote": "[1:16:04] 'I will take Mount St. Mary's... No bet though'"
+        },
+        {
+          "game": "Mount St. Mary's at Niagara",
+          "host": "Beanie (B Nick)",
+          "team": "Niagara",
+          "lock": false,
+          "quote": "[1:16:12] 'I just landed on Niagara' (no bet)"
+        },
+        {
+          "game": "Merrimack at Siena",
+          "host": "Colby (moderator)",
+          "team": "Merrimack",
+          "lock": true,
+          "quote": "[1:16:45] 'I'm going to bet Merrimack plus four and a half' ... lock battle"
+        },
+        {
+          "game": "Merrimack at Siena",
+          "host": "Beanie (B Nick)",
+          "team": "Siena",
+          "lock": true,
+          "quote": "[1:17:52] 'I'm locking up Siena' ... [1:18:26] 'battle'"
+        },
+        {
+          "game": "Kansas St. at Seton Hall",
+          "host": "Colby (moderator)",
+          "team": "Kansas St.",
+          "lock": true,
+          "quote": "[1:19:30] 'I will lock up K-State plus the nine and a half'; best bet #2 [1:54:57]"
+        },
+        {
+          "game": "Kansas St. at Seton Hall",
+          "host": "Beanie (B Nick)",
+          "team": "Seton Hall",
+          "lock": false,
+          "quote": "[1:19:50] 'I picked Seton Hall. I'm not betting it'"
+        },
+        {
+          "game": "Quinnipiac at Iona",
+          "host": "Colby (moderator)",
+          "team": "Iona",
+          "lock": false,
+          "quote": "[1:21:37] 'Lay it with Iona. No bet'"
+        },
+        {
+          "game": "Lafayette at Fairleigh Dickinson",
+          "host": "Beanie (B Nick)",
+          "team": "Fairleigh Dickinson",
+          "lock": true,
+          "quote": "[1:22:45] 'I got one and a half on the Knights and I'm going in here'; best bet #1 [1:55:37]"
+        },
+        {
+          "game": "Lafayette at Fairleigh Dickinson",
+          "host": "Colby (moderator)",
+          "team": "Fairleigh Dickinson",
+          "lock": false,
+          "quote": "[1:22:38] 'I'm going to take FDU' ... [1:23:27] 'haven't watched Lafayette enough to really go in on this... so let's go' (no explicit lock)"
+        },
+        {
+          "game": "Manhattan at Fairfield",
+          "host": "Colby (moderator)",
+          "team": "Fairfield",
+          "lock": false,
+          "quote": "[1:24:41] 'Give me Fairfield. No bet'"
+        },
+        {
+          "game": "Manhattan at Fairfield",
+          "host": "Beanie (B Nick)",
+          "team": "Manhattan",
+          "lock": false,
+          "quote": "[1:25:15] 'I'm going to take the points' (no bet stated)"
+        },
+        {
+          "game": "Harvard at Duke",
+          "host": "Colby (moderator)",
+          "team": "Harvard",
+          "lock": true,
+          "quote": "[1:28:46] 'I'm locking up Harvard to cover this' (+32.5)"
+        },
+        {
+          "game": "Harvard at Duke",
+          "host": "Beanie (B Nick)",
+          "team": "Duke",
+          "lock": false,
+          "quote": "[1:27:50] 'they can put it on him and win by 33. So that's where I went' (no bet)"
+        },
+        {
+          "game": "Wagner at High Point",
+          "host": "Colby (moderator)",
+          "team": "High Point",
+          "lock": false,
+          "quote": "[1:37:41] 'I'm going to lay the 27 and a half. No bet'"
+        },
+        {
+          "game": "Wagner at High Point",
+          "host": "Beanie (B Nick)",
+          "team": "High Point",
+          "lock": false,
+          "quote": "[1:38:14] 'lay it with High Point... no bet for me'"
+        },
+        {
+          "game": "Sam Houston St. at Rice",
+          "host": "Colby (moderator)",
+          "team": "Rice",
+          "lock": true,
+          "quote": "[1:41:21] 'Rice is going to win this. Lock' ... [1:42:38] 'lock battle'"
+        },
+        {
+          "game": "Sam Houston St. at Rice",
+          "host": "Beanie (B Nick)",
+          "team": "Sam Houston St.",
+          "lock": true,
+          "quote": "[1:42:30] 'I'm actually on the Sam Houston side' ... 'lock battle'; best bet #3 [1:57:26]"
+        },
+        {
+          "game": "Bradley at North Texas",
+          "host": "Colby (moderator)",
+          "team": "Bradley",
+          "lock": true,
+          "quote": "[1:44:36] 'I'm going to bet the nine and a half... I got Bradley'"
+        },
+        {
+          "game": "Bradley at North Texas",
+          "host": "Beanie (B Nick)",
+          "team": "North Texas",
+          "lock": false,
+          "quote": "[1:44:47] 'I picked North Texas, but I didn't get there with a bet'"
+        },
+        {
+          "game": "Wartburg at Northern Iowa",
+          "host": "Colby (moderator)",
+          "team": "Northern Iowa",
+          "lock": false,
+          "quote": "[1:48:57] 'Northern Iowa will win this game' (no bet)"
+        },
+        {
+          "game": "Hawaii at Loyola Marymount",
+          "host": "Colby (moderator)",
+          "team": "Hawaii",
+          "lock": true,
+          "quote": "[1:51:53] 'Give me the Rainbow Warriors... four and a half' ... [1:53:12] 'I'm locking up'; best bet dog Hawaii ML [1:55:22]"
+        },
+        {
+          "game": "Hawaii at Loyola Marymount",
+          "host": "Beanie (B Nick)",
+          "team": "Loyola Marymount",
+          "lock": false,
+          "quote": "[1:52:14] 'my pick was LMU. I wasn't going to bet it'"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
