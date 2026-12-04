@@ -6411,3 +6411,24 @@ run_utc,event_id,start_utc,away,home,neutral,spread,total,torvik_margin,torvik_t
 2026-12-03T22:04+00:00,9f2d79c5d1c17ae854971db6bd3ca2d3,2026-12-05T01:00:00+00:00,Bradley Braves,North Texas Mean Green,0,-9.5,,9.55,126.79,10.34,126.64,ratings,5
 2026-12-03T22:04+00:00,287c466528574545ebc2b79fe5f4fbf3,2026-12-05T01:00:00+00:00,Sam Houston St Bearkats,Rice Owls,0,1.5,,-2.52,156.52,-1.65,157.31,ratings,5
 2026-12-03T22:04+00:00,d1c0ca9a5a1ccc50b9529a5b15c2c630,2026-12-05T03:00:00+00:00,Hawai'i Rainbow Warriors,Loyola Marymount Lions,0,-5.5,,6.78,147.66,4.78,144.59,ratings,5
+2026-12-04T11:27+00:00,479a978794881ed9a166807143997ea7,2026-12-04T23:00:00+00:00,Brown Bears,Bryant Bulldogs,0,-2.5,,1.84,130.74,4.0,134.0,FanMatch,7
+2026-12-04T11:27+00:00,717863657a9295fdab358f1a1381eaef,2026-12-04T23:00:00+00:00,Columbia Lions,New Haven Chargers,0,8.5,,-5.78,126.69,-8.0,128.0,FanMatch,7
+2026-12-04T11:27+00:00,0d7aff884b5fc337cc9638e570b4fa80,2026-12-04T23:00:00+00:00,Tennessee St Tigers,Grambling St Tigers,1,7.5,,-9.21,151.27,-4.0,152.0,FanMatch,7
+2026-12-04T11:27+00:00,d764ede801e5af1168884ebcd2dab381,2026-12-04T23:30:00+00:00,Mt. St. Mary's Mountaineers,Niagara Purple Eagles,0,-2.25,,3.4,148.14,2.0,148.0,FanMatch,8
+2026-12-04T11:27+00:00,7ffdaf144caf6d5958269a1c24a56d02,2026-12-05T00:00:00+00:00,Rider Broncs,Canisius Golden Griffins,0,-2.75,,6.45,145.16,3.0,143.0,FanMatch,8
+2026-12-04T11:27+00:00,8ebfb5b1ec8cc4e7b30a7778870c59b9,2026-12-05T00:00:00+00:00,Harvard Crimson,Duke Blue Devils,0,-32.5,,26.36,140.8,28.0,140.0,FanMatch,8
+2026-12-04T11:27+00:00,9d36d4750cce93f27b6557a2e1d504e9,2026-12-05T00:00:00+00:00,Manhattan Jaspers,Fairfield Stags,0,-7.5,,8.19,140.26,8.0,140.0,FanMatch,8
+2026-12-04T11:27+00:00,40c2f1133504f3197471f5f6b25022bc,2026-12-05T00:00:00+00:00,Lafayette Leopards,Fairleigh Dickinson Knights,0,1.5,,0.07,135.87,1.0,137.0,FanMatch,7
+2026-12-04T11:27+00:00,b4169104373ed0ec542ef06fa6d89feb,2026-12-05T00:00:00+00:00,Wagner Seahawks,High Point Panthers,0,-27.5,,28.16,137.51,24.0,136.0,FanMatch,7
+2026-12-04T11:27+00:00,602ed7870d5f48de2f5a1a8d46b4c6af,2026-12-05T00:00:00+00:00,UConn Huskies,Illinois Fighting Illini,1,-5.5,,5.98,162.55,7.0,163.0,FanMatch,8
+2026-12-04T11:27+00:00,64f935c7dacdb74d6f2a1129e7b5310e,2026-12-05T00:00:00+00:00,Quinnipiac Bobcats,Iona Gaels,0,-3.5,,2.08,132.55,4.0,132.0,FanMatch,8
+2026-12-04T11:27+00:00,9af19762d8ba8abd4f060915e666b3c8,2026-12-05T00:00:00+00:00,Kansas St Wildcats,Seton Hall Pirates,0,-8.75,,10.36,144.08,11.0,145.0,FanMatch,8
+2026-12-04T11:27+00:00,1b43b5a4c1db07c2d49bdc90f9b247aa,2026-12-05T00:00:00+00:00,Sacred Heart Pioneers,Marist Red Foxes,0,-3.5,,6.09,145.62,4.0,146.0,FanMatch,8
+2026-12-04T11:27+00:00,9b55265ef1aab154902b33d2a926ac50,2026-12-05T00:00:00+00:00,Merrimack Warriors,Siena Saints,0,-4.5,,4.63,152.64,4.0,150.0,FanMatch,8
+2026-12-04T11:27+00:00,9f2d79c5d1c17ae854971db6bd3ca2d3,2026-12-05T01:00:00+00:00,Bradley Braves,North Texas Mean Green,0,-9.0,,9.55,126.67,11.0,127.0,FanMatch,8
+2026-12-04T11:27+00:00,287c466528574545ebc2b79fe5f4fbf3,2026-12-05T01:00:00+00:00,Sam Houston St Bearkats,Rice Owls,0,1.5,,-2.43,156.61,-2.0,156.0,FanMatch,8
+2026-12-04T11:27+00:00,cf0ad309bff130142a1c1e7d336999e2,2026-12-05T01:30:00+00:00,Florida A&M Rattlers,Norfolk St Spartans,1,-6.5,,1.81,139.92,4.0,142.0,FanMatch,7
+2026-12-04T11:27+00:00,d1c0ca9a5a1ccc50b9529a5b15c2c630,2026-12-05T03:00:00+00:00,Hawai'i Rainbow Warriors,Loyola Marymount Lions,0,-4.25,,6.83,147.54,4.0,144.0,FanMatch,8
+2026-12-04T11:27+00:00,7fa24002bf6357a0409a54840fbf19dd,2026-12-05T17:00:00+00:00,Arizona Wildcats,St. John's Red Storm,0,-3.5,,5.23,166.95,1.03,166.09,ratings,4
+2026-12-04T11:27+00:00,7761c18707dc6cc4962a54436157af8c,2026-12-05T17:00:00+00:00,Louisville Cardinals,Michigan Wolverines,1,3.5,,-5.28,163.75,-5.95,163.3,ratings,4
+2026-12-04T11:27+00:00,388a0a7286cf44bd8130c68303ad9c64,2026-12-05T18:00:00+00:00,Nebraska Cornhuskers,Creighton Bluejays,0,1.5,,0.26,154.28,0.05,154.26,ratings,2
