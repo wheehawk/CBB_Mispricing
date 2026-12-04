@@ -1,6 +1,192 @@
 {
- "generated_utc": "2026-12-04T11:30+00:00",
+ "generated_utc": "2026-12-04T16:03+00:00",
  "max_games": 15,
  "omitted": 0,
- "games": []
+ "games": [
+  {
+   "id": "1b43b5a4c1db07c2d49bdc90f9b247aa",
+   "priority": [
+    2,
+    1
+   ],
+   "date": "2026-12-04",
+   "tip_et": "Fri Dec 4, 7:00 PM ET",
+   "away": "Sacred Heart",
+   "home": "Marist",
+   "neutral": false,
+   "venue": {
+    "name": "McCann Arena",
+    "city": "Poughkeepsie, NY",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "McCann Center, Poughkeepsie, NY",
+   "pick": {
+    "team": "Marist",
+    "team_bold": "\ud835\udc0c\ud835\udc1a\ud835\udc2b\ud835\udc22\ud835\udc2c\ud835\udc2d",
+    "side": "home",
+    "market_line": -2.5,
+    "best": [
+     -2.5,
+     -106,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": -6.1,
+    "torvik_edge": 3.6,
+    "kenpom_line": -4.0,
+    "kenpom_edge": 1.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 145.6,
+    "kenpom_total": 146.0,
+    "market_total": null,
+    "torvik_tempo": 66.7,
+    "kenpom_tempo": 67.0,
+    "kenpom_home_win_prob": 63.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/2 agree",
+    "side": "home",
+    "team": "Marist",
+    "hosts": [
+     "Colby (moderator)",
+     "Beanie (B Nick)"
+    ],
+    "line": "-3.5",
+    "label": "2/2 agree: Marist"
+   },
+   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
+   "teams": {
+    "away": {
+     "name": "Sacred Heart",
+     "kenpom_url": "https://kenpom.com/team.php?team=Sacred+Heart",
+     "record": "3-4",
+     "coach": "Anthony Latina",
+     "conf": "MC",
+     "arena": "Pitt Center, Fairfield, CT",
+     "ratings": {
+      "AdjEM": -14.436,
+      "RankAdjEM": 325,
+      "AdjOE": 107.747,
+      "RankAdjOE": 170,
+      "AdjDE": 122.183,
+      "RankAdjDE": 365,
+      "AdjTempo": 68.597,
+      "RankAdjTempo": 163,
+      "SOS": -7.3092,
+      "RankSOS": 327,
+      "Luck": 0.045
+     },
+     "four_factors": {
+      "eFG_Pct": 50.2632,
+      "RankeFG_Pct": 203,
+      "TO_Pct": 14.8798,
+      "RankTO_Pct": 37,
+      "OR_Pct": 30.3571,
+      "RankOR_Pct": 223,
+      "FT_Rate": 30.5263,
+      "RankFT_Rate": 290,
+      "DeFG_Pct": 59.7113,
+      "RankDeFG_Pct": 355,
+      "DTO_Pct": 15.3448,
+      "RankDTO_Pct": 287,
+      "DOR_Pct": 31.5,
+      "RankDOR_Pct": 173,
+      "DFT_Rate": 24.9344,
+      "RankDFT_Rate": 13
+     },
+     "shooting": {
+      "FG3Pct": 34.1772,
+      "RankFG3Pct": 141,
+      "FG2Pct": 49.5495,
+      "FTPct": 81.0345,
+      "F3GRate": 41.5789,
+      "RankF3GRate": 167,
+      "OppFG3Pct": 42.8571,
+      "RankOppFG3Pct": 362,
+      "BlockPct": 3.8835,
+      "StlRate": 0.0907,
+      "ARate": 48.7805
+     },
+     "size": {
+      "AvgHgt": 76.94,
+      "AvgHgtRank": 269,
+      "HgtEff": -1.58,
+      "Exp": 0.7469,
+      "ExpRank": 322,
+      "Bench": 33.17,
+      "Continuity": 0.1579
+     }
+    },
+    "home": {
+     "name": "Marist",
+     "kenpom_url": "https://kenpom.com/team.php?team=Marist",
+     "record": "3-4",
+     "coach": "John Dunne",
+     "conf": "MC",
+     "arena": "McCann Center, Poughkeepsie, NY",
+     "ratings": {
+      "AdjEM": -12.3176,
+      "RankAdjEM": 307,
+      "AdjOE": 96.6985,
+      "RankAdjOE": 339,
+      "AdjDE": 109.016,
+      "RankAdjDE": 189,
+      "AdjTempo": 65.9257,
+      "RankAdjTempo": 311,
+      "SOS": -8.165,
+      "RankSOS": 343,
+      "Luck": 0.0721
+     },
+     "four_factors": {
+      "eFG_Pct": 47.3538,
+      "RankeFG_Pct": 284,
+      "TO_Pct": 20.6602,
+      "RankTO_Pct": 309,
+      "OR_Pct": 25.9912,
+      "RankOR_Pct": 318,
+      "FT_Rate": 38.7187,
+      "RankFT_Rate": 132,
+      "DeFG_Pct": 51.2363,
+      "RankDeFG_Pct": 183,
+      "DTO_Pct": 18.2928,
+      "RankDTO_Pct": 148,
+      "DOR_Pct": 23.6364,
+      "RankDOR_Pct": 8,
+      "DFT_Rate": 40.6593,
+      "RankDFT_Rate": 267
+     },
+     "shooting": {
+      "FG3Pct": 32.2581,
+      "RankFG3Pct": 206,
+      "FG2Pct": 46.8085,
+      "FTPct": 74.8201,
+      "F3GRate": 34.5404,
+      "RankF3GRate": 315,
+      "OppFG3Pct": 29.2857,
+      "RankOppFG3Pct": 48,
+      "BlockPct": 5.8036,
+      "StlRate": 0.0732,
+      "ARate": 44
+     },
+     "size": {
+      "AvgHgt": 76.82,
+      "AvgHgtRank": 290,
+      "HgtEff": -0.73,
+      "Exp": 1.2845,
+      "ExpRank": 197,
+      "Bench": 29.09,
+      "Continuity": 0.263
+     }
+    }
+   },
+   "players": null
+  }
+ ]
 }
