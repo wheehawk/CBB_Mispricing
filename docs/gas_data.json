@@ -1,6 +1,1118 @@
 {
- "generated_utc": "2026-12-05T11:18+00:00",
+ "generated_utc": "2026-12-05T12:21+00:00",
  "max_games": 15,
  "omitted": 0,
- "games": []
+ "games": [
+  {
+   "id": "b2080ebe23e2e1954d8d2abfb49c2c5b",
+   "priority": [
+    0,
+    1
+   ],
+   "date": "2026-12-05",
+   "tip_et": "Sat Dec 5, 1:00 PM ET",
+   "away": "Appalachian St.",
+   "home": "Kentucky",
+   "neutral": false,
+   "venue": {
+    "name": "Rupp Arena",
+    "city": "Lexington, KY",
+    "neutral": false,
+    "tv": [
+     "SECN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Rupp Arena, Lexington, KY",
+   "pick": {
+    "team": "Appalachian St.",
+    "team_bold": "\ud835\udc00\ud835\udc29\ud835\udc29\ud835\udc1a\ud835\udc25\ud835\udc1a\ud835\udc1c\ud835\udc21\ud835\udc22\ud835\udc1a\ud835\udc27 \ud835\udc12\ud835\udc2d.",
+    "side": "away",
+    "market_line": 17.5,
+    "best": [
+     17.5,
+     -105,
+     "DraftKings"
+    ]
+   },
+   "models": {
+    "torvik_line": 13.0,
+    "torvik_edge": 4.5,
+    "kenpom_line": 15.0,
+    "kenpom_edge": 2.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 138.6,
+    "kenpom_total": 143.0,
+    "market_total": null,
+    "torvik_tempo": 63.8,
+    "kenpom_tempo": 65.0,
+    "kenpom_home_win_prob": 90.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "away",
+    "team": "Appalachian St.",
+    "hosts": [
+     "Moneyline Mac",
+     "Noah (B Nick)",
+     "Troy"
+    ],
+    "line": "+17.5",
+    "label": "3/3 lock: Appalachian St."
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Appalachian St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Appalachian+St.",
+     "record": "7-3",
+     "coach": "Dustin Kerns",
+     "conf": "SB",
+     "arena": "Holmes Center, Boone, NC",
+     "ratings": {
+      "AdjEM": -0.6834,
+      "RankAdjEM": 158,
+      "AdjOE": 105.61,
+      "RankAdjOE": 210,
+      "AdjDE": 106.294,
+      "RankAdjDE": 129,
+      "AdjTempo": 65.1231,
+      "RankAdjTempo": 337,
+      "SOS": 2.8172,
+      "RankSOS": 107,
+      "Luck": 0.1192
+     },
+     "four_factors": {
+      "eFG_Pct": 49.6667,
+      "RankeFG_Pct": 224,
+      "TO_Pct": 17.07,
+      "RankTO_Pct": 147,
+      "OR_Pct": 31.3167,
+      "RankOR_Pct": 199,
+      "FT_Rate": 31.3333,
+      "RankFT_Rate": 273,
+      "DeFG_Pct": 45.7906,
+      "RankDeFG_Pct": 42,
+      "DTO_Pct": 14.3543,
+      "RankDTO_Pct": 329,
+      "DOR_Pct": 35.5556,
+      "RankDOR_Pct": 281,
+      "DFT_Rate": 28.1314,
+      "RankDFT_Rate": 46
+     },
+     "shooting": {
+      "FG3Pct": 33.3333,
+      "RankFG3Pct": 163,
+      "FG2Pct": 49.3976,
+      "FTPct": 65.2482,
+      "F3GRate": 44.6667,
+      "RankF3GRate": 96,
+      "OppFG3Pct": 27.1357,
+      "RankOppFG3Pct": 14,
+      "BlockPct": 11.1111,
+      "StlRate": 0.0873,
+      "ARate": 50
+     },
+     "size": {
+      "AvgHgt": 76.18,
+      "AvgHgtRank": 346,
+      "HgtEff": -0.77,
+      "Exp": 1.2902,
+      "ExpRank": 196,
+      "Bench": 31.22,
+      "Continuity": 0.2164
+     }
+    },
+    "home": {
+     "name": "Kentucky",
+     "kenpom_url": "https://kenpom.com/team.php?team=Kentucky",
+     "record": "5-3",
+     "coach": "Mark Pope",
+     "conf": "SEC",
+     "arena": "Rupp Arena, Lexington, KY",
+     "ratings": {
+      "AdjEM": 16.0213,
+      "RankAdjEM": 53,
+      "AdjOE": 120.092,
+      "RankAdjOE": 27,
+      "AdjDE": 104.071,
+      "RankAdjDE": 104,
+      "AdjTempo": 67.4183,
+      "RankAdjTempo": 243,
+      "SOS": 5.8919,
+      "RankSOS": 60,
+      "Luck": 0.0215
+     },
+     "four_factors": {
+      "eFG_Pct": 55.8163,
+      "RankeFG_Pct": 46,
+      "TO_Pct": 14.2857,
+      "RankTO_Pct": 25,
+      "OR_Pct": 28.3525,
+      "RankOR_Pct": 274,
+      "FT_Rate": 23.2653,
+      "RankFT_Rate": 355,
+      "DeFG_Pct": 47.4052,
+      "RankDeFG_Pct": 77,
+      "DTO_Pct": 15.7324,
+      "RankDTO_Pct": 273,
+      "DOR_Pct": 34.9206,
+      "RankDOR_Pct": 270,
+      "DFT_Rate": 33.1337,
+      "RankDFT_Rate": 125
+     },
+     "shooting": {
+      "FG3Pct": 35.7843,
+      "RankFG3Pct": 91,
+      "FG2Pct": 57.3427,
+      "FTPct": 74.5614,
+      "F3GRate": 41.6327,
+      "RankF3GRate": 164,
+      "OppFG3Pct": 33.3333,
+      "RankOppFG3Pct": 200,
+      "BlockPct": 15.1163,
+      "StlRate": 0.0904,
+      "ARate": 55.2743
+     },
+     "size": {
+      "AvgHgt": 80.14,
+      "AvgHgtRank": 1,
+      "HgtEff": 2.44,
+      "Exp": 1.9961,
+      "ExpRank": 75,
+      "Bench": 33.6,
+      "Continuity": 0.1714
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "aa0dc0c041a87b9c3f3bf16de52a5db4",
+   "priority": [
+    1,
+    0
+   ],
+   "date": "2026-12-05",
+   "tip_et": "Sat Dec 5, 2:00 PM ET",
+   "away": "Hofstra",
+   "home": "LSU",
+   "neutral": false,
+   "venue": {
+    "name": "Pete Maravich Assembly Center",
+    "city": "Baton Rouge, LA",
+    "neutral": false,
+    "tv": [
+     "SECN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Maravich Assembly Center, Baton Rouge, LA",
+   "pick": {
+    "team": "Hofstra",
+    "team_bold": "\ud835\udc07\ud835\udc28\ud835\udc1f\ud835\udc2c\ud835\udc2d\ud835\udc2b\ud835\udc1a",
+    "side": "away",
+    "market_line": 25.0,
+    "best": [
+     25.5,
+     -114,
+     "BetRivers"
+    ]
+   },
+   "models": {
+    "torvik_line": 20.4,
+    "torvik_edge": 4.6,
+    "kenpom_line": 20.0,
+    "kenpom_edge": 5.0,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 140.5,
+    "kenpom_total": 144.0,
+    "market_total": null,
+    "torvik_tempo": 65.5,
+    "kenpom_tempo": 66.0,
+    "kenpom_home_win_prob": 96.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "Hofstra",
+    "hosts": [
+     "Noah (B Nick)",
+     "Troy"
+    ],
+    "line": "+25.5",
+    "label": "2/3 lock: Hofstra"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Hofstra",
+     "kenpom_url": "https://kenpom.com/team.php?team=Hofstra",
+     "record": "3-6",
+     "coach": "Speedy Claxton",
+     "conf": "CAA",
+     "arena": "Mack Sports Complex, Hempstead, NY",
+     "ratings": {
+      "AdjEM": -5.8214,
+      "RankAdjEM": 226,
+      "AdjOE": 104.504,
+      "RankAdjOE": 235,
+      "AdjDE": 110.325,
+      "RankAdjDE": 217,
+      "AdjTempo": 63.9722,
+      "RankAdjTempo": 356,
+      "SOS": 2.2014,
+      "RankSOS": 124,
+      "Luck": -0.0437
+     },
+     "four_factors": {
+      "eFG_Pct": 50.2262,
+      "RankeFG_Pct": 202,
+      "TO_Pct": 22.9879,
+      "RankTO_Pct": 354,
+      "OR_Pct": 37.0656,
+      "RankOR_Pct": 54,
+      "FT_Rate": 19.0045,
+      "RankFT_Rate": 364,
+      "DeFG_Pct": 50.8989,
+      "RankDeFG_Pct": 173,
+      "DTO_Pct": 17.241,
+      "RankDTO_Pct": 201,
+      "DOR_Pct": 36.8794,
+      "RankDOR_Pct": 318,
+      "DFT_Rate": 37.5281,
+      "RankDFT_Rate": 216
+     },
+     "shooting": {
+      "FG3Pct": 36.7089,
+      "RankFG3Pct": 63,
+      "FG2Pct": 47.5352,
+      "FTPct": 72.619,
+      "F3GRate": 35.7466,
+      "RankF3GRate": 297,
+      "OppFG3Pct": 34.434,
+      "RankOppFG3Pct": 237,
+      "BlockPct": 10.3004,
+      "StlRate": 0.0733,
+      "ARate": 47.6684
+     },
+     "size": {
+      "AvgHgt": 77.78,
+      "AvgHgtRank": 127,
+      "HgtEff": 1.19,
+      "Exp": 1.9193,
+      "ExpRank": 85,
+      "Bench": 30.45,
+      "Continuity": 0.1147
+     }
+    },
+    "home": {
+     "name": "LSU",
+     "kenpom_url": "https://kenpom.com/team.php?team=LSU",
+     "record": "9-0",
+     "coach": "Will Wade",
+     "conf": "SEC",
+     "arena": "Maravich Assembly Center, Baton Rouge, LA",
+     "ratings": {
+      "AdjEM": 20.3695,
+      "RankAdjEM": 36,
+      "AdjOE": 119.308,
+      "RankAdjOE": 35,
+      "AdjDE": 98.9384,
+      "RankAdjDE": 40,
+      "AdjTempo": 70.3171,
+      "RankAdjTempo": 82,
+      "SOS": -3.2994,
+      "RankSOS": 254,
+      "Luck": 0.1293
+     },
+     "four_factors": {
+      "eFG_Pct": 57.424,
+      "RankeFG_Pct": 27,
+      "TO_Pct": 16.1054,
+      "RankTO_Pct": 91,
+      "OR_Pct": 33,
+      "RankOR_Pct": 147,
+      "FT_Rate": 42.9338,
+      "RankFT_Rate": 68,
+      "DeFG_Pct": 44.4742,
+      "RankDeFG_Pct": 18,
+      "DTO_Pct": 19.6193,
+      "RankDTO_Pct": 88,
+      "DOR_Pct": 30,
+      "RankDOR_Pct": 122,
+      "DFT_Rate": 35.6506,
+      "RankDFT_Rate": 182
+     },
+     "shooting": {
+      "FG3Pct": 35.9447,
+      "RankFG3Pct": 85,
+      "FG2Pct": 59.6491,
+      "FTPct": 74.5833,
+      "F3GRate": 38.8193,
+      "RankF3GRate": 230,
+      "OppFG3Pct": 30.5825,
+      "RankOppFG3Pct": 93,
+      "BlockPct": 17.1831,
+      "StlRate": 0.1171,
+      "ARate": 60.9929
+     },
+     "size": {
+      "AvgHgt": 77.95,
+      "AvgHgtRank": 95,
+      "HgtEff": 1.44,
+      "Exp": 2.5368,
+      "ExpRank": 11,
+      "Bench": 30.01,
+      "Continuity": 0
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "cf3bb129aa080815b9483f68e384ef76",
+   "priority": [
+    1,
+    0
+   ],
+   "date": "2026-12-05",
+   "tip_et": "Sat Dec 5, 2:15 PM ET",
+   "away": "New Mexico St.",
+   "home": "New Mexico",
+   "neutral": false,
+   "venue": {
+    "name": "The Pit",
+    "city": "Albuquerque, NM",
+    "neutral": false,
+    "tv": [
+     "CW"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "The Pit, Albuquerque, NM",
+   "pick": {
+    "team": "New Mexico St.",
+    "team_bold": "\ud835\udc0d\ud835\udc1e\ud835\udc30 \ud835\udc0c\ud835\udc1e\ud835\udc31\ud835\udc22\ud835\udc1c\ud835\udc28 \ud835\udc12\ud835\udc2d.",
+    "side": "away",
+    "market_line": 18.5,
+    "best": [
+     19.0,
+     -115,
+     "Bovada"
+    ]
+   },
+   "models": {
+    "torvik_line": 14.9,
+    "torvik_edge": 3.6,
+    "kenpom_line": 14.0,
+    "kenpom_edge": 4.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 146.5,
+    "kenpom_total": 146.0,
+    "market_total": null,
+    "torvik_tempo": 68.1,
+    "kenpom_tempo": 68.0,
+    "kenpom_home_win_prob": 90.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "New Mexico St.",
+    "hosts": [
+     "Moneyline Mac",
+     "Noah (B Nick)"
+    ],
+    "line": "+18.5",
+    "label": "2/3 lock: New Mexico St."
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "New Mexico St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=New+Mexico+St.",
+     "record": "2-6",
+     "coach": "Jason Hooten",
+     "conf": "CUSA",
+     "arena": "Pan American Center, Las Cruces, NM",
+     "ratings": {
+      "AdjEM": -2.871,
+      "RankAdjEM": 182,
+      "AdjOE": 103.232,
+      "RankAdjOE": 260,
+      "AdjDE": 106.103,
+      "RankAdjDE": 128,
+      "AdjTempo": 67.038,
+      "RankAdjTempo": 264,
+      "SOS": 3.5643,
+      "RankSOS": 90,
+      "Luck": -0.1431
+     },
+     "four_factors": {
+      "eFG_Pct": 45.7672,
+      "RankeFG_Pct": 308,
+      "TO_Pct": 22.5705,
+      "RankTO_Pct": 349,
+      "OR_Pct": 34.413,
+      "RankOR_Pct": 109,
+      "FT_Rate": 41.0053,
+      "RankFT_Rate": 94,
+      "DeFG_Pct": 50.2611,
+      "RankDeFG_Pct": 157,
+      "DTO_Pct": 16.9279,
+      "RankDTO_Pct": 215,
+      "DOR_Pct": 32.5103,
+      "RankDOR_Pct": 214,
+      "DFT_Rate": 53.5248,
+      "RankDFT_Rate": 353
+     },
+     "shooting": {
+      "FG3Pct": 30.2326,
+      "RankFG3Pct": 269,
+      "FG2Pct": 46.1165,
+      "FTPct": 78.7097,
+      "F3GRate": 45.5026,
+      "RankF3GRate": 79,
+      "OppFG3Pct": 33.9286,
+      "RankOppFG3Pct": 218,
+      "BlockPct": 9.7674,
+      "StlRate": 0.0961,
+      "ARate": 48.2993
+     },
+     "size": {
+      "AvgHgt": 76.84,
+      "AvgHgtRank": 285,
+      "HgtEff": 0.01,
+      "Exp": 1.5471,
+      "ExpRank": 144,
+      "Bench": 35.92,
+      "Continuity": 0.1818
+     }
+    },
+    "home": {
+     "name": "New Mexico",
+     "kenpom_url": "https://kenpom.com/team.php?team=New+Mexico",
+     "record": "5-2",
+     "coach": "Eric Olen",
+     "conf": "MWC",
+     "arena": "The Pit, Albuquerque, NM",
+     "ratings": {
+      "AdjEM": 12.7885,
+      "RankAdjEM": 75,
+      "AdjOE": 116.151,
+      "RankAdjOE": 59,
+      "AdjDE": 103.363,
+      "RankAdjDE": 92,
+      "AdjTempo": 69.7566,
+      "RankAdjTempo": 97,
+      "SOS": -1.9552,
+      "RankSOS": 219,
+      "Luck": -0.012
+     },
+     "four_factors": {
+      "eFG_Pct": 56.6514,
+      "RankeFG_Pct": 36,
+      "TO_Pct": 13.2387,
+      "RankTO_Pct": 9,
+      "OR_Pct": 32.1429,
+      "RankOR_Pct": 168,
+      "FT_Rate": 38.9908,
+      "RankFT_Rate": 119,
+      "DeFG_Pct": 52.7228,
+      "RankDeFG_Pct": 247,
+      "DTO_Pct": 20.0587,
+      "RankDTO_Pct": 73,
+      "DOR_Pct": 27.7108,
+      "RankDOR_Pct": 56,
+      "DFT_Rate": 31.4356,
+      "RankDFT_Rate": 90
+     },
+     "shooting": {
+      "FG3Pct": 35.6021,
+      "RankFG3Pct": 94,
+      "FG2Pct": 59.1837,
+      "FTPct": 68.2353,
+      "F3GRate": 43.8073,
+      "RankF3GRate": 112,
+      "OppFG3Pct": 36.1809,
+      "RankOppFG3Pct": 293,
+      "BlockPct": 14.6341,
+      "StlRate": 0.1404,
+      "ARate": 55.8685
+     },
+     "size": {
+      "AvgHgt": 77.1,
+      "AvgHgtRank": 246,
+      "HgtEff": -0.01,
+      "Exp": 1.7095,
+      "ExpRank": 113,
+      "Bench": 33.02,
+      "Continuity": 0.3256
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "a72636545ee57f9eb3fe16f491364d80",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-05",
+   "tip_et": "Sat Dec 5, 12:00 PM ET",
+   "away": "Providence",
+   "home": "Rhode Island",
+   "neutral": false,
+   "venue": {
+    "name": "Thomas M. Ryan Center",
+    "city": "Kingston, RI",
+    "neutral": false,
+    "tv": [
+     "CBSSN"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Ryan Center, Kingston, RI",
+   "pick": {
+    "team": "Rhode Island",
+    "team_bold": "\ud835\udc11\ud835\udc21\ud835\udc28\ud835\udc1d\ud835\udc1e \ud835\udc08\ud835\udc2c\ud835\udc25\ud835\udc1a\ud835\udc27\ud835\udc1d",
+    "side": "home",
+    "market_line": 5.5,
+    "best": [
+     5.5,
+     -106,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": 3.4,
+    "torvik_edge": 2.1,
+    "kenpom_line": 3.0,
+    "kenpom_edge": 2.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 137.0,
+    "kenpom_total": 137.0,
+    "market_total": null,
+    "torvik_tempo": 66.4,
+    "kenpom_tempo": 67.0,
+    "kenpom_home_win_prob": 39.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "home",
+    "team": "Rhode Island",
+    "hosts": [
+     "Noah (B Nick)",
+     "Moneyline Mac"
+    ],
+    "line": "+5.5",
+    "label": "2/3 lock: Rhode Island"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Providence",
+     "kenpom_url": "https://kenpom.com/team.php?team=Providence",
+     "record": "6-3",
+     "coach": "Bryan Hodgson",
+     "conf": "BE",
+     "arena": "Amica Mutual Pavilion, Providence, RI",
+     "ratings": {
+      "AdjEM": 14.9166,
+      "RankAdjEM": 63,
+      "AdjOE": 109.516,
+      "RankAdjOE": 135,
+      "AdjDE": 94.5998,
+      "RankAdjDE": 13,
+      "AdjTempo": 68.3708,
+      "RankAdjTempo": 181,
+      "SOS": 2.85,
+      "RankSOS": 105,
+      "Luck": -0.0251
+     },
+     "four_factors": {
+      "eFG_Pct": 51.0811,
+      "RankeFG_Pct": 182,
+      "TO_Pct": 19.874,
+      "RankTO_Pct": 282,
+      "OR_Pct": 36.0502,
+      "RankOR_Pct": 74,
+      "FT_Rate": 23.4234,
+      "RankFT_Rate": 353,
+      "DeFG_Pct": 46.9388,
+      "RankDeFG_Pct": 64,
+      "DTO_Pct": 24.1668,
+      "RankDTO_Pct": 12,
+      "DOR_Pct": 30.2932,
+      "RankDOR_Pct": 135,
+      "DFT_Rate": 35.3061,
+      "RankDFT_Rate": 174
+     },
+     "shooting": {
+      "FG3Pct": 28.9474,
+      "RankFG3Pct": 306,
+      "FG2Pct": 58.1315,
+      "FTPct": 66.1538,
+      "F3GRate": 47.9279,
+      "RankF3GRate": 45,
+      "OppFG3Pct": 32.4324,
+      "RankOppFG3Pct": 174,
+      "BlockPct": 13.0597,
+      "StlRate": 0.1574,
+      "ARate": 59.1837
+     },
+     "size": {
+      "AvgHgt": 77.88,
+      "AvgHgtRank": 110,
+      "HgtEff": 0.12,
+      "Exp": 2.415,
+      "ExpRank": 21,
+      "Bench": 39.07,
+      "Continuity": 0.0975
+     }
+    },
+    "home": {
+     "name": "Rhode Island",
+     "kenpom_url": "https://kenpom.com/team.php?team=Rhode+Island",
+     "record": "8-1",
+     "coach": "Archie Miller",
+     "conf": "A10",
+     "arena": "Ryan Center, Kingston, RI",
+     "ratings": {
+      "AdjEM": 5.9939,
+      "RankAdjEM": 109,
+      "AdjOE": 111.631,
+      "RankAdjOE": 109,
+      "AdjDE": 105.637,
+      "RankAdjDE": 124,
+      "AdjTempo": 66.2976,
+      "RankAdjTempo": 299,
+      "SOS": -12.3375,
+      "RankSOS": 361,
+      "Luck": -0.0012
+     },
+     "four_factors": {
+      "eFG_Pct": 51.6304,
+      "RankeFG_Pct": 163,
+      "TO_Pct": 14.93,
+      "RankTO_Pct": 39,
+      "OR_Pct": 37.9928,
+      "RankOR_Pct": 44,
+      "FT_Rate": 43.913,
+      "RankFT_Rate": 55,
+      "DeFG_Pct": 45.3596,
+      "RankDeFG_Pct": 31,
+      "DTO_Pct": 18.3317,
+      "RankDTO_Pct": 147,
+      "DOR_Pct": 28.1588,
+      "RankDOR_Pct": 68,
+      "DFT_Rate": 38.7471,
+      "RankDFT_Rate": 232
+     },
+     "shooting": {
+      "FG3Pct": 35.0254,
+      "RankFG3Pct": 116,
+      "FG2Pct": 50.9506,
+      "FTPct": 76.2376,
+      "F3GRate": 42.8261,
+      "RankF3GRate": 132,
+      "OppFG3Pct": 23.2394,
+      "RankOppFG3Pct": 2,
+      "BlockPct": 5.5363,
+      "StlRate": 0.1021,
+      "ARate": 45.3202
+     },
+     "size": {
+      "AvgHgt": 77.33,
+      "AvgHgtRank": 199,
+      "HgtEff": -0.22,
+      "Exp": 2.3188,
+      "ExpRank": 31,
+      "Bench": 31.1,
+      "Continuity": 0.3143
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "2446b1aebafd2acd3f2d77f6a685372d",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-05",
+   "tip_et": "Sat Dec 5, 3:00 PM ET",
+   "away": "Washington",
+   "home": "Utah",
+   "neutral": false,
+   "venue": {
+    "name": "Jon M. Huntsman Center",
+    "city": "Salt Lake City, UT",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Huntsman Center, Salt Lake City, UT",
+   "pick": {
+    "team": "Washington",
+    "team_bold": "\ud835\udc16\ud835\udc1a\ud835\udc2c\ud835\udc21\ud835\udc22\ud835\udc27\ud835\udc20\ud835\udc2d\ud835\udc28\ud835\udc27",
+    "side": "away",
+    "market_line": 1.5,
+    "best": [
+     1.5,
+     -112,
+     "FanDuel"
+    ]
+   },
+   "models": {
+    "torvik_line": -0.8,
+    "torvik_edge": 2.3,
+    "kenpom_line": -1.0,
+    "kenpom_edge": 2.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 138.0,
+    "kenpom_total": 139.0,
+    "market_total": null,
+    "torvik_tempo": 65.4,
+    "kenpom_tempo": 66.0,
+    "kenpom_home_win_prob": 46.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "Washington",
+    "hosts": [
+     "Noah (B Nick)",
+     "Moneyline Mac"
+    ],
+    "line": "+1.5",
+    "label": "2/3 lock: Washington"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Washington",
+     "kenpom_url": "https://kenpom.com/team.php?team=Washington",
+     "record": "6-3",
+     "coach": "Danny Sprinkle",
+     "conf": "B10",
+     "arena": "Alaska Airlines Arena, Seattle, WA",
+     "ratings": {
+      "AdjEM": 10.1772,
+      "RankAdjEM": 92,
+      "AdjOE": 113.285,
+      "RankAdjOE": 96,
+      "AdjDE": 103.108,
+      "RankAdjDE": 88,
+      "AdjTempo": 68.0922,
+      "RankAdjTempo": 200,
+      "SOS": 0.9502,
+      "RankSOS": 145,
+      "Luck": -0.0869
+     },
+     "four_factors": {
+      "eFG_Pct": 53.9863,
+      "RankeFG_Pct": 96,
+      "TO_Pct": 17.8137,
+      "RankTO_Pct": 186,
+      "OR_Pct": 29.0837,
+      "RankOR_Pct": 261,
+      "FT_Rate": 39.18,
+      "RankFT_Rate": 116,
+      "DeFG_Pct": 48.0769,
+      "RankDeFG_Pct": 91,
+      "DTO_Pct": 14.6917,
+      "RankDTO_Pct": 315,
+      "DOR_Pct": 30.5648,
+      "RankDOR_Pct": 150,
+      "DFT_Rate": 39.7436,
+      "RankDFT_Rate": 259
+     },
+     "shooting": {
+      "FG3Pct": 35.9223,
+      "RankFG3Pct": 86,
+      "FG2Pct": 54.0773,
+      "FTPct": 77.907,
+      "F3GRate": 46.9248,
+      "RankF3GRate": 57,
+      "OppFG3Pct": 32.4022,
+      "RankOppFG3Pct": 171,
+      "BlockPct": 12.4567,
+      "StlRate": 0.0937,
+      "ARate": 60.5
+     },
+     "size": {
+      "AvgHgt": 76.81,
+      "AvgHgtRank": 291,
+      "HgtEff": 0.36,
+      "Exp": 2.9617,
+      "ExpRank": 2,
+      "Bench": 25.35,
+      "Continuity": 0.1235
+     }
+    },
+    "home": {
+     "name": "Utah",
+     "kenpom_url": "https://kenpom.com/team.php?team=Utah",
+     "record": "3-4",
+     "coach": "Alex Jensen",
+     "conf": "B12",
+     "arena": "Huntsman Center, Salt Lake City, UT",
+     "ratings": {
+      "AdjEM": 1.7609,
+      "RankAdjEM": 135,
+      "AdjOE": 105.425,
+      "RankAdjOE": 214,
+      "AdjDE": 103.664,
+      "RankAdjDE": 96,
+      "AdjTempo": 65.9317,
+      "RankAdjTempo": 313,
+      "SOS": -2.2262,
+      "RankSOS": 225,
+      "Luck": -0.0416
+     },
+     "four_factors": {
+      "eFG_Pct": 49.8698,
+      "RankeFG_Pct": 217,
+      "TO_Pct": 20.8119,
+      "RankTO_Pct": 314,
+      "OR_Pct": 32.636,
+      "RankOR_Pct": 158,
+      "FT_Rate": 33.8542,
+      "RankFT_Rate": 222,
+      "DeFG_Pct": 52.0216,
+      "RankDeFG_Pct": 220,
+      "DTO_Pct": 19.7279,
+      "RankDTO_Pct": 86,
+      "DOR_Pct": 27.7056,
+      "RankDOR_Pct": 55,
+      "DFT_Rate": 34.5013,
+      "RankDFT_Rate": 154
+     },
+     "shooting": {
+      "FG3Pct": 28.8235,
+      "RankFG3Pct": 310,
+      "FG2Pct": 55.1402,
+      "FTPct": 64.6154,
+      "F3GRate": 44.2708,
+      "RankF3GRate": 106,
+      "OppFG3Pct": 38.6667,
+      "RankOppFG3Pct": 342,
+      "BlockPct": 9.9548,
+      "StlRate": 0.1171,
+      "ARate": 59.2814
+     },
+     "size": {
+      "AvgHgt": 77.93,
+      "AvgHgtRank": 99,
+      "HgtEff": 0.37,
+      "Exp": 2.1444,
+      "ExpRank": 51,
+      "Bench": 31.42,
+      "Continuity": 0.0079
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "b837971ee6cd0cdbadd28a1cc27e175d",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-05",
+   "tip_et": "Sat Dec 5, 4:00 PM ET",
+   "away": "USC",
+   "home": "Oregon",
+   "neutral": false,
+   "venue": {
+    "name": "Matthew Knight Arena",
+    "city": "Eugene, OR",
+    "neutral": false,
+    "tv": [
+     "BTN"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Knight Arena, Eugene, OR",
+   "pick": {
+    "team": "Oregon",
+    "team_bold": "\ud835\udc0e\ud835\udc2b\ud835\udc1e\ud835\udc20\ud835\udc28\ud835\udc27",
+    "side": "home",
+    "market_line": 4.5,
+    "best": [
+     5.5,
+     -120,
+     "FanDuel"
+    ]
+   },
+   "models": {
+    "torvik_line": 1.3,
+    "torvik_edge": 3.2,
+    "kenpom_line": 2.0,
+    "kenpom_edge": 2.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 154.7,
+    "kenpom_total": 156.0,
+    "market_total": null,
+    "torvik_tempo": 70.2,
+    "kenpom_tempo": 70.0,
+    "kenpom_home_win_prob": 42.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "home",
+    "team": "Oregon",
+    "hosts": [
+     "Moneyline Mac",
+     "Noah (B Nick)"
+    ],
+    "line": "+4.5",
+    "label": "2/3 lock: Oregon"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "USC",
+     "kenpom_url": "https://kenpom.com/team.php?team=USC",
+     "record": "8-1",
+     "coach": "Eric Musselman",
+     "conf": "B10",
+     "arena": "Galen Center, Los Angeles, CA",
+     "ratings": {
+      "AdjEM": 22.2183,
+      "RankAdjEM": 29,
+      "AdjOE": 117.69,
+      "RankAdjOE": 49,
+      "AdjDE": 95.4717,
+      "RankAdjDE": 18,
+      "AdjTempo": 71.522,
+      "RankAdjTempo": 46,
+      "SOS": 1.9354,
+      "RankSOS": 126,
+      "Luck": 0.074
+     },
+     "four_factors": {
+      "eFG_Pct": 55.0847,
+      "RankeFG_Pct": 63,
+      "TO_Pct": 15.1873,
+      "RankTO_Pct": 50,
+      "OR_Pct": 34.5638,
+      "RankOR_Pct": 103,
+      "FT_Rate": 50.6591,
+      "RankFT_Rate": 13,
+      "DeFG_Pct": 43.6149,
+      "RankDeFG_Pct": 12,
+      "DTO_Pct": 20.2497,
+      "RankDTO_Pct": 64,
+      "DOR_Pct": 26.0355,
+      "RankDOR_Pct": 29,
+      "DFT_Rate": 39.6857,
+      "RankDFT_Rate": 258
+     },
+     "shooting": {
+      "FG3Pct": 38.2199,
+      "RankFG3Pct": 37,
+      "FG2Pct": 53.8235,
+      "FTPct": 75.0929,
+      "F3GRate": 35.9699,
+      "RankF3GRate": 294,
+      "OppFG3Pct": 30.2703,
+      "RankOppFG3Pct": 80,
+      "BlockPct": 17.284,
+      "StlRate": 0.1059,
+      "ARate": 62.1094
+     },
+     "size": {
+      "AvgHgt": 79.24,
+      "AvgHgtRank": 10,
+      "HgtEff": 1.98,
+      "Exp": 1.9516,
+      "ExpRank": 80,
+      "Bench": 34.32,
+      "Continuity": 0.2046
+     }
+    },
+    "home": {
+     "name": "Oregon",
+     "kenpom_url": "https://kenpom.com/team.php?team=Oregon",
+     "record": "4-4",
+     "coach": "Tony Stubblefield",
+     "conf": "B10",
+     "arena": "Knight Arena, Eugene, OR",
+     "ratings": {
+      "AdjEM": 14.4753,
+      "RankAdjEM": 67,
+      "AdjOE": 118.945,
+      "RankAdjOE": 40,
+      "AdjDE": 104.47,
+      "RankAdjDE": 110,
+      "AdjTempo": 67.6776,
+      "RankAdjTempo": 233,
+      "SOS": 8.5119,
+      "RankSOS": 41,
+      "Luck": -0.1372
+     },
+     "four_factors": {
+      "eFG_Pct": 59.9359,
+      "RankeFG_Pct": 8,
+      "TO_Pct": 16.4384,
+      "RankTO_Pct": 112,
+      "OR_Pct": 32.4675,
+      "RankOR_Pct": 160,
+      "FT_Rate": 29.0598,
+      "RankFT_Rate": 312,
+      "DeFG_Pct": 50.9783,
+      "RankDeFG_Pct": 176,
+      "DTO_Pct": 16.2557,
+      "RankDTO_Pct": 245,
+      "DOR_Pct": 31.5603,
+      "RankDOR_Pct": 180,
+      "DFT_Rate": 40,
+      "RankDFT_Rate": 261
+     },
+     "shooting": {
+      "FG3Pct": 39.6104,
+      "RankFG3Pct": 28,
+      "FG2Pct": 60.1911,
+      "FTPct": 69.1176,
+      "F3GRate": 32.906,
+      "RankF3GRate": 331,
+      "OppFG3Pct": 37.0588,
+      "RankOppFG3Pct": 315,
+      "BlockPct": 13.7931,
+      "StlRate": 0.1005,
+      "ARate": 62
+     },
+     "size": {
+      "AvgHgt": 78.38,
+      "AvgHgtRank": 47,
+      "HgtEff": 0.59,
+      "Exp": 1.8731,
+      "ExpRank": 92,
+      "Bench": 45.18,
+      "Continuity": 0.1094
+     }
+    }
+   },
+   "players": null
+  }
+ ]
 }
