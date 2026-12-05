@@ -6938,3 +6938,95 @@ run_utc,event_id,start_utc,away,home,neutral,spread,total,torvik_margin,torvik_t
 2026-12-05T15:54+00:00,2241f69f352f0070714092d4dba1a475,2026-12-06T03:00:00+00:00,Colorado St Rams,Colorado Buffaloes,0,-4.25,,4.74,150.41,6.0,150.0,FanMatch,8
 2026-12-05T15:54+00:00,f11a900f220dbd28bf9828a197cf53b7,2026-12-06T03:00:00+00:00,UC San Diego Tritons,UC Irvine Anteaters,0,-7.0,,11.82,154.4,8.0,156.0,FanMatch,8
 2026-12-05T15:54+00:00,86f27f64af6e6943d671d312735b90ee,2026-12-06T04:30:00+00:00,Gonzaga Bulldogs,UCLA Bruins,1,-1.5,,-0.24,152.65,1.0,151.0,FanMatch,7
+2026-12-05T19:11+00:00,cf3bb129aa080815b9483f68e384ef76,2026-12-05T19:15:00+00:00,New Mexico St Aggies,New Mexico Lobos,0,-21.0,,14.92,146.52,14.0,146.0,FanMatch,9
+2026-12-05T19:11+00:00,4463f3dd6ed411bdd6bd265798c71bb7,2026-12-05T19:30:00+00:00,Drake Bulldogs,Michigan St Spartans,0,-22.0,,23.74,144.17,22.0,142.0,FanMatch,8
+2026-12-05T19:11+00:00,44044a646b6c0828c4b2d80598f97f0e,2026-12-05T19:30:00+00:00,Southern Jaguars,Fresno St Bulldogs,0,-12.5,,13.18,155.9,10.0,156.0,FanMatch,7
+2026-12-05T19:11+00:00,58a98f438d123252a52b3677dbe5f3c1,2026-12-05T20:00:00+00:00,Ohio Bobcats,Central Michigan Chippewas,0,3.5,,1.59,160.51,-1.0,161.0,FanMatch,9
+2026-12-05T19:11+00:00,721332f422224b30c84505e76178c549,2026-12-05T20:00:00+00:00,Winthrop Eagles,Coastal Carolina Chanticleers,0,-3.5,,4.8,159.6,3.0,157.0,FanMatch,7
+2026-12-05T19:11+00:00,934b96d83f4683aa50d1110d9b00367e,2026-12-05T20:00:00+00:00,Florida Int'l Golden Panthers,Jacksonville Dolphins,0,4.0,,-3.14,160.22,-1.0,155.0,FanMatch,7
+2026-12-05T19:11+00:00,5fd98adc0ca13650d81729d3eb8882cc,2026-12-05T20:00:00+00:00,Milwaukee Panthers,Northern Illinois Huskies,0,-4.5,,3.1,148.26,6.0,150.0,FanMatch,9
+2026-12-05T19:11+00:00,33e58e9f20d47ce81a700e1386ce13f9,2026-12-05T20:00:00+00:00,Tarleton State Texans,Pittsburgh Panthers,0,-21.5,,19.02,148.67,22.0,146.0,FanMatch,8
+2026-12-05T19:11+00:00,964ca9d08bcf2a98f268f185c61405ee,2026-12-05T20:00:00+00:00,UTSA Roadrunners,South Alabama Jaguars,0,-5.0,,5.86,143.16,4.0,146.0,FanMatch,9
+2026-12-05T19:11+00:00,2446b1aebafd2acd3f2d77f6a685372d,2026-12-05T20:00:00+00:00,Washington Huskies,Utah Utes,0,-1.5,,-0.79,137.97,-1.0,139.0,FanMatch,9
+2026-12-05T19:11+00:00,12001c6f8f4cf28a94e874ea0788c682,2026-12-05T20:15:00+00:00,Saint Mary's Gaels,Oklahoma St Cowboys,0,-7.5,,7.74,161.46,5.0,161.0,FanMatch,9
+2026-12-05T19:11+00:00,674659d0d3e3823ce7e1ecbe8b923c19,2026-12-05T21:00:00+00:00,Oral Roberts Golden Eagles,Arkansas Razorbacks,0,-22.5,,21.66,151.98,21.0,153.0,FanMatch,8
+2026-12-05T19:11+00:00,a26224db1c914e8a3e5712989841ee62,2026-12-05T21:00:00+00:00,Northwestern Wildcats,BYU Cougars,1,-14.5,,9.83,148.16,12.0,152.0,FanMatch,9
+2026-12-05T19:11+00:00,5f03e0bcbdf20e499456fca27d12191a,2026-12-05T21:00:00+00:00,Denver Pioneers,SIU-Edwardsville Cougars,0,-1.5,,0.64,131.39,-2.0,134.0,FanMatch,9
+2026-12-05T19:11+00:00,9e89b8ce4f2a373fb200cbe10bc76e82,2026-12-05T21:00:00+00:00,Wofford Terriers,Mercer Bears,0,-4.5,,5.06,166.2,6.0,166.0,FanMatch,9
+2026-12-05T19:11+00:00,e368a501444a8a2d0ab5f7af02a532af,2026-12-05T21:00:00+00:00,Texas A&M-CC Islanders,Nicholls St Colonels,0,1.5,,-2.23,139.22,-2.0,140.0,FanMatch,7
+2026-12-05T19:11+00:00,b610bf6715667708789dce59204b3ed2,2026-12-05T21:00:00+00:00,North Dakota Fighting Hawks,UTEP Miners,0,-12.0,,11.87,144.29,12.0,146.0,FanMatch,9
+2026-12-05T19:11+00:00,b837971ee6cd0cdbadd28a1cc27e175d,2026-12-05T21:00:00+00:00,USC Trojans,Oregon Ducks,0,5.5,,-1.33,154.72,-2.0,156.0,FanMatch,9
+2026-12-05T19:11+00:00,bb9ea7822daa3a7d3a9da6ac17ba83bd,2026-12-05T21:00:00+00:00,Sacramento St Hornets,Utah Valley Wolverines,0,-7.5,,7.89,157.37,8.0,154.0,FanMatch,9
+2026-12-05T19:11+00:00,dee3d903611f0595e906ec5a4e04ac29,2026-12-05T21:00:00+00:00,San Diego Toreros,Wyoming Cowboys,0,-8.5,,8.93,141.72,9.0,145.0,FanMatch,9
+2026-12-05T19:11+00:00,98a99550a21cc9765f3456b7b9c0172f,2026-12-05T21:30:00+00:00,New Hampshire Wildcats,Boston Univ. Terriers,0,-9.0,,5.23,133.16,6.0,134.0,FanMatch,7
+2026-12-05T19:11+00:00,1ed7d4e1d04fdbad1b400ad0cb60195d,2026-12-05T21:30:00+00:00,UNLV Rebels,San Diego St Aztecs,0,-8.5,,11.39,158.72,7.0,155.0,FanMatch,9
+2026-12-05T19:11+00:00,9cab8c550295c0791eeac6a755389ac6,2026-12-05T21:30:00+00:00,Virginia Tech Hokies,West Virginia Mountaineers,0,-7.5,,6.22,148.69,9.0,149.0,FanMatch,9
+2026-12-05T19:11+00:00,3ac541d01a81e41c8f297ffb2ba06c68,2026-12-05T21:45:00+00:00,Temple Owls,Pennsylvania Quakers,1,2.5,,0.88,158.54,4.0,158.0,FanMatch,9
+2026-12-05T19:11+00:00,48712fa5945ec4b9ce8822502dbfc6ba,2026-12-05T22:00:00+00:00,Miami (OH) RedHawks,Buffalo Bulls,0,6.5,,-6.8,157.13,-6.0,156.0,FanMatch,9
+2026-12-05T19:11+00:00,feea164a9672e0e50627c7552d6dc622,2026-12-05T22:00:00+00:00,CSU Northridge Matadors,CSU Bakersfield Roadrunners,0,1.5,,-0.61,162.58,1.0,159.0,FanMatch,9
+2026-12-05T19:11+00:00,010f55ebf8ab96674c9b9486a7d792bb,2026-12-05T22:00:00+00:00,Houston Christian Huskies,McNeese Cowboys,0,-9.5,,11.29,146.98,7.0,145.0,FanMatch,7
+2026-12-05T19:11+00:00,8625719ea1d034185c0407be47874af8,2026-12-05T22:00:00+00:00,Idaho Vandals,Portland St Vikings,0,-6.5,,6.9,149.6,7.0,149.0,FanMatch,9
+2026-12-05T19:11+00:00,331a62a24fb753fea45d9300976d027f,2026-12-05T22:00:00+00:00,Stetson Hatters,Miami Hurricanes,0,-35.5,,31.1,155.4,30.0,150.0,FanMatch,6
+2026-12-05T19:11+00:00,ad58b3027c6099682c7fccf1f7057672,2026-12-05T22:00:00+00:00,Samford Bulldogs,Tennessee Tech Golden Eagles,0,-8.5,,11.07,173.79,9.0,173.0,FanMatch,9
+2026-12-05T19:11+00:00,d8149d090b5d9887358f2854430cb8c6,2026-12-05T22:15:00+00:00,UAB Blazers,Troy Trojans,0,2.5,,0.71,143.67,1.0,151.0,FanMatch,9
+2026-12-05T19:11+00:00,869a4e9f56a0a5e6ca5eff66cc214792,2026-12-05T22:30:00+00:00,Kennesaw St Owls,Austin Peay Governors,0,-1.5,,2.32,149.49,-1.0,149.0,FanMatch,9
+2026-12-05T19:11+00:00,6567f69cb88b9cc807ff405c9d8a080a,2026-12-05T22:30:00+00:00,SMU Mustangs,DePaul Blue Demons,0,-7.5,,7.75,151.27,10.0,150.0,FanMatch,9
+2026-12-05T19:11+00:00,2df42955868513e72e7e7131ebd83880,2026-12-05T22:30:00+00:00,Texas State Bobcats,Houston Cougars,0,-23.5,,18.05,139.77,17.0,143.0,FanMatch,8
+2026-12-05T19:11+00:00,934f8b7ae6495d2479676502925c362b,2026-12-05T23:00:00+00:00,Tennessee St Tigers,Florida A&M Rattlers,1,19.0,,-15.47,147.19,-16.0,146.0,FanMatch,7
+2026-12-05T19:11+00:00,047ce440565d407b8777b2963f747eeb,2026-12-05T23:00:00+00:00,Kent State Golden Flashes,Toledo Rockets,0,-1.5,,3.84,149.45,5.0,149.0,FanMatch,9
+2026-12-05T19:11+00:00,87a43e2794fa6bac22ee0bb42ca9694c,2026-12-05T23:00:00+00:00,UT Rio Grande Valley Vaqueros,New Orleans Privateers,0,3.5,,0.06,148.55,-2.0,154.0,FanMatch,7
+2026-12-05T19:11+00:00,e1991b0e68036a8e3658efe9cc1f38ef,2026-12-05T23:30:00+00:00,Montana Grizzlies,Utah State Aggies,0,-24.75,,24.78,149.16,24.0,148.0,FanMatch,8
+2026-12-05T19:11+00:00,197add6589b921cfe66fa466525dbfe2,2026-12-06T00:00:00+00:00,South Dakota St Jackrabbits,Abilene Christian Wildcats,0,-2.5,,3.88,149.2,3.0,151.0,FanMatch,9
+2026-12-05T19:11+00:00,c9934183056108a3cb87fccf6ffcf8ca,2026-12-06T00:00:00+00:00,Army Knights,Albany Great Danes,0,-2.5,,4.3,136.22,1.0,141.0,FanMatch,7
+2026-12-05T19:11+00:00,642621e985622dd4f02ef507ccfc34d3,2026-12-06T00:00:00+00:00,Bethune-Cookman Wildcats,Marshall Thundering Herd,0,-6.5,,4.96,153.07,5.0,151.0,FanMatch,7
+2026-12-05T19:11+00:00,d8168638a3dd403a92a72adea7937daf,2026-12-06T00:00:00+00:00,Boise State Broncos,Wichita St Shockers,0,-4.5,,7.73,160.26,5.0,159.0,FanMatch,9
+2026-12-05T19:11+00:00,0b37f5c72f01ea93f3ad47c7354515c8,2026-12-06T00:00:00+00:00,UMass Lowell River Hawks,Boston College Eagles,0,-16.5,,11.59,131.5,12.0,136.0,FanMatch,7
+2026-12-05T19:11+00:00,90b424f31cf7a0ba3bfbb7066dd30838,2026-12-06T00:00:00+00:00,Long Beach St 49ers,CSU Fullerton Titans,0,-8.5,,7.72,157.78,9.0,157.0,FanMatch,9
+2026-12-05T19:11+00:00,798c6eacec7e1fb39d5ecaf270c4a686,2026-12-06T00:00:00+00:00,Charleston Southern Buccaneers,South Carolina St Bulldogs,0,1.5,,-1.17,147.92,-3.0,147.0,FanMatch,7
+2026-12-05T19:11+00:00,5b56c85f1841b10a165c0445d0a1f8f4,2026-12-06T00:00:00+00:00,UMKC Kangaroos,Duquesne Dukes,1,-10.0,,9.38,145.19,8.0,146.0,FanMatch,9
+2026-12-05T19:11+00:00,5afccd4f8edce7c495ceb57ee0c9bba5,2026-12-06T00:00:00+00:00,Northwestern St Demons,Lamar Cardinals,0,-13.5,,10.3,154.54,11.0,147.0,FanMatch,7
+2026-12-05T19:11+00:00,d2d545ab5df85a9c8626b35bfa2a8a73,2026-12-06T00:00:00+00:00,South Dakota Coyotes,San Francisco Dons,0,-8.5,,7.17,143.13,7.0,147.0,FanMatch,9
+2026-12-05T19:11+00:00,46486acf0133a53a83185002e2316114,2026-12-06T00:00:00+00:00,Valparaiso Beacons,UNC Wilmington Seahawks,0,-5.5,,8.83,156.19,7.0,157.0,FanMatch,9
+2026-12-05T19:11+00:00,813e48fc34b87f668e501ea6eb857d71,2026-12-06T00:30:00+00:00,Villanova Wildcats,Saint Joseph's Hawks,0,10.0,,-5.02,140.46,-12.0,142.0,FanMatch,9
+2026-12-05T19:11+00:00,489077286b9f15a33141accee7767d69,2026-12-06T01:00:00+00:00,Middle Tennessee Blue Raiders,Belmont Bruins,0,-6.0,,5.63,138.25,4.0,142.0,FanMatch,9
+2026-12-05T19:11+00:00,165fec3bc9327aa6905d70f720c1249e,2026-12-06T01:00:00+00:00,Xavier Musketeers,Cincinnati Bearcats,0,-3.5,,5.15,152.67,8.0,152.0,FanMatch,9
+2026-12-05T19:11+00:00,10ec3ef433439f8fab1ccacb5123cc34,2026-12-06T01:00:00+00:00,East Texas A&M Lions,Stephen F. Austin Lumberjacks,0,-12.5,,12.68,143.27,11.0,145.0,FanMatch,7
+2026-12-05T19:11+00:00,744a4fa9ca90a6c5bd668d6b507fef5e,2026-12-06T01:00:00+00:00,Florida Gulf Coast Eagles,Pepperdine Waves,0,-9.5,,7.46,151.57,5.0,153.0,FanMatch,7
+2026-12-05T19:11+00:00,9b919e8445a7745a957fee233675b199,2026-12-06T01:00:00+00:00,Santa Clara Broncos,Grand Canyon Antelopes,0,-7.5,,9.1,166.54,7.0,165.0,FanMatch,9
+2026-12-05T19:11+00:00,3ee011384dafd8b9b6d86921276dd810,2026-12-06T01:00:00+00:00,Purdue Boilermakers,Iowa State Cyclones,0,-9.0,,6.76,132.21,8.0,136.0,FanMatch,9
+2026-12-05T19:11+00:00,e2bcfc72a5e47157804b77b301bd4efe,2026-12-06T01:00:00+00:00,Montana St Bobcats,Northern Arizona Lumberjacks,0,6.5,,-7.13,141.49,-7.0,143.0,FanMatch,9
+2026-12-05T19:11+00:00,a5eb64327d16ec16ee9440a0bac80ab9,2026-12-06T01:30:00+00:00,Hampton Pirates,Howard Bison,1,-7.5,,8.53,136.96,9.0,137.0,FanMatch,7
+2026-12-05T19:11+00:00,871eec4d8c013fc00a9d2a577352b7a1,2026-12-06T01:30:00+00:00,Southern Miss Golden Eagles,Oregon St Beavers,0,-17.5,,21.01,165.84,18.0,160.0,FanMatch,9
+2026-12-05T19:11+00:00,c493c000ed2cadec2f48cbc7a5cbb0d8,2026-12-06T01:30:00+00:00,Weber State Wildcats,Southern Utah Thunderbirds,0,-3.5,,5.0,161.11,4.0,160.0,FanMatch,9
+2026-12-05T19:11+00:00,bcab0ecf011bec23dc733a76c7619e63,2026-12-06T02:00:00+00:00,Cal Baptist Lancers,UC Riverside Highlanders,0,-7.5,,3.77,139.27,9.0,143.0,FanMatch,9
+2026-12-05T19:11+00:00,4c09ecd973007e30c223e6c4a68a7f85,2026-12-06T02:00:00+00:00,Cal Poly Mustangs,UC Santa Barbara Gauchos,0,-11.0,,13.29,157.76,13.0,159.0,FanMatch,9
+2026-12-05T19:11+00:00,a2f86177bb5183149db9e8fdaaac31ed,2026-12-06T02:00:00+00:00,Idaho State Bengals,Utah Tech Trailblazers,0,-3.5,,1.94,145.16,3.0,151.0,FanMatch,9
+2026-12-05T19:11+00:00,c8cb21d477a0d602d6b1e77879aaf3bc,2026-12-06T02:00:00+00:00,Seattle Redhawks,San José St Spartans,0,2.5,,-1.05,148.21,-1.0,147.0,FanMatch,9
+2026-12-05T19:11+00:00,2241f69f352f0070714092d4dba1a475,2026-12-06T03:00:00+00:00,Colorado St Rams,Colorado Buffaloes,0,-4.5,,4.74,150.41,6.0,150.0,FanMatch,9
+2026-12-05T19:11+00:00,f11a900f220dbd28bf9828a197cf53b7,2026-12-06T03:00:00+00:00,UC San Diego Tritons,UC Irvine Anteaters,0,-6.5,,11.82,154.4,8.0,156.0,FanMatch,9
+2026-12-05T19:11+00:00,86f27f64af6e6943d671d312735b90ee,2026-12-06T04:30:00+00:00,Gonzaga Bulldogs,UCLA Bruins,1,-1.5,,-0.24,152.65,1.0,151.0,FanMatch,9
+2026-12-05T19:11+00:00,f8a71d5801366319c4dd8c9d503b4d54,2026-12-06T17:00:00+00:00,Maryland Terrapins,Ohio State Buckeyes,0,-7.5,,8.07,155.63,10.02,155.31,ratings,2
+2026-12-05T19:11+00:00,857c3e3930eaf7917efdef34c44179a6,2026-12-06T17:00:00+00:00,Tenn-Martin Skyhawks,South Carolina Gamecocks,0,-14.0,,14.54,136.0,12.89,137.42,ratings,2
+2026-12-05T19:11+00:00,47a2cbe2f72d31e2da1a4e76f588ff16,2026-12-06T18:00:00+00:00,Mt. St. Mary's Mountaineers,Canisius Golden Griffins,0,2.5,,0.59,143.58,0.03,140.73,ratings,2
+2026-12-05T19:11+00:00,0024754b5ee1f3f045f3cd266b6d39e3,2026-12-06T18:00:00+00:00,Fairfield Stags,Merrimack Warriors,0,-6.0,,3.93,124.16,4.07,125.82,ratings,2
+2026-12-05T19:11+00:00,b82b49f3ddf78f866f101cfee694f979,2026-12-06T18:00:00+00:00,Southern Indiana Screaming Eagles,Indiana St Sycamores,0,-10.5,,10.16,142.52,9.59,141.43,ratings,2
+2026-12-05T19:11+00:00,2a015c62f05c76ed7bc6f48f170e1243,2026-12-06T18:00:00+00:00,Marist Red Foxes,Iona Gaels,0,-5.0,,3.1,120.7,5.66,120.6,ratings,2
+2026-12-05T19:11+00:00,c9ee589895d08ed3607c5f9efb6e44d2,2026-12-06T18:00:00+00:00,Wake Forest Demon Deacons,Massachusetts Minutemen,1,9.5,,-6.13,142.27,-8.81,143.87,ratings,2
+2026-12-05T19:11+00:00,dcbcff1b91fd52ab0391c8f6c6a91116,2026-12-06T18:00:00+00:00,Princeton Tigers,Northeastern Huskies,0,1.0,,-0.4,148.37,-1.64,149.18,ratings,2
+2026-12-05T19:11+00:00,27940e199d73af565d433a10671cf0a3,2026-12-06T19:00:00+00:00,Davidson Wildcats,Charleston Cougars,0,1.5,,-1.61,145.27,-2.41,146.06,ratings,2
+2026-12-05T19:11+00:00,f5f68fe63494b40b85ff3e620fb7b39a,2026-12-06T19:00:00+00:00,North Alabama Lions,Charlotte 49ers,0,-16.5,,17.06,147.87,14.27,146.55,ratings,2
+2026-12-05T19:11+00:00,d65fd402a9a5b279cb13ce0d1890813e,2026-12-06T19:00:00+00:00,Louisiana Ragin' Cajuns,Tulane Green Wave,0,-5.5,,7.63,136.03,7.82,135.71,ratings,2
+2026-12-05T19:11+00:00,9aca3fa532dc9c563c98ec68823093fe,2026-12-06T19:00:00+00:00,Rider Broncs,Niagara Purple Eagles,0,-5.5,,7.97,144.39,5.27,143.4,ratings,2
+2026-12-05T19:11+00:00,9198417dd7472b014f6fce53360329da,2026-12-06T19:00:00+00:00,Siena Saints,Quinnipiac Bobcats,0,2.5,,-3.58,169.76,-3.0,165.24,ratings,2
+2026-12-05T19:11+00:00,ac16ffa6bff52bd529f9d5792a27fd14,2026-12-06T19:00:00+00:00,Sacred Heart Pioneers,Saint Peter's Peacocks,0,1.0,,-1.62,132.73,-1.16,133.65,ratings,2
+2026-12-05T19:11+00:00,cb0b72aa293d8985b647283247506463,2026-12-06T19:00:00+00:00,SE Missouri St Redhawks,Saint Louis Billikens,0,-25.5,,24.69,163.75,23.62,163.58,ratings,2
+2026-12-05T19:11+00:00,2e8375cf2c85b7f2efdc2ff607e47875,2026-12-06T20:00:00+00:00,Butler Bulldogs,North Carolina Tar Heels,0,-6.0,,7.95,154.31,6.12,154.78,ratings,2
+2026-12-05T19:11+00:00,e01744f10f7641b9b10f46a2dc6584a4,2026-12-06T21:00:00+00:00,Eastern Kentucky Colonels,Auburn Tigers,0,-29.5,,27.8,147.04,25.38,147.49,ratings,2
+2026-12-05T19:11+00:00,c3e5dd0cd57f3fd07478a16f1115cc45,2026-12-06T21:00:00+00:00,Murray St Racers,Georgia Tech Yellow Jackets,1,8.5,,-9.65,172.91,-9.96,170.43,ratings,2
+2026-12-05T19:11+00:00,78df9738edeafb9fb76135058219a3dd,2026-12-06T21:00:00+00:00,Louisiana Tech Bulldogs,Jacksonville St Gamecocks,0,-3.0,,3.98,131.9,4.67,136.38,ratings,2
+2026-12-05T19:11+00:00,82749ad9a345a86a558f07020b59baad,2026-12-06T21:00:00+00:00,North Dakota St Bison,Washington St Cougars,0,-10.5,,11.08,147.55,11.54,150.53,ratings,2
+2026-12-05T19:11+00:00,d285f78d0152efe50fcb254597d94ed0,2026-12-06T21:00:00+00:00,Pacific Tigers,Stanford Cardinal,0,-11.0,,7.8,130.14,9.17,131.27,ratings,2
+2026-12-05T19:11+00:00,dfc6e3be06b93704ddcf56bec61818f2,2026-12-06T22:00:00+00:00,Kansas Jayhawks,Missouri Tigers,1,6.0,,-7.56,153.88,-9.01,156.0,ratings,2
+2026-12-05T19:11+00:00,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00+00:00,Tulsa Golden Hurricane,Missouri St Bears,0,10.0,,-10.82,138.29,-8.53,140.27,ratings,2
+2026-12-05T19:11+00:00,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00+00:00,NC State Wolfpack,Tennessee Volunteers,1,-4.5,,3.77,145.49,5.77,144.96,ratings,2
+2026-12-05T19:11+00:00,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00+00:00,Vanderbilt Commodores,California Golden Bears,0,9.5,,-7.01,146.56,-9.99,147.49,ratings,2
