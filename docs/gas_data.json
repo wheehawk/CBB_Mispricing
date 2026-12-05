@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T12:21+00:00",
+ "generated_utc": "2026-12-05T15:54+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -31,8 +31,8 @@
     "market_line": 17.5,
     "best": [
      17.5,
-     -105,
-     "DraftKings"
+     -104,
+     "BetRivers"
     ]
    },
    "models": {
@@ -190,6 +190,192 @@
    "players": null
   },
   {
+   "id": "165fec3bc9327aa6905d70f720c1249e",
+   "priority": [
+    0,
+    1
+   ],
+   "date": "2026-12-05",
+   "tip_et": "Sat Dec 5, 8:00 PM ET",
+   "away": "Xavier",
+   "home": "Cincinnati",
+   "neutral": false,
+   "venue": {
+    "name": "Fifth Third Arena (OH)",
+    "city": "Cincinnati, OH",
+    "neutral": false,
+    "tv": [
+     "ESPN2"
+    ],
+    "note": "Crosstown Shootout"
+   },
+   "home_arena_kenpom": "Fifth Third Arena, Cincinnati, OH",
+   "pick": {
+    "team": "Cincinnati",
+    "team_bold": "\ud835\udc02\ud835\udc22\ud835\udc27\ud835\udc1c\ud835\udc22\ud835\udc27\ud835\udc27\ud835\udc1a\ud835\udc2d\ud835\udc22",
+    "side": "home",
+    "market_line": -3.5,
+    "best": [
+     -3.5,
+     -105,
+     "Bovada"
+    ]
+   },
+   "models": {
+    "torvik_line": -5.2,
+    "torvik_edge": 1.7,
+    "kenpom_line": -8.0,
+    "kenpom_edge": 4.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 152.7,
+    "kenpom_total": 152.0,
+    "market_total": null,
+    "torvik_tempo": 72.9,
+    "kenpom_tempo": 72.0,
+    "kenpom_home_win_prob": 75.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "home",
+    "team": "Cincinnati",
+    "hosts": [
+     "Moneyline Mac",
+     "Noah (B Nick)",
+     "Troy"
+    ],
+    "line": "-4.5",
+    "label": "3/3 lock: Cincinnati"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Xavier",
+     "kenpom_url": "https://kenpom.com/team.php?team=Xavier",
+     "record": "7-2",
+     "coach": "Richard Pitino",
+     "conf": "BE",
+     "arena": "Cintas Center, Cincinnati, OH",
+     "ratings": {
+      "AdjEM": 16.0396,
+      "RankAdjEM": 52,
+      "AdjOE": 113.781,
+      "RankAdjOE": 88,
+      "AdjDE": 97.7418,
+      "RankAdjDE": 31,
+      "AdjTempo": 73.2253,
+      "RankAdjTempo": 17,
+      "SOS": -2.4098,
+      "RankSOS": 230,
+      "Luck": 0.0346
+     },
+     "four_factors": {
+      "eFG_Pct": 53.0382,
+      "RankeFG_Pct": 116,
+      "TO_Pct": 16.4527,
+      "RankTO_Pct": 114,
+      "OR_Pct": 33.815,
+      "RankOR_Pct": 122,
+      "FT_Rate": 37.8472,
+      "RankFT_Rate": 140,
+      "DeFG_Pct": 46.6667,
+      "RankDeFG_Pct": 59,
+      "DTO_Pct": 23.1227,
+      "RankDTO_Pct": 23,
+      "DOR_Pct": 27.003,
+      "RankDOR_Pct": 44,
+      "DFT_Rate": 27.5926,
+      "RankDFT_Rate": 38
+     },
+     "shooting": {
+      "FG3Pct": 30.4878,
+      "RankFG3Pct": 257,
+      "FG2Pct": 58.4848,
+      "FTPct": 63.3028,
+      "F3GRate": 42.7083,
+      "RankF3GRate": 136,
+      "OppFG3Pct": 31.6279,
+      "RankOppFG3Pct": 130,
+      "BlockPct": 11.0769,
+      "StlRate": 0.1808,
+      "ARate": 67.5373
+     },
+     "size": {
+      "AvgHgt": 79.27,
+      "AvgHgtRank": 9,
+      "HgtEff": 1.01,
+      "Exp": 2.1982,
+      "ExpRank": 43,
+      "Bench": 39.6,
+      "Continuity": 0.2433
+     }
+    },
+    "home": {
+     "name": "Cincinnati",
+     "kenpom_url": "https://kenpom.com/team.php?team=Cincinnati",
+     "record": "8-1",
+     "coach": "Jerrod Calhoun",
+     "conf": "B12",
+     "arena": "Fifth Third Arena, Cincinnati, OH",
+     "ratings": {
+      "AdjEM": 21.3331,
+      "RankAdjEM": 31,
+      "AdjOE": 118.03,
+      "RankAdjOE": 46,
+      "AdjDE": 96.6968,
+      "RankAdjDE": 27,
+      "AdjTempo": 67.7366,
+      "RankAdjTempo": 225,
+      "SOS": -0.4979,
+      "RankSOS": 184,
+      "Luck": -0.0269
+     },
+     "four_factors": {
+      "eFG_Pct": 55.4935,
+      "RankeFG_Pct": 52,
+      "TO_Pct": 15.5891,
+      "RankTO_Pct": 70,
+      "OR_Pct": 34.4948,
+      "RankOR_Pct": 107,
+      "FT_Rate": 29.4227,
+      "RankFT_Rate": 303,
+      "DeFG_Pct": 44.4668,
+      "RankDeFG_Pct": 17,
+      "DTO_Pct": 22.9734,
+      "RankDTO_Pct": 30,
+      "DOR_Pct": 33.1269,
+      "RankDOR_Pct": 229,
+      "DFT_Rate": 34.2052,
+      "RankDFT_Rate": 151
+     },
+     "shooting": {
+      "FG3Pct": 33.8164,
+      "RankFG3Pct": 153,
+      "FG2Pct": 58.4848,
+      "FTPct": 74.0506,
+      "F3GRate": 38.5475,
+      "RankF3GRate": 235,
+      "OppFG3Pct": 29.1845,
+      "RankOppFG3Pct": 44,
+      "BlockPct": 16.6667,
+      "StlRate": 0.1378,
+      "ARate": 61.9772
+     },
+     "size": {
+      "AvgHgt": 78.12,
+      "AvgHgtRank": 65,
+      "HgtEff": 0.88,
+      "Exp": 2.5333,
+      "ExpRank": 12,
+      "Bench": 45.68,
+      "Continuity": 0
+     }
+    }
+   },
+   "players": null
+  },
+  {
    "id": "aa0dc0c041a87b9c3f3bf16de52a5db4",
    "priority": [
     1,
@@ -214,18 +400,18 @@
     "team": "Hofstra",
     "team_bold": "\ud835\udc07\ud835\udc28\ud835\udc1f\ud835\udc2c\ud835\udc2d\ud835\udc2b\ud835\udc1a",
     "side": "away",
-    "market_line": 25.0,
+    "market_line": 24.8,
     "best": [
      25.5,
-     -114,
+     -120,
      "BetRivers"
     ]
    },
    "models": {
     "torvik_line": 20.4,
-    "torvik_edge": 4.6,
+    "torvik_edge": 4.4,
     "kenpom_line": 20.0,
-    "kenpom_edge": 5.0,
+    "kenpom_edge": 4.8,
     "kenpom_source": "FanMatch",
     "torvik_total": 140.5,
     "kenpom_total": 144.0,
@@ -399,18 +585,18 @@
     "team": "New Mexico St.",
     "team_bold": "\ud835\udc0d\ud835\udc1e\ud835\udc30 \ud835\udc0c\ud835\udc1e\ud835\udc31\ud835\udc22\ud835\udc1c\ud835\udc28 \ud835\udc12\ud835\udc2d.",
     "side": "away",
-    "market_line": 18.5,
+    "market_line": 20.5,
     "best": [
-     19.0,
-     -115,
-     "Bovada"
+     20.5,
+     -110,
+     "BetRivers"
     ]
    },
    "models": {
     "torvik_line": 14.9,
-    "torvik_edge": 3.6,
+    "torvik_edge": 5.6,
     "kenpom_line": 14.0,
-    "kenpom_edge": 4.5,
+    "kenpom_edge": 6.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 146.5,
     "kenpom_total": 146.0,
@@ -560,6 +746,191 @@
    "players": null
   },
   {
+   "id": "b837971ee6cd0cdbadd28a1cc27e175d",
+   "priority": [
+    1,
+    0
+   ],
+   "date": "2026-12-05",
+   "tip_et": "Sat Dec 5, 4:00 PM ET",
+   "away": "USC",
+   "home": "Oregon",
+   "neutral": false,
+   "venue": {
+    "name": "Matthew Knight Arena",
+    "city": "Eugene, OR",
+    "neutral": false,
+    "tv": [
+     "BTN"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Knight Arena, Eugene, OR",
+   "pick": {
+    "team": "Oregon",
+    "team_bold": "\ud835\udc0e\ud835\udc2b\ud835\udc1e\ud835\udc20\ud835\udc28\ud835\udc27",
+    "side": "home",
+    "market_line": 5.5,
+    "best": [
+     6.0,
+     -115,
+     "Bovada"
+    ]
+   },
+   "models": {
+    "torvik_line": 1.3,
+    "torvik_edge": 4.2,
+    "kenpom_line": 2.0,
+    "kenpom_edge": 3.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 154.7,
+    "kenpom_total": 156.0,
+    "market_total": null,
+    "torvik_tempo": 70.2,
+    "kenpom_tempo": 70.0,
+    "kenpom_home_win_prob": 42.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "home",
+    "team": "Oregon",
+    "hosts": [
+     "Moneyline Mac",
+     "Noah (B Nick)"
+    ],
+    "line": "+4.5",
+    "label": "2/3 lock: Oregon"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "USC",
+     "kenpom_url": "https://kenpom.com/team.php?team=USC",
+     "record": "8-1",
+     "coach": "Eric Musselman",
+     "conf": "B10",
+     "arena": "Galen Center, Los Angeles, CA",
+     "ratings": {
+      "AdjEM": 22.2183,
+      "RankAdjEM": 29,
+      "AdjOE": 117.69,
+      "RankAdjOE": 49,
+      "AdjDE": 95.4717,
+      "RankAdjDE": 18,
+      "AdjTempo": 71.522,
+      "RankAdjTempo": 46,
+      "SOS": 1.9354,
+      "RankSOS": 126,
+      "Luck": 0.074
+     },
+     "four_factors": {
+      "eFG_Pct": 55.0847,
+      "RankeFG_Pct": 63,
+      "TO_Pct": 15.1873,
+      "RankTO_Pct": 50,
+      "OR_Pct": 34.5638,
+      "RankOR_Pct": 103,
+      "FT_Rate": 50.6591,
+      "RankFT_Rate": 13,
+      "DeFG_Pct": 43.6149,
+      "RankDeFG_Pct": 12,
+      "DTO_Pct": 20.2497,
+      "RankDTO_Pct": 64,
+      "DOR_Pct": 26.0355,
+      "RankDOR_Pct": 29,
+      "DFT_Rate": 39.6857,
+      "RankDFT_Rate": 258
+     },
+     "shooting": {
+      "FG3Pct": 38.2199,
+      "RankFG3Pct": 37,
+      "FG2Pct": 53.8235,
+      "FTPct": 75.0929,
+      "F3GRate": 35.9699,
+      "RankF3GRate": 294,
+      "OppFG3Pct": 30.2703,
+      "RankOppFG3Pct": 80,
+      "BlockPct": 17.284,
+      "StlRate": 0.1059,
+      "ARate": 62.1094
+     },
+     "size": {
+      "AvgHgt": 79.24,
+      "AvgHgtRank": 10,
+      "HgtEff": 1.98,
+      "Exp": 1.9516,
+      "ExpRank": 80,
+      "Bench": 34.32,
+      "Continuity": 0.2046
+     }
+    },
+    "home": {
+     "name": "Oregon",
+     "kenpom_url": "https://kenpom.com/team.php?team=Oregon",
+     "record": "4-4",
+     "coach": "Tony Stubblefield",
+     "conf": "B10",
+     "arena": "Knight Arena, Eugene, OR",
+     "ratings": {
+      "AdjEM": 14.4753,
+      "RankAdjEM": 67,
+      "AdjOE": 118.945,
+      "RankAdjOE": 40,
+      "AdjDE": 104.47,
+      "RankAdjDE": 110,
+      "AdjTempo": 67.6776,
+      "RankAdjTempo": 233,
+      "SOS": 8.5119,
+      "RankSOS": 41,
+      "Luck": -0.1372
+     },
+     "four_factors": {
+      "eFG_Pct": 59.9359,
+      "RankeFG_Pct": 8,
+      "TO_Pct": 16.4384,
+      "RankTO_Pct": 112,
+      "OR_Pct": 32.4675,
+      "RankOR_Pct": 160,
+      "FT_Rate": 29.0598,
+      "RankFT_Rate": 312,
+      "DeFG_Pct": 50.9783,
+      "RankDeFG_Pct": 176,
+      "DTO_Pct": 16.2557,
+      "RankDTO_Pct": 245,
+      "DOR_Pct": 31.5603,
+      "RankDOR_Pct": 180,
+      "DFT_Rate": 40,
+      "RankDFT_Rate": 261
+     },
+     "shooting": {
+      "FG3Pct": 39.6104,
+      "RankFG3Pct": 28,
+      "FG2Pct": 60.1911,
+      "FTPct": 69.1176,
+      "F3GRate": 32.906,
+      "RankF3GRate": 331,
+      "OppFG3Pct": 37.0588,
+      "RankOppFG3Pct": 315,
+      "BlockPct": 13.7931,
+      "StlRate": 0.1005,
+      "ARate": 62
+     },
+     "size": {
+      "AvgHgt": 78.38,
+      "AvgHgtRank": 47,
+      "HgtEff": 0.59,
+      "Exp": 1.8731,
+      "ExpRank": 92,
+      "Bench": 45.18,
+      "Continuity": 0.1094
+     }
+    }
+   },
+   "players": null
+  },
+  {
    "id": "a72636545ee57f9eb3fe16f491364d80",
    "priority": [
     1,
@@ -587,8 +958,8 @@
     "market_line": 5.5,
     "best": [
      5.5,
-     -106,
-     "LowVig.ag"
+     -104,
+     "BetRivers"
     ]
    },
    "models": {
@@ -769,18 +1140,18 @@
     "team": "Washington",
     "team_bold": "\ud835\udc16\ud835\udc1a\ud835\udc2c\ud835\udc21\ud835\udc22\ud835\udc27\ud835\udc20\ud835\udc2d\ud835\udc28\ud835\udc27",
     "side": "away",
-    "market_line": 1.5,
+    "market_line": 2.0,
     "best": [
-     1.5,
-     -112,
-     "FanDuel"
+     2.5,
+     -115,
+     "BetRivers"
     ]
    },
    "models": {
     "torvik_line": -0.8,
-    "torvik_edge": 2.3,
+    "torvik_edge": 2.8,
     "kenpom_line": -1.0,
-    "kenpom_edge": 2.5,
+    "kenpom_edge": 3.0,
     "kenpom_source": "FanMatch",
     "torvik_total": 138.0,
     "kenpom_total": 139.0,
@@ -924,191 +1295,6 @@
       "ExpRank": 51,
       "Bench": 31.42,
       "Continuity": 0.0079
-     }
-    }
-   },
-   "players": null
-  },
-  {
-   "id": "b837971ee6cd0cdbadd28a1cc27e175d",
-   "priority": [
-    1,
-    1
-   ],
-   "date": "2026-12-05",
-   "tip_et": "Sat Dec 5, 4:00 PM ET",
-   "away": "USC",
-   "home": "Oregon",
-   "neutral": false,
-   "venue": {
-    "name": "Matthew Knight Arena",
-    "city": "Eugene, OR",
-    "neutral": false,
-    "tv": [
-     "BTN"
-    ],
-    "note": ""
-   },
-   "home_arena_kenpom": "Knight Arena, Eugene, OR",
-   "pick": {
-    "team": "Oregon",
-    "team_bold": "\ud835\udc0e\ud835\udc2b\ud835\udc1e\ud835\udc20\ud835\udc28\ud835\udc27",
-    "side": "home",
-    "market_line": 4.5,
-    "best": [
-     5.5,
-     -120,
-     "FanDuel"
-    ]
-   },
-   "models": {
-    "torvik_line": 1.3,
-    "torvik_edge": 3.2,
-    "kenpom_line": 2.0,
-    "kenpom_edge": 2.5,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 154.7,
-    "kenpom_total": 156.0,
-    "market_total": null,
-    "torvik_tempo": 70.2,
-    "kenpom_tempo": 70.0,
-    "kenpom_home_win_prob": 42.0
-   },
-   "flagged": true,
-   "star": false,
-   "podcast": {
-    "category": "2/3 lock",
-    "side": "home",
-    "team": "Oregon",
-    "hosts": [
-     "Moneyline Mac",
-     "Noah (B Nick)"
-    ],
-    "line": "+4.5",
-    "label": "2/3 lock: Oregon"
-   },
-   "label": "KenPom and Torvik mispriced and a double lock per TCE",
-   "teams": {
-    "away": {
-     "name": "USC",
-     "kenpom_url": "https://kenpom.com/team.php?team=USC",
-     "record": "8-1",
-     "coach": "Eric Musselman",
-     "conf": "B10",
-     "arena": "Galen Center, Los Angeles, CA",
-     "ratings": {
-      "AdjEM": 22.2183,
-      "RankAdjEM": 29,
-      "AdjOE": 117.69,
-      "RankAdjOE": 49,
-      "AdjDE": 95.4717,
-      "RankAdjDE": 18,
-      "AdjTempo": 71.522,
-      "RankAdjTempo": 46,
-      "SOS": 1.9354,
-      "RankSOS": 126,
-      "Luck": 0.074
-     },
-     "four_factors": {
-      "eFG_Pct": 55.0847,
-      "RankeFG_Pct": 63,
-      "TO_Pct": 15.1873,
-      "RankTO_Pct": 50,
-      "OR_Pct": 34.5638,
-      "RankOR_Pct": 103,
-      "FT_Rate": 50.6591,
-      "RankFT_Rate": 13,
-      "DeFG_Pct": 43.6149,
-      "RankDeFG_Pct": 12,
-      "DTO_Pct": 20.2497,
-      "RankDTO_Pct": 64,
-      "DOR_Pct": 26.0355,
-      "RankDOR_Pct": 29,
-      "DFT_Rate": 39.6857,
-      "RankDFT_Rate": 258
-     },
-     "shooting": {
-      "FG3Pct": 38.2199,
-      "RankFG3Pct": 37,
-      "FG2Pct": 53.8235,
-      "FTPct": 75.0929,
-      "F3GRate": 35.9699,
-      "RankF3GRate": 294,
-      "OppFG3Pct": 30.2703,
-      "RankOppFG3Pct": 80,
-      "BlockPct": 17.284,
-      "StlRate": 0.1059,
-      "ARate": 62.1094
-     },
-     "size": {
-      "AvgHgt": 79.24,
-      "AvgHgtRank": 10,
-      "HgtEff": 1.98,
-      "Exp": 1.9516,
-      "ExpRank": 80,
-      "Bench": 34.32,
-      "Continuity": 0.2046
-     }
-    },
-    "home": {
-     "name": "Oregon",
-     "kenpom_url": "https://kenpom.com/team.php?team=Oregon",
-     "record": "4-4",
-     "coach": "Tony Stubblefield",
-     "conf": "B10",
-     "arena": "Knight Arena, Eugene, OR",
-     "ratings": {
-      "AdjEM": 14.4753,
-      "RankAdjEM": 67,
-      "AdjOE": 118.945,
-      "RankAdjOE": 40,
-      "AdjDE": 104.47,
-      "RankAdjDE": 110,
-      "AdjTempo": 67.6776,
-      "RankAdjTempo": 233,
-      "SOS": 8.5119,
-      "RankSOS": 41,
-      "Luck": -0.1372
-     },
-     "four_factors": {
-      "eFG_Pct": 59.9359,
-      "RankeFG_Pct": 8,
-      "TO_Pct": 16.4384,
-      "RankTO_Pct": 112,
-      "OR_Pct": 32.4675,
-      "RankOR_Pct": 160,
-      "FT_Rate": 29.0598,
-      "RankFT_Rate": 312,
-      "DeFG_Pct": 50.9783,
-      "RankDeFG_Pct": 176,
-      "DTO_Pct": 16.2557,
-      "RankDTO_Pct": 245,
-      "DOR_Pct": 31.5603,
-      "RankDOR_Pct": 180,
-      "DFT_Rate": 40,
-      "RankDFT_Rate": 261
-     },
-     "shooting": {
-      "FG3Pct": 39.6104,
-      "RankFG3Pct": 28,
-      "FG2Pct": 60.1911,
-      "FTPct": 69.1176,
-      "F3GRate": 32.906,
-      "RankF3GRate": 331,
-      "OppFG3Pct": 37.0588,
-      "RankOppFG3Pct": 315,
-      "BlockPct": 13.7931,
-      "StlRate": 0.1005,
-      "ARate": 62
-     },
-     "size": {
-      "AvgHgt": 78.38,
-      "AvgHgtRank": 47,
-      "HgtEff": 0.59,
-      "Exp": 1.8731,
-      "ExpRank": 92,
-      "Bench": 45.18,
-      "Continuity": 0.1094
      }
     }
    },
