@@ -11865,6 +11865,558 @@
       "episode_date": "2026-12-04",
       "skipped": "same picks as 7-542d-83ee-38534a88cab9",
       "games": []
+    },
+    "6-5ced-ace3-37d510b34381": {
+      "title": "College Basketball Picks For December 5th - NCAA Basketball Banter & Best Bets (Ep. 1290)",
+      "url": "https://www.sportsgamblingpodcast.com",
+      "episode_date": "2026-12-05",
+      "hosts": [
+        "Noah (B Nick) (moderator)",
+        "Moneyline Mac",
+        "Troy"
+      ],
+      "processed_utc": "2026-12-05T12:21:27+00:00",
+      "games": [
+        {
+          "date": "2026-12-05",
+          "away": "Appalachian St.",
+          "home": "Kentucky",
+          "pick": "Appalachian St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)",
+            "Troy"
+          ],
+          "line": "+17.5",
+          "quote": "Mac 'lock App State' [1:00:50]; Noah 'I'm locking up App State' [1:02:11]; Troy best bets 'App State plus 17 and a half' [3:26:30]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Providence",
+          "home": "Rhode Island",
+          "pick": "Rhode Island",
+          "category": "2/3 lock",
+          "hosts": [
+            "Noah (B Nick)",
+            "Moneyline Mac"
+          ],
+          "line": "+5.5",
+          "quote": "Noah 'I am locking it' [0:54:57]; 'So double lock... Ram it' [0:55:41]; Troy only took the points"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Hofstra",
+          "home": "LSU",
+          "pick": "Hofstra",
+          "category": "2/3 lock",
+          "hosts": [
+            "Noah (B Nick)",
+            "Troy"
+          ],
+          "line": "+25.5",
+          "quote": "Noah 'I'm betting Hofstra'; Troy 'Double-lock Hofstra' [1:20:39]; Mac laid LSU, no bet"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "New Mexico St.",
+          "home": "New Mexico",
+          "pick": "New Mexico St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)"
+          ],
+          "line": "+18.5",
+          "quote": "Mac 'New Mexico state lock' [1:58:55]; Noah best bet 'New Mexico State plus 19' [3:22:13]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Washington",
+          "home": "Utah",
+          "pick": "Washington",
+          "category": "2/3 lock",
+          "hosts": [
+            "Noah (B Nick)",
+            "Moneyline Mac"
+          ],
+          "line": "+1.5",
+          "quote": "'I'm locking Washington' [2:03:17]; Troy 'I will lock battle you' (Utah); Mac 'I'll break the tie... Let's go, Benic. Husk' [2:04:18]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "USC",
+          "home": "Oregon",
+          "pick": "Oregon",
+          "category": "2/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)"
+          ],
+          "line": "+4.5",
+          "quote": "'Lock Oregon. Double lock. Quack, Quack.' [2:20:29] (one host took USC; second locker inferred)"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "BYU",
+          "home": "Northwestern",
+          "pick": "BYU",
+          "category": "2/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Troy"
+          ],
+          "line": "-14.5",
+          "quote": "Mac 'BYU lock' [2:15:44]; Troy 'I'm going to lock this one' [2:16:16] + best bets; Noah pick, no bet"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "UAB",
+          "home": "Troy",
+          "pick": "UAB",
+          "category": "2/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Troy"
+          ],
+          "line": "-2.5",
+          "quote": "Mac 'UAB lock' [2:35:31]; 'double lock' [2:36:05]; Mac best bets UAB"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Texas St.",
+          "home": "Houston",
+          "pick": "Houston",
+          "category": "2/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Troy"
+          ],
+          "line": "-22.5",
+          "quote": "Mac 'Lock it up' Houston [2:38:39]; Troy best bets 'I'm going to lock Houston laying 21 and a half' [3:26:21]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Miami OH",
+          "home": "Buffalo",
+          "pick": "Miami OH",
+          "category": "2/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Troy"
+          ],
+          "line": "-6.5",
+          "quote": "Mac 'I will lock up Miami' [2:29:25]; 'I'm betting this with you, Mac... We'll lock it up' [2:31:14]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "East Tennessee St.",
+          "home": "VMI",
+          "pick": "VMI",
+          "category": "2/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)"
+          ],
+          "line": "+3.5",
+          "quote": "Mac 'VMI lock' [0:59:10]; 'lock up the three and a half' [0:59:32] (second voice)"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Arizona",
+          "home": "St. John's",
+          "pick": "St. John's",
+          "category": "3/3 lock",
+          "hosts": [
+            "Troy",
+            "Moneyline Mac",
+            "Noah (B Nick)"
+          ],
+          "line": "-2.5",
+          "quote": "Troy 'We should lock St. John's'; Mac 'that's a lock' [0:41:25]; Noah 'jumping in on the St John's lock train' [0:41:29]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Florida Atlantic",
+          "home": "St. Bonaventure",
+          "pick": "St. Bonaventure",
+          "category": "3/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)",
+            "Troy"
+          ],
+          "line": "-6.5",
+          "quote": "'We can triple lock this for sure' [0:57:27]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Wisconsin",
+          "home": "Marquette",
+          "pick": "Wisconsin",
+          "category": "3/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)",
+            "Troy"
+          ],
+          "line": "+6.5",
+          "quote": "'that's a triple lock I think right Troy. Yep. On Wisconsin' [1:33:35]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "TCU",
+          "home": "Notre Dame",
+          "pick": "Notre Dame",
+          "category": "3/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)",
+            "Troy"
+          ],
+          "line": "-1.5",
+          "quote": "'We'll triple lock Notre Dame' [1:56:23]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Norfolk St.",
+          "home": "Campbell",
+          "pick": "Campbell",
+          "category": "3/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)",
+            "Troy"
+          ],
+          "line": "-11.5",
+          "quote": "'Yeah, let's lock Campbell'; 'This is triple lock' [1:50:53]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Saint Mary's",
+          "home": "Oklahoma St.",
+          "pick": "Oklahoma St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)",
+            "Troy"
+          ],
+          "line": "",
+          "quote": "'Triple lock it is. Cowboys.' [2:13:20]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Kent St.",
+          "home": "Toledo",
+          "pick": "Kent St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)",
+            "Troy"
+          ],
+          "line": "+3.5",
+          "quote": "'Lock you convinced me. Oh big old triple' [2:42:12]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Boise St.",
+          "home": "Wichita St.",
+          "pick": "Wichita St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)",
+            "Troy"
+          ],
+          "line": "-5.5",
+          "quote": "'Lock, lay in five and a half... Triple lock.' [2:55:18]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "South Dakota",
+          "home": "San Francisco",
+          "pick": "San Francisco",
+          "category": "3/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)",
+            "Troy"
+          ],
+          "line": "-8.5",
+          "quote": "'We got a triple' San Francisco [2:57:19]"
+        },
+        {
+          "date": "2026-12-05",
+          "away": "Xavier",
+          "home": "Cincinnati",
+          "pick": "Cincinnati",
+          "category": "3/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah (B Nick)",
+            "Troy"
+          ],
+          "line": "-4.5",
+          "quote": "Noah 'I locked up Cincinnati' [3:03:52]; 'Triple right? Yes, sir.' [3:05:03]"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Dayton at Florida St.",
+          "host": "Moneyline Mac",
+          "team": "Dayton",
+          "lock": true,
+          "quote": "'I'm locking Dayton' [0:51:34]; top-five best bets Dayton +10.5"
+        },
+        {
+          "game": "Dayton at Florida St.",
+          "host": "Noah (B Nick)",
+          "team": "Dayton",
+          "lock": false,
+          "quote": "'I'll take the points... I don't have a bet'"
+        },
+        {
+          "game": "Dayton at Florida St.",
+          "host": "Troy",
+          "team": "Florida St.",
+          "lock": false,
+          "quote": "'I'm picking the Noles'"
+        },
+        {
+          "game": "Northern Kentucky at Detroit Mercy",
+          "host": "Moneyline Mac",
+          "team": "Northern Kentucky",
+          "lock": true,
+          "quote": "'it's a lock lock and a half' [1:13:54]"
+        },
+        {
+          "game": "Northern Kentucky at Detroit Mercy",
+          "host": "Noah (B Nick)",
+          "team": "Detroit Mercy",
+          "lock": false,
+          "quote": "'I'll take the points'"
+        },
+        {
+          "game": "Northern Kentucky at Detroit Mercy",
+          "host": "Troy",
+          "team": "Northern Kentucky",
+          "lock": false,
+          "quote": "'I'm going to lay it with NKU... I'm betting'"
+        },
+        {
+          "game": "Drexel at La Salle",
+          "host": "Moneyline Mac",
+          "team": "La Salle",
+          "lock": true,
+          "quote": "'La Salle Lock' [1:57:36]; best bets La Salle"
+        },
+        {
+          "game": "Drexel at La Salle",
+          "host": "Noah (B Nick)",
+          "team": "La Salle",
+          "lock": false,
+          "quote": "picked La Salle, locked the under"
+        },
+        {
+          "game": "UMass Lowell at Boston College",
+          "host": "Noah (B Nick)",
+          "team": "UMass Lowell",
+          "lock": true,
+          "quote": "'I bet Lowell plus 17 and a half... Lock it up' [2:53:25] (speaker inferred)"
+        },
+        {
+          "game": "Northwestern St. at Lamar",
+          "host": "Moneyline Mac",
+          "team": "Northwestern St.",
+          "lock": true,
+          "quote": "swapped into Mac's best-bets ML parlay [3:30:07]"
+        },
+        {
+          "game": "Louisville at Michigan",
+          "host": "Moneyline Mac",
+          "team": "Louisville",
+          "lock": true,
+          "quote": "'Double lock Louisville' [0:45:45] (2nd locker unclear); Noah locked the over"
+        },
+        {
+          "game": "Arizona St. at Oklahoma",
+          "host": "Troy",
+          "team": "Arizona St.",
+          "lock": true,
+          "quote": "'Double lock Troy and I' [0:48:28] (other locker unclear)"
+        },
+        {
+          "game": "Queens at Gardner Webb",
+          "host": "Troy",
+          "team": "Queens",
+          "lock": true,
+          "quote": "'Triple lock that' / 'Double lock' [1:09:11]-[1:09:19] (count unclear)"
+        },
+        {
+          "game": "Cornell at Colgate",
+          "host": "Noah (B Nick)",
+          "team": "Cornell",
+          "lock": true,
+          "quote": "'I'll take the points and lock it with you guys' [1:42:45] (count unclear)"
+        },
+        {
+          "game": "Cal Baptist at UC Riverside",
+          "host": "Noah (B Nick)",
+          "team": "UC Riverside",
+          "lock": true,
+          "quote": "'I'll lock it up. Yeah, I'm going to lock up Riverside' [3:14:13] (count unclear)"
+        },
+        {
+          "game": "Hampton at Howard",
+          "host": "Noah (B Nick)",
+          "team": "Howard",
+          "lock": true,
+          "quote": "'Give me the Bison and lock it up' [3:10:54]; Noah best bets Howard -7.5"
+        },
+        {
+          "game": "Charleston Southern at South Carolina St.",
+          "host": "Moneyline Mac",
+          "team": "South Carolina St.",
+          "lock": true,
+          "quote": "'Lock E-Mart' [2:57:35]; Mac best bets"
+        },
+        {
+          "game": "Colorado St. at Colorado",
+          "host": "Troy",
+          "team": "Colorado St.",
+          "lock": true,
+          "quote": "best bets Colorado St. first-half ML (not a spread pick)"
+        },
+        {
+          "game": "Maine vs Stony Brook",
+          "host": "Moneyline Mac",
+          "team": "Maine",
+          "lock": false,
+          "quote": "'I'll take Maine'; Troy 'I'll pick Maine, but no bet'"
+        },
+        {
+          "game": "Oral Roberts at Arkansas",
+          "host": "Moneyline Mac",
+          "team": "Oral Roberts",
+          "lock": false,
+          "quote": "'I'm taking the points'"
+        },
+        {
+          "game": "Western Michigan at Bowling Green",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Yale at Delaware",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Wright St. at Green Bay",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "New Hampshire at Boston University",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Penn vs Temple",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "UT Rio Grande Valley at New Orleans",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Bethune Cookman at Marshall",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Florida Gulf Coast at Pepperdine",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Stetson at Miami FL",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Florida A&M vs Tennessee St.",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Eastern Michigan at Ball St.",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Furman at UNC Greensboro",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Georgia St. at Louisiana Monroe",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Ohio at Central Michigan",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Texas A&M Corpus Chris at Nicholls St.",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        },
+        {
+          "game": "Montana St. at Northern Arizona",
+          "host": "all",
+          "team": "",
+          "lock": false,
+          "quote": "no lock"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
