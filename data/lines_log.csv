@@ -7030,3 +7030,37 @@ run_utc,event_id,start_utc,away,home,neutral,spread,total,torvik_margin,torvik_t
 2026-12-05T19:11+00:00,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00+00:00,Tulsa Golden Hurricane,Missouri St Bears,0,10.0,,-10.82,138.29,-8.53,140.27,ratings,2
 2026-12-05T19:11+00:00,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00+00:00,NC State Wolfpack,Tennessee Volunteers,1,-4.5,,3.77,145.49,5.77,144.96,ratings,2
 2026-12-05T19:11+00:00,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00+00:00,Vanderbilt Commodores,California Golden Bears,0,9.5,,-7.01,146.56,-9.99,147.49,ratings,2
+2026-12-06T03:53+00:00,86f27f64af6e6943d671d312735b90ee,2026-12-06T04:30:00+00:00,Gonzaga Bulldogs,UCLA Bruins,1,-1.5,,-0.24,152.65,1.0,151.0,FanMatch,9
+2026-12-06T03:53+00:00,04ea0ab9dd24fdf145e0a234814430f2,2026-12-06T17:00:00+00:00,Vermont Catamounts,Florida Gators,0,-32.5,,28.56,145.36,27.94,147.89,ratings,6
+2026-12-06T03:53+00:00,f8a71d5801366319c4dd8c9d503b4d54,2026-12-06T17:00:00+00:00,Maryland Terrapins,Ohio State Buckeyes,0,-7.5,,8.07,155.63,10.03,154.73,ratings,8
+2026-12-06T03:53+00:00,857c3e3930eaf7917efdef34c44179a6,2026-12-06T17:00:00+00:00,Tenn-Martin Skyhawks,South Carolina Gamecocks,0,-13.5,,14.54,136.0,12.82,136.58,ratings,8
+2026-12-06T03:53+00:00,edc532db4ca75d818e678db72499f3d0,2026-12-06T18:00:00+00:00,American Eagles,UCF Knights,0,-15.0,,13.34,156.42,12.62,154.51,ratings,6
+2026-12-06T03:53+00:00,47a2cbe2f72d31e2da1a4e76f588ff16,2026-12-06T18:00:00+00:00,Mt. St. Mary's Mountaineers,Canisius Golden Griffins,0,3.5,,0.59,143.58,0.13,140.27,ratings,8
+2026-12-06T03:53+00:00,9143ed0ed24c2e0267b660cffb46333c,2026-12-06T18:00:00+00:00,Le Moyne Dolphins,Clemson Tigers,0,-26.25,,20.55,143.99,17.48,143.36,ratings,6
+2026-12-06T03:53+00:00,0024754b5ee1f3f045f3cd266b6d39e3,2026-12-06T18:00:00+00:00,Fairfield Stags,Merrimack Warriors,0,-7.5,,3.93,124.16,4.21,125.29,ratings,7
+2026-12-06T03:53+00:00,b82b49f3ddf78f866f101cfee694f979,2026-12-06T18:00:00+00:00,Southern Indiana Screaming Eagles,Indiana St Sycamores,0,-10.5,,10.16,142.52,9.51,140.42,ratings,8
+2026-12-06T03:53+00:00,2a015c62f05c76ed7bc6f48f170e1243,2026-12-06T18:00:00+00:00,Marist Red Foxes,Iona Gaels,0,-4.5,,3.1,120.7,5.68,120.62,ratings,8
+2026-12-06T03:53+00:00,c9ee589895d08ed3607c5f9efb6e44d2,2026-12-06T18:00:00+00:00,Wake Forest Demon Deacons,Massachusetts Minutemen,1,11.5,,-6.13,142.27,-8.89,143.71,ratings,7
+2026-12-06T03:53+00:00,dcbcff1b91fd52ab0391c8f6c6a91116,2026-12-06T18:00:00+00:00,Princeton Tigers,Northeastern Huskies,0,1.5,,-0.4,148.37,-1.91,148.71,ratings,8
+2026-12-06T03:53+00:00,cd67126739aba270c411f512e4e082cb,2026-12-06T19:00:00+00:00,Navy Midshipmen,Air Force Falcons,0,-6.5,,8.6,151.67,7.38,149.88,ratings,6
+2026-12-06T03:53+00:00,27940e199d73af565d433a10671cf0a3,2026-12-06T19:00:00+00:00,Davidson Wildcats,Charleston Cougars,0,1.5,,-1.61,145.27,-2.24,145.42,ratings,8
+2026-12-06T03:53+00:00,f5f68fe63494b40b85ff3e620fb7b39a,2026-12-06T19:00:00+00:00,North Alabama Lions,Charlotte 49ers,0,-16.0,,17.06,147.87,14.49,146.86,ratings,7
+2026-12-06T03:53+00:00,d65fd402a9a5b279cb13ce0d1890813e,2026-12-06T19:00:00+00:00,Louisiana Ragin' Cajuns,Tulane Green Wave,0,-4.5,,7.63,136.03,7.51,134.84,ratings,7
+2026-12-06T03:53+00:00,9aca3fa532dc9c563c98ec68823093fe,2026-12-06T19:00:00+00:00,Rider Broncs,Niagara Purple Eagles,0,-5.5,,7.97,144.39,5.35,143.18,ratings,8
+2026-12-06T03:53+00:00,9198417dd7472b014f6fce53360329da,2026-12-06T19:00:00+00:00,Siena Saints,Quinnipiac Bobcats,0,3.0,,-3.58,169.76,-3.34,164.88,ratings,7
+2026-12-06T03:53+00:00,ac16ffa6bff52bd529f9d5792a27fd14,2026-12-06T19:00:00+00:00,Sacred Heart Pioneers,Saint Peter's Peacocks,0,1.5,,-1.62,132.73,-1.04,133.35,ratings,7
+2026-12-06T03:53+00:00,cb0b72aa293d8985b647283247506463,2026-12-06T19:00:00+00:00,SE Missouri St Redhawks,Saint Louis Billikens,0,-24.5,,24.69,163.75,23.54,163.29,ratings,8
+2026-12-06T03:53+00:00,2e8375cf2c85b7f2efdc2ff607e47875,2026-12-06T20:00:00+00:00,Butler Bulldogs,North Carolina Tar Heels,0,-6.5,,7.95,154.31,6.2,155.17,ratings,8
+2026-12-06T03:53+00:00,42cb4e04908218f8acca5bb57ff95e77,2026-12-06T20:30:00+00:00,Brown Bears,Central Connecticut St Blue Devils,1,5.5,,-4.4,124.7,-3.45,125.11,ratings,5
+2026-12-06T03:53+00:00,67f5824f8cf577542f7c69584149bbfe,2026-12-06T21:00:00+00:00,Arkansas-Pine Bluff Golden Lions,Texas A&M Aggies,0,-49.5,,46.7,172.11,42.58,170.33,ratings,4
+2026-12-06T03:53+00:00,e01744f10f7641b9b10f46a2dc6584a4,2026-12-06T21:00:00+00:00,Eastern Kentucky Colonels,Auburn Tigers,0,-30.0,,27.8,147.04,25.28,147.85,ratings,7
+2026-12-06T03:53+00:00,c3e5dd0cd57f3fd07478a16f1115cc45,2026-12-06T21:00:00+00:00,Murray St Racers,Georgia Tech Yellow Jackets,1,8.0,,-9.65,172.91,-10.0,169.9,ratings,7
+2026-12-06T03:53+00:00,78df9738edeafb9fb76135058219a3dd,2026-12-06T21:00:00+00:00,Louisiana Tech Bulldogs,Jacksonville St Gamecocks,0,-2.5,,3.98,131.9,4.81,135.9,ratings,8
+2026-12-06T03:53+00:00,be9cecb32cbd72260d57499796f40fc7,2026-12-06T21:00:00+00:00,Longwood Lancers,James Madison Dukes,0,-9.5,,11.77,155.39,10.85,154.72,ratings,5
+2026-12-06T03:53+00:00,e1d9de2d5ba39f91e08103c6ad7cda12,2026-12-06T21:00:00+00:00,Miss Valley St Delta Devils,North Texas Mean Green,0,-26.0,,17.98,137.58,20.77,139.28,ratings,6
+2026-12-06T03:53+00:00,82749ad9a345a86a558f07020b59baad,2026-12-06T21:00:00+00:00,North Dakota St Bison,Washington St Cougars,0,-11.0,,11.08,147.55,11.56,149.8,ratings,7
+2026-12-06T03:53+00:00,d285f78d0152efe50fcb254597d94ed0,2026-12-06T21:00:00+00:00,Pacific Tigers,Stanford Cardinal,0,-11.5,,7.8,130.14,8.79,130.32,ratings,7
+2026-12-06T03:53+00:00,dfc6e3be06b93704ddcf56bec61818f2,2026-12-06T22:00:00+00:00,Kansas Jayhawks,Missouri Tigers,1,6.5,,-7.56,153.88,-8.55,156.29,ratings,8
+2026-12-06T03:53+00:00,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00+00:00,Tulsa Golden Hurricane,Missouri St Bears,0,10.5,,-10.82,138.29,-8.51,139.91,ratings,7
+2026-12-06T03:53+00:00,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00+00:00,NC State Wolfpack,Tennessee Volunteers,1,-4.5,,3.77,145.49,5.87,144.47,ratings,7
+2026-12-06T03:53+00:00,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00+00:00,Vanderbilt Commodores,California Golden Bears,0,9.5,,-7.01,146.56,-9.82,146.9,ratings,8
