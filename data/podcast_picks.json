@@ -12417,6 +12417,574 @@
         }
       ],
       "unmatched": []
+    },
+    "5-5b7e-b3fe-f2238304cd3c": {
+      "title": "College Basketball Picks For December 6th - NCAA Basketball Banter & Best Bets (Ep. 1292)",
+      "url": "https://www.sportsgamblingpodcast.com",
+      "episode_date": "2026-12-06",
+      "hosts": [
+        "Colby (moderator)",
+        "Noah (B Nick)",
+        "Cap (Canvas Capper)"
+      ],
+      "processed_utc": "2026-12-06T11:30:11Z",
+      "games": [
+        {
+          "date": "2026-12-06",
+          "away": "Tennessee Martin",
+          "home": "South Carolina",
+          "pick": "Tennessee Martin",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah (B Nick)",
+            "Cap (Canvas Capper)"
+          ],
+          "line": "+14.5",
+          "quote": "'Give me a lock of UT Martin' / 'All right, triple lock' [1:58:17-1:58:21]; Cap top lock #1 'UT Martin plus 14 and a half' [3:17:02]"
+        },
+        {
+          "date": "2026-12-06",
+          "away": "Maryland",
+          "home": "Ohio St.",
+          "pick": "Maryland",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Cap (Canvas Capper)"
+          ],
+          "line": "+7.5",
+          "quote": "'Me and Cap are locking up Maryland. I'm locking up the Bucknuts' (Noah) [2:01:59]; lock battle"
+        },
+        {
+          "date": "2026-12-06",
+          "away": "Marist",
+          "home": "Iona",
+          "pick": "Iona",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Cap (Canvas Capper)"
+          ],
+          "line": "-4.5",
+          "quote": "'I think we should bet Iona... Double lock' [2:18:52]; Noah 'Marist is my pick' [2:19:09]"
+        },
+        {
+          "date": "2026-12-06",
+          "away": "American",
+          "home": "UCF",
+          "pick": "American",
+          "category": "2/3 lock",
+          "hosts": [
+            "Cap (Canvas Capper)",
+            "Noah (B Nick)"
+          ],
+          "line": "+15.5",
+          "quote": "'I'll lock up America' [2:23:15]; 'Double lock on America' [2:25:30]; Noah best bet #2 'American plus 15 and a half' [3:18:07]; Colby took UCF"
+        },
+        {
+          "date": "2026-12-06",
+          "away": "Princeton",
+          "home": "Northeastern",
+          "pick": "Northeastern",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah (B Nick)",
+            "Cap (Canvas Capper)"
+          ],
+          "line": "+1.5",
+          "quote": "'Triple lock, Northeastern' [2:26:13]; Colby top play #3 Northeastern [3:16:42]"
+        },
+        {
+          "date": "2026-12-06",
+          "away": "Louisiana",
+          "home": "Tulane",
+          "pick": "Louisiana",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Cap (Canvas Capper)"
+          ],
+          "line": "+4.5",
+          "quote": "'I'll lock up Louisiana plus four and a half' [2:30:33]; 'Double lock these Ragin' Cajuns from me and Cap' [2:31:00]; Noah points, no bet"
+        },
+        {
+          "date": "2026-12-06",
+          "away": "Navy",
+          "home": "Air Force",
+          "pick": "Air Force",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah (B Nick)",
+            "Cap (Canvas Capper)"
+          ],
+          "line": "-5.5",
+          "quote": "'Lock... Air Force, lay it' [2:31:11]; 'triple lock Air Force' [2:33:45]; Noah best bet #1 Air Force -5.5 [3:17:44]"
+        },
+        {
+          "date": "2026-12-06",
+          "away": "Davidson",
+          "home": "Charleston",
+          "pick": "Charleston",
+          "category": "2/3 lock",
+          "hosts": [
+            "Cap (Canvas Capper)",
+            "Colby"
+          ],
+          "line": "+1.5",
+          "quote": "'Double lock the Cougs of Charleston. Cap and Dundee' [2:39:19]; Noah 'Give me Davidson'"
+        },
+        {
+          "date": "2026-12-06",
+          "away": "Butler",
+          "home": "North Carolina",
+          "pick": "North Carolina",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Cap (Canvas Capper)"
+          ],
+          "line": "-6.5",
+          "quote": "'I will bet Carolina laying six and a half' [2:40:30]; 'double lock Carolina' [2:41:24]; Noah 'taking the Heels, no bet'"
+        },
+        {
+          "date": "2026-12-06",
+          "away": "Brown",
+          "home": "Central Connecticut",
+          "pick": "Central Connecticut",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Cap (Canvas Capper)",
+            "Noah (B Nick)"
+          ],
+          "line": "+5.5",
+          "quote": "'Me the real Blue Devils plus five and a half' [2:46:43]; Noah 'I'm joining you guys' / 'Triple lock' [2:47:12]"
+        },
+        {
+          "date": "2026-12-06",
+          "away": "Pacific",
+          "home": "Stanford",
+          "pick": "Pacific",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Cap (Canvas Capper)",
+            "Noah (B Nick)"
+          ],
+          "line": "+11.5",
+          "quote": "'lock up Pacific plus 11 and a half' [2:48:44]; 'I'll jump in on Pacific with a triple lock' [2:49:24]"
+        },
+        {
+          "date": "2026-12-06",
+          "away": "Mississippi Valley St.",
+          "home": "North Texas",
+          "pick": "North Texas",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Cap (Canvas Capper)"
+          ],
+          "line": "-26",
+          "quote": "'We definitely should bet North Texas here' [2:58:32]; 'Double lock North Texas' [2:59:53]; Noah 'the points'"
+        },
+        {
+          "date": "2026-12-06",
+          "away": "N.C. State",
+          "home": "Tennessee",
+          "pick": "Tennessee",
+          "category": "2/3 lock",
+          "hosts": [
+            "Cap (Canvas Capper)",
+            "Colby"
+          ],
+          "line": "-4.5",
+          "quote": "Cap 'I'll lock up Tennessee minus four and a half' [3:12:01]; Colby 'Give me Tennessee'; battle 'Phoenix of the pussy pack, Cap 'n' Dundee' [3:13:27]; Noah NC State"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Vermont at Florida",
+          "host": "unclear (Colby or Cap)",
+          "team": "Florida",
+          "lock": true,
+          "quote": "'I'm going to lock up Florida' [1:44:22]; others lay it / no bet"
+        },
+        {
+          "game": "Tennessee Martin at South Carolina",
+          "host": "Colby",
+          "team": "Tennessee Martin",
+          "lock": true,
+          "quote": "triple lock [1:58:21]"
+        },
+        {
+          "game": "Tennessee Martin at South Carolina",
+          "host": "Noah (B Nick)",
+          "team": "Tennessee Martin",
+          "lock": true,
+          "quote": "triple lock [1:58:21]"
+        },
+        {
+          "game": "Tennessee Martin at South Carolina",
+          "host": "Cap (Canvas Capper)",
+          "team": "Tennessee Martin",
+          "lock": true,
+          "quote": "top lock #1 [3:17:02]"
+        },
+        {
+          "game": "Maryland at Ohio St.",
+          "host": "Colby",
+          "team": "Maryland",
+          "lock": true,
+          "quote": "[2:01:59]"
+        },
+        {
+          "game": "Maryland at Ohio St.",
+          "host": "Cap (Canvas Capper)",
+          "team": "Maryland",
+          "lock": true,
+          "quote": "[2:01:59]"
+        },
+        {
+          "game": "Maryland at Ohio St.",
+          "host": "Noah (B Nick)",
+          "team": "Ohio St.",
+          "lock": true,
+          "quote": "'I'm locking up the Bucknuts' [2:02:01]"
+        },
+        {
+          "game": "Fairfield at Merrimack",
+          "host": "Cap (Canvas Capper)",
+          "team": "Merrimack",
+          "lock": true,
+          "quote": "bet pre-episode; top lock #2 'Merrimack minus seven and a half' [3:17:06]; 'You locked it with me' 'No, I didn't'"
+        },
+        {
+          "game": "Fairfield at Merrimack",
+          "host": "Colby",
+          "team": "Fairfield",
+          "lock": false,
+          "quote": "take the points, no bet [2:04:40]"
+        },
+        {
+          "game": "Fairfield at Merrimack",
+          "host": "Noah (B Nick)",
+          "team": null,
+          "lock": false,
+          "quote": "'I'm staying away' [2:07:05]"
+        },
+        {
+          "game": "Marist at Iona",
+          "host": "Colby",
+          "team": "Iona",
+          "lock": true,
+          "quote": "double lock [2:18:54]"
+        },
+        {
+          "game": "Marist at Iona",
+          "host": "Cap (Canvas Capper)",
+          "team": "Iona",
+          "lock": true,
+          "quote": "double lock [2:18:54]"
+        },
+        {
+          "game": "Marist at Iona",
+          "host": "Noah (B Nick)",
+          "team": "Marist",
+          "lock": false,
+          "quote": "'Marist is my pick' [2:19:09]"
+        },
+        {
+          "game": "American at UCF",
+          "host": "Cap (Canvas Capper)",
+          "team": "American",
+          "lock": true,
+          "quote": "'I'll lock up America' [2:23:15]"
+        },
+        {
+          "game": "American at UCF",
+          "host": "Noah (B Nick)",
+          "team": "American",
+          "lock": true,
+          "quote": "best bet #2 [3:18:07]"
+        },
+        {
+          "game": "American at UCF",
+          "host": "Colby",
+          "team": "UCF",
+          "lock": false,
+          "quote": "'I'll take UCF' [2:24:01]"
+        },
+        {
+          "game": "Princeton at Northeastern",
+          "host": "Colby",
+          "team": "Northeastern",
+          "lock": true,
+          "quote": "triple lock [2:26:13]"
+        },
+        {
+          "game": "Princeton at Northeastern",
+          "host": "Noah (B Nick)",
+          "team": "Northeastern",
+          "lock": true,
+          "quote": "triple lock"
+        },
+        {
+          "game": "Princeton at Northeastern",
+          "host": "Cap (Canvas Capper)",
+          "team": "Northeastern",
+          "lock": true,
+          "quote": "triple lock"
+        },
+        {
+          "game": "Siena at Quinnipiac",
+          "host": "Noah (B Nick)",
+          "team": "Quinnipiac",
+          "lock": true,
+          "quote": "'I have already bet the aqueduct'; best bet #3 Quinnipiac +3.5 [3:18:18]"
+        },
+        {
+          "game": "Southeast Missouri St. at Saint Louis",
+          "host": "Cap (Canvas Capper)",
+          "team": "Saint Louis",
+          "lock": true,
+          "quote": "'Cap. Lock it up. The Billikens' [2:30:13]"
+        },
+        {
+          "game": "Louisiana at Tulane",
+          "host": "Colby",
+          "team": "Louisiana",
+          "lock": true,
+          "quote": "[2:30:33]"
+        },
+        {
+          "game": "Louisiana at Tulane",
+          "host": "Cap (Canvas Capper)",
+          "team": "Louisiana",
+          "lock": true,
+          "quote": "[2:31:00]"
+        },
+        {
+          "game": "Louisiana at Tulane",
+          "host": "Noah (B Nick)",
+          "team": "Louisiana",
+          "lock": false,
+          "quote": "the points, no bet [2:30:56]"
+        },
+        {
+          "game": "Navy at Air Force",
+          "host": "Colby",
+          "team": "Air Force",
+          "lock": true,
+          "quote": "triple lock [2:33:45]; top play #2"
+        },
+        {
+          "game": "Navy at Air Force",
+          "host": "Noah (B Nick)",
+          "team": "Air Force",
+          "lock": true,
+          "quote": "best bet #1"
+        },
+        {
+          "game": "Navy at Air Force",
+          "host": "Cap (Canvas Capper)",
+          "team": "Air Force",
+          "lock": true,
+          "quote": "triple lock"
+        },
+        {
+          "game": "Davidson at Charleston",
+          "host": "Colby",
+          "team": "Charleston",
+          "lock": true,
+          "quote": "[2:39:19]"
+        },
+        {
+          "game": "Davidson at Charleston",
+          "host": "Cap (Canvas Capper)",
+          "team": "Charleston",
+          "lock": true,
+          "quote": "[2:39:19]"
+        },
+        {
+          "game": "Davidson at Charleston",
+          "host": "Noah (B Nick)",
+          "team": "Davidson",
+          "lock": false,
+          "quote": "[2:38:56]"
+        },
+        {
+          "game": "Butler at North Carolina",
+          "host": "Colby",
+          "team": "North Carolina",
+          "lock": true,
+          "quote": "top play #1 [3:16:30]"
+        },
+        {
+          "game": "Butler at North Carolina",
+          "host": "Cap (Canvas Capper)",
+          "team": "North Carolina",
+          "lock": true,
+          "quote": "double lock [2:41:24]"
+        },
+        {
+          "game": "Butler at North Carolina",
+          "host": "Noah (B Nick)",
+          "team": "North Carolina",
+          "lock": false,
+          "quote": "no bet [2:40:55]"
+        },
+        {
+          "game": "Little Rock at Arkansas St.",
+          "host": "Cap (Canvas Capper)",
+          "team": "Arkansas St.",
+          "lock": true,
+          "quote": "'Cap, lock it up the Red Wolves Arkansas State' [2:42:30]"
+        },
+        {
+          "game": "Little Rock at Arkansas St.",
+          "host": "Colby",
+          "team": "Little Rock",
+          "lock": false,
+          "quote": "points, no bet"
+        },
+        {
+          "game": "Little Rock at Arkansas St.",
+          "host": "Noah (B Nick)",
+          "team": "Arkansas St.",
+          "lock": false,
+          "quote": "'not locking, but that's my pick'"
+        },
+        {
+          "game": "Brown at Central Connecticut",
+          "host": "Colby",
+          "team": "Central Connecticut",
+          "lock": true,
+          "quote": "triple lock"
+        },
+        {
+          "game": "Brown at Central Connecticut",
+          "host": "Cap (Canvas Capper)",
+          "team": "Central Connecticut",
+          "lock": true,
+          "quote": "triple lock; ML top pick"
+        },
+        {
+          "game": "Brown at Central Connecticut",
+          "host": "Noah (B Nick)",
+          "team": "Central Connecticut",
+          "lock": true,
+          "quote": "triple lock; ML best bet"
+        },
+        {
+          "game": "Pacific at Stanford",
+          "host": "Colby",
+          "team": "Pacific",
+          "lock": true,
+          "quote": "triple lock [2:49:24]"
+        },
+        {
+          "game": "Pacific at Stanford",
+          "host": "Cap (Canvas Capper)",
+          "team": "Pacific",
+          "lock": true,
+          "quote": "triple lock"
+        },
+        {
+          "game": "Pacific at Stanford",
+          "host": "Noah (B Nick)",
+          "team": "Pacific",
+          "lock": true,
+          "quote": "triple lock"
+        },
+        {
+          "game": "Eastern Kentucky at Auburn",
+          "host": "unclear (one host)",
+          "team": "Eastern Kentucky",
+          "lock": true,
+          "quote": "'Lock up those Colonels for 30 and a half' [2:51:54]"
+        },
+        {
+          "game": "Louisiana Tech at Jacksonville St.",
+          "host": "Cap (Canvas Capper)",
+          "team": "Jacksonville St.",
+          "lock": true,
+          "quote": "'Cap's locking up the Gamecocks, they had one and a half' [2:57:22]; top lock #3"
+        },
+        {
+          "game": "Louisiana Tech at Jacksonville St.",
+          "host": "unclear",
+          "team": "Louisiana Tech",
+          "lock": false,
+          "quote": "'I'll take La Tech' [2:57:15]"
+        },
+        {
+          "game": "Mississippi Valley St. at North Texas",
+          "host": "Colby",
+          "team": "North Texas",
+          "lock": true,
+          "quote": "double lock [2:59:53]"
+        },
+        {
+          "game": "Mississippi Valley St. at North Texas",
+          "host": "Cap (Canvas Capper)",
+          "team": "North Texas",
+          "lock": true,
+          "quote": "double lock"
+        },
+        {
+          "game": "Mississippi Valley St. at North Texas",
+          "host": "Noah (B Nick)",
+          "team": "Mississippi Valley St.",
+          "lock": false,
+          "quote": "'The points for the record' [3:00:00]"
+        },
+        {
+          "game": "Life (GA) at West Georgia",
+          "host": "unclear (one host)",
+          "team": "Life (GA)",
+          "lock": true,
+          "quote": "'I'm going to lock up Life' [3:08:29]"
+        },
+        {
+          "game": "N.C. State at Tennessee",
+          "host": "Cap (Canvas Capper)",
+          "team": "Tennessee",
+          "lock": true,
+          "quote": "[3:12:01]"
+        },
+        {
+          "game": "N.C. State at Tennessee",
+          "host": "Colby",
+          "team": "Tennessee",
+          "lock": true,
+          "quote": "'Give me Tennessee'; battle side [3:13:27]"
+        },
+        {
+          "game": "N.C. State at Tennessee",
+          "host": "Noah (B Nick)",
+          "team": "N.C. State",
+          "lock": true,
+          "quote": "'I'm taking NC State and I have a piece of the money line +185'; battle [3:11:26]"
+        },
+        {
+          "game": "Vanderbilt at California",
+          "host": "unclear",
+          "team": "California",
+          "lock": true,
+          "quote": "'I'm with you. Fringe lock' [3:15:04] (unclear who / how many)"
+        },
+        {
+          "game": "Kansas at Missouri",
+          "host": "all",
+          "team": null,
+          "lock": false,
+          "quote": "no bets, too many unknowns"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
