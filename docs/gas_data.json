@@ -1,194 +1,8 @@
 {
- "generated_utc": "2026-12-06T11:30+00:00",
+ "generated_utc": "2026-12-06T16:02+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
-  {
-   "id": "cd67126739aba270c411f512e4e082cb",
-   "priority": [
-    0,
-    1
-   ],
-   "date": "2026-12-06",
-   "tip_et": "Sun Dec 6, 2:00 PM ET",
-   "away": "Navy",
-   "home": "Air Force",
-   "neutral": false,
-   "venue": {
-    "name": "Clune Arena",
-    "city": "Colorado Springs, CO",
-    "neutral": false,
-    "tv": [
-     "MW+"
-    ],
-    "note": ""
-   },
-   "home_arena_kenpom": "Clune Arena, Colorado Springs, CO",
-   "pick": {
-    "team": "Air Force",
-    "team_bold": "\ud835\udc00\ud835\udc22\ud835\udc2b \ud835\udc05\ud835\udc28\ud835\udc2b\ud835\udc1c\ud835\udc1e",
-    "side": "home",
-    "market_line": -5.5,
-    "best": [
-     -5.0,
-     -116,
-     "LowVig.ag"
-    ]
-   },
-   "models": {
-    "torvik_line": -8.3,
-    "torvik_edge": 2.8,
-    "kenpom_line": -7.0,
-    "kenpom_edge": 1.5,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 151.3,
-    "kenpom_total": 151.0,
-    "market_total": null,
-    "torvik_tempo": 70.9,
-    "kenpom_tempo": 70.0,
-    "kenpom_home_win_prob": 73.0
-   },
-   "flagged": true,
-   "star": false,
-   "podcast": {
-    "category": "3/3 lock",
-    "side": "home",
-    "team": "Air Force",
-    "hosts": [
-     "Colby",
-     "Noah (B Nick)",
-     "Cap (Canvas Capper)"
-    ],
-    "line": "-5.5",
-    "label": "3/3 lock: Air Force"
-   },
-   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
-   "teams": {
-    "away": {
-     "name": "Navy",
-     "kenpom_url": "https://kenpom.com/team.php?team=Navy",
-     "record": "6-5",
-     "coach": "Jon Perry",
-     "conf": "PL",
-     "arena": "Alumni Hall, Annapolis, MD",
-     "ratings": {
-      "AdjEM": -16.8095,
-      "RankAdjEM": 337,
-      "AdjOE": 96.857,
-      "RankAdjOE": 334,
-      "AdjDE": 113.666,
-      "RankAdjDE": 307,
-      "AdjTempo": 64.4415,
-      "RankAdjTempo": 349,
-      "SOS": -7.5942,
-      "RankSOS": 336,
-      "Luck": 0.1747
-     },
-     "four_factors": {
-      "eFG_Pct": 43.1818,
-      "RankeFG_Pct": 342,
-      "TO_Pct": 19.648,
-      "RankTO_Pct": 280,
-      "OR_Pct": 29.697,
-      "RankOR_Pct": 246,
-      "FT_Rate": 34.5041,
-      "RankFT_Rate": 206,
-      "DeFG_Pct": 54.7325,
-      "RankDeFG_Pct": 307,
-      "DTO_Pct": 18.2692,
-      "RankDTO_Pct": 147,
-      "DOR_Pct": 29.9296,
-      "RankDOR_Pct": 123,
-      "DFT_Rate": 32.0988,
-      "RankDFT_Rate": 112
-     },
-     "shooting": {
-      "FG3Pct": 30.303,
-      "RankFG3Pct": 273,
-      "FG2Pct": 41.6084,
-      "FTPct": 67.0659,
-      "F3GRate": 40.9091,
-      "RankF3GRate": 175,
-      "OppFG3Pct": 37.3057,
-      "RankOppFG3Pct": 328,
-      "BlockPct": 9.215,
-      "StlRate": 0.0982,
-      "ARate": 47.486
-     },
-     "size": {
-      "AvgHgt": 75.53,
-      "AvgHgtRank": 362,
-      "HgtEff": -2.37,
-      "Exp": 1.3979,
-      "ExpRank": 172,
-      "Bench": 25.33,
-      "Continuity": 0.3965
-     }
-    },
-    "home": {
-     "name": "Air Force",
-     "kenpom_url": "https://kenpom.com/team.php?team=Air+Force",
-     "record": "5-4",
-     "coach": "Joe Crispin",
-     "conf": "MWC",
-     "arena": "Clune Arena, Colorado Springs, CO",
-     "ratings": {
-      "AdjEM": -11.3819,
-      "RankAdjEM": 301,
-      "AdjOE": 104.894,
-      "RankAdjOE": 221,
-      "AdjDE": 116.275,
-      "RankAdjDE": 343,
-      "AdjTempo": 73.7131,
-      "RankAdjTempo": 11,
-      "SOS": -5.5259,
-      "RankSOS": 304,
-      "Luck": 0.1418
-     },
-     "four_factors": {
-      "eFG_Pct": 46.1382,
-      "RankeFG_Pct": 307,
-      "TO_Pct": 15.0486,
-      "RankTO_Pct": 36,
-      "OR_Pct": 34.0491,
-      "RankOR_Pct": 115,
-      "FT_Rate": 53.252,
-      "RankFT_Rate": 5,
-      "DeFG_Pct": 56.3931,
-      "RankDeFG_Pct": 332,
-      "DTO_Pct": 17.8911,
-      "RankDTO_Pct": 167,
-      "DOR_Pct": 35.3952,
-      "RankDOR_Pct": 284,
-      "DFT_Rate": 29.1985,
-      "RankDFT_Rate": 57
-     },
-     "shooting": {
-      "FG3Pct": 28.5714,
-      "RankFG3Pct": 316,
-      "FG2Pct": 48.3108,
-      "FTPct": 74.8092,
-      "F3GRate": 39.8374,
-      "RankF3GRate": 203,
-      "OppFG3Pct": 35.2697,
-      "RankOppFG3Pct": 271,
-      "BlockPct": 7.4205,
-      "StlRate": 0.1154,
-      "ARate": 47.7387
-     },
-     "size": {
-      "AvgHgt": 77.79,
-      "AvgHgtRank": 125,
-      "HgtEff": 0,
-      "Exp": 1.2156,
-      "ExpRank": 214,
-      "Bench": 29.46,
-      "Continuity": 0.6429
-     }
-    }
-   },
-   "players": null
-  },
   {
    "id": "d285f78d0152efe50fcb254597d94ed0",
    "priority": [
@@ -214,18 +28,18 @@
     "team": "Pacific",
     "team_bold": "\ud835\udc0f\ud835\udc1a\ud835\udc1c\ud835\udc22\ud835\udc1f\ud835\udc22\ud835\udc1c",
     "side": "away",
-    "market_line": 11.5,
+    "market_line": 11.0,
     "best": [
      11.5,
-     -106,
-     "LowVig.ag"
+     -118,
+     "BetMGM"
     ]
    },
    "models": {
     "torvik_line": 7.6,
-    "torvik_edge": 3.9,
+    "torvik_edge": 3.4,
     "kenpom_line": 9.0,
-    "kenpom_edge": 2.5,
+    "kenpom_edge": 2.0,
     "kenpom_source": "FanMatch",
     "torvik_total": 129.0,
     "kenpom_total": 133.0,
@@ -370,6 +184,192 @@
       "ExpRank": 166,
       "Bench": 32.48,
       "Continuity": 0.1179
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "edc532db4ca75d818e678db72499f3d0",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-06",
+   "tip_et": "Sun Dec 6, 1:00 PM ET",
+   "away": "American",
+   "home": "UCF",
+   "neutral": false,
+   "venue": {
+    "name": "Addition Financial Arena",
+    "city": "Orlando, FL",
+    "neutral": false,
+    "tv": [
+     "ESPN+",
+     "Patriot League TV"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Addition Financial Arena, Orlando, FL",
+   "pick": {
+    "team": "American",
+    "team_bold": "\ud835\udc00\ud835\udc26\ud835\udc1e\ud835\udc2b\ud835\udc22\ud835\udc1c\ud835\udc1a\ud835\udc27",
+    "side": "away",
+    "market_line": 15.0,
+    "best": [
+     15.5,
+     -118,
+     "BetRivers"
+    ]
+   },
+   "models": {
+    "torvik_line": 13.3,
+    "torvik_edge": 1.7,
+    "kenpom_line": 12.0,
+    "kenpom_edge": 3.0,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 156.0,
+    "kenpom_total": 154.0,
+    "market_total": null,
+    "torvik_tempo": 69.8,
+    "kenpom_tempo": 69.0,
+    "kenpom_home_win_prob": 87.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "American",
+    "hosts": [
+     "Cap (Canvas Capper)",
+     "Noah (B Nick)"
+    ],
+    "line": "+15.5",
+    "label": "2/3 lock: American"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "American",
+     "kenpom_url": "https://kenpom.com/team.php?team=American",
+     "record": "6-4",
+     "coach": "Duane Simpkins",
+     "conf": "PL",
+     "arena": "Bender Arena, Washington, DC",
+     "ratings": {
+      "AdjEM": -1.0831,
+      "RankAdjEM": 166,
+      "AdjOE": 107.155,
+      "RankAdjOE": 178,
+      "AdjDE": 108.238,
+      "RankAdjDE": 173,
+      "AdjTempo": 67.484,
+      "RankAdjTempo": 228,
+      "SOS": -0.8574,
+      "RankSOS": 195,
+      "Luck": 0.0656
+     },
+     "four_factors": {
+      "eFG_Pct": 51.2903,
+      "RankeFG_Pct": 175,
+      "TO_Pct": 17.2054,
+      "RankTO_Pct": 152,
+      "OR_Pct": 24.2857,
+      "RankOR_Pct": 337,
+      "FT_Rate": 43.2258,
+      "RankFT_Rate": 61,
+      "DeFG_Pct": 49.5127,
+      "RankDeFG_Pct": 133,
+      "DTO_Pct": 16.5372,
+      "RankDTO_Pct": 240,
+      "DOR_Pct": 31.9355,
+      "RankDOR_Pct": 193,
+      "DFT_Rate": 36.4522,
+      "RankDFT_Rate": 197
+     },
+     "shooting": {
+      "FG3Pct": 31.8627,
+      "RankFG3Pct": 214,
+      "FG2Pct": 54.023,
+      "FTPct": 76.6169,
+      "F3GRate": 43.871,
+      "RankF3GRate": 112,
+      "OppFG3Pct": 31.7949,
+      "RankOppFG3Pct": 144,
+      "BlockPct": 7.5472,
+      "StlRate": 0.0935,
+      "ARate": 39.3204
+     },
+     "size": {
+      "AvgHgt": 78.06,
+      "AvgHgtRank": 77,
+      "HgtEff": -0.93,
+      "Exp": 1.9087,
+      "ExpRank": 86,
+      "Bench": 30.64,
+      "Continuity": 0.7211
+     }
+    },
+    "home": {
+     "name": "UCF",
+     "kenpom_url": "https://kenpom.com/team.php?team=UCF",
+     "record": "6-3",
+     "coach": "Johnny Dawkins",
+     "conf": "B12",
+     "arena": "Addition Financial Arena, Orlando, FL",
+     "ratings": {
+      "AdjEM": 12.6484,
+      "RankAdjEM": 73,
+      "AdjOE": 117.219,
+      "RankAdjOE": 50,
+      "AdjDE": 104.57,
+      "RankAdjDE": 112,
+      "AdjTempo": 70.4146,
+      "RankAdjTempo": 79,
+      "SOS": -0.9724,
+      "RankSOS": 198,
+      "Luck": -0.0689
+     },
+     "four_factors": {
+      "eFG_Pct": 52.7223,
+      "RankeFG_Pct": 124,
+      "TO_Pct": 10.9437,
+      "RankTO_Pct": 1,
+      "OR_Pct": 27.5,
+      "RankOR_Pct": 292,
+      "FT_Rate": 42.6497,
+      "RankFT_Rate": 68,
+      "DeFG_Pct": 48.2727,
+      "RankDeFG_Pct": 92,
+      "DTO_Pct": 14.8522,
+      "RankDTO_Pct": 311,
+      "DOR_Pct": 33.3333,
+      "RankDOR_Pct": 231,
+      "DFT_Rate": 38.9091,
+      "RankDFT_Rate": 242
+     },
+     "shooting": {
+      "FG3Pct": 33.9713,
+      "RankFG3Pct": 149,
+      "FG2Pct": 53.8012,
+      "FTPct": 75.3191,
+      "F3GRate": 37.931,
+      "RankF3GRate": 249,
+      "OppFG3Pct": 30.3965,
+      "RankOppFG3Pct": 86,
+      "BlockPct": 10.2167,
+      "StlRate": 0.0875,
+      "ARate": 50.1961
+     },
+     "size": {
+      "AvgHgt": 77.91,
+      "AvgHgtRank": 106,
+      "HgtEff": 1.26,
+      "Exp": 2.2784,
+      "ExpRank": 36,
+      "Bench": 39.89,
+      "Continuity": 0.2884
      }
     }
    },
