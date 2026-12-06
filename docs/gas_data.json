@@ -1,6 +1,379 @@
 {
- "generated_utc": "2026-12-06T03:53+00:00",
+ "generated_utc": "2026-12-06T11:30+00:00",
  "max_games": 15,
  "omitted": 0,
- "games": []
+ "games": [
+  {
+   "id": "cd67126739aba270c411f512e4e082cb",
+   "priority": [
+    0,
+    1
+   ],
+   "date": "2026-12-06",
+   "tip_et": "Sun Dec 6, 2:00 PM ET",
+   "away": "Navy",
+   "home": "Air Force",
+   "neutral": false,
+   "venue": {
+    "name": "Clune Arena",
+    "city": "Colorado Springs, CO",
+    "neutral": false,
+    "tv": [
+     "MW+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Clune Arena, Colorado Springs, CO",
+   "pick": {
+    "team": "Air Force",
+    "team_bold": "\ud835\udc00\ud835\udc22\ud835\udc2b \ud835\udc05\ud835\udc28\ud835\udc2b\ud835\udc1c\ud835\udc1e",
+    "side": "home",
+    "market_line": -5.5,
+    "best": [
+     -5.0,
+     -116,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": -8.3,
+    "torvik_edge": 2.8,
+    "kenpom_line": -7.0,
+    "kenpom_edge": 1.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 151.3,
+    "kenpom_total": 151.0,
+    "market_total": null,
+    "torvik_tempo": 70.9,
+    "kenpom_tempo": 70.0,
+    "kenpom_home_win_prob": 73.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "home",
+    "team": "Air Force",
+    "hosts": [
+     "Colby",
+     "Noah (B Nick)",
+     "Cap (Canvas Capper)"
+    ],
+    "line": "-5.5",
+    "label": "3/3 lock: Air Force"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Navy",
+     "kenpom_url": "https://kenpom.com/team.php?team=Navy",
+     "record": "6-5",
+     "coach": "Jon Perry",
+     "conf": "PL",
+     "arena": "Alumni Hall, Annapolis, MD",
+     "ratings": {
+      "AdjEM": -16.8095,
+      "RankAdjEM": 337,
+      "AdjOE": 96.857,
+      "RankAdjOE": 334,
+      "AdjDE": 113.666,
+      "RankAdjDE": 307,
+      "AdjTempo": 64.4415,
+      "RankAdjTempo": 349,
+      "SOS": -7.5942,
+      "RankSOS": 336,
+      "Luck": 0.1747
+     },
+     "four_factors": {
+      "eFG_Pct": 43.1818,
+      "RankeFG_Pct": 342,
+      "TO_Pct": 19.648,
+      "RankTO_Pct": 280,
+      "OR_Pct": 29.697,
+      "RankOR_Pct": 246,
+      "FT_Rate": 34.5041,
+      "RankFT_Rate": 206,
+      "DeFG_Pct": 54.7325,
+      "RankDeFG_Pct": 307,
+      "DTO_Pct": 18.2692,
+      "RankDTO_Pct": 147,
+      "DOR_Pct": 29.9296,
+      "RankDOR_Pct": 123,
+      "DFT_Rate": 32.0988,
+      "RankDFT_Rate": 112
+     },
+     "shooting": {
+      "FG3Pct": 30.303,
+      "RankFG3Pct": 273,
+      "FG2Pct": 41.6084,
+      "FTPct": 67.0659,
+      "F3GRate": 40.9091,
+      "RankF3GRate": 175,
+      "OppFG3Pct": 37.3057,
+      "RankOppFG3Pct": 328,
+      "BlockPct": 9.215,
+      "StlRate": 0.0982,
+      "ARate": 47.486
+     },
+     "size": {
+      "AvgHgt": 75.53,
+      "AvgHgtRank": 362,
+      "HgtEff": -2.37,
+      "Exp": 1.3979,
+      "ExpRank": 172,
+      "Bench": 25.33,
+      "Continuity": 0.3965
+     }
+    },
+    "home": {
+     "name": "Air Force",
+     "kenpom_url": "https://kenpom.com/team.php?team=Air+Force",
+     "record": "5-4",
+     "coach": "Joe Crispin",
+     "conf": "MWC",
+     "arena": "Clune Arena, Colorado Springs, CO",
+     "ratings": {
+      "AdjEM": -11.3819,
+      "RankAdjEM": 301,
+      "AdjOE": 104.894,
+      "RankAdjOE": 221,
+      "AdjDE": 116.275,
+      "RankAdjDE": 343,
+      "AdjTempo": 73.7131,
+      "RankAdjTempo": 11,
+      "SOS": -5.5259,
+      "RankSOS": 304,
+      "Luck": 0.1418
+     },
+     "four_factors": {
+      "eFG_Pct": 46.1382,
+      "RankeFG_Pct": 307,
+      "TO_Pct": 15.0486,
+      "RankTO_Pct": 36,
+      "OR_Pct": 34.0491,
+      "RankOR_Pct": 115,
+      "FT_Rate": 53.252,
+      "RankFT_Rate": 5,
+      "DeFG_Pct": 56.3931,
+      "RankDeFG_Pct": 332,
+      "DTO_Pct": 17.8911,
+      "RankDTO_Pct": 167,
+      "DOR_Pct": 35.3952,
+      "RankDOR_Pct": 284,
+      "DFT_Rate": 29.1985,
+      "RankDFT_Rate": 57
+     },
+     "shooting": {
+      "FG3Pct": 28.5714,
+      "RankFG3Pct": 316,
+      "FG2Pct": 48.3108,
+      "FTPct": 74.8092,
+      "F3GRate": 39.8374,
+      "RankF3GRate": 203,
+      "OppFG3Pct": 35.2697,
+      "RankOppFG3Pct": 271,
+      "BlockPct": 7.4205,
+      "StlRate": 0.1154,
+      "ARate": 47.7387
+     },
+     "size": {
+      "AvgHgt": 77.79,
+      "AvgHgtRank": 125,
+      "HgtEff": 0,
+      "Exp": 1.2156,
+      "ExpRank": 214,
+      "Bench": 29.46,
+      "Continuity": 0.6429
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "d285f78d0152efe50fcb254597d94ed0",
+   "priority": [
+    0,
+    1
+   ],
+   "date": "2026-12-06",
+   "tip_et": "Sun Dec 6, 4:00 PM ET",
+   "away": "Pacific",
+   "home": "Stanford",
+   "neutral": false,
+   "venue": {
+    "name": "Maples Pavilion",
+    "city": "Stanford, CA",
+    "neutral": false,
+    "tv": [
+     "ACCNX"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Maples Pavilion, Stanford, CA",
+   "pick": {
+    "team": "Pacific",
+    "team_bold": "\ud835\udc0f\ud835\udc1a\ud835\udc1c\ud835\udc22\ud835\udc1f\ud835\udc22\ud835\udc1c",
+    "side": "away",
+    "market_line": 11.5,
+    "best": [
+     11.5,
+     -106,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": 7.6,
+    "torvik_edge": 3.9,
+    "kenpom_line": 9.0,
+    "kenpom_edge": 2.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 129.0,
+    "kenpom_total": 133.0,
+    "market_total": null,
+    "torvik_tempo": 62.0,
+    "kenpom_tempo": 63.0,
+    "kenpom_home_win_prob": 79.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "away",
+    "team": "Pacific",
+    "hosts": [
+     "Colby",
+     "Cap (Canvas Capper)",
+     "Noah (B Nick)"
+    ],
+    "line": "+11.5",
+    "label": "3/3 lock: Pacific"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Pacific",
+     "kenpom_url": "https://kenpom.com/team.php?team=Pacific",
+     "record": "7-3",
+     "coach": "Dave Smart",
+     "conf": "WCC",
+     "arena": "Spanos Center, Stockton, CA",
+     "ratings": {
+      "AdjEM": 1.9666,
+      "RankAdjEM": 133,
+      "AdjOE": 108.175,
+      "RankAdjOE": 153,
+      "AdjDE": 106.209,
+      "RankAdjDE": 134,
+      "AdjTempo": 65.0393,
+      "RankAdjTempo": 337,
+      "SOS": -5.2178,
+      "RankSOS": 298,
+      "Luck": -0.0177
+     },
+     "four_factors": {
+      "eFG_Pct": 52.5,
+      "RankeFG_Pct": 130,
+      "TO_Pct": 19.1471,
+      "RankTO_Pct": 257,
+      "OR_Pct": 37.037,
+      "RankOR_Pct": 54,
+      "FT_Rate": 26.087,
+      "RankFT_Rate": 341,
+      "DeFG_Pct": 47.1111,
+      "RankDeFG_Pct": 64,
+      "DTO_Pct": 16.246,
+      "RankDTO_Pct": 251,
+      "DOR_Pct": 30.4054,
+      "RankDOR_Pct": 141,
+      "DFT_Rate": 34.6667,
+      "RankDFT_Rate": 158
+     },
+     "shooting": {
+      "FG3Pct": 36.1111,
+      "RankFG3Pct": 74,
+      "FG2Pct": 51.4286,
+      "FTPct": 70,
+      "F3GRate": 39.1304,
+      "RankF3GRate": 224,
+      "OppFG3Pct": 31.6327,
+      "RankOppFG3Pct": 128,
+      "BlockPct": 6.6929,
+      "StlRate": 0.089,
+      "ARate": 55.0239
+     },
+     "size": {
+      "AvgHgt": 77.47,
+      "AvgHgtRank": 173,
+      "HgtEff": -1.08,
+      "Exp": 2.0007,
+      "ExpRank": 71,
+      "Bench": 19.15,
+      "Continuity": 0.085
+     }
+    },
+    "home": {
+     "name": "Stanford",
+     "kenpom_url": "https://kenpom.com/team.php?team=Stanford",
+     "record": "6-4",
+     "coach": "Kyle Smith",
+     "conf": "ACC",
+     "arena": "Maples Pavilion, Stanford, CA",
+     "ratings": {
+      "AdjEM": 11.4095,
+      "RankAdjEM": 84,
+      "AdjOE": 110.732,
+      "RankAdjOE": 121,
+      "AdjDE": 99.3222,
+      "RankAdjDE": 45,
+      "AdjTempo": 65.5472,
+      "RankAdjTempo": 318,
+      "SOS": 1.0492,
+      "RankSOS": 152,
+      "Luck": -0.1288
+     },
+     "four_factors": {
+      "eFG_Pct": 51.6129,
+      "RankeFG_Pct": 164,
+      "TO_Pct": 17.9222,
+      "RankTO_Pct": 196,
+      "OR_Pct": 32,
+      "RankOR_Pct": 178,
+      "FT_Rate": 29.202,
+      "RankFT_Rate": 307,
+      "DeFG_Pct": 47.9964,
+      "RankDeFG_Pct": 86,
+      "DTO_Pct": 18.7964,
+      "RankDTO_Pct": 119,
+      "DOR_Pct": 27.2997,
+      "RankDOR_Pct": 48,
+      "DFT_Rate": 37.1585,
+      "RankDFT_Rate": 212
+     },
+     "shooting": {
+      "FG3Pct": 30.1255,
+      "RankFG3Pct": 278,
+      "FG2Pct": 56,
+      "FTPct": 76.1628,
+      "F3GRate": 40.5773,
+      "RankF3GRate": 183,
+      "OppFG3Pct": 29.5699,
+      "RankOppFG3Pct": 58,
+      "BlockPct": 8.2645,
+      "StlRate": 0.1239,
+      "ARate": 54.8507
+     },
+     "size": {
+      "AvgHgt": 78.49,
+      "AvgHgtRank": 40,
+      "HgtEff": 0.55,
+      "Exp": 1.4295,
+      "ExpRank": 166,
+      "Bench": 32.48,
+      "Continuity": 0.1179
+     }
+    }
+   },
+   "players": null
+  }
+ ]
 }

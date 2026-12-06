@@ -1,113 +1,192 @@
-🏀 CBB SCREENER · Sat Dec 5
-12 plays · 0 with podcast lock · 3 conf home dogs
+🏀 CBB SCREENER · Sun Dec 6
+11 plays · 2 with podcast lock · 3 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (12)
-Both models 1.5+ off · ★ = both 3+
+🔥 TOP PLAYS — models + podcast lock
 ────────────────────────
-★ 𝐕𝐞𝐫𝐦𝐨𝐧𝐭 +32.5
-   at Florida · Sun 12:00 PM
-   Best +33.5 (-115) BetRivers
-   Torvik +28.6 (edge 3.9)
-   KenPom +27.9 (edge 4.6)
-
-★ 𝐂𝐚𝐧𝐢𝐬𝐢𝐮𝐬 +3.5
-   vs Mount St. Mary's (home) · Sun 1:00 PM
-   Best +4 (-114) LowVig.ag
-   Torvik -0.6 (edge 4.1)
-   KenPom -0.1 (edge 3.6)
-
-★ 𝐋𝐞 𝐌𝐨𝐲𝐧𝐞 +26
-   at Clemson · Sun 1:00 PM
-   Best +26.5 (-110) FanDuel
-   Torvik +20.5 (edge 5.7)
-   KenPom +17.5 (edge 8.8)
-
-★ 𝐅𝐚𝐢𝐫𝐟𝐢𝐞𝐥𝐝 +7.5
-   at Merrimack · Sun 1:00 PM
-   Best +7.5 (-102) FanDuel
-   Torvik +3.9 (edge 3.6)
-   KenPom +4.2 (edge 3.3)
-
-★ 𝐓𝐮𝐥𝐚𝐧𝐞 -4.5
-   vs Louisiana (home) · Sun 2:00 PM
-   Best -4.5 (-106) LowVig.ag
-   Torvik -7.6 (edge 3.1)
-   KenPom -7.5 (edge 3.0)
-
-★ 𝐌𝐢𝐬𝐬𝐢𝐬𝐬𝐢𝐩𝐩𝐢 𝐕𝐚𝐥𝐥𝐞𝐲 𝐒𝐭. +26
-   at North Texas · Sun 4:00 PM
-   Best +26.5 (-110) FanDuel
-   Torvik +18.0 (edge 8.0)
-   KenPom +20.8 (edge 5.2)
-
-𝐀𝐦𝐞𝐫𝐢𝐜𝐚𝐧 +15
-   at UCF · Sun 1:00 PM
-   Best +15.5 (-110) FanDuel
-   Torvik +13.3 (edge 1.7)
-   KenPom +12.6 (edge 2.4)
-
-𝐌𝐚𝐬𝐬𝐚𝐜𝐡𝐮𝐬𝐞𝐭𝐭𝐬 +11.5
-   vs Wake Forest (neutral) · Sun 1:00 PM
-   Best +11.5 (-105) Bovada
-   Torvik +6.1 (edge 5.4)
-   KenPom +8.9 (edge 2.6)
-
-𝐀𝐫𝐤𝐚𝐧𝐬𝐚𝐬 𝐏𝐢𝐧𝐞 𝐁𝐥𝐮𝐟𝐟 +49.5
-   at Texas A&M · Sun 4:00 PM
-   Best +49.5 (-106) LowVig.ag
-   Torvik +46.7 (edge 2.8)
-   KenPom +42.6 (edge 6.9)
-
-𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐊𝐞𝐧𝐭𝐮𝐜𝐤𝐲 +30
-   at Auburn · Sun 4:00 PM
-   Best +30.5 (-105) BetMGM
-   Torvik +27.8 (edge 2.2)
-   KenPom +25.3 (edge 4.7)
-
-𝐌𝐮𝐫𝐫𝐚𝐲 𝐒𝐭. -8
-   vs Georgia Tech (neutral) · Sun 4:00 PM
-   Best -7.5 (-117) DraftKings
-   Torvik -9.6 (edge 1.6)
-   KenPom -10.0 (edge 2.0)
+𝐀𝐢𝐫 𝐅𝐨𝐫𝐜𝐞 -5.5
+   vs Navy (home) · Sun 2:00 PM
+   Best -5 (-116) LowVig.ag
+   Torvik -8.3 (edge 2.8)
+   KenPom -7.0 (edge 1.5)
+   🎙 Podcast AGREES: 3/3 lock Air Force
 
 𝐏𝐚𝐜𝐢𝐟𝐢𝐜 +11.5
    at Stanford · Sun 4:00 PM
    Best +11.5 (-106) LowVig.ag
-   Torvik +7.8 (edge 3.7)
-   KenPom +8.8 (edge 2.7)
+   Torvik +7.6 (edge 3.9)
+   KenPom +9.0 (edge 2.5)
+   🎙 Podcast AGREES: 3/3 lock Pacific
+
+────────────────────────
+📊 OTHER PLAYS (9)
+Both models 1.5+ off · ★ = both 3+
+────────────────────────
+★ 𝐕𝐞𝐫𝐦𝐨𝐧𝐭 +32.5
+   at Florida · Sun 12:00 PM
+   Best +32.5 (-104) FanDuel
+   Torvik +28.8 (edge 3.7)
+   KenPom +27.0 (edge 5.5)
+
+★ 𝐂𝐚𝐧𝐢𝐬𝐢𝐮𝐬 +5
+   vs Mount St. Mary's (home) · Sun 1:00 PM
+   Best +5.5 (-120) FanDuel
+   Torvik -0.8 (edge 5.5)
+   KenPom +1.0 (edge 3.8)
+
+★ 𝐋𝐞 𝐌𝐨𝐲𝐧𝐞 +26.5
+   at Clemson · Sun 1:00 PM
+   Best +26.5 (-106) LowVig.ag
+   Torvik +20.4 (edge 6.1)
+   KenPom +18.0 (edge 8.5)
+
+★ 𝐅𝐚𝐢𝐫𝐟𝐢𝐞𝐥𝐝 +7.5
+   at Merrimack · Sun 1:00 PM
+   Best +7.5 (-106) LowVig.ag
+   Torvik +4.1 (edge 3.4)
+   KenPom +3.0 (edge 4.5)
+
+★ 𝐌𝐚𝐬𝐬𝐚𝐜𝐡𝐮𝐬𝐞𝐭𝐭𝐬 +11.5
+   vs Wake Forest (neutral) · Sun 1:00 PM
+   Best +11.5 (-106) LowVig.ag
+   Torvik +6.3 (edge 5.2)
+   KenPom +7.0 (edge 4.5)
+
+★ 𝐌𝐢𝐬𝐬𝐢𝐬𝐬𝐢𝐩𝐩𝐢 𝐕𝐚𝐥𝐥𝐞𝐲 𝐒𝐭. +26.5
+   at North Texas · Sun 4:00 PM
+   Best +26.5 (-114) BetRivers
+   Torvik +18.4 (edge 8.1)
+   KenPom +21.0 (edge 5.5)
+   🎙 Podcast OPPOSES: 2/3 lock North Texas
+
+𝐓𝐮𝐥𝐚𝐧𝐞 -4.5
+   vs Louisiana (home) · Sun 2:00 PM
+   Best -4.5 (-106) LowVig.ag
+   Torvik -7.3 (edge 2.8)
+   KenPom -7.0 (edge 2.5)
+   🎙 Podcast OPPOSES: 2/3 lock Louisiana
+
+𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐊𝐞𝐧𝐭𝐮𝐜𝐤𝐲 +30
+   at Auburn · Sun 4:00 PM
+   Best +30.5 (-110) BetMGM
+   Torvik +28.0 (edge 2.3)
+   KenPom +27.0 (edge 3.2)
+
+𝐉𝐚𝐜𝐤𝐬𝐨𝐧𝐯𝐢𝐥𝐥𝐞 𝐒𝐭. -2
+   vs Louisiana Tech (home) · Sun 4:00 PM
+   Best -1.5 (-120) FanDuel
+   Torvik -4.1 (edge 2.1)
+   KenPom -4.0 (edge 2.0)
+
+────────────────────────
+🎙 PODCAST LOCKS (13)
+────────────────────────
+3/3 lock: Tennessee Martin +14
+   Sun 12:00 PM · models: Torvik -0.5, KenPom +1.0
+
+3/3 lock: Northeastern +1
+   Sun 1:00 PM · models: Torvik +0.5, KenPom -1.8
+
+3/3 lock: Air Force -5.5
+   Sun 2:00 PM · ✅ models agree
+
+3/3 lock: Central Connecticut +4.5
+   Sun 3:30 PM · models: Torvik +0.1, KenPom +0.5
+
+3/3 lock: Pacific +11.5
+   Sun 4:00 PM · ✅ models agree
+
+2/3 lock: Maryland +7.5
+   Sun 12:00 PM · models: Torvik -0.7, KenPom -2.5
+
+2/3 lock: American +14.5
+   Sun 1:00 PM · models: Torvik +1.2, KenPom +2.5
+
+2/3 lock: Iona -5
+   Sun 1:00 PM · models: Torvik -1.7, KenPom +1.2
+
+2/3 lock: Charleston +1.5
+   Sun 2:00 PM · models: Torvik +0.0, KenPom -1.5
+
+2/3 lock: Louisiana +4.5
+   Sun 2:00 PM · ❌ models on other side
+
+2/3 lock: North Carolina -6.5
+   Sun 3:00 PM · models: Torvik +1.6, KenPom +0.5
+
+2/3 lock: North Texas -26.5
+   Sun 4:00 PM · ❌ models on other side
+
+2/3 lock: Tennessee -5
+   Sun 7:00 PM · models: Torvik -0.9, KenPom +2.0
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (3)
 ────────────────────────
 Mount St. Mary's at Canisius (MC)
-   Sun 1:00 PM · Canisius +3.5
-   ML: Mount St. Mary's -162 / Canisius +135
+   Sun 1:00 PM · Canisius +5
+   ML: Mount St. Mary's -210 / Canisius +172
 
 Siena at Quinnipiac (MC)
-   Sun 2:00 PM · Quinnipiac +3
-   ML: Siena -150 / Quinnipiac +130
+   Sun 2:00 PM · Quinnipiac +3.5
+   ML: Siena -166 / Quinnipiac +141
 
 Sacred Heart at Saint Peter's (MC)
-   Sun 2:00 PM · Saint Peter's +1.5
-   ML: Sacred Heart -115 / Saint Peter's -105
+   Sun 2:00 PM · Saint Peter's +1
+   ML: Sacred Heart -115 / Saint Peter's -106
 
 ────────────────────────
 📈 RESULTS
 ────────────────────────
-Season: 256-231 · +1.70u
-Since 11/15/2026: 195-158-3 (55%) · +19.26u
-GAS games since 11/17/2026: 36-25 (59%) · +7.72u
-   3/3 lock: 10-9 (53%) · +0.09u
+Season: 275-253 · -3.02u
+Since 11/15/2026: 214-180-3 (54%) · +14.53u
+GAS games since 11/17/2026: 41-27 (60%) · +10.27u
+   3/3 lock: 12-9 (57%) · +1.91u
    2/2 agree: 13-5 (72%) · +6.82u
-   2/3 lock: 13-11 (54%) · +0.82u
-Yesterday: 3-2 · +0.73u
-✅ Harvard +32.5 (46-78)
-✅ Fairleigh Dickinson +1.5 (74-78)
-✅ Seton Hall -8.75 (57-72)
-❌ Florida A&M +6.5 (59-70) · 🎙 vs 2/2 agree
-❌ Marist -2.5 (63-54) · 🎙 2/2 agree
+   2/3 lock: 16-13 (55%) · +1.54u
+Yesterday: 19-22 · -4.73u
+❌ Louisville -3.5 (74-91)
+❌ Creighton +1.5 (78-73)
+❌ Gonzaga +1.5 (81-89)
+✅ Rhode Island +5.5 (71-75) · 🎙 2/3 lock
+✅ Appalachian St. +17.5 (65-76) · 🎙 3/3 lock
+❌ Detroit Mercy +4 (69-63)
+❌ Maine +5.5 (65-50)
+✅ Delaware +1.5 (58-76)
+❌ Wright St. -5.5 (75-83)
+✅ Hofstra +25.5 (63-86) · 🎙 2/3 lock
+❌ Lindenwood +0 (84-71)
+✅ New Mexico St. +19 (64-72) · 🎙 2/3 lock
+❌ Washington +1 (67-76) · 🎙 2/3 lock
+✅ Oral Roberts +23.5 (69-80)
+❌ Northwestern +14.5 (57-91) · 🎙 vs 2/3 lock
+✅ New Hampshire +9 (77-80)
+✅ Penn +0.75 (88-94)
+❌ Stetson +36.5 (61-102)
+❌ Troy +1.5 (84-75) · 🎙 vs 2/3 lock
+❌ Texas St. +21.75 (51-73) · 🎙 vs 2/3 lock
+❌ Florida A&M +19 (93-56)
+❌ New Orleans +3.25 (78-73)
+✅ UMass Lowell +17.5 (59-75)
+✅ Northwestern St. +13.5 (70-69)
+✅ Saint Joseph's +9.5 (74-68)
+❌ San Jose St. +2.5 (73-62)
+❌ Dayton +10.5 (81-95)
+❌ Western Michigan -0 (64-84)
+✅ La Salle -1 (74-64)
+❌ Oregon +4.5 (81-75) · 🎙 2/3 lock
+❌ Bethune Cookman +6.5 (74-86)
+✅ Florida Gulf Coast +9 (67-75)
+❌ Oklahoma +2 (59-54)
+✅ Chicago St. +15.5 (54-63)
+✅ IU Indy +1 (101-104)
+❌ Central Michigan +3.5 (91-77)
+❌ Toledo -1.5 (72-56) · 🎙 vs 3/3 lock
+✅ Cincinnati -3.5 (81-95) · 🎙 3/3 lock
+✅ UC Santa Barbara -11 (56-72)
+✅ UNC Wilmington -5.5 (77-87)
+✅ UC Irvine -6.5 (57-77)
 
 Notes:
 • Unmatched game: Arkansas-Little Rock Trojans at Arkansas St Red Wolves (add to data/aliases.json if needed)
