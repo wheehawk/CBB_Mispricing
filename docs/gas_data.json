@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T16:02+00:00",
+ "generated_utc": "2026-12-06T19:11+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -31,8 +31,8 @@
     "market_line": 11.0,
     "best": [
      11.5,
-     -118,
-     "BetMGM"
+     -110,
+     "Bovada"
     ]
    },
    "models": {
@@ -72,33 +72,33 @@
      "conf": "WCC",
      "arena": "Spanos Center, Stockton, CA",
      "ratings": {
-      "AdjEM": 1.9666,
+      "AdjEM": 1.9681,
       "RankAdjEM": 133,
-      "AdjOE": 108.175,
-      "RankAdjOE": 153,
-      "AdjDE": 106.209,
+      "AdjOE": 108.018,
+      "RankAdjOE": 154,
+      "AdjDE": 106.05,
       "RankAdjDE": 134,
-      "AdjTempo": 65.0393,
-      "RankAdjTempo": 337,
-      "SOS": -5.2178,
-      "RankSOS": 298,
+      "AdjTempo": 64.9587,
+      "RankAdjTempo": 338,
+      "SOS": -5.2134,
+      "RankSOS": 297,
       "Luck": -0.0177
      },
      "four_factors": {
       "eFG_Pct": 52.5,
-      "RankeFG_Pct": 130,
+      "RankeFG_Pct": 129,
       "TO_Pct": 19.1471,
       "RankTO_Pct": 257,
       "OR_Pct": 37.037,
       "RankOR_Pct": 54,
       "FT_Rate": 26.087,
-      "RankFT_Rate": 341,
+      "RankFT_Rate": 340,
       "DeFG_Pct": 47.1111,
       "RankDeFG_Pct": 64,
       "DTO_Pct": 16.246,
       "RankDTO_Pct": 251,
       "DOR_Pct": 30.4054,
-      "RankDOR_Pct": 141,
+      "RankDOR_Pct": 140,
       "DFT_Rate": 34.6667,
       "RankDFT_Rate": 158
      },
@@ -108,9 +108,9 @@
       "FG2Pct": 51.4286,
       "FTPct": 70,
       "F3GRate": 39.1304,
-      "RankF3GRate": 224,
+      "RankF3GRate": 223,
       "OppFG3Pct": 31.6327,
-      "RankOppFG3Pct": 128,
+      "RankOppFG3Pct": 129,
       "BlockPct": 6.6929,
       "StlRate": 0.089,
       "ARate": 55.0239
@@ -133,21 +133,21 @@
      "conf": "ACC",
      "arena": "Maples Pavilion, Stanford, CA",
      "ratings": {
-      "AdjEM": 11.4095,
+      "AdjEM": 11.4109,
       "RankAdjEM": 84,
-      "AdjOE": 110.732,
+      "AdjOE": 110.574,
       "RankAdjOE": 121,
-      "AdjDE": 99.3222,
+      "AdjDE": 99.1633,
       "RankAdjDE": 45,
-      "AdjTempo": 65.5472,
+      "AdjTempo": 65.4663,
       "RankAdjTempo": 318,
-      "SOS": 1.0492,
-      "RankSOS": 152,
+      "SOS": 1.05,
+      "RankSOS": 153,
       "Luck": -0.1288
      },
      "four_factors": {
       "eFG_Pct": 51.6129,
-      "RankeFG_Pct": 164,
+      "RankeFG_Pct": 163,
       "TO_Pct": 17.9222,
       "RankTO_Pct": 196,
       "OR_Pct": 32,
@@ -155,7 +155,7 @@
       "FT_Rate": 29.202,
       "RankFT_Rate": 307,
       "DeFG_Pct": 47.9964,
-      "RankDeFG_Pct": 86,
+      "RankDeFG_Pct": 88,
       "DTO_Pct": 18.7964,
       "RankDTO_Pct": 119,
       "DOR_Pct": 27.2997,
@@ -184,192 +184,6 @@
       "ExpRank": 166,
       "Bench": 32.48,
       "Continuity": 0.1179
-     }
-    }
-   },
-   "players": null
-  },
-  {
-   "id": "edc532db4ca75d818e678db72499f3d0",
-   "priority": [
-    1,
-    1
-   ],
-   "date": "2026-12-06",
-   "tip_et": "Sun Dec 6, 1:00 PM ET",
-   "away": "American",
-   "home": "UCF",
-   "neutral": false,
-   "venue": {
-    "name": "Addition Financial Arena",
-    "city": "Orlando, FL",
-    "neutral": false,
-    "tv": [
-     "ESPN+",
-     "Patriot League TV"
-    ],
-    "note": ""
-   },
-   "home_arena_kenpom": "Addition Financial Arena, Orlando, FL",
-   "pick": {
-    "team": "American",
-    "team_bold": "\ud835\udc00\ud835\udc26\ud835\udc1e\ud835\udc2b\ud835\udc22\ud835\udc1c\ud835\udc1a\ud835\udc27",
-    "side": "away",
-    "market_line": 15.0,
-    "best": [
-     15.5,
-     -118,
-     "BetRivers"
-    ]
-   },
-   "models": {
-    "torvik_line": 13.3,
-    "torvik_edge": 1.7,
-    "kenpom_line": 12.0,
-    "kenpom_edge": 3.0,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 156.0,
-    "kenpom_total": 154.0,
-    "market_total": null,
-    "torvik_tempo": 69.8,
-    "kenpom_tempo": 69.0,
-    "kenpom_home_win_prob": 87.0
-   },
-   "flagged": true,
-   "star": false,
-   "podcast": {
-    "category": "2/3 lock",
-    "side": "away",
-    "team": "American",
-    "hosts": [
-     "Cap (Canvas Capper)",
-     "Noah (B Nick)"
-    ],
-    "line": "+15.5",
-    "label": "2/3 lock: American"
-   },
-   "label": "KenPom and Torvik mispriced and a double lock per TCE",
-   "teams": {
-    "away": {
-     "name": "American",
-     "kenpom_url": "https://kenpom.com/team.php?team=American",
-     "record": "6-4",
-     "coach": "Duane Simpkins",
-     "conf": "PL",
-     "arena": "Bender Arena, Washington, DC",
-     "ratings": {
-      "AdjEM": -1.0831,
-      "RankAdjEM": 166,
-      "AdjOE": 107.155,
-      "RankAdjOE": 178,
-      "AdjDE": 108.238,
-      "RankAdjDE": 173,
-      "AdjTempo": 67.484,
-      "RankAdjTempo": 228,
-      "SOS": -0.8574,
-      "RankSOS": 195,
-      "Luck": 0.0656
-     },
-     "four_factors": {
-      "eFG_Pct": 51.2903,
-      "RankeFG_Pct": 175,
-      "TO_Pct": 17.2054,
-      "RankTO_Pct": 152,
-      "OR_Pct": 24.2857,
-      "RankOR_Pct": 337,
-      "FT_Rate": 43.2258,
-      "RankFT_Rate": 61,
-      "DeFG_Pct": 49.5127,
-      "RankDeFG_Pct": 133,
-      "DTO_Pct": 16.5372,
-      "RankDTO_Pct": 240,
-      "DOR_Pct": 31.9355,
-      "RankDOR_Pct": 193,
-      "DFT_Rate": 36.4522,
-      "RankDFT_Rate": 197
-     },
-     "shooting": {
-      "FG3Pct": 31.8627,
-      "RankFG3Pct": 214,
-      "FG2Pct": 54.023,
-      "FTPct": 76.6169,
-      "F3GRate": 43.871,
-      "RankF3GRate": 112,
-      "OppFG3Pct": 31.7949,
-      "RankOppFG3Pct": 144,
-      "BlockPct": 7.5472,
-      "StlRate": 0.0935,
-      "ARate": 39.3204
-     },
-     "size": {
-      "AvgHgt": 78.06,
-      "AvgHgtRank": 77,
-      "HgtEff": -0.93,
-      "Exp": 1.9087,
-      "ExpRank": 86,
-      "Bench": 30.64,
-      "Continuity": 0.7211
-     }
-    },
-    "home": {
-     "name": "UCF",
-     "kenpom_url": "https://kenpom.com/team.php?team=UCF",
-     "record": "6-3",
-     "coach": "Johnny Dawkins",
-     "conf": "B12",
-     "arena": "Addition Financial Arena, Orlando, FL",
-     "ratings": {
-      "AdjEM": 12.6484,
-      "RankAdjEM": 73,
-      "AdjOE": 117.219,
-      "RankAdjOE": 50,
-      "AdjDE": 104.57,
-      "RankAdjDE": 112,
-      "AdjTempo": 70.4146,
-      "RankAdjTempo": 79,
-      "SOS": -0.9724,
-      "RankSOS": 198,
-      "Luck": -0.0689
-     },
-     "four_factors": {
-      "eFG_Pct": 52.7223,
-      "RankeFG_Pct": 124,
-      "TO_Pct": 10.9437,
-      "RankTO_Pct": 1,
-      "OR_Pct": 27.5,
-      "RankOR_Pct": 292,
-      "FT_Rate": 42.6497,
-      "RankFT_Rate": 68,
-      "DeFG_Pct": 48.2727,
-      "RankDeFG_Pct": 92,
-      "DTO_Pct": 14.8522,
-      "RankDTO_Pct": 311,
-      "DOR_Pct": 33.3333,
-      "RankDOR_Pct": 231,
-      "DFT_Rate": 38.9091,
-      "RankDFT_Rate": 242
-     },
-     "shooting": {
-      "FG3Pct": 33.9713,
-      "RankFG3Pct": 149,
-      "FG2Pct": 53.8012,
-      "FTPct": 75.3191,
-      "F3GRate": 37.931,
-      "RankF3GRate": 249,
-      "OppFG3Pct": 30.3965,
-      "RankOppFG3Pct": 86,
-      "BlockPct": 10.2167,
-      "StlRate": 0.0875,
-      "ARate": 50.1961
-     },
-     "size": {
-      "AvgHgt": 77.91,
-      "AvgHgtRank": 106,
-      "HgtEff": 1.26,
-      "Exp": 2.2784,
-      "ExpRank": 36,
-      "Bench": 39.89,
-      "Continuity": 0.2884
      }
     }
    },
