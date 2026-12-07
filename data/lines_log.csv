@@ -7174,3 +7174,17 @@ run_utc,event_id,start_utc,away,home,neutral,spread,total,torvik_margin,torvik_t
 2026-12-07T11:20+00:00,4fb2738f150f4323a6a79052ddacebed,2026-12-08T00:30:00+00:00,Texas A&M-CC Islanders,New Orleans Privateers,0,3.5,,-2.86,148.26,-5.0,151.0,FanMatch,7
 2026-12-07T11:20+00:00,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00+00:00,William & Mary Tribe,Ole Miss Rebels,0,-21.5,,21.41,157.34,21.0,153.0,FanMatch,8
 2026-12-07T11:20+00:00,ccb45767b884d18d5aae1766d223d6c6,2026-12-08T02:00:00+00:00,Alabama St Hornets,Oklahoma Sooners,0,-25.5,,17.64,141.12,18.0,142.0,FanMatch,7
+2026-12-07T15:59+00:00,2f275c75414426ed5db5720c268f58fc,2026-12-08T00:00:00+00:00,Alabama A&M Bulldogs,Mississippi St Bulldogs,0,-25.75,,19.8,144.72,19.0,143.0,FanMatch,7
+2026-12-07T15:59+00:00,cef70db873bd2fe3dfc718fde3063e2c,2026-12-08T00:00:00+00:00,Mercyhurst Lakers,Coppin St Eagles,0,2.5,,0.89,129.29,-1.0,129.0,FanMatch,7
+2026-12-07T15:59+00:00,876318ad8ea8796a9008b8d2da635c7d,2026-12-08T00:00:00+00:00,East Texas A&M Lions,Lamar Cardinals,0,-11.0,,10.04,153.63,9.0,151.0,FanMatch,7
+2026-12-07T15:59+00:00,de9ed11fb8698d10e806fb10858a5b7e,2026-12-08T00:00:00+00:00,Fairleigh Dickinson Knights,Fordham Rams,0,-17.0,,12.8,138.1,12.0,136.0,FanMatch,7
+2026-12-07T15:59+00:00,4954a86f1ab3bf47807680c44f4e4e28,2026-12-08T00:00:00+00:00,Houston Christian Huskies,SE Louisiana Lions,0,1.5,,0.22,144.04,-2.0,142.0,FanMatch,7
+2026-12-07T15:59+00:00,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00+00:00,Indiana Hoosiers,Iowa Hawkeyes,0,-1.5,,1.79,139.45,3.0,143.0,FanMatch,9
+2026-12-07T15:59+00:00,23e4cc35a26caa465383277d83270926,2026-12-08T00:00:00+00:00,Pennsylvania Quakers,Lafayette Leopards,0,4.0,,-6.04,153.08,-6.0,154.0,FanMatch,7
+2026-12-07T15:59+00:00,5cd3a4998e557df614e77d977783306e,2026-12-08T00:00:00+00:00,NJIT Highlanders,Seton Hall Pirates,0,-25.5,,24.18,136.5,26.0,136.0,FanMatch,7
+2026-12-07T15:59+00:00,de448c5be050e1d5b535f85ec5e00c58,2026-12-08T00:00:00+00:00,North Carolina Central Eagles,VCU Rams,0,-30.5,,27.31,138.27,26.0,138.0,FanMatch,7
+2026-12-07T15:59+00:00,5b32725c4fde9ebceda358187694085e,2026-12-08T00:30:00+00:00,Florida Gulf Coast Eagles,Loyola Marymount Lions,0,-7.5,,8.76,146.09,6.0,148.0,FanMatch,7
+2026-12-07T15:59+00:00,6bba72706477961301f1266ebd9b93ec,2026-12-08T00:30:00+00:00,Incarnate Word Cardinals,McNeese Cowboys,0,-17.5,,20.45,144.08,17.0,145.0,FanMatch,7
+2026-12-07T15:59+00:00,4fb2738f150f4323a6a79052ddacebed,2026-12-08T00:30:00+00:00,Texas A&M-CC Islanders,New Orleans Privateers,0,3.5,,-2.86,148.26,-5.0,151.0,FanMatch,7
+2026-12-07T15:59+00:00,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00+00:00,William & Mary Tribe,Ole Miss Rebels,0,-21.5,,21.41,157.34,21.0,153.0,FanMatch,8
+2026-12-07T15:59+00:00,ccb45767b884d18d5aae1766d223d6c6,2026-12-08T02:00:00+00:00,Alabama St Hornets,Oklahoma Sooners,0,-24.5,,17.64,141.12,18.0,142.0,FanMatch,7

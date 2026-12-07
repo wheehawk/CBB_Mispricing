@@ -1,59 +1,65 @@
 🏀 CBB SCREENER · Mon Dec 7
-5 plays · 0 with podcast lock · 2 conf home dogs
+6 plays · 0 with podcast lock · 2 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (5)
+📊 PLAYS (6)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐀&𝐌 +26
    at Mississippi St. · Mon 7:00 PM
-   Best +26.5 (-110) BetRivers
-   Torvik +19.8 (edge 6.5)
-   KenPom +19.0 (edge 7.2)
+   Best +26 (-108) LowVig.ag
+   Torvik +19.8 (edge 6.0)
+   KenPom +19.0 (edge 6.8)
 
-★ 𝐍𝐨𝐫𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 +31.5
+★ 𝐅𝐚𝐢𝐫𝐥𝐞𝐢𝐠𝐡 𝐃𝐢𝐜𝐤𝐢𝐧𝐬𝐨𝐧 +17
+   at Fordham · Mon 7:00 PM
+   Best +17.5 (-118) DraftKings
+   Torvik +12.8 (edge 4.2)
+   KenPom +12.0 (edge 5.0)
+
+★ 𝐍𝐨𝐫𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 +30.5
    at VCU · Mon 7:00 PM
-   Best +31.5 (-106) LowVig.ag
-   Torvik +27.3 (edge 4.2)
-   KenPom +26.0 (edge 5.5)
+   Best +30.5 (-108) LowVig.ag
+   Torvik +27.3 (edge 3.2)
+   KenPom +26.0 (edge 4.5)
 
-★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +25.5
+★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +24.5
    at Oklahoma · Mon 9:00 PM
-   Best +25.5 (-108) BetRivers
-   Torvik +17.6 (edge 7.9)
-   KenPom +18.0 (edge 7.5)
+   Best +24.5 (-102) FanDuel
+   Torvik +17.6 (edge 6.9)
+   KenPom +18.0 (edge 6.5)
    🎙 Podcast OPPOSES: 2/3 lock Oklahoma
 
-𝐅𝐚𝐢𝐫𝐥𝐞𝐢𝐠𝐡 𝐃𝐢𝐜𝐤𝐢𝐧𝐬𝐨𝐧 +15.5
-   at Fordham · Mon 7:00 PM
-   Best +16 (-106) LowVig.ag
-   Torvik +12.8 (edge 2.7)
-   KenPom +12.0 (edge 3.5)
+𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +2.5
+   vs Mercyhurst (home) · Mon 7:00 PM
+   Best +2.5 (-111) LowVig.ag
+   Torvik -0.9 (edge 3.4)
+   KenPom +1.0 (edge 1.5)
 
-𝐏𝐞𝐧𝐧 -4.5
+𝐏𝐞𝐧𝐧 -4
    at Lafayette · Mon 7:00 PM
-   Best -3.5 (-124) BetRivers
-   Torvik -6.0 (edge 1.5)
-   KenPom -6.0 (edge 1.5)
+   Best -3.5 (-116) DraftKings
+   Torvik -6.0 (edge 2.0)
+   KenPom -6.0 (edge 2.0)
    🎙 Podcast OPPOSES: 2/3 lock Lafayette
 
 ────────────────────────
 🎙 PODCAST LOCKS (9)
 ────────────────────────
-3/3 lock: East Texas A&M +11.5
-   Mon 7:00 PM · models: Torvik +1.5, KenPom +2.5
+3/3 lock: East Texas A&M +11
+   Mon 7:00 PM · models: Torvik +1.0, KenPom +2.0
 
-3/3 lock: NJIT +26
-   Mon 7:00 PM · models: Torvik +1.8, KenPom +0.0
+3/3 lock: NJIT +25.5
+   Mon 7:00 PM · models: Torvik +1.3, KenPom -0.5
 
-2/3 lock: Southeastern Louisiana +2.5
-   Mon 7:00 PM · models: Torvik +2.7, KenPom +0.5
+2/3 lock: Southeastern Louisiana +1.5
+   Mon 7:00 PM · models: Torvik +1.7, KenPom -0.5
 
-2/3 lock: Iowa -2.5
-   Mon 7:00 PM · models: Torvik -0.7, KenPom +0.5
+2/3 lock: Iowa -1.5
+   Mon 7:00 PM · models: Torvik +0.3, KenPom +1.5
 
-2/3 lock: Lafayette +4.5
+2/3 lock: Lafayette +4
    Mon 7:00 PM · ❌ models on other side
 
 2/3 lock: Florida Gulf Coast +7.5
@@ -65,19 +71,19 @@ Both models 1.5+ off · ★ = both 3+
 2/3 lock: Mississippi -21.5
    Mon 8:00 PM · models: Torvik -0.1, KenPom -0.5
 
-2/3 lock: Oklahoma -25.5
+2/3 lock: Oklahoma -24.5
    Mon 9:00 PM · ❌ models on other side
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (2)
 ────────────────────────
 Houston Christian at Southeastern Louisiana (Slnd)
-   Mon 7:00 PM · Southeastern Louisiana +2.5
-   ML: Houston Christian -135 / Southeastern Louisiana +110
+   Mon 7:00 PM · Southeastern Louisiana +1.5
+   ML: Houston Christian -120 / Southeastern Louisiana +100
 
 Texas A&M Corpus Chris at New Orleans (Slnd)
    Mon 7:30 PM · New Orleans +3.5
-   ML: Texas A&M Corpus Chris -165 / New Orleans +140
+   ML: Texas A&M Corpus Chris -165 / New Orleans +145
 
 ────────────────────────
 📈 RESULTS
