@@ -12991,6 +12991,426 @@
       "episode_date": "2026-12-06",
       "skipped": "same picks as 5-5b7e-b3fe-f2238304cd3c",
       "games": []
+    },
+    "8-53ea-8a9c-a39d9cb23628": {
+      "title": "College Basketball PICKS ONLY - Saturday, December 5th | TCE Trims (Ep. 1291)",
+      "episode_date": "2026-12-05",
+      "skipped": "same picks as 6-5ced-ace3-37d510b34381",
+      "games": []
+    },
+    "7-5db2-8df6-1c8592c8b025": {
+      "title": "College Basketball Best Bets For December 6th - Spread & Moneyline Betting Picks | TCE Trims (Ep. 1294)",
+      "episode_date": "2026-12-06",
+      "skipped": "same picks as 5-5b7e-b3fe-f2238304cd3c",
+      "games": []
+    },
+    "2-57e1-807e-3207eac2814a": {
+      "title": "College Basketball Picks For December 7th - NCAA Basketball Banter & Best Bets (Ep. 1297)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/07/college-basketball-picks-for-december-7th-ncaa-basketball-banter-best-bets-ep-1297/",
+      "episode_date": "2026-12-07",
+      "hosts": [
+        "Colby (moderator)",
+        "Mac (Moneyline Mac)",
+        "Noah (Beaton)"
+      ],
+      "processed_utc": "2026-12-07T11:20:11Z",
+      "games": [
+        {
+          "date": "2026-12-07",
+          "away": "East Texas A&M",
+          "home": "Lamar",
+          "pick": "East Texas A&M",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Noah"
+          ],
+          "line": "+12.5",
+          "quote": "Colby 'Lock me up. Commerce' [0:38:59]; Mac 'Give me a commerce. Lock it up' [0:39:48]; Noah best bet ETAMU ML +600 [1:09:00]; Colby top 3 'A&M Commerce getting 12 and a half' [1:06:01]"
+        },
+        {
+          "date": "2026-12-07",
+          "away": "NJIT",
+          "home": "Seton Hall",
+          "pick": "NJIT",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Noah"
+          ],
+          "line": "+26.5",
+          "quote": "Best bets: Colby 'NJIT getting 26 and a half' [1:06:43]; Mac 'I love NJIT plus the points' [1:07:18]; Noah 'I also love NJIT catching 26 and half' [1:08:09]"
+        },
+        {
+          "date": "2026-12-07",
+          "away": "Houston Christian",
+          "home": "Southeastern Louisiana",
+          "pick": "Southeastern Louisiana",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Colby"
+          ],
+          "line": "+2.5",
+          "quote": "Mac 'Give me Silla... lock it up' [0:42:51]; 'Double. The lions of Southeast Louisiana' [0:43:17]; Colby best bet 'Silla plus two and a half' [1:06:22]; Noah 'No bet' [0:43:04]"
+        },
+        {
+          "date": "2026-12-07",
+          "away": "Indiana",
+          "home": "Iowa",
+          "pick": "Iowa",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "-3.5",
+          "quote": "Colby 'I will lay the one and a half' [0:51:39]; Mac 'Lock Iowa' [0:51:51]; 'Double lock on a Hawkeye' [0:52:13]; Noah picks Iowa, no bet"
+        },
+        {
+          "date": "2026-12-07",
+          "away": "Penn",
+          "home": "Lafayette",
+          "pick": "Lafayette",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Noah"
+          ],
+          "line": "+4.5",
+          "quote": "Mac 'Give me Lafayette' [0:53:07]; 'double lock from Beanie and Mac on the leopards' [0:54:19]; Noah best bet 'plus four and a half Lafayette' [1:09:44]"
+        },
+        {
+          "date": "2026-12-07",
+          "away": "Texas A&M Corpus Chris",
+          "home": "New Orleans",
+          "pick": "Texas A&M Corpus Chris",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "-3.5",
+          "quote": "Colby 'I'm going to lay it with Corpus Christi. I'm going to lock it up' [0:55:37]; Mac 'I'll join you' [0:55:44]; Noah picks New Orleans, no bet"
+        },
+        {
+          "date": "2026-12-07",
+          "away": "Florida Gulf Coast",
+          "home": "Loyola Marymount",
+          "pick": "Florida Gulf Coast",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+8.5",
+          "quote": "'I'm locking up golf coast' [1:01:04]; 'Double lock on FGC' [1:01:39]; Mac best bet FGCU ML +330 [1:07:34]; Noah takes points, not betting"
+        },
+        {
+          "date": "2026-12-07",
+          "away": "William & Mary",
+          "home": "Mississippi",
+          "pick": "Mississippi",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah"
+          ],
+          "line": "-21.5",
+          "quote": "Colby 'I'm locking Ole Miss' [1:02:12]; Noah best bet 'Ole Miss minus 21 and a half' [1:07:53]; Mac 'I'll lay it. No bet' [1:03:28]"
+        },
+        {
+          "date": "2026-12-07",
+          "away": "Alabama St.",
+          "home": "Oklahoma",
+          "pick": "Oklahoma",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "-25.5",
+          "quote": "Colby 'I'm going to bet Oklahoma' [1:04:00]; 'Lock it up. Boom or sooner' [1:04:20]; 'Double lock then on the sooner' [1:05:03]; Noah likes Alabama St., no bet"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "East Texas A&M at Lamar",
+          "host": "Colby",
+          "team": "East Texas A&M",
+          "lock": true,
+          "quote": "Colby 'Lock me up. Commerce' [0:38:59]; Mac 'Give me a commerce. Lock it up' [0:"
+        },
+        {
+          "game": "East Texas A&M at Lamar",
+          "host": "Mac",
+          "team": "East Texas A&M",
+          "lock": true,
+          "quote": "Colby 'Lock me up. Commerce' [0:38:59]; Mac 'Give me a commerce. Lock it up' [0:"
+        },
+        {
+          "game": "East Texas A&M at Lamar",
+          "host": "Noah",
+          "team": "East Texas A&M",
+          "lock": true,
+          "quote": "Colby 'Lock me up. Commerce' [0:38:59]; Mac 'Give me a commerce. Lock it up' [0:"
+        },
+        {
+          "game": "NJIT at Seton Hall",
+          "host": "Colby",
+          "team": "NJIT",
+          "lock": true,
+          "quote": "Best bets: Colby 'NJIT getting 26 and a half' [1:06:43]; Mac 'I love NJIT plus t"
+        },
+        {
+          "game": "NJIT at Seton Hall",
+          "host": "Mac",
+          "team": "NJIT",
+          "lock": true,
+          "quote": "Best bets: Colby 'NJIT getting 26 and a half' [1:06:43]; Mac 'I love NJIT plus t"
+        },
+        {
+          "game": "NJIT at Seton Hall",
+          "host": "Noah",
+          "team": "NJIT",
+          "lock": true,
+          "quote": "Best bets: Colby 'NJIT getting 26 and a half' [1:06:43]; Mac 'I love NJIT plus t"
+        },
+        {
+          "game": "Houston Christian at Southeastern Louisiana",
+          "host": "Mac",
+          "team": "Southeastern Louisiana",
+          "lock": true,
+          "quote": "Mac 'Give me Silla... lock it up' [0:42:51]; 'Double. The lions of Southeast Lou"
+        },
+        {
+          "game": "Houston Christian at Southeastern Louisiana",
+          "host": "Colby",
+          "team": "Southeastern Louisiana",
+          "lock": true,
+          "quote": "Mac 'Give me Silla... lock it up' [0:42:51]; 'Double. The lions of Southeast Lou"
+        },
+        {
+          "game": "Indiana at Iowa",
+          "host": "Colby",
+          "team": "Iowa",
+          "lock": true,
+          "quote": "Colby 'I will lay the one and a half' [0:51:39]; Mac 'Lock Iowa' [0:51:51]; 'Dou"
+        },
+        {
+          "game": "Indiana at Iowa",
+          "host": "Mac",
+          "team": "Iowa",
+          "lock": true,
+          "quote": "Colby 'I will lay the one and a half' [0:51:39]; Mac 'Lock Iowa' [0:51:51]; 'Dou"
+        },
+        {
+          "game": "Penn at Lafayette",
+          "host": "Mac",
+          "team": "Lafayette",
+          "lock": true,
+          "quote": "Mac 'Give me Lafayette' [0:53:07]; 'double lock from Beanie and Mac on the leopa"
+        },
+        {
+          "game": "Penn at Lafayette",
+          "host": "Noah",
+          "team": "Lafayette",
+          "lock": true,
+          "quote": "Mac 'Give me Lafayette' [0:53:07]; 'double lock from Beanie and Mac on the leopa"
+        },
+        {
+          "game": "Texas A&M Corpus Chris at New Orleans",
+          "host": "Colby",
+          "team": "Texas A&M Corpus Chris",
+          "lock": true,
+          "quote": "Colby 'I'm going to lay it with Corpus Christi. I'm going to lock it up' [0:55:3"
+        },
+        {
+          "game": "Texas A&M Corpus Chris at New Orleans",
+          "host": "Mac",
+          "team": "Texas A&M Corpus Chris",
+          "lock": true,
+          "quote": "Colby 'I'm going to lay it with Corpus Christi. I'm going to lock it up' [0:55:3"
+        },
+        {
+          "game": "Florida Gulf Coast at Loyola Marymount",
+          "host": "Colby",
+          "team": "Florida Gulf Coast",
+          "lock": true,
+          "quote": "'I'm locking up golf coast' [1:01:04]; 'Double lock on FGC' [1:01:39]; Mac best "
+        },
+        {
+          "game": "Florida Gulf Coast at Loyola Marymount",
+          "host": "Mac",
+          "team": "Florida Gulf Coast",
+          "lock": true,
+          "quote": "'I'm locking up golf coast' [1:01:04]; 'Double lock on FGC' [1:01:39]; Mac best "
+        },
+        {
+          "game": "William & Mary at Mississippi",
+          "host": "Colby",
+          "team": "Mississippi",
+          "lock": true,
+          "quote": "Colby 'I'm locking Ole Miss' [1:02:12]; Noah best bet 'Ole Miss minus 21 and a h"
+        },
+        {
+          "game": "William & Mary at Mississippi",
+          "host": "Noah",
+          "team": "Mississippi",
+          "lock": true,
+          "quote": "Colby 'I'm locking Ole Miss' [1:02:12]; Noah best bet 'Ole Miss minus 21 and a h"
+        },
+        {
+          "game": "Alabama St. at Oklahoma",
+          "host": "Colby",
+          "team": "Oklahoma",
+          "lock": true,
+          "quote": "Colby 'I'm going to bet Oklahoma' [1:04:00]; 'Lock it up. Boom or sooner' [1:04:"
+        },
+        {
+          "game": "Alabama St. at Oklahoma",
+          "host": "Mac",
+          "team": "Oklahoma",
+          "lock": true,
+          "quote": "Colby 'I'm going to bet Oklahoma' [1:04:00]; 'Lock it up. Boom or sooner' [1:04:"
+        },
+        {
+          "game": "East Texas A&M at Lamar",
+          "host": "Noah",
+          "team": "East Texas A&M",
+          "lock": true,
+          "quote": "best bet ML +600 (spread lean)"
+        },
+        {
+          "game": "Houston Christian at Southeastern Louisiana",
+          "host": "Noah",
+          "team": "Southeastern Louisiana",
+          "lock": false,
+          "quote": "'The Southeastern for me. No bet' [0:43:04]"
+        },
+        {
+          "game": "Indiana at Iowa",
+          "host": "Noah",
+          "team": "Iowa",
+          "lock": false,
+          "quote": "'I would love to bet Iowa. I can't get there' [0:51:09]"
+        },
+        {
+          "game": "Penn at Lafayette",
+          "host": "Colby",
+          "team": "Penn",
+          "lock": false,
+          "quote": "'I will take pen laying the four and a half... not going to bet' [0:52:52]"
+        },
+        {
+          "game": "Texas A&M Corpus Chris at New Orleans",
+          "host": "Noah",
+          "team": "New Orleans",
+          "lock": false,
+          "quote": "'New Orleans would be my pick. I'm not going to bet it' [0:56:53]"
+        },
+        {
+          "game": "Florida Gulf Coast at Loyola Marymount",
+          "host": "Noah",
+          "team": "Florida Gulf Coast",
+          "lock": false,
+          "quote": "'take the points, but I'm not betting it' [1:01:39]"
+        },
+        {
+          "game": "William & Mary at Mississippi",
+          "host": "Mac",
+          "team": "Mississippi",
+          "lock": false,
+          "quote": "'I'll lay it. No bet' [1:03:28]"
+        },
+        {
+          "game": "Alabama St. at Oklahoma",
+          "host": "Noah",
+          "team": "Alabama St.",
+          "lock": false,
+          "quote": "'I like the hornets here. I'll stay off the bet' [1:05:03]"
+        },
+        {
+          "game": "Fairleigh Dickinson at Fordham",
+          "host": "Colby",
+          "team": "Fairleigh Dickinson",
+          "lock": false,
+          "quote": "'I'll take the points' [0:43:54]"
+        },
+        {
+          "game": "Fairleigh Dickinson at Fordham",
+          "host": "Mac",
+          "team": "Fordham",
+          "lock": false,
+          "quote": "'I'll lay it. No bet' [0:44:38]"
+        },
+        {
+          "game": "Fairleigh Dickinson at Fordham",
+          "host": "Noah",
+          "team": "Fairleigh Dickinson",
+          "lock": false,
+          "quote": "'I like the nights catching 15 and a half' (no bet) [0:44:47]"
+        },
+        {
+          "game": "Mercyhurst at Coppin St.",
+          "host": "Noah",
+          "team": "Mercyhurst",
+          "lock": true,
+          "quote": "'I'll lock up the lake(rs)' [0:48:28] (single lock; speaker attribution uncertain)"
+        },
+        {
+          "game": "Mercyhurst at Coppin St.",
+          "host": "Mac",
+          "team": "Coppin St.",
+          "lock": false,
+          "quote": "'Coppin state's been fine at home. So that's my pick' [0:48:16]"
+        },
+        {
+          "game": "North Carolina Central at VCU",
+          "host": "Mac",
+          "team": "North Carolina Central",
+          "lock": true,
+          "quote": "'give me NC central lock' [0:49:49]; best bet 'getting north of 30' [1:07:28]"
+        },
+        {
+          "game": "North Carolina Central at VCU",
+          "host": "Colby",
+          "team": "North Carolina Central",
+          "lock": false,
+          "quote": "'Give me the points. No bet' [0:49:38]"
+        },
+        {
+          "game": "Incarnate Word at McNeese St.",
+          "host": "Colby",
+          "team": "McNeese St.",
+          "lock": false,
+          "quote": "'lay it with McNeese' [0:59:16]"
+        },
+        {
+          "game": "Incarnate Word at McNeese St.",
+          "host": "Mac",
+          "team": "Incarnate Word",
+          "lock": false,
+          "quote": "'Give me I dub no bet' [0:59:21]"
+        },
+        {
+          "game": "Incarnate Word at McNeese St.",
+          "host": "Noah",
+          "team": "Incarnate Word",
+          "lock": false,
+          "quote": "'I will take the points' [0:59:32]"
+        },
+        {
+          "game": "Alabama A&M at Mississippi St.",
+          "host": "Colby",
+          "team": "Alabama A&M / Mississippi St. (unclear)",
+          "lock": false,
+          "quote": "flip-flopped, no bet [0:46:56]"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
