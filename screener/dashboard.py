@@ -14,6 +14,25 @@ def _line(home_margin):
     return None if home_margin is None else round(-home_margin, 1)
 
 
+# KenPom "ConfShort" abbreviations -> full conference names (summary.txt home-dog section).
+CONF_NAMES = {
+    "ACC": "ACC", "A10": "Atlantic 10", "AE": "America East", "Amer": "American",
+    "ASun": "ASUN", "B10": "Big Ten", "B12": "Big 12", "BE": "Big East",
+    "BSky": "Big Sky", "BSth": "Big South", "BW": "Big West", "CAA": "CAA",
+    "CUSA": "Conference USA", "Horz": "Horizon", "Ivy": "Ivy League",
+    "MAAC": "MAAC", "MC": "MAAC", "MAC": "MAC", "MEAC": "MEAC",
+    "MVC": "Missouri Valley", "MWC": "Mountain West", "NEC": "NEC",
+    "OVC": "Ohio Valley", "Pat": "Patriot League", "SB": "Sun Belt",
+    "SC": "Southern (SoCon)", "SEC": "SEC", "Slnd": "Southland", "Sum": "Summit League",
+    "SWAC": "SWAC", "WAC": "WAC", "WCC": "West Coast",
+}
+
+
+def conf_name(short):
+    """Full conference name for a KenPom ConfShort; unknown codes are returned as-is."""
+    return CONF_NAMES.get(short, short)
+
+
 def _r(x, n=1):
     return None if x is None else round(x, n)
 
@@ -164,7 +183,7 @@ def text_summary(rows: list[dict], picks: list[dict], cfg: dict, now: dt.datetim
 
     out += [rule, f"🏠 CONF GAMES, HOME UNDERDOG ({len(dogs)})", rule]
     for r in dogs:
-        out += [f"{r['torvik_away']} at {r['torvik_home']} ({r['conf_home']})",
+        out += [f"{r['torvik_away']} at {r['torvik_home']} ({conf_name(r['conf_home'])})",
                 f"   {tip(r)} · {r['torvik_home']} {sp(r['spread'])}",
                 f"   ML: {r['torvik_away']} {ml(r.get('ml_away'))} / {r['torvik_home']} {ml(r.get('ml_home'))}", ""]
     if not dogs:
