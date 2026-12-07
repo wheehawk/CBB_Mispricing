@@ -1,80 +1,63 @@
 🏀 CBB SCREENER · Sun Dec 6
-7 plays · 1 with podcast lock · 0 conf home dogs
+7 plays · 0 with podcast lock · 2 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-🔥 TOP PLAYS — models + podcast lock
-────────────────────────
-𝐏𝐚𝐜𝐢𝐟𝐢𝐜 +11
-   at Stanford · Sun 4:00 PM
-   Best +11.5 (-110) Bovada
-   Torvik +7.6 (edge 3.4)
-   KenPom +9.0 (edge 2.0)
-   🎙 Podcast AGREES: 3/3 lock Pacific
-
-────────────────────────
-📊 OTHER PLAYS (6)
+📊 PLAYS (7)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐊𝐞𝐧𝐭𝐮𝐜𝐤𝐲 +31.5
-   at Auburn · Sun 4:00 PM
-   Best +31.5 (-104) FanDuel
-   Torvik +28.0 (edge 3.5)
-   KenPom +27.0 (edge 4.5)
+★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐀&𝐌 +25.5
+   at Mississippi St. · Mon 7:00 PM
+   Best +26.5 (-109) BetRivers
+   Torvik +19.6 (edge 5.9)
+   KenPom +19.0 (edge 6.5)
 
-𝐀𝐫𝐤𝐚𝐧𝐬𝐚𝐬 𝐏𝐢𝐧𝐞 𝐁𝐥𝐮𝐟𝐟 +49
-   at Texas A&M · Sun 4:00 PM
-   Best +50.5 (-121) BetRivers
-   Torvik +47.1 (edge 2.1)
-   KenPom +42.0 (edge 7.2)
+★ 𝐍𝐨𝐫𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 +31
+   at VCU · Mon 7:00 PM
+   Best +31.5 (-114) DraftKings
+   Torvik +27.3 (edge 3.9)
+   KenPom +26.0 (edge 5.2)
 
-𝐉𝐚𝐜𝐤𝐬𝐨𝐧𝐯𝐢𝐥𝐥𝐞 𝐒𝐭. -2.5
-   vs Louisiana Tech (home) · Sun 4:00 PM
-   Best -2.5 (-103) DraftKings
-   Torvik -4.1 (edge 1.6)
-   KenPom -4.0 (edge 1.5)
+★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +25.5
+   at Oklahoma · Mon 9:00 PM
+   Best +26.5 (-106) BetRivers
+   Torvik +17.5 (edge 8.0)
+   KenPom +18.0 (edge 7.5)
 
-𝐌𝐢𝐬𝐬𝐢𝐬𝐬𝐢𝐩𝐩𝐢 𝐕𝐚𝐥𝐥𝐞𝐲 𝐒𝐭. +22.5
-   at North Texas · Sun 4:00 PM
-   Best +23 (-111) LowVig.ag
-   Torvik +18.4 (edge 4.1)
-   KenPom +21.0 (edge 1.5)
-   🎙 Podcast OPPOSES: 2/3 lock North Texas
+𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +3
+   vs Mercyhurst (home) · Mon 7:00 PM
+   Best +3.5 (-118) BetMGM
+   Torvik -0.7 (edge 3.5)
+   KenPom +1.0 (edge 1.8)
 
-𝐊𝐚𝐧𝐬𝐚𝐬 -5.5
-   vs Missouri (neutral) · Sun 5:00 PM
-   Best -5.5 (-106) LowVig.ag
-   Torvik -7.2 (edge 1.7)
-   KenPom -8.0 (edge 2.5)
+𝐄𝐚𝐬𝐭 𝐓𝐞𝐱𝐚𝐬 𝐀&𝐌 +12.5
+   at Lamar · Mon 7:00 PM
+   Best +12.5 (-109) BetRivers
+   Torvik +10.1 (edge 2.4)
+   KenPom +9.0 (edge 3.5)
 
-𝐖𝐢𝐥𝐥𝐢𝐚𝐦 & 𝐌𝐚𝐫𝐲 +24
-   at Mississippi · Mon 8:00 PM
-   Best +24 (-101) LowVig.ag
-   Torvik +21.3 (edge 2.7)
-   KenPom +22.4 (edge 1.6)
+𝐅𝐚𝐢𝐫𝐥𝐞𝐢𝐠𝐡 𝐃𝐢𝐜𝐤𝐢𝐧𝐬𝐨𝐧 +14.5
+   at Fordham · Mon 7:00 PM
+   Best +15.5 (-110) FanDuel
+   Torvik +12.7 (edge 1.8)
+   KenPom +12.0 (edge 2.5)
 
-────────────────────────
-🎙 PODCAST LOCKS (5)
-────────────────────────
-3/3 lock: Central Connecticut +4.5
-   Sun 3:30 PM · models: Torvik +0.1, KenPom +0.5
-
-3/3 lock: Pacific +11
-   Sun 4:00 PM · ✅ models agree
-
-2/3 lock: North Carolina -6.5
-   Sun 3:00 PM · models: Torvik +1.6, KenPom +0.5
-
-2/3 lock: North Texas -22.5
-   Sun 4:00 PM · ❌ models on other side
-
-2/3 lock: Tennessee -5
-   Sun 7:00 PM · models: Torvik -0.9, KenPom +2.0
+𝐏𝐞𝐧𝐧 -3.5
+   at Lafayette · Mon 7:00 PM
+   Best -3.5 (-106) LowVig.ag
+   Torvik -6.0 (edge 2.5)
+   KenPom -6.0 (edge 2.5)
 
 ────────────────────────
-🏠 CONF GAMES, HOME UNDERDOG (0)
+🏠 CONF GAMES, HOME UNDERDOG (2)
 ────────────────────────
-None on today's slate.
+Houston Christian at Southeastern Louisiana (Slnd)
+   Mon 7:00 PM · Southeastern Louisiana +1
+   ML: Houston Christian -114 / Southeastern Louisiana -107
+
+Texas A&M Corpus Chris at New Orleans (Slnd)
+   Mon 7:30 PM · New Orleans +3.5
+   ML: Texas A&M Corpus Chris -159 / New Orleans +125
 
 ────────────────────────
 📈 RESULTS
@@ -128,5 +111,3 @@ Yesterday: 19-22 · -4.73u
 ✅ UNC Wilmington -5.5 (77-87)
 ✅ UC Irvine -6.5 (57-77)
 
-Notes:
-• Unmatched game: Arkansas-Little Rock Trojans at Arkansas St Red Wolves (add to data/aliases.json if needed)
