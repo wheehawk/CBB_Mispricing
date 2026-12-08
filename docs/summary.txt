@@ -1,95 +1,147 @@
-🏀 CBB SCREENER · Mon Dec 7
-9 plays · 0 with podcast lock · 3 conf home dogs
+🏀 CBB SCREENER · Tue Dec 8
+21 plays · 0 with podcast lock · 2 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (9)
+📊 PLAYS (21)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +24.5
-   at Oklahoma · Mon 9:00 PM
-   Best +24.5 (-102) FanDuel
-   Torvik +17.6 (edge 6.9)
-   KenPom +18.0 (edge 6.5)
-   🎙 Podcast OPPOSES: 2/3 lock Oklahoma
+★ 𝐖𝐚𝐠𝐧𝐞𝐫 +40.5
+   at St. John's · Tue 6:30 PM
+   Best +40.5 (-110) FanDuel
+   Torvik +35.4 (edge 5.1)
+   KenPom +33.0 (edge 7.5)
 
-★ 𝐅𝐚𝐢𝐫𝐟𝐢𝐞𝐥𝐝 +23.5
+★ 𝐂𝐨𝐫𝐧𝐞𝐥𝐥 -10.5
+   vs Albany (home) · Tue 7:00 PM
+   Best -10.5 (-110) FanDuel
+   Torvik -14.3 (edge 3.8)
+   KenPom -14.0 (edge 3.5)
+
+★ 𝐁𝐞𝐭𝐡𝐮𝐧𝐞 𝐂𝐨𝐨𝐤𝐦𝐚𝐧 +33.5
+   at Virginia · Tue 7:00 PM
+   Best +33.5 (-110) BetMGM
+   Torvik +27.6 (edge 5.9)
+   KenPom +24.0 (edge 9.5)
+
+★ 𝐂𝐨𝐥𝐠𝐚𝐭𝐞 +14.5
+   at Syracuse · Tue 7:00 PM
+   Best +14.5 (-106) LowVig.ag
+   Torvik +10.7 (edge 3.8)
+   KenPom +11.0 (edge 3.5)
+
+★ 𝐅𝐚𝐢𝐫𝐟𝐢𝐞𝐥𝐝 +24
    at Providence · Tue 7:00 PM
-   Best +24 (-111) LowVig.ag
-   Torvik +18.9 (edge 4.6)
-   KenPom +16.7 (edge 6.8)
+   Best +24.5 (-118) BetMGM
+   Torvik +18.9 (edge 5.1)
+   KenPom +17.0 (edge 7.0)
 
-★ 𝐌𝐢𝐧𝐧𝐞𝐬𝐨𝐭𝐚 +11.5
-   vs Illinois (home) · Tue 7:00 PM
-   Best +11.5 (-101) LowVig.ag
-   Torvik +8.1 (edge 3.4)
-   KenPom +7.5 (edge 4.0)
+★ 𝐌𝐨𝐫𝐠𝐚𝐧 𝐒𝐭. +29.5
+   at George Mason · Tue 7:00 PM
+   Best +30.5 (-108) BetRivers
+   Torvik +25.7 (edge 3.8)
+   KenPom +25.0 (edge 4.5)
 
-𝐇𝐨𝐮𝐬𝐭𝐨𝐧 -10.5
-   vs Alabama (neutral) · Tue 6:30 PM
-   Best -10.5 (-111) LowVig.ag
-   Torvik -13.1 (edge 2.6)
-   KenPom -13.8 (edge 3.3)
+★ 𝐌𝐢𝐬𝐬𝐢𝐬𝐬𝐢𝐩𝐩𝐢 𝐕𝐚𝐥𝐥𝐞𝐲 𝐒𝐭. +44
+   at Connecticut · Tue 7:00 PM
+   Best +44.5 (-110) BetMGM
+   Torvik +32.1 (edge 11.9)
+   KenPom +33.0 (edge 11.0)
 
-𝐄𝐯𝐚𝐧𝐬𝐯𝐢𝐥𝐥𝐞 +2.5
-   at Ball St. · Tue 7:00 PM
-   Best +2.5 (-106) LowVig.ag
-   Torvik -0.3 (edge 2.8)
-   KenPom +1.0 (edge 1.5)
-
-𝐍𝐞𝐛𝐫𝐚𝐬𝐤𝐚 𝐎𝐦𝐚𝐡𝐚 +32.5
+★ 𝐍𝐞𝐛𝐫𝐚𝐬𝐤𝐚 𝐎𝐦𝐚𝐡𝐚 +33
    at Texas Tech · Tue 7:30 PM
-   Best +34.5 (-121) BetRivers
-   Torvik +29.6 (edge 2.9)
-   KenPom +25.0 (edge 7.5)
+   Best +33.5 (-117) BetRivers
+   Torvik +29.6 (edge 3.2)
+   KenPom +26.0 (edge 6.8)
+
+★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +31.5
+   at TCU · Tue 8:00 PM
+   Best +31.5 (-110) BetMGM
+   Torvik +27.6 (edge 3.9)
+   KenPom +26.0 (edge 5.5)
+
+★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +40.5
+   at Texas · Tue 8:00 PM
+   Best +40.5 (-110) Bovada
+   Torvik +32.6 (edge 7.9)
+   KenPom +33.0 (edge 7.5)
+
+★ 𝐌𝐚𝐢𝐧𝐞 +29.5
+   at DePaul · Tue 9:00 PM
+   Best +29.5 (-109) DraftKings
+   Torvik +24.6 (edge 4.9)
+   KenPom +25.0 (edge 4.5)
+
+𝐇𝐨𝐮𝐬𝐭𝐨𝐧 -11
+   vs Alabama (neutral) · Tue 6:30 PM
+   Best -10.5 (-120) FanDuel
+   Torvik -13.1 (edge 2.1)
+   KenPom -13.0 (edge 2.0)
+
+𝐄𝐯𝐚𝐧𝐬𝐯𝐢𝐥𝐥𝐞 +3
+   at Ball St. · Tue 7:00 PM
+   Best +3.5 (-117) DraftKings
+   Torvik -0.3 (edge 3.3)
+   KenPom +1.0 (edge 2.0)
+
+𝐌𝐢𝐧𝐧𝐞𝐬𝐨𝐭𝐚 +11
+   vs Illinois (home) · Tue 7:00 PM
+   Best +12.5 (-141) BetRivers
+   Torvik +8.1 (edge 2.9)
+   KenPom +9.0 (edge 2.0)
+
+𝐋𝐈𝐔 +26
+   at Notre Dame · Tue 7:00 PM
+   Best +26.5 (-115) BetMGM
+   Torvik +23.3 (edge 2.7)
+   KenPom +22.0 (edge 4.0)
 
 𝐒𝐨𝐮𝐭𝐡 𝐃𝐚𝐤𝐨𝐭𝐚 𝐒𝐭. -5.5
    vs Milwaukee (home) · Tue 8:00 PM
-   Best -5.5 (-101) LowVig.ag
+   Best -5.5 (-104) LowVig.ag
    Torvik -7.0 (edge 1.5)
-   KenPom -7.6 (edge 2.1)
+   KenPom -8.0 (edge 2.5)
+
+𝐓𝐞𝐱𝐚𝐬 𝐒𝐭. -13.5
+   vs UT Rio Grande Valley (home) · Tue 8:00 PM
+   Best -13 (-111) LowVig.ag
+   Torvik -15.2 (edge 1.7)
+   KenPom -17.0 (edge 3.5)
+
+𝐍𝐨𝐫𝐭𝐡𝐰𝐞𝐬𝐭𝐞𝐫𝐧 𝐒𝐭. +24.5
+   at Grand Canyon · Tue 9:00 PM
+   Best +25 (-111) LowVig.ag
+   Torvik +22.2 (edge 2.3)
+   KenPom +21.0 (edge 3.5)
+
+𝐌𝐨𝐧𝐭𝐚𝐧𝐚 -3.5
+   vs South Dakota (home) · Tue 9:00 PM
+   Best -3.5 (-111) LowVig.ag
+   Torvik -6.9 (edge 3.4)
+   KenPom -5.0 (edge 1.5)
 
 𝐌𝐞𝐫𝐜𝐞𝐫 +19.5
    at Arizona St. · Tue 10:00 PM
-   Best +19.5 (-102) FanDuel
+   Best +19.5 (-108) LowVig.ag
    Torvik +17.9 (edge 1.6)
-   KenPom +14.7 (edge 4.8)
+   KenPom +15.0 (edge 4.5)
 
-𝐋𝐨𝐧𝐠 𝐁𝐞𝐚𝐜𝐡 𝐒𝐭. +10.5
+𝐋𝐨𝐧𝐠 𝐁𝐞𝐚𝐜𝐡 𝐒𝐭. +10
    at San Jose St. · Tue 10:00 PM
-   Best +10.5 (-101) LowVig.ag
-   Torvik +8.0 (edge 2.5)
-   KenPom +7.7 (edge 2.8)
+   Best +10.5 (-118) BetRivers
+   Torvik +8.0 (edge 2.0)
+   KenPom +8.0 (edge 2.0)
 
 ────────────────────────
-🎙 PODCAST LOCKS (4)
+🏠 CONF GAMES, HOME UNDERDOG (2)
 ────────────────────────
-2/3 lock: Florida Gulf Coast +6.5
-   Mon 7:30 PM · models: Torvik -2.3, KenPom +0.5
-
-2/3 lock: Texas A&M Corpus Chris -4.5
-   Mon 7:30 PM · models: Torvik -1.6, KenPom +0.5
-
-2/3 lock: Mississippi -21.5
-   Mon 8:00 PM · models: Torvik -0.1, KenPom -0.5
-
-2/3 lock: Oklahoma -24.5
-   Mon 9:00 PM · ❌ models on other side
-
-────────────────────────
-🏠 CONF GAMES, HOME UNDERDOG (3)
-────────────────────────
-Texas A&M Corpus Chris at New Orleans (Southland)
-   Mon 7:30 PM · New Orleans +4.5
-   ML: Texas A&M Corpus Chris -185 / New Orleans +157
-
 Illinois at Minnesota (Big Ten)
-   Tue 7:00 PM · Minnesota +11.5
-   ML: Illinois -710 / Minnesota +500
+   Tue 7:00 PM · Minnesota +11
+   ML: Illinois -625 / Minnesota +455
 
 Nebraska at Penn St. (Big Ten)
    Tue 8:00 PM · Penn St. +8
-   ML: Nebraska -340 / Penn St. +270
+   ML: Nebraska -360 / Penn St. +289
 
 ────────────────────────
 📈 RESULTS
@@ -100,21 +152,6 @@ GAS games since 11/17/2026: 42-29 (59%) · +9.18u
    3/3 lock: 13-10 (57%) · +1.82u
    2/2 agree: 13-5 (72%) · +6.82u
    2/3 lock: 16-14 (53%) · +0.54u
-Yesterday: 6-10 · -4.55u
-❌ Canisius +2.5 (68-65)
-❌ Fairfield +6 (60-67)
-❌ Tulane -5.5 (78-73) · 🎙 vs 2/3 lock
-❌ Eastern Kentucky +29.5 (60-95)
-❌ Pacific +11 (49-62) · 🎙 3/3 lock
-✅ Kansas -6 (97-64)
-❌ Vermont +32.5 (47-87)
-❌ American +15 (58-86) · 🎙 2/3 lock
-✅ Le Moyne +26.25 (40-64)
-❌ Massachusetts +11.5 (88-59)
-❌ Arkansas Pine Bluff +49.5 (42-120)
-✅ Murray St. -8 (88-77)
-✅ Mississippi Valley St. +26 (60-67) · 🎙 vs 2/3 lock
-✅ Air Force -5.5 (74-88) · 🎙 3/3 lock
-❌ Jacksonville St. -2 (74-55)
-✅ Saint Louis -22.5 (73-98)
 
+Notes:
+• WARNING: stored Torvik copy is 16 hours old (the scheduled refresh may have failed); projections may be stale.
