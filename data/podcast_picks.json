@@ -13423,6 +13423,609 @@
       "episode_date": "2026-12-07",
       "skipped": "same picks as 2-57e1-807e-3207eac2814a",
       "games": []
+    },
+    "a-5d6b-ba05-40724dc614ca": {
+      "title": "College Basketball Picks For December 8th - NCAA Basketball Banter & Best Bets (Ep. 1300)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/07/college-basketball-picks-for-december-8th-ncaa-basketball-banter-best-bets-ep-1300/",
+      "episode_date": "2026-12-08",
+      "hosts": [
+        "Mac (Moneyline Mac)",
+        "Noah (Beaton)"
+      ],
+      "processed_utc": "2026-12-08T11:22:21Z",
+      "games": [
+        {
+          "date": "2026-12-08",
+          "away": "Alabama",
+          "home": "Houston",
+          "pick": "Houston",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah"
+          ],
+          "line": "-10.5",
+          "quote": "[0:17:03] 'Lay it, Lockett' / 'I agree' ... [0:18:34] 'Log it up, double lock'; Noah best bet #3 'Houston minus 10 and a half' [1:19:21]"
+        },
+        {
+          "date": "2026-12-08",
+          "away": "Colgate",
+          "home": "Syracuse",
+          "pick": "Colgate",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah"
+          ],
+          "line": "+14.5",
+          "quote": "[0:22:23] 'I'm like Colgate' 'me too' ... [0:22:56] 'Double lock'; Noah best bet #1 'plus 14 and a half with Colgate' [1:18:04]"
+        },
+        {
+          "date": "2026-12-08",
+          "away": "Illinois",
+          "home": "Minnesota",
+          "pick": "Minnesota",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah"
+          ],
+          "line": "+12.5",
+          "quote": "[0:38:24] 'I am locking up Minnesota' ... [0:38:42] 'I'm locking up the gophs too' ... [0:39:18] 'Mac lock it up'; Noah best bet 'Minnesota plus 12 and a half' [1:19:53]"
+        },
+        {
+          "date": "2026-12-08",
+          "away": "Green Bay",
+          "home": "Bradley",
+          "pick": "Bradley",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah"
+          ],
+          "line": "-1.5",
+          "quote": "[0:48:05] 'I will lock up Bradley. I will trust Carver Arena' ... 'this is bait, but I will bite' ... [0:48:26] 'lock up Bradley'"
+        },
+        {
+          "date": "2026-12-08",
+          "away": "Duke",
+          "home": "Georgia",
+          "pick": "Duke",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah"
+          ],
+          "line": "-11.5",
+          "quote": "[0:57:50] 'I'll bet it ticked. I'll lock Duke' ... [0:58:07] 'So I'll lock up Duke' ... [0:59:24] 'I'll lock up to be quick'"
+        },
+        {
+          "date": "2026-12-08",
+          "away": "Oakland",
+          "home": "Arkansas",
+          "pick": "Arkansas",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah"
+          ],
+          "line": "-25",
+          "quote": "[1:07:35] 'Yeah, we should lock him Arkansas' ... [1:07:58] 'I could get there... Yeah, it's double lock'"
+        },
+        {
+          "date": "2026-12-08",
+          "away": "Long Beach St.",
+          "home": "San Jose St.",
+          "pick": "San Jose St.",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah"
+          ],
+          "line": "-10",
+          "quote": "[1:13:38] 'Should we lock up San Jose?' ... [1:14:33] 'I agree. All right. Double lock. That's the one I feel best about'"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Alabama at Houston",
+          "host": "Mac",
+          "team": "Houston",
+          "lock": true,
+          "quote": "[0:17:03] 'Lay it, Lockett' / 'I agree' ... [0:18:34] 'Log it up, double lock'; "
+        },
+        {
+          "game": "Alabama at Houston",
+          "host": "Noah",
+          "team": "Houston",
+          "lock": true,
+          "quote": "[0:17:03] 'Lay it, Lockett' / 'I agree' ... [0:18:34] 'Log it up, double lock'; "
+        },
+        {
+          "game": "Colgate at Syracuse",
+          "host": "Mac",
+          "team": "Colgate",
+          "lock": true,
+          "quote": "[0:22:23] 'I'm like Colgate' 'me too' ... [0:22:56] 'Double lock'; Noah best bet"
+        },
+        {
+          "game": "Colgate at Syracuse",
+          "host": "Noah",
+          "team": "Colgate",
+          "lock": true,
+          "quote": "[0:22:23] 'I'm like Colgate' 'me too' ... [0:22:56] 'Double lock'; Noah best bet"
+        },
+        {
+          "game": "Illinois at Minnesota",
+          "host": "Mac",
+          "team": "Minnesota",
+          "lock": true,
+          "quote": "[0:38:24] 'I am locking up Minnesota' ... [0:38:42] 'I'm locking up the gophs to"
+        },
+        {
+          "game": "Illinois at Minnesota",
+          "host": "Noah",
+          "team": "Minnesota",
+          "lock": true,
+          "quote": "[0:38:24] 'I am locking up Minnesota' ... [0:38:42] 'I'm locking up the gophs to"
+        },
+        {
+          "game": "Green Bay at Bradley",
+          "host": "Mac",
+          "team": "Bradley",
+          "lock": true,
+          "quote": "[0:48:05] 'I will lock up Bradley. I will trust Carver Arena' ... 'this is bait,"
+        },
+        {
+          "game": "Green Bay at Bradley",
+          "host": "Noah",
+          "team": "Bradley",
+          "lock": true,
+          "quote": "[0:48:05] 'I will lock up Bradley. I will trust Carver Arena' ... 'this is bait,"
+        },
+        {
+          "game": "Duke at Georgia",
+          "host": "Mac",
+          "team": "Duke",
+          "lock": true,
+          "quote": "[0:57:50] 'I'll bet it ticked. I'll lock Duke' ... [0:58:07] 'So I'll lock up Du"
+        },
+        {
+          "game": "Duke at Georgia",
+          "host": "Noah",
+          "team": "Duke",
+          "lock": true,
+          "quote": "[0:57:50] 'I'll bet it ticked. I'll lock Duke' ... [0:58:07] 'So I'll lock up Du"
+        },
+        {
+          "game": "Oakland at Arkansas",
+          "host": "Mac",
+          "team": "Arkansas",
+          "lock": true,
+          "quote": "[1:07:35] 'Yeah, we should lock him Arkansas' ... [1:07:58] 'I could get there.."
+        },
+        {
+          "game": "Oakland at Arkansas",
+          "host": "Noah",
+          "team": "Arkansas",
+          "lock": true,
+          "quote": "[1:07:35] 'Yeah, we should lock him Arkansas' ... [1:07:58] 'I could get there.."
+        },
+        {
+          "game": "Long Beach St. at San Jose St.",
+          "host": "Mac",
+          "team": "San Jose St.",
+          "lock": true,
+          "quote": "[1:13:38] 'Should we lock up San Jose?' ... [1:14:33] 'I agree. All right. Doubl"
+        },
+        {
+          "game": "Long Beach St. at San Jose St.",
+          "host": "Noah",
+          "team": "San Jose St.",
+          "lock": true,
+          "quote": "[1:13:38] 'Should we lock up San Jose?' ... [1:14:33] 'I agree. All right. Doubl"
+        },
+        {
+          "game": "Bucknell at UMBC",
+          "host": "Mac",
+          "team": "Bucknell",
+          "lock": false,
+          "quote": "[0:14:24] 'I like Bucknell here getting the points' ... 'No bet'"
+        },
+        {
+          "game": "Denver at UMKC",
+          "host": "Mac",
+          "team": "UMKC",
+          "lock": true,
+          "quote": "[0:15:44] 'I'll walk[lock] up UMBC[Kansas City] in Turgeon' ... [0:16:26] 'I will walk up Turgeon and the Boys'"
+        },
+        {
+          "game": "Denver at UMKC",
+          "host": "Noah",
+          "team": "Denver",
+          "lock": false,
+          "quote": "[0:16:11] 'So you've been taking Denver. I don't like it, but it's the pick'"
+        },
+        {
+          "game": "Fairfield at Providence",
+          "host": "Noah",
+          "team": "Fairfield",
+          "lock": false,
+          "quote": "[0:20:39] 'I think Fairfield's the pick once again' 'Lock?' 'No.'"
+        },
+        {
+          "game": "Fairfield at Providence",
+          "host": "Mac",
+          "team": "Providence",
+          "lock": true,
+          "quote": "[0:20:50] 'I will lock up the dunk' ... 'Here you go, Providence'"
+        },
+        {
+          "game": "Hampton at Wake Forest",
+          "host": "Mac",
+          "team": "Hampton",
+          "lock": true,
+          "quote": "[0:23:52] 'I'll walk[lock] up Hampton' ... [0:24:08] 'All right, single lock'"
+        },
+        {
+          "game": "Hampton at Wake Forest",
+          "host": "Noah",
+          "team": "Wake Forest",
+          "lock": false,
+          "quote": "[0:24:07] 'I'm going to Wake'"
+        },
+        {
+          "game": "Boston University at Saint Joseph's",
+          "host": "Mac",
+          "team": "Boston University",
+          "lock": false,
+          "quote": "[0:24:36] 'I'll take the points. I can be talked into a lock'"
+        },
+        {
+          "game": "Boston University at Saint Joseph's",
+          "host": "Noah",
+          "team": "Boston University",
+          "lock": false,
+          "quote": "[0:24:42] 'I'm on BU. I didn't bet it' ... [0:25:23] 'No bet'"
+        },
+        {
+          "game": "Loyola MD at Manhattan",
+          "host": "Mac",
+          "team": "Loyola MD",
+          "lock": false,
+          "quote": "[0:26:19] 'I'll go Loyola' ... 'probably wait and see'"
+        },
+        {
+          "game": "Loyola MD at Manhattan",
+          "host": "Noah",
+          "team": "Loyola MD",
+          "lock": false,
+          "quote": "[0:26:32] 'I like Gallagher. Me too'"
+        },
+        {
+          "game": "Evansville at Ball St.",
+          "host": "Mac",
+          "team": "Ball St.",
+          "lock": false,
+          "quote": "[0:27:29] 'I'll take Ball State. I'm not going to bet it though'"
+        },
+        {
+          "game": "Evansville at Ball St.",
+          "host": "Noah",
+          "team": "Evansville",
+          "lock": false,
+          "quote": "[0:27:13] 'I like Evansville. No bet'"
+        },
+        {
+          "game": "Belmont at UAB",
+          "host": "Mac",
+          "team": "Belmont",
+          "lock": false,
+          "quote": "[0:28:41] 'I will take Belmont. I'm not going to bet that one'"
+        },
+        {
+          "game": "Belmont at UAB",
+          "host": "Noah",
+          "team": "Belmont",
+          "lock": false,
+          "quote": "[0:28:18] 'I'd take the points here, but I wouldn't attempt to fate'"
+        },
+        {
+          "game": "Mississippi Valley St. at Connecticut",
+          "host": "Mac",
+          "team": "Connecticut",
+          "lock": false,
+          "quote": "[0:29:05] 'So late Yukon, no bet' ... 'UConn by 60'"
+        },
+        {
+          "game": "Bethune Cookman at Virginia",
+          "host": "Mac",
+          "team": "Virginia",
+          "lock": false,
+          "quote": "[0:31:30] 'I'm going big favorite... Lay it on' (no lock)"
+        },
+        {
+          "game": "Bethune Cookman at Virginia",
+          "host": "Noah",
+          "team": "Virginia",
+          "lock": false,
+          "quote": "[0:31:24] 'I'll walk this' (ambiguous; not treated as a lock)"
+        },
+        {
+          "game": "Morgan St. at George Mason",
+          "host": "Mac",
+          "team": "George Mason",
+          "lock": false,
+          "quote": "[0:32:03] 'I will lay it. No bet'"
+        },
+        {
+          "game": "Presbyterian at East Tennessee St.",
+          "host": "Noah",
+          "team": "East Tennessee St.",
+          "lock": false,
+          "quote": "[0:33:15] 'I will take ETSU. I am not betting'"
+        },
+        {
+          "game": "Presbyterian at East Tennessee St.",
+          "host": "Mac",
+          "team": "East Tennessee St.",
+          "lock": false,
+          "quote": "[0:33:22] 'I'll go with the Brooks Savage and the Bucs'"
+        },
+        {
+          "game": "La Salle at Monmouth",
+          "host": "Mac",
+          "team": "La Salle",
+          "lock": true,
+          "quote": "[0:34:41] 'I will lock up. LaSalle' ... 'into the stink here with my explorers'"
+        },
+        {
+          "game": "Albany at Cornell",
+          "host": "Mac",
+          "team": "Albany",
+          "lock": true,
+          "quote": "[0:35:53] 'Albany, I am locking up Albany' ... [0:37:02] 'Albany lock'"
+        },
+        {
+          "game": "Albany at Cornell",
+          "host": "Noah",
+          "team": "Albany",
+          "lock": false,
+          "quote": "[0:37:39] 'I'll take the points' (pushed back on Albany, no lock)"
+        },
+        {
+          "game": "LIU at Notre Dame",
+          "host": "Mac",
+          "team": "Notre Dame",
+          "lock": true,
+          "quote": "[0:41:55] 'Notre Dame is a fucking lock'"
+        },
+        {
+          "game": "LIU at Notre Dame",
+          "host": "Noah",
+          "team": "LIU",
+          "lock": false,
+          "quote": "[0:42:38] 'I couldn't get there, Mac, but I'll root for you'"
+        },
+        {
+          "game": "Nebraska Omaha at Texas Tech",
+          "host": "Noah",
+          "team": "Texas Tech",
+          "lock": true,
+          "quote": "[0:44:00] 'I am laying and locking it here' ... [0:44:30] 'Lock'"
+        },
+        {
+          "game": "Nebraska Omaha at Texas Tech",
+          "host": "Mac",
+          "team": "Texas Tech",
+          "lock": false,
+          "quote": "[0:44:38] 'I'll lay it, but I ain't locking that'"
+        },
+        {
+          "game": "Bryant at Kentucky",
+          "host": "Mac",
+          "team": "Bryant",
+          "lock": false,
+          "quote": "[0:45:07] 'almost going to lock Bryant' ... 'fringe lock' (not a lock)"
+        },
+        {
+          "game": "Bryant at Kentucky",
+          "host": "Noah",
+          "team": "Bryant",
+          "lock": false,
+          "quote": "[0:45:27] 'I will take the points, but I am not tempting fate'"
+        },
+        {
+          "game": "Binghamton at Delaware St.",
+          "host": "Mac",
+          "team": "Delaware St.",
+          "lock": false,
+          "quote": "[0:46:56] 'old hornets are going to stick it to you. I'm not betting it'"
+        },
+        {
+          "game": "Jackson St. at Texas",
+          "host": "Noah",
+          "team": "Jackson St.",
+          "lock": false,
+          "quote": "[0:47:41] 'I will take the points. No bet'"
+        },
+        {
+          "game": "Alabama St. at TCU",
+          "host": "Mac",
+          "team": "Alabama St.",
+          "lock": false,
+          "quote": "[0:49:13] 'I'll take the points. I'm not betting'"
+        },
+        {
+          "game": "Alabama St. at TCU",
+          "host": "Noah",
+          "team": "TCU",
+          "lock": false,
+          "quote": "[0:49:56] 'I'll lay it with TCU'"
+        },
+        {
+          "game": "Milwaukee at South Dakota St.",
+          "host": "Mac",
+          "team": "Milwaukee",
+          "lock": true,
+          "quote": "[0:50:17] 'I'm gonna lock him Milwaukee'; best bet 'Milwaukee... five and a half' [1:17:12]"
+        },
+        {
+          "game": "Milwaukee at South Dakota St.",
+          "host": "Noah",
+          "team": "Milwaukee",
+          "lock": false,
+          "quote": "[0:50:39] 'I'll pass, but Milwaukee is the pick'"
+        },
+        {
+          "game": "UTSA at SMU",
+          "host": "Noah",
+          "team": "UTSA",
+          "lock": false,
+          "quote": "[0:51:52] 'I'll take the points... I'm not betting'"
+        },
+        {
+          "game": "UT Rio Grande Valley at Texas St.",
+          "host": "Mac",
+          "team": "UT Rio Grande Valley",
+          "lock": true,
+          "quote": "[0:52:37] 'Mexicans lock'; best bet '13 and a half' [1:17:23]"
+        },
+        {
+          "game": "UT Rio Grande Valley at Texas St.",
+          "host": "Noah",
+          "team": "UT Rio Grande Valley",
+          "lock": false,
+          "quote": "[0:52:42] 'wanted to get there with Rio Grande. I didn't... that's my pick'"
+        },
+        {
+          "game": "Nebraska at Penn St.",
+          "host": "Mac",
+          "team": "Penn St.",
+          "lock": false,
+          "quote": "[0:54:29] 'Penn State's my pick' (no lock)"
+        },
+        {
+          "game": "Nebraska at Penn St.",
+          "host": "Noah",
+          "team": "Penn St.",
+          "lock": false,
+          "quote": "[0:55:08] 'take a stab at Penn State' (no lock)"
+        },
+        {
+          "game": "Queens at Colorado St.",
+          "host": "Noah",
+          "team": "Colorado St.",
+          "lock": true,
+          "quote": "[0:56:21] 'That's my bet. I'm locking it up'"
+        },
+        {
+          "game": "Queens at Colorado St.",
+          "host": "Mac",
+          "team": "Colorado St.",
+          "lock": false,
+          "quote": "[0:56:25] 'I like that side, but no bet for me'"
+        },
+        {
+          "game": "North Dakota St. at Idaho",
+          "host": "Mac",
+          "team": "North Dakota St.",
+          "lock": true,
+          "quote": "[0:59:31] 'Lock it [up] Bison. Bison get right again'"
+        },
+        {
+          "game": "North Dakota St. at Idaho",
+          "host": "Noah",
+          "team": "Idaho",
+          "lock": false,
+          "quote": "[0:59:02] 'that's where I'm going to go' (Idaho)"
+        },
+        {
+          "game": "Maine at DePaul",
+          "host": "Mac",
+          "team": "Maine",
+          "lock": false,
+          "quote": "[0:59:44] 'I'll take Maine... No bet'"
+        },
+        {
+          "game": "IU Indy at Kansas St.",
+          "host": "Mac",
+          "team": "Kansas St.",
+          "lock": true,
+          "quote": "[1:00:30] 'I will lock up Kansas state against IUPUI'"
+        },
+        {
+          "game": "Northwestern St. at Grand Canyon",
+          "host": "Mac",
+          "team": "Northwestern St.",
+          "lock": false,
+          "quote": "[1:01:34] 'I'll take the points'"
+        },
+        {
+          "game": "Northwestern St. at Grand Canyon",
+          "host": "Noah",
+          "team": "Grand Canyon",
+          "lock": false,
+          "quote": "[1:02:08] 'I kind of agree with the spread here on GCU... no bet'"
+        },
+        {
+          "game": "South Dakota at Montana",
+          "host": "Mac",
+          "team": "South Dakota",
+          "lock": false,
+          "quote": "[1:02:37] 'I took the yotes. No bet'"
+        },
+        {
+          "game": "South Dakota at Montana",
+          "host": "Noah",
+          "team": "Montana",
+          "lock": false,
+          "quote": "[1:02:37] 'I'm on the Griz. No bet'"
+        },
+        {
+          "game": "Purdue at Wisconsin",
+          "host": "Mac",
+          "team": "Wisconsin",
+          "lock": true,
+          "quote": "[1:03:20] 'I'll walk[lock] up Wisconsin'; best bet 'On Wisconsin' [1:16:54]"
+        },
+        {
+          "game": "Purdue at Wisconsin",
+          "host": "Noah",
+          "team": "Wisconsin",
+          "lock": false,
+          "quote": "[1:05:40] 'I'm picking the badgers. No bet'"
+        },
+        {
+          "game": "USC at San Diego",
+          "host": "Mac",
+          "team": "San Diego",
+          "lock": true,
+          "quote": "Dog of the day 'Toreros win plus 450 on the money line' [1:17:57]"
+        },
+        {
+          "game": "USC at San Diego",
+          "host": "Noah",
+          "team": "San Diego",
+          "lock": false,
+          "quote": "[1:09:55] 'I'll bet the 10 and a half' (no lock word)"
+        },
+        {
+          "game": "Southern Utah at Washington",
+          "host": "Mac",
+          "team": "Southern Utah",
+          "lock": false,
+          "quote": "[1:12:03] 'I kind of like the T birds here' ... 'No bet'"
+        },
+        {
+          "game": "Mercer at Arizona St.",
+          "host": "Noah",
+          "team": "Arizona St.",
+          "lock": false,
+          "quote": "[1:13:05] 'I think that they're my pick' ... 'No bet'"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
