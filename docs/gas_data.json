@@ -1,193 +1,8 @@
 {
- "generated_utc": "2026-12-08T11:22+00:00",
+ "generated_utc": "2026-12-08T15:57+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
-  {
-   "id": "b32a1e870eec103dd44f9175e1220aac",
-   "priority": [
-    2,
-    0
-   ],
-   "date": "2026-12-08",
-   "tip_et": "Tue Dec 8, 7:00 PM ET",
-   "away": "Colgate",
-   "home": "Syracuse",
-   "neutral": false,
-   "venue": {
-    "name": "JMA Wireless Dome",
-    "city": "Syracuse, NY",
-    "neutral": false,
-    "tv": [
-     "ACCNX"
-    ],
-    "note": ""
-   },
-   "home_arena_kenpom": "JMA Wireless Dome, Syracuse, NY",
-   "pick": {
-    "team": "Colgate",
-    "team_bold": "\ud835\udc02\ud835\udc28\ud835\udc25\ud835\udc20\ud835\udc1a\ud835\udc2d\ud835\udc1e",
-    "side": "away",
-    "market_line": 14.5,
-    "best": [
-     14.5,
-     -106,
-     "LowVig.ag"
-    ]
-   },
-   "models": {
-    "torvik_line": 10.8,
-    "torvik_edge": 3.7,
-    "kenpom_line": 11.0,
-    "kenpom_edge": 3.5,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 142.0,
-    "kenpom_total": 141.0,
-    "market_total": null,
-    "torvik_tempo": 66.6,
-    "kenpom_tempo": 67.0,
-    "kenpom_home_win_prob": 83.0
-   },
-   "flagged": true,
-   "star": true,
-   "podcast": {
-    "category": "2/2 agree",
-    "side": "away",
-    "team": "Colgate",
-    "hosts": [
-     "Mac",
-     "Noah"
-    ],
-    "line": "+14.5",
-    "label": "2/2 agree: Colgate"
-   },
-   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
-   "teams": {
-    "away": {
-     "name": "Colgate",
-     "kenpom_url": "https://kenpom.com/team.php?team=Colgate",
-     "record": "6-4",
-     "coach": "Matt Langel",
-     "conf": "PL",
-     "arena": "Cotterell Court, Hamilton, NY",
-     "ratings": {
-      "AdjEM": -0.0153,
-      "RankAdjEM": 149,
-      "AdjOE": 107.008,
-      "RankAdjOE": 181,
-      "AdjDE": 107.023,
-      "RankAdjDE": 147,
-      "AdjTempo": 65.937,
-      "RankAdjTempo": 305,
-      "SOS": 2.1483,
-      "RankSOS": 121,
-      "Luck": 0.0008
-     },
-     "four_factors": {
-      "eFG_Pct": 49.6945,
-      "RankeFG_Pct": 230,
-      "TO_Pct": 16.0039,
-      "RankTO_Pct": 83,
-      "OR_Pct": 33.8983,
-      "RankOR_Pct": 122,
-      "FT_Rate": 19.7556,
-      "RankFT_Rate": 362,
-      "DeFG_Pct": 48.0645,
-      "RankDeFG_Pct": 89,
-      "DTO_Pct": 14.4613,
-      "RankDTO_Pct": 328,
-      "DOR_Pct": 30.3887,
-      "RankDOR_Pct": 140,
-      "DFT_Rate": 28.6021,
-      "RankDFT_Rate": 48
-     },
-     "shooting": {
-      "FG3Pct": 32.8767,
-      "RankFG3Pct": 185,
-      "FG2Pct": 50,
-      "FTPct": 59.7938,
-      "F3GRate": 44.6029,
-      "RankF3GRate": 97,
-      "OppFG3Pct": 28.5047,
-      "RankOppFG3Pct": 32,
-      "BlockPct": 7.5697,
-      "StlRate": 0.0636,
-      "ARate": 63.9423
-     },
-     "size": {
-      "AvgHgt": 77.29,
-      "AvgHgtRank": 207,
-      "HgtEff": -0.08,
-      "Exp": 1.3226,
-      "ExpRank": 188,
-      "Bench": 26.75,
-      "Continuity": 0.485
-     }
-    },
-    "home": {
-     "name": "Syracuse",
-     "kenpom_url": "https://kenpom.com/team.php?team=Syracuse",
-     "record": "6-2",
-     "coach": "Gerry McNamara",
-     "conf": "ACC",
-     "arena": "JMA Wireless Dome, Syracuse, NY",
-     "ratings": {
-      "AdjEM": 11.5498,
-      "RankAdjEM": 85,
-      "AdjOE": 112.294,
-      "RankAdjOE": 98,
-      "AdjDE": 100.744,
-      "RankAdjDE": 61,
-      "AdjTempo": 68.7591,
-      "RankAdjTempo": 138,
-      "SOS": -4.6553,
-      "RankSOS": 289,
-      "Luck": 0.0449
-     },
-     "four_factors": {
-      "eFG_Pct": 53.6797,
-      "RankeFG_Pct": 99,
-      "TO_Pct": 16.785,
-      "RankTO_Pct": 132,
-      "OR_Pct": 31.9549,
-      "RankOR_Pct": 177,
-      "FT_Rate": 40.0433,
-      "RankFT_Rate": 103,
-      "DeFG_Pct": 47.2574,
-      "RankDeFG_Pct": 65,
-      "DTO_Pct": 18.7492,
-      "RankDTO_Pct": 123,
-      "DOR_Pct": 27.4576,
-      "RankDOR_Pct": 51,
-      "DFT_Rate": 28.0591,
-      "RankDFT_Rate": 42
-     },
-     "shooting": {
-      "FG3Pct": 29.4118,
-      "RankFG3Pct": 298,
-      "FG2Pct": 59.2466,
-      "FTPct": 74.0541,
-      "F3GRate": 36.7965,
-      "RankF3GRate": 268,
-      "OppFG3Pct": 31.694,
-      "RankOppFG3Pct": 135,
-      "BlockPct": 15.1203,
-      "StlRate": 0.1286,
-      "ARate": 56.5022
-     },
-     "size": {
-      "AvgHgt": 78.11,
-      "AvgHgtRank": 69,
-      "HgtEff": 0.52,
-      "Exp": 1.8786,
-      "ExpRank": 92,
-      "Bench": 37.62,
-      "Continuity": 0.1543
-     }
-    }
-   },
-   "players": null
-  },
   {
    "id": "6974607789fcebcbfe22cf64f4a714c4",
    "priority": [
@@ -374,6 +189,191 @@
    "players": null
   },
   {
+   "id": "b32a1e870eec103dd44f9175e1220aac",
+   "priority": [
+    2,
+    1
+   ],
+   "date": "2026-12-08",
+   "tip_et": "Tue Dec 8, 7:00 PM ET",
+   "away": "Colgate",
+   "home": "Syracuse",
+   "neutral": false,
+   "venue": {
+    "name": "JMA Wireless Dome",
+    "city": "Syracuse, NY",
+    "neutral": false,
+    "tv": [
+     "ACCNX"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "JMA Wireless Dome, Syracuse, NY",
+   "pick": {
+    "team": "Colgate",
+    "team_bold": "\ud835\udc02\ud835\udc28\ud835\udc25\ud835\udc20\ud835\udc1a\ud835\udc2d\ud835\udc1e",
+    "side": "away",
+    "market_line": 12.5,
+    "best": [
+     13.5,
+     -114,
+     "BetRivers"
+    ]
+   },
+   "models": {
+    "torvik_line": 10.8,
+    "torvik_edge": 1.7,
+    "kenpom_line": 11.0,
+    "kenpom_edge": 1.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 142.0,
+    "kenpom_total": 141.0,
+    "market_total": null,
+    "torvik_tempo": 66.6,
+    "kenpom_tempo": 67.0,
+    "kenpom_home_win_prob": 83.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/2 agree",
+    "side": "away",
+    "team": "Colgate",
+    "hosts": [
+     "Mac",
+     "Noah"
+    ],
+    "line": "+14.5",
+    "label": "2/2 agree: Colgate"
+   },
+   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
+   "teams": {
+    "away": {
+     "name": "Colgate",
+     "kenpom_url": "https://kenpom.com/team.php?team=Colgate",
+     "record": "6-4",
+     "coach": "Matt Langel",
+     "conf": "PL",
+     "arena": "Cotterell Court, Hamilton, NY",
+     "ratings": {
+      "AdjEM": -0.0153,
+      "RankAdjEM": 149,
+      "AdjOE": 107.008,
+      "RankAdjOE": 181,
+      "AdjDE": 107.023,
+      "RankAdjDE": 147,
+      "AdjTempo": 65.937,
+      "RankAdjTempo": 305,
+      "SOS": 2.1483,
+      "RankSOS": 121,
+      "Luck": 0.0008
+     },
+     "four_factors": {
+      "eFG_Pct": 49.6945,
+      "RankeFG_Pct": 230,
+      "TO_Pct": 16.0039,
+      "RankTO_Pct": 83,
+      "OR_Pct": 33.8983,
+      "RankOR_Pct": 122,
+      "FT_Rate": 19.7556,
+      "RankFT_Rate": 362,
+      "DeFG_Pct": 48.0645,
+      "RankDeFG_Pct": 89,
+      "DTO_Pct": 14.4613,
+      "RankDTO_Pct": 328,
+      "DOR_Pct": 30.3887,
+      "RankDOR_Pct": 140,
+      "DFT_Rate": 28.6021,
+      "RankDFT_Rate": 48
+     },
+     "shooting": {
+      "FG3Pct": 32.8767,
+      "RankFG3Pct": 185,
+      "FG2Pct": 50,
+      "FTPct": 59.7938,
+      "F3GRate": 44.6029,
+      "RankF3GRate": 97,
+      "OppFG3Pct": 28.5047,
+      "RankOppFG3Pct": 32,
+      "BlockPct": 7.5697,
+      "StlRate": 0.0636,
+      "ARate": 63.9423
+     },
+     "size": {
+      "AvgHgt": 77.29,
+      "AvgHgtRank": 207,
+      "HgtEff": -0.08,
+      "Exp": 1.3226,
+      "ExpRank": 188,
+      "Bench": 26.75,
+      "Continuity": 0.485
+     }
+    },
+    "home": {
+     "name": "Syracuse",
+     "kenpom_url": "https://kenpom.com/team.php?team=Syracuse",
+     "record": "6-2",
+     "coach": "Gerry McNamara",
+     "conf": "ACC",
+     "arena": "JMA Wireless Dome, Syracuse, NY",
+     "ratings": {
+      "AdjEM": 11.5498,
+      "RankAdjEM": 85,
+      "AdjOE": 112.294,
+      "RankAdjOE": 98,
+      "AdjDE": 100.744,
+      "RankAdjDE": 61,
+      "AdjTempo": 68.7591,
+      "RankAdjTempo": 138,
+      "SOS": -4.6553,
+      "RankSOS": 289,
+      "Luck": 0.0449
+     },
+     "four_factors": {
+      "eFG_Pct": 53.6797,
+      "RankeFG_Pct": 99,
+      "TO_Pct": 16.785,
+      "RankTO_Pct": 132,
+      "OR_Pct": 31.9549,
+      "RankOR_Pct": 177,
+      "FT_Rate": 40.0433,
+      "RankFT_Rate": 103,
+      "DeFG_Pct": 47.2574,
+      "RankDeFG_Pct": 65,
+      "DTO_Pct": 18.7492,
+      "RankDTO_Pct": 123,
+      "DOR_Pct": 27.4576,
+      "RankDOR_Pct": 51,
+      "DFT_Rate": 28.0591,
+      "RankDFT_Rate": 42
+     },
+     "shooting": {
+      "FG3Pct": 29.4118,
+      "RankFG3Pct": 298,
+      "FG2Pct": 59.2466,
+      "FTPct": 74.0541,
+      "F3GRate": 36.7965,
+      "RankF3GRate": 268,
+      "OppFG3Pct": 31.694,
+      "RankOppFG3Pct": 135,
+      "BlockPct": 15.1203,
+      "StlRate": 0.1286,
+      "ARate": 56.5022
+     },
+     "size": {
+      "AvgHgt": 78.11,
+      "AvgHgtRank": 69,
+      "HgtEff": 0.52,
+      "Exp": 1.8786,
+      "ExpRank": 92,
+      "Bench": 37.62,
+      "Continuity": 0.1543
+     }
+    }
+   },
+   "players": null
+  },
+  {
    "id": "b75badf6d9629ba4cca5359777adca6a",
    "priority": [
     2,
@@ -398,18 +398,18 @@
     "team": "Minnesota",
     "team_bold": "\ud835\udc0c\ud835\udc22\ud835\udc27\ud835\udc27\ud835\udc1e\ud835\udc2c\ud835\udc28\ud835\udc2d\ud835\udc1a",
     "side": "home",
-    "market_line": 11.0,
+    "market_line": 11.5,
     "best": [
      11.5,
-     -118,
-     "BetMGM"
+     -110,
+     "BetUS"
     ]
    },
    "models": {
     "torvik_line": 8.3,
-    "torvik_edge": 2.7,
+    "torvik_edge": 3.2,
     "kenpom_line": 9.0,
-    "kenpom_edge": 2.0,
+    "kenpom_edge": 2.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 157.5,
     "kenpom_total": 157.0,
