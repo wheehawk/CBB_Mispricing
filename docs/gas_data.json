@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T15:57+00:00",
+ "generated_utc": "2026-12-08T22:18+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -28,18 +28,18 @@
     "team": "Houston",
     "team_bold": "\ud835\udc07\ud835\udc28\ud835\udc2e\ud835\udc2c\ud835\udc2d\ud835\udc28\ud835\udc27",
     "side": "home",
-    "market_line": -11.5,
+    "market_line": -11.0,
     "best": [
      -10.5,
-     -120,
-     "FanDuel"
+     -115,
+     "BetMGM"
     ]
    },
    "models": {
     "torvik_line": -13.1,
-    "torvik_edge": 1.6,
+    "torvik_edge": 2.1,
     "kenpom_line": -13.0,
-    "kenpom_edge": 1.5,
+    "kenpom_edge": 2.0,
     "kenpom_source": "FanMatch",
     "torvik_total": 158.1,
     "kenpom_total": 159.0,
@@ -213,18 +213,18 @@
     "team": "Colgate",
     "team_bold": "\ud835\udc02\ud835\udc28\ud835\udc25\ud835\udc20\ud835\udc1a\ud835\udc2d\ud835\udc1e",
     "side": "away",
-    "market_line": 12.5,
+    "market_line": 13.5,
     "best": [
      13.5,
-     -114,
+     -113,
      "BetRivers"
     ]
    },
    "models": {
     "torvik_line": 10.8,
-    "torvik_edge": 1.7,
+    "torvik_edge": 2.7,
     "kenpom_line": 11.0,
-    "kenpom_edge": 1.5,
+    "kenpom_edge": 2.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 142.0,
     "kenpom_total": 141.0,
@@ -400,9 +400,9 @@
     "side": "home",
     "market_line": 11.5,
     "best": [
-     11.5,
-     -110,
-     "BetUS"
+     12.0,
+     -115,
+     "Bovada"
     ]
    },
    "models": {
