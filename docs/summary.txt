@@ -1,29 +1,11 @@
 🏀 CBB SCREENER · Mon Dec 7
-6 plays · 0 with podcast lock · 2 conf home dogs
+9 plays · 0 with podcast lock · 3 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (6)
+📊 PLAYS (9)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐀&𝐌 +26
-   at Mississippi St. · Mon 7:00 PM
-   Best +26 (-108) LowVig.ag
-   Torvik +19.8 (edge 6.0)
-   KenPom +19.0 (edge 6.8)
-
-★ 𝐅𝐚𝐢𝐫𝐥𝐞𝐢𝐠𝐡 𝐃𝐢𝐜𝐤𝐢𝐧𝐬𝐨𝐧 +17
-   at Fordham · Mon 7:00 PM
-   Best +17.5 (-118) DraftKings
-   Torvik +12.8 (edge 4.2)
-   KenPom +12.0 (edge 5.0)
-
-★ 𝐍𝐨𝐫𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 +30.5
-   at VCU · Mon 7:00 PM
-   Best +30.5 (-108) LowVig.ag
-   Torvik +27.3 (edge 3.2)
-   KenPom +26.0 (edge 4.5)
-
 ★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +24.5
    at Oklahoma · Mon 9:00 PM
    Best +24.5 (-102) FanDuel
@@ -31,42 +13,62 @@ Both models 1.5+ off · ★ = both 3+
    KenPom +18.0 (edge 6.5)
    🎙 Podcast OPPOSES: 2/3 lock Oklahoma
 
-𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +2.5
-   vs Mercyhurst (home) · Mon 7:00 PM
-   Best +2.5 (-111) LowVig.ag
-   Torvik -0.9 (edge 3.4)
+★ 𝐅𝐚𝐢𝐫𝐟𝐢𝐞𝐥𝐝 +23.5
+   at Providence · Tue 7:00 PM
+   Best +24 (-111) LowVig.ag
+   Torvik +18.9 (edge 4.6)
+   KenPom +16.7 (edge 6.8)
+
+★ 𝐌𝐢𝐧𝐧𝐞𝐬𝐨𝐭𝐚 +11.5
+   vs Illinois (home) · Tue 7:00 PM
+   Best +11.5 (-101) LowVig.ag
+   Torvik +8.1 (edge 3.4)
+   KenPom +7.5 (edge 4.0)
+
+𝐇𝐨𝐮𝐬𝐭𝐨𝐧 -10.5
+   vs Alabama (neutral) · Tue 6:30 PM
+   Best -10.5 (-111) LowVig.ag
+   Torvik -13.1 (edge 2.6)
+   KenPom -13.8 (edge 3.3)
+
+𝐄𝐯𝐚𝐧𝐬𝐯𝐢𝐥𝐥𝐞 +2.5
+   at Ball St. · Tue 7:00 PM
+   Best +2.5 (-106) LowVig.ag
+   Torvik -0.3 (edge 2.8)
    KenPom +1.0 (edge 1.5)
 
-𝐏𝐞𝐧𝐧 -4
-   at Lafayette · Mon 7:00 PM
-   Best -3.5 (-116) DraftKings
-   Torvik -6.0 (edge 2.0)
-   KenPom -6.0 (edge 2.0)
-   🎙 Podcast OPPOSES: 2/3 lock Lafayette
+𝐍𝐞𝐛𝐫𝐚𝐬𝐤𝐚 𝐎𝐦𝐚𝐡𝐚 +32.5
+   at Texas Tech · Tue 7:30 PM
+   Best +34.5 (-121) BetRivers
+   Torvik +29.6 (edge 2.9)
+   KenPom +25.0 (edge 7.5)
+
+𝐒𝐨𝐮𝐭𝐡 𝐃𝐚𝐤𝐨𝐭𝐚 𝐒𝐭. -5.5
+   vs Milwaukee (home) · Tue 8:00 PM
+   Best -5.5 (-101) LowVig.ag
+   Torvik -7.0 (edge 1.5)
+   KenPom -7.6 (edge 2.1)
+
+𝐌𝐞𝐫𝐜𝐞𝐫 +19.5
+   at Arizona St. · Tue 10:00 PM
+   Best +19.5 (-102) FanDuel
+   Torvik +17.9 (edge 1.6)
+   KenPom +14.7 (edge 4.8)
+
+𝐋𝐨𝐧𝐠 𝐁𝐞𝐚𝐜𝐡 𝐒𝐭. +10.5
+   at San Jose St. · Tue 10:00 PM
+   Best +10.5 (-101) LowVig.ag
+   Torvik +8.0 (edge 2.5)
+   KenPom +7.7 (edge 2.8)
 
 ────────────────────────
-🎙 PODCAST LOCKS (9)
+🎙 PODCAST LOCKS (4)
 ────────────────────────
-3/3 lock: East Texas A&M +11
-   Mon 7:00 PM · models: Torvik +1.0, KenPom +2.0
+2/3 lock: Florida Gulf Coast +6.5
+   Mon 7:30 PM · models: Torvik -2.3, KenPom +0.5
 
-3/3 lock: NJIT +25.5
-   Mon 7:00 PM · models: Torvik +1.3, KenPom -0.5
-
-2/3 lock: Southeastern Louisiana +1.5
-   Mon 7:00 PM · models: Torvik +1.7, KenPom -0.5
-
-2/3 lock: Iowa -1.5
-   Mon 7:00 PM · models: Torvik +0.3, KenPom +1.5
-
-2/3 lock: Lafayette +4
-   Mon 7:00 PM · ❌ models on other side
-
-2/3 lock: Florida Gulf Coast +7.5
-   Mon 7:30 PM · models: Torvik -1.3, KenPom +1.5
-
-2/3 lock: Texas A&M Corpus Chris -3.5
-   Mon 7:30 PM · models: Torvik -0.6, KenPom +1.5
+2/3 lock: Texas A&M Corpus Chris -4.5
+   Mon 7:30 PM · models: Torvik -1.6, KenPom +0.5
 
 2/3 lock: Mississippi -21.5
    Mon 8:00 PM · models: Torvik -0.1, KenPom -0.5
@@ -75,15 +77,19 @@ Both models 1.5+ off · ★ = both 3+
    Mon 9:00 PM · ❌ models on other side
 
 ────────────────────────
-🏠 CONF GAMES, HOME UNDERDOG (2)
+🏠 CONF GAMES, HOME UNDERDOG (3)
 ────────────────────────
-Houston Christian at Southeastern Louisiana (Slnd)
-   Mon 7:00 PM · Southeastern Louisiana +1.5
-   ML: Houston Christian -120 / Southeastern Louisiana +100
+Texas A&M Corpus Chris at New Orleans (Southland)
+   Mon 7:30 PM · New Orleans +4.5
+   ML: Texas A&M Corpus Chris -185 / New Orleans +157
 
-Texas A&M Corpus Chris at New Orleans (Slnd)
-   Mon 7:30 PM · New Orleans +3.5
-   ML: Texas A&M Corpus Chris -165 / New Orleans +145
+Illinois at Minnesota (Big Ten)
+   Tue 7:00 PM · Minnesota +11.5
+   ML: Illinois -710 / Minnesota +500
+
+Nebraska at Penn St. (Big Ten)
+   Tue 8:00 PM · Penn St. +8
+   ML: Nebraska -340 / Penn St. +270
 
 ────────────────────────
 📈 RESULTS
