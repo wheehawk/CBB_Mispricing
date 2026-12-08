@@ -1,9 +1,33 @@
 🏀 CBB SCREENER · Tue Dec 8
-21 plays · 0 with podcast lock · 2 conf home dogs
+20 plays · 3 with podcast lock · 2 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (21)
+🔥 TOP PLAYS — models + podcast lock
+────────────────────────
+𝐇𝐨𝐮𝐬𝐭𝐨𝐧 -11.5
+   vs Alabama (neutral) · Tue 6:30 PM
+   Best -10.5 (-120) FanDuel
+   Torvik -13.1 (edge 1.6)
+   KenPom -13.0 (edge 1.5)
+   🎙 Podcast AGREES: 2/2 agree Houston
+
+★ 𝐂𝐨𝐥𝐠𝐚𝐭𝐞 +14.5
+   at Syracuse · Tue 7:00 PM
+   Best +14.5 (-106) LowVig.ag
+   Torvik +10.8 (edge 3.7)
+   KenPom +11.0 (edge 3.5)
+   🎙 Podcast AGREES: 2/2 agree Colgate
+
+𝐌𝐢𝐧𝐧𝐞𝐬𝐨𝐭𝐚 +11
+   vs Illinois (home) · Tue 7:00 PM
+   Best +11.5 (-118) BetMGM
+   Torvik +8.3 (edge 2.7)
+   KenPom +9.0 (edge 2.0)
+   🎙 Podcast AGREES: 2/2 agree Minnesota
+
+────────────────────────
+📊 OTHER PLAYS (17)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐖𝐚𝐠𝐧𝐞𝐫 +40.5
@@ -12,53 +36,29 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +35.4 (edge 5.1)
    KenPom +33.0 (edge 7.5)
 
-★ 𝐂𝐨𝐫𝐧𝐞𝐥𝐥 -10.5
-   vs Albany (home) · Tue 7:00 PM
-   Best -10.5 (-110) FanDuel
-   Torvik -14.3 (edge 3.8)
-   KenPom -14.0 (edge 3.5)
-
 ★ 𝐁𝐞𝐭𝐡𝐮𝐧𝐞 𝐂𝐨𝐨𝐤𝐦𝐚𝐧 +33.5
    at Virginia · Tue 7:00 PM
    Best +33.5 (-110) BetMGM
-   Torvik +27.6 (edge 5.9)
+   Torvik +27.8 (edge 5.7)
    KenPom +24.0 (edge 9.5)
-
-★ 𝐂𝐨𝐥𝐠𝐚𝐭𝐞 +14.5
-   at Syracuse · Tue 7:00 PM
-   Best +14.5 (-106) LowVig.ag
-   Torvik +10.7 (edge 3.8)
-   KenPom +11.0 (edge 3.5)
 
 ★ 𝐅𝐚𝐢𝐫𝐟𝐢𝐞𝐥𝐝 +24
    at Providence · Tue 7:00 PM
    Best +24.5 (-118) BetMGM
-   Torvik +18.9 (edge 5.1)
+   Torvik +19.2 (edge 4.8)
    KenPom +17.0 (edge 7.0)
-
-★ 𝐌𝐨𝐫𝐠𝐚𝐧 𝐒𝐭. +29.5
-   at George Mason · Tue 7:00 PM
-   Best +30.5 (-108) BetRivers
-   Torvik +25.7 (edge 3.8)
-   KenPom +25.0 (edge 4.5)
 
 ★ 𝐌𝐢𝐬𝐬𝐢𝐬𝐬𝐢𝐩𝐩𝐢 𝐕𝐚𝐥𝐥𝐞𝐲 𝐒𝐭. +44
    at Connecticut · Tue 7:00 PM
    Best +44.5 (-110) BetMGM
-   Torvik +32.1 (edge 11.9)
+   Torvik +31.9 (edge 12.1)
    KenPom +33.0 (edge 11.0)
 
 ★ 𝐍𝐞𝐛𝐫𝐚𝐬𝐤𝐚 𝐎𝐦𝐚𝐡𝐚 +33
    at Texas Tech · Tue 7:30 PM
    Best +33.5 (-117) BetRivers
-   Torvik +29.6 (edge 3.2)
+   Torvik +29.5 (edge 3.3)
    KenPom +26.0 (edge 6.8)
-
-★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +31.5
-   at TCU · Tue 8:00 PM
-   Best +31.5 (-110) BetMGM
-   Torvik +27.6 (edge 3.9)
-   KenPom +26.0 (edge 5.5)
 
 ★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +40.5
    at Texas · Tue 8:00 PM
@@ -68,15 +68,15 @@ Both models 1.5+ off · ★ = both 3+
 
 ★ 𝐌𝐚𝐢𝐧𝐞 +29.5
    at DePaul · Tue 9:00 PM
-   Best +29.5 (-109) DraftKings
-   Torvik +24.6 (edge 4.9)
+   Best +29.5 (-110) FanDuel
+   Torvik +24.5 (edge 5.0)
    KenPom +25.0 (edge 4.5)
 
-𝐇𝐨𝐮𝐬𝐭𝐨𝐧 -11
-   vs Alabama (neutral) · Tue 6:30 PM
-   Best -10.5 (-120) FanDuel
-   Torvik -13.1 (edge 2.1)
-   KenPom -13.0 (edge 2.0)
+𝐂𝐨𝐫𝐧𝐞𝐥𝐥 -11.5
+   vs Albany (home) · Tue 7:00 PM
+   Best -10.5 (-110) FanDuel
+   Torvik -14.5 (edge 3.0)
+   KenPom -14.0 (edge 2.5)
 
 𝐄𝐯𝐚𝐧𝐬𝐯𝐢𝐥𝐥𝐞 +3
    at Ball St. · Tue 7:00 PM
@@ -84,11 +84,11 @@ Both models 1.5+ off · ★ = both 3+
    Torvik -0.3 (edge 3.3)
    KenPom +1.0 (edge 2.0)
 
-𝐌𝐢𝐧𝐧𝐞𝐬𝐨𝐭𝐚 +11
-   vs Illinois (home) · Tue 7:00 PM
-   Best +12.5 (-141) BetRivers
-   Torvik +8.1 (edge 2.9)
-   KenPom +9.0 (edge 2.0)
+𝐌𝐨𝐫𝐠𝐚𝐧 𝐒𝐭. +27.5
+   at George Mason · Tue 7:00 PM
+   Best +30.5 (-108) BetRivers
+   Torvik +25.7 (edge 1.8)
+   KenPom +25.0 (edge 2.5)
 
 𝐋𝐈𝐔 +26
    at Notre Dame · Tue 7:00 PM
@@ -96,27 +96,27 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +23.3 (edge 2.7)
    KenPom +22.0 (edge 4.0)
 
-𝐒𝐨𝐮𝐭𝐡 𝐃𝐚𝐤𝐨𝐭𝐚 𝐒𝐭. -5.5
-   vs Milwaukee (home) · Tue 8:00 PM
-   Best -5.5 (-104) LowVig.ag
-   Torvik -7.0 (edge 1.5)
-   KenPom -8.0 (edge 2.5)
+𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +31.5
+   at TCU · Tue 8:00 PM
+   Best +31.5 (-110) BetMGM
+   Torvik +28.6 (edge 2.9)
+   KenPom +26.0 (edge 5.5)
 
 𝐓𝐞𝐱𝐚𝐬 𝐒𝐭. -13.5
    vs UT Rio Grande Valley (home) · Tue 8:00 PM
-   Best -13 (-111) LowVig.ag
+   Best -13.5 (-106) LowVig.ag
    Torvik -15.2 (edge 1.7)
    KenPom -17.0 (edge 3.5)
 
 𝐍𝐨𝐫𝐭𝐡𝐰𝐞𝐬𝐭𝐞𝐫𝐧 𝐒𝐭. +24.5
    at Grand Canyon · Tue 9:00 PM
    Best +25 (-111) LowVig.ag
-   Torvik +22.2 (edge 2.3)
+   Torvik +22.1 (edge 2.4)
    KenPom +21.0 (edge 3.5)
 
 𝐌𝐨𝐧𝐭𝐚𝐧𝐚 -3.5
    vs South Dakota (home) · Tue 9:00 PM
-   Best -3.5 (-111) LowVig.ag
+   Best -2.5 (-125) BetRivers
    Torvik -6.9 (edge 3.4)
    KenPom -5.0 (edge 1.5)
 
@@ -129,8 +129,33 @@ Both models 1.5+ off · ★ = both 3+
 𝐋𝐨𝐧𝐠 𝐁𝐞𝐚𝐜𝐡 𝐒𝐭. +10
    at San Jose St. · Tue 10:00 PM
    Best +10.5 (-118) BetRivers
-   Torvik +8.0 (edge 2.0)
+   Torvik +7.9 (edge 2.1)
    KenPom +8.0 (edge 2.0)
+   🎙 Podcast OPPOSES: 2/2 agree San Jose St.
+
+────────────────────────
+🎙 PODCAST LOCKS (7)
+────────────────────────
+2/2 agree: Houston -11.5
+   Tue 6:30 PM · ✅ models agree
+
+2/2 agree: Colgate +14.5
+   Tue 7:00 PM · ✅ models agree
+
+2/2 agree: Minnesota +11
+   Tue 7:00 PM · ✅ models agree
+
+2/2 agree: Bradley -1.5
+   Tue 8:00 PM · models: Torvik -0.0, KenPom +0.5
+
+2/2 agree: Arkansas -25
+   Tue 9:00 PM · models: Torvik -0.2, KenPom -2.0
+
+2/2 agree: Duke -11.5
+   Tue 9:00 PM · models: Torvik -1.1, KenPom +0.5
+
+2/2 agree: San Jose St. -10
+   Tue 10:00 PM · ❌ models on other side
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (2)
@@ -146,12 +171,19 @@ Nebraska at Penn St. (Big Ten)
 ────────────────────────
 📈 RESULTS
 ────────────────────────
-Season: 281-263 · -7.57u
-Since 11/15/2026: 220-190-3 (54%) · +9.98u
-GAS games since 11/17/2026: 42-29 (59%) · +9.18u
-   3/3 lock: 13-10 (57%) · +1.82u
+Season: 286-266 · -6.03u
+Since 11/15/2026: 225-193-3 (54%) · +11.53u
+GAS games since 11/17/2026: 42-30 (58%) · +8.18u
+   3/3 lock: 13-11 (54%) · +0.82u
    2/2 agree: 13-5 (72%) · +6.82u
    2/3 lock: 16-14 (53%) · +0.54u
+Yesterday: 5-3 · +1.55u
+✅ William & Mary +24 (72-93) · 🎙 vs 2/3 lock
+❌ Alabama A&M +25.5 (57-89)
+✅ Coppin St. +2.75 (89-87)
+❌ East Texas A&M +12.5 (74-90) · 🎙 3/3 lock
+✅ Fairleigh Dickinson +14.5 (88-89)
+✅ Penn -3.5 (82-75) · 🎙 vs 2/3 lock
+✅ North Carolina Central +31.25 (63-93)
+❌ Alabama St. +25.5 (45-86) · 🎙 vs 2/3 lock
 
-Notes:
-• WARNING: stored Torvik copy is 16 hours old (the scheduled refresh may have failed); projections may be stale.
