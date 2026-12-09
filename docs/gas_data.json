@@ -1,194 +1,8 @@
 {
- "generated_utc": "2026-12-09T11:23+00:00",
+ "generated_utc": "2026-12-09T16:00+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
-  {
-   "id": "c1295e19a97b7faaf394c5b00fd8061d",
-   "priority": [
-    0,
-    1
-   ],
-   "date": "2026-12-09",
-   "tip_et": "Wed Dec 9, 8:30 PM ET",
-   "away": "Robert Morris",
-   "home": "Duquesne",
-   "neutral": true,
-   "venue": {
-    "name": "PPG Paints Arena",
-    "city": "Pittsburgh, PA",
-    "neutral": true,
-    "tv": [
-     "SportsNet PIT"
-    ],
-    "note": "Backyard Basketball Classic"
-   },
-   "home_arena_kenpom": "UPMC Cooper Fieldhouse, Pittsburgh, PA",
-   "pick": {
-    "team": "Robert Morris",
-    "team_bold": "\ud835\udc11\ud835\udc28\ud835\udc1b\ud835\udc1e\ud835\udc2b\ud835\udc2d \ud835\udc0c\ud835\udc28\ud835\udc2b\ud835\udc2b\ud835\udc22\ud835\udc2c",
-    "side": "away",
-    "market_line": 10.5,
-    "best": [
-     10.5,
-     -106,
-     "LowVig.ag"
-    ]
-   },
-   "models": {
-    "torvik_line": 8.8,
-    "torvik_edge": 1.7,
-    "kenpom_line": 8.0,
-    "kenpom_edge": 2.5,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 133.4,
-    "kenpom_total": 136.0,
-    "market_total": null,
-    "torvik_tempo": 64.0,
-    "kenpom_tempo": 65.0,
-    "kenpom_home_win_prob": 75.0
-   },
-   "flagged": true,
-   "star": false,
-   "podcast": {
-    "category": "3/3 lock",
-    "side": "away",
-    "team": "Robert Morris",
-    "hosts": [
-     "Mac",
-     "Colby",
-     "Noah"
-    ],
-    "line": "+10.5",
-    "label": "3/3 lock: Robert Morris"
-   },
-   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
-   "teams": {
-    "away": {
-     "name": "Robert Morris",
-     "kenpom_url": "https://kenpom.com/team.php?team=Robert+Morris",
-     "record": "2-8",
-     "coach": "Andrew Toole",
-     "conf": "Horz",
-     "arena": "UPMC Events Center, Moon Township, PA",
-     "ratings": {
-      "AdjEM": -11.5192,
-      "RankAdjEM": 297,
-      "AdjOE": 98.0098,
-      "RankAdjOE": 322,
-      "AdjDE": 109.529,
-      "RankAdjDE": 199,
-      "AdjTempo": 67.0475,
-      "RankAdjTempo": 251,
-      "SOS": 2.9978,
-      "RankSOS": 102,
-      "Luck": -0.0119
-     },
-     "four_factors": {
-      "eFG_Pct": 46.1,
-      "RankeFG_Pct": 304,
-      "TO_Pct": 24.3604,
-      "RankTO_Pct": 362,
-      "OR_Pct": 31.4815,
-      "RankOR_Pct": 189,
-      "FT_Rate": 29.2,
-      "RankFT_Rate": 308,
-      "DeFG_Pct": 52.302,
-      "RankDeFG_Pct": 233,
-      "DTO_Pct": 16.9882,
-      "RankDTO_Pct": 214,
-      "DOR_Pct": 35.514,
-      "RankDOR_Pct": 289,
-      "DFT_Rate": 36.2799,
-      "RankDFT_Rate": 198
-     },
-     "shooting": {
-      "FG3Pct": 29.148,
-      "RankFG3Pct": 307,
-      "FG2Pct": 48.0144,
-      "FTPct": 70.5479,
-      "F3GRate": 44.6,
-      "RankF3GRate": 98,
-      "OppFG3Pct": 31.5789,
-      "RankOppFG3Pct": 128,
-      "BlockPct": 8.982,
-      "StlRate": 0.0914,
-      "ARate": 62.6263
-     },
-     "size": {
-      "AvgHgt": 77.28,
-      "AvgHgtRank": 210,
-      "HgtEff": -0.65,
-      "Exp": 1.4689,
-      "ExpRank": 161,
-      "Bench": 35.69,
-      "Continuity": 0.2394
-     }
-    },
-    "home": {
-     "name": "Duquesne",
-     "kenpom_url": "https://kenpom.com/team.php?team=Duquesne",
-     "record": "6-3",
-     "coach": "Dru Joyce",
-     "conf": "A10",
-     "arena": "UPMC Cooper Fieldhouse, Pittsburgh, PA",
-     "ratings": {
-      "AdjEM": 0.4048,
-      "RankAdjEM": 143,
-      "AdjOE": 109.161,
-      "RankAdjOE": 142,
-      "AdjDE": 108.756,
-      "RankAdjDE": 178,
-      "AdjTempo": 65.3669,
-      "RankAdjTempo": 322,
-      "SOS": -6.6537,
-      "RankSOS": 319,
-      "Luck": 0.0413
-     },
-     "four_factors": {
-      "eFG_Pct": 54.2683,
-      "RankeFG_Pct": 85,
-      "TO_Pct": 19.1755,
-      "RankTO_Pct": 260,
-      "OR_Pct": 33.0508,
-      "RankOR_Pct": 143,
-      "FT_Rate": 45.8537,
-      "RankFT_Rate": 31,
-      "DeFG_Pct": 50.8989,
-      "RankDeFG_Pct": 179,
-      "DTO_Pct": 19.7507,
-      "RankDTO_Pct": 84,
-      "DOR_Pct": 33.3333,
-      "RankDOR_Pct": 231,
-      "DFT_Rate": 29.6629,
-      "RankDFT_Rate": 67
-     },
-     "shooting": {
-      "FG3Pct": 29.4964,
-      "RankFG3Pct": 297,
-      "FG2Pct": 59.4096,
-      "FTPct": 69.6809,
-      "F3GRate": 33.9024,
-      "RankF3GRate": 321,
-      "OppFG3Pct": 38.6503,
-      "RankOppFG3Pct": 346,
-      "BlockPct": 10.9929,
-      "StlRate": 0.1093,
-      "ARate": 53.4653
-     },
-     "size": {
-      "AvgHgt": 78.08,
-      "AvgHgtRank": 76,
-      "HgtEff": 0.49,
-      "Exp": 1.344,
-      "ExpRank": 182,
-      "Bench": 32.11,
-      "Continuity": 0.0994
-     }
-    }
-   },
-   "players": null
-  },
   {
    "id": "bb4365aaaada972a58a50e3cb2e35ee1",
    "priority": [
@@ -214,7 +28,7 @@
     "team": "Northeastern",
     "team_bold": "\ud835\udc0d\ud835\udc28\ud835\udc2b\ud835\udc2d\ud835\udc21\ud835\udc1e\ud835\udc1a\ud835\udc2c\ud835\udc2d\ud835\udc1e\ud835\udc2b\ud835\udc27",
     "side": "away",
-    "market_line": 15.8,
+    "market_line": 15.5,
     "best": [
      16.0,
      -106,
@@ -223,9 +37,9 @@
    },
    "models": {
     "torvik_line": 11.4,
-    "torvik_edge": 4.3,
+    "torvik_edge": 4.1,
     "kenpom_line": 13.0,
-    "kenpom_edge": 2.8,
+    "kenpom_edge": 2.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 141.8,
     "kenpom_total": 145.0,

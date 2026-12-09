@@ -1,22 +1,15 @@
 🏀 CBB SCREENER · Wed Dec 9
-12 plays · 3 with podcast lock · 3 conf home dogs
+13 plays · 2 with podcast lock · 3 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
 🔥 TOP PLAYS — models + podcast lock
 ────────────────────────
-𝐑𝐨𝐛𝐞𝐫𝐭 𝐌𝐨𝐫𝐫𝐢𝐬 +10.5
-   vs Duquesne (neutral) · Wed 8:30 PM
-   Best +10.5 (-106) LowVig.ag
-   Torvik +8.8 (edge 1.7)
-   KenPom +8.0 (edge 2.5)
-   🎙 Podcast AGREES: 3/3 lock Robert Morris
-
-𝐍𝐨𝐫𝐭𝐡𝐞𝐚𝐬𝐭𝐞𝐫𝐧 +16
+𝐍𝐨𝐫𝐭𝐡𝐞𝐚𝐬𝐭𝐞𝐫𝐧 +15.5
    at Boston College · Wed 9:00 PM
    Best +16 (-106) LowVig.ag
-   Torvik +11.4 (edge 4.3)
-   KenPom +13.0 (edge 2.8)
+   Torvik +11.4 (edge 4.1)
+   KenPom +13.0 (edge 2.5)
    🎙 Podcast AGREES: 3/3 lock Northeastern
 
 𝐉𝐚𝐜𝐤𝐬𝐨𝐧𝐯𝐢𝐥𝐥𝐞 +18.5
@@ -27,91 +20,100 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
    🎙 Podcast AGREES: 2/2 agree Jacksonville
 
 ────────────────────────
-📊 OTHER PLAYS (9)
+📊 OTHER PLAYS (11)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐑𝐮𝐭𝐠𝐞𝐫𝐬 +5.5
    vs Michigan (home) · Wed 6:30 PM
-   Best +6 (-115) Bovada
+   Best +5.5 (-106) LowVig.ag
    Torvik +0.9 (edge 4.6)
    KenPom -1.0 (edge 6.5)
 
 ★ 𝐏𝐮𝐫𝐝𝐮𝐞 𝐅𝐨𝐫𝐭 𝐖𝐚𝐲𝐧𝐞 +27.5
    at Xavier · Wed 7:00 PM
-   Best +27.5 (-106) LowVig.ag
+   Best +27.5 (-105) Bovada
    Torvik +23.8 (edge 3.7)
    KenPom +22.0 (edge 5.5)
 
-★ 𝐍𝐞𝐰 𝐇𝐚𝐦𝐩𝐬𝐡𝐢𝐫𝐞 +33
+★ 𝐍𝐞𝐰 𝐇𝐚𝐦𝐩𝐬𝐡𝐢𝐫𝐞 +32.5
    at Marquette · Wed 7:30 PM
-   Best +33.5 (-114) DraftKings
-   Torvik +25.7 (edge 7.3)
-   KenPom +26.0 (edge 7.0)
+   Best +32.5 (-101) LowVig.ag
+   Torvik +25.7 (edge 6.8)
+   KenPom +26.0 (edge 6.5)
 
-★ 𝐏𝐫𝐚𝐢𝐫𝐢𝐞 𝐕𝐢𝐞𝐰 𝐀&𝐌 +16.5
+★ 𝐀𝐫𝐤𝐚𝐧𝐬𝐚𝐬 𝐏𝐢𝐧𝐞 𝐁𝐥𝐮𝐟𝐟 +44.5
+   at Murray St. · Wed 8:00 PM
+   Best +45.5 (-110) FanDuel
+   Torvik +41.1 (edge 3.4)
+   KenPom +34.0 (edge 10.5)
+
+★ 𝐏𝐫𝐚𝐢𝐫𝐢𝐞 𝐕𝐢𝐞𝐰 𝐀&𝐌 +18.5
    at Pepperdine · Wed 9:30 PM
-   Best +17 (-106) LowVig.ag
-   Torvik +13.3 (edge 3.2)
-   KenPom +10.0 (edge 6.5)
+   Best +19.5 (-118) BetRivers
+   Torvik +13.3 (edge 5.2)
+   KenPom +10.0 (edge 8.5)
 
 𝐏𝐢𝐭𝐭𝐬𝐛𝐮𝐫𝐠𝐡 +2.5
    vs West Virginia (home) · Wed 6:00 PM
-   Best +2.5 (-101) LowVig.ag
+   Best +2.5 (-106) LowVig.ag
    Torvik -0.1 (edge 2.6)
    KenPom -1.0 (edge 3.5)
    🎙 Podcast OPPOSES: 3/3 lock West Virginia
 
 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 𝐌𝐢𝐜𝐡𝐢𝐠𝐚𝐧 +4.5
    vs Kent St. (home) · Wed 7:00 PM
-   Best +4.5 (-106) LowVig.ag
+   Best +4.5 (-110) BetUS
    Torvik +1.7 (edge 2.8)
    KenPom +3.0 (edge 1.5)
 
+𝐓𝐡𝐞 𝐂𝐢𝐭𝐚𝐝𝐞𝐥 +15.5
+   at Georgia Tech · Wed 7:00 PM
+   Best +15.5 (-107) LowVig.ag
+   Torvik +13.3 (edge 2.2)
+   KenPom +11.0 (edge 4.5)
+
 𝐍𝐨𝐫𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐀&𝐓 +5.5
    vs James Madison (home) · Wed 7:00 PM
-   Best +6 (-106) LowVig.ag
+   Best +5.5 (-110) FanDuel
    Torvik +1.2 (edge 4.3)
    KenPom +3.0 (edge 2.5)
    🎙 Podcast OPPOSES: 2/2 agree James Madison
 
-𝐍𝐞𝐰 𝐇𝐚𝐯𝐞𝐧 -2.5
+𝐍𝐞𝐰 𝐇𝐚𝐯𝐞𝐧 -1.5
    vs NJIT (home) · Wed 7:00 PM
-   Best -2.5 (-106) LowVig.ag
-   Torvik -4.1 (edge 1.6)
-   KenPom -4.0 (edge 1.5)
+   Best -1 (-111) LowVig.ag
+   Torvik -4.1 (edge 2.6)
+   KenPom -4.0 (edge 2.5)
 
 𝐍𝐨𝐫𝐭𝐡 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 +4.5
    vs Tennessee Martin (home) · Wed 7:30 PM
-   Best +4.5 (-106) LowVig.ag
+   Best +5.5 (-115) FanDuel
    Torvik +1.1 (edge 3.4)
    KenPom +2.0 (edge 2.5)
 
 ────────────────────────
-🎙 PODCAST LOCKS (14)
+🎙 PODCAST LOCKS (13)
 ────────────────────────
 3/3 lock: West Virginia -2.5
    Wed 6:00 PM · ❌ models on other side
 
-3/3 lock: Robert Morris +10.5
-   Wed 8:30 PM · ✅ models agree
+3/3 lock: Robert Morris +9.5
+   Wed 8:30 PM · models: Torvik +0.7, KenPom +1.5
 
-3/3 lock: Northeastern +16
+3/3 lock: Northeastern +15.5
    Wed 9:00 PM · ✅ models agree
 
 2/3 lock: Maryland +4.5
    Wed 8:30 PM · models: Torvik +0.6, KenPom -0.5
 
-2/3 lock: Cal Baptist +13.5
-   Wed 9:00 PM · models: Torvik +1.5, KenPom +0.5
+2/3 lock: Cal Baptist +12
+   Wed 9:00 PM · models: Torvik -0.0, KenPom -1.0
 
-2/3 lock: Utah St. +5.5
-   Wed 10:00 PM · models: Torvik +1.2, KenPom +2.5
+2/3 lock: Utah St. +5
+   Wed 10:00 PM · models: Torvik +1.0, KenPom +2.2
 
-2/3 lock: Loyola Marymount +13
-   Wed 10:00 PM · models: Torvik +0.3, KenPom -0.2
-
-2/2 agree: Sacred Heart +2.5
-   Wed 11:00 AM · models: Torvik -0.2, KenPom -2.5
+2/3 lock: Loyola Marymount +12.5
+   Wed 10:00 PM · models: Torvik +0.0, KenPom -0.5
 
 2/2 agree: Toledo -3
    Wed 7:00 PM · models: Torvik -0.7, KenPom +1.0
@@ -122,29 +124,29 @@ Both models 1.5+ off · ★ = both 3+
 2/2 agree: James Madison -5.5
    Wed 7:00 PM · ❌ models on other side
 
-2/2 agree: Western Michigan +1.5
-   Wed 7:00 PM · models: Torvik +0.1, KenPom -0.5
+2/2 agree: Western Michigan +2
+   Wed 7:00 PM · models: Torvik +0.6, KenPom +0.0
 
-2/2 agree: Siena +2
-   Wed 7:00 PM · models: Torvik +0.4, KenPom +1.2
+2/2 agree: Siena +2.5
+   Wed 7:00 PM · models: Torvik +0.7, KenPom +1.5
 
-2/2 agree: Baylor -26.5
-   Wed 8:00 PM · models: Torvik -1.2, KenPom -6.5
+2/2 agree: Baylor -25.5
+   Wed 8:00 PM · models: Torvik -0.2, KenPom -5.5
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (3)
 ────────────────────────
 Michigan at Rutgers (Big Ten)
    Wed 6:30 PM · Rutgers +5.5
-   ML: Michigan -225 / Rutgers +186
+   ML: Michigan -230 / Rutgers +192
 
 Kent St. at Central Michigan (MAC)
    Wed 7:00 PM · Central Michigan +4.5
-   ML: Kent St. -182 / Central Michigan +155
+   ML: Kent St. -185 / Central Michigan +155
 
 Michigan St. at Maryland (Big Ten)
    Wed 8:30 PM · Maryland +4.5
-   ML: Michigan St. -195 / Maryland +166
+   ML: Michigan St. -190 / Maryland +161
 
 ────────────────────────
 📈 RESULTS
