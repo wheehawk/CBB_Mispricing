@@ -14657,6 +14657,276 @@
       "episode_date": "2026-12-09",
       "skipped": "same picks as 1-5b75-be8a-293b3fc0e86f",
       "games": []
+    },
+    "5-5b65-8556-2979c6a2852d": {
+      "title": "College Basketball Picks For December 10th - NCAA Basketball Banter & Best Bets (Ep. 1306)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/10/college-basketball-picks-for-december-10th-ncaa-basketball-banter-best-bets-ep-1306/",
+      "episode_date": "2026-12-10",
+      "hosts": [
+        "Colby (moderator)",
+        "Noah (Bieniek)"
+      ],
+      "processed_utc": "2026-12-10T11:22:48+00:00",
+      "games": [
+        {
+          "date": "2026-12-10",
+          "away": "Lamar",
+          "home": "Portland",
+          "pick": "Portland",
+          "category": "2/2 agree",
+          "hosts": [
+            "Colby",
+            "Noah"
+          ],
+          "line": "+1.5",
+          "quote": "[1:11:50] Colby 'I think we should bet Portland' / [1:12:58] Noah 'Yes, lock up Portland' ... [1:45:05] Colby 'Portland was one of my top locks'"
+        },
+        {
+          "date": "2026-12-10",
+          "away": "Iowa St.",
+          "home": "Iowa",
+          "pick": "Iowa",
+          "category": "2/2 agree",
+          "hosts": [
+            "Colby",
+            "Noah"
+          ],
+          "line": "+1.5",
+          "quote": "[1:19:40] Colby 'I will be betting this game... Hawkeyes plus 105 take it' / [1:21:20] Noah 'I'm locking this one'"
+        },
+        {
+          "date": "2026-12-10",
+          "away": "Mount St. Mary's",
+          "home": "Coppin St.",
+          "pick": "Mount St. Mary's",
+          "category": "2/2 agree",
+          "hosts": [
+            "Colby",
+            "Noah"
+          ],
+          "line": "-1.5",
+          "quote": "[1:24:33] Colby 'I think we should bet Mount' / [1:25:17] Noah 'I'm going to bet it... I'm locking up the Mount' / [1:45:46] Colby top lock 'Three Mount St. Mary's'"
+        },
+        {
+          "date": "2026-12-10",
+          "away": "Southern Miss",
+          "home": "McNeese St.",
+          "pick": "McNeese St.",
+          "category": "2/2 agree",
+          "hosts": [
+            "Colby",
+            "Noah"
+          ],
+          "line": "-11.5",
+          "quote": "[1:30:49] Colby 'just bet McNeese laying 11 and a half. Lock that up for me' / [1:31:13] Noah 'I'll lay it. Lay the 11 and a half of them cowboys'"
+        },
+        {
+          "date": "2026-12-10",
+          "away": "Air Force",
+          "home": "Austin Peay",
+          "pick": "Austin Peay",
+          "category": "2/2 agree",
+          "hosts": [
+            "Colby",
+            "Noah"
+          ],
+          "line": "-7.5",
+          "quote": "[1:32:43] 'The line is telling me we should bet Austin P... Let's fire' / [1:32:50] 'Double lock on the Govs laying seven and a half'"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Lamar at Portland",
+          "host": "Colby",
+          "team": "Portland",
+          "lock": true,
+          "quote": "[1:11:50] Colby 'I think we should bet Portland' / [1:12:58] Noah 'Yes, lock up Portland' ... [1:45:05] Colby 'Portland "
+        },
+        {
+          "game": "Lamar at Portland",
+          "host": "Noah",
+          "team": "Portland",
+          "lock": true,
+          "quote": "[1:11:50] Colby 'I think we should bet Portland' / [1:12:58] Noah 'Yes, lock up Portland' ... [1:45:05] Colby 'Portland "
+        },
+        {
+          "game": "Iowa St. at Iowa",
+          "host": "Colby",
+          "team": "Iowa",
+          "lock": true,
+          "quote": "[1:19:40] Colby 'I will be betting this game... Hawkeyes plus 105 take it' / [1:21:20] Noah 'I'm locking this one'"
+        },
+        {
+          "game": "Iowa St. at Iowa",
+          "host": "Noah",
+          "team": "Iowa",
+          "lock": true,
+          "quote": "[1:19:40] Colby 'I will be betting this game... Hawkeyes plus 105 take it' / [1:21:20] Noah 'I'm locking this one'"
+        },
+        {
+          "game": "Mount St. Mary's at Coppin St.",
+          "host": "Colby",
+          "team": "Mount St. Mary's",
+          "lock": true,
+          "quote": "[1:24:33] Colby 'I think we should bet Mount' / [1:25:17] Noah 'I'm going to bet it... I'm locking up the Mount' / [1:45"
+        },
+        {
+          "game": "Mount St. Mary's at Coppin St.",
+          "host": "Noah",
+          "team": "Mount St. Mary's",
+          "lock": true,
+          "quote": "[1:24:33] Colby 'I think we should bet Mount' / [1:25:17] Noah 'I'm going to bet it... I'm locking up the Mount' / [1:45"
+        },
+        {
+          "game": "Southern Miss at McNeese St.",
+          "host": "Colby",
+          "team": "McNeese St.",
+          "lock": true,
+          "quote": "[1:30:49] Colby 'just bet McNeese laying 11 and a half. Lock that up for me' / [1:31:13] Noah 'I'll lay it. Lay the 11 a"
+        },
+        {
+          "game": "Southern Miss at McNeese St.",
+          "host": "Noah",
+          "team": "McNeese St.",
+          "lock": true,
+          "quote": "[1:30:49] Colby 'just bet McNeese laying 11 and a half. Lock that up for me' / [1:31:13] Noah 'I'll lay it. Lay the 11 a"
+        },
+        {
+          "game": "Air Force at Austin Peay",
+          "host": "Colby",
+          "team": "Austin Peay",
+          "lock": true,
+          "quote": "[1:32:43] 'The line is telling me we should bet Austin P... Let's fire' / [1:32:50] 'Double lock on the Govs laying seve"
+        },
+        {
+          "game": "Air Force at Austin Peay",
+          "host": "Noah",
+          "team": "Austin Peay",
+          "lock": true,
+          "quote": "[1:32:43] 'The line is telling me we should bet Austin P... Let's fire' / [1:32:50] 'Double lock on the Govs laying seve"
+        },
+        {
+          "game": "Long Beach St. at Illinois St.",
+          "host": "Noah",
+          "team": "Illinois St.",
+          "lock": true,
+          "quote": "[1:14:51] 'Give me Illinois State and a smash' [1:15:33] 'lock it up. The Redbirds... I bet 12 and a half'"
+        },
+        {
+          "game": "Long Beach St. at Illinois St.",
+          "host": "Colby",
+          "team": "Long Beach St.",
+          "lock": false,
+          "quote": "[1:15:29] 'I will take the points. No bet.'"
+        },
+        {
+          "game": "William & Mary at Delaware",
+          "host": "Noah",
+          "team": "Delaware",
+          "lock": true,
+          "quote": "[1:27:53] 'I'm going to go Delaware. It's one of my bets of the day' (also ML +120)"
+        },
+        {
+          "game": "William & Mary at Delaware",
+          "host": "Colby",
+          "team": "William & Mary",
+          "lock": true,
+          "quote": "[1:28:19] 'I want to battle Benic... William and Mary gets home'"
+        },
+        {
+          "game": "Loyola Chicago at Howard",
+          "host": "Colby",
+          "team": "Loyola Chicago",
+          "lock": true,
+          "quote": "[1:36:12] 'I'm going to bet the Ramblers minus one and a half' / [1:45:29] top lock #2"
+        },
+        {
+          "game": "Loyola Chicago at Howard",
+          "host": "Noah",
+          "team": "Howard",
+          "lock": false,
+          "quote": "[1:36:36] 'So you're betting this? No... I'll go with Howard'"
+        },
+        {
+          "game": "Southeastern Louisiana at California",
+          "host": "Colby",
+          "team": "Southeastern Louisiana",
+          "lock": true,
+          "quote": "[1:45:05] top lock 'Give me Cila plus 21 and a half'"
+        },
+        {
+          "game": "Southeastern Louisiana at California",
+          "host": "Noah",
+          "team": "Southeastern Louisiana",
+          "lock": false,
+          "quote": "[1:41:40] first-half moneyline only (ignored)"
+        },
+        {
+          "game": "UNC Asheville at St. Thomas",
+          "host": "Colby",
+          "team": "UNC Asheville",
+          "lock": false,
+          "quote": "[1:33:33] 'I will take the points and Asheville' (no lock)"
+        },
+        {
+          "game": "UNC Asheville at St. Thomas",
+          "host": "Noah",
+          "team": "UNC Asheville",
+          "lock": false,
+          "quote": "[1:33:40] 'Yeah, I'll go Asheville here' (no lock)"
+        },
+        {
+          "game": "Nicholls St. at Rice",
+          "host": "Colby",
+          "team": "Nicholls St.",
+          "lock": false,
+          "quote": "[1:35:13] 'Give me Nichols' no bet"
+        },
+        {
+          "game": "Nicholls St. at Rice",
+          "host": "Noah",
+          "team": "Nicholls St.",
+          "lock": false,
+          "quote": "[1:35:18] 'Give me Nichols no bet too'"
+        },
+        {
+          "game": "Vermont at Merrimack",
+          "host": "Colby",
+          "team": "Vermont",
+          "lock": false,
+          "quote": "[1:30:33] 'I'm going to take Vermont... No bet'"
+        },
+        {
+          "game": "Vermont at Merrimack",
+          "host": "Noah",
+          "team": "Merrimack",
+          "lock": false,
+          "quote": "[1:30:39] 'I'm going to take Mary Mac. No bet'"
+        },
+        {
+          "game": "Bryant at Fordham",
+          "host": "Noah",
+          "team": "Bryant",
+          "lock": false,
+          "quote": "[1:18:05] 'I'll take Bryant and the points. Nope.'"
+        },
+        {
+          "game": "Cal St. Fullerton at Idaho St.",
+          "host": "Colby",
+          "team": "Cal St. Fullerton",
+          "lock": false,
+          "quote": "[1:39:13] 'No locks huh? Nothing.'"
+        },
+        {
+          "game": "Cal St. Fullerton at Idaho St.",
+          "host": "Noah",
+          "team": "Idaho St.",
+          "lock": false,
+          "quote": "[1:39:24] 'I'll take Idaho State' no lock"
+        }
+      ],
+      "unmatched": [],
+      "note": "Moneyline Mac absent (2 hosts); Iowa St./Iowa: Colby on Iowa ML +105"
     }
   }
 }
