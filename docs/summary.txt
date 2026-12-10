@@ -15,14 +15,33 @@ Both models 1.5+ off · ★ = both 3+
 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +1.5
    vs Mount St. Mary's (home) · Thu 7:00 PM
    Best +1.5 (-115) Bovada
-   Torvik -1.5 (edge 3.0)
+   Torvik -1.3 (edge 2.8)
    KenPom -1.0 (edge 2.5)
+   🎙 Podcast OPPOSES: 2/2 agree Mount St. Mary's
 
 𝐒𝐨𝐮𝐭𝐡𝐞𝐚𝐬𝐭𝐞𝐫𝐧 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 +20.5
    at California · Thu 10:00 PM
    Best +21.5 (-106) LowVig.ag
-   Torvik +18.1 (edge 2.4)
+   Torvik +18.0 (edge 2.5)
    KenPom +17.0 (edge 3.5)
+
+────────────────────────
+🎙 PODCAST LOCKS (5)
+────────────────────────
+2/2 agree: Portland +1.5
+   Thu 4:00 PM · models: Torvik +3.9, KenPom +0.5
+
+2/2 agree: Mount St. Mary's -1.5
+   Thu 7:00 PM · ❌ models on other side
+
+2/2 agree: Iowa +1.5
+   Thu 7:00 PM · models: Torvik +0.9, KenPom +2.5
+
+2/2 agree: McNeese St. -11.5
+   Thu 7:30 PM · models: Torvik +1.9, KenPom +0.5
+
+2/2 agree: Austin Peay -7.5
+   Thu 8:00 PM · models: Torvik +3.5, KenPom -1.5
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (0)
@@ -32,12 +51,29 @@ None on today's slate.
 ────────────────────────
 📈 RESULTS
 ────────────────────────
-Season: 298-278 · -7.12u
-Since 11/15/2026: 237-205-3 (54%) · +10.43u
-GAS games since 11/17/2026: 42-33 (56%) · +5.18u
-   3/3 lock: 13-11 (54%) · +0.82u
-   2/2 agree: 13-8 (62%) · +3.82u
-   2/3 lock: 16-14 (53%) · +0.54u
+Season: 306-288 · -9.85u
+Since 11/15/2026: 245-215-3 (53%) · +7.71u
+GAS games since 11/17/2026: 46-35 (57%) · +6.81u
+   3/3 lock: 13-13 (50%) · -1.18u
+   2/2 agree: 14-8 (64%) · +4.73u
+   2/3 lock: 19-14 (58%) · +3.27u
+Yesterday: 8-10 · -2.73u
+✅ Rutgers +4.5 (73-83)
+❌ Central Michigan +4 (86-71)
+❌ Purdue Fort Wayne +26.25 (55-95)
+❌ North Alabama +4 (83-67)
+❌ Robert Morris +10.5 (43-66) · 🎙 3/3 lock
+✅ Cal Baptist +14 (80-77) · 🎙 2/3 lock
+✅ Loyola Marymount +14 (68-78) · 🎙 2/3 lock
+❌ Pittsburgh +2.5 (93-59) · 🎙 vs 3/3 lock
+❌ Georgia St. +1.5 (75-73)
+✅ Jacksonville +18.5 (82-85) · 🎙 2/2 agree
+❌ North Carolina A&T +5.5 (78-65) · 🎙 vs 2/2 agree
+❌ New Hampshire +33 (45-96)
+❌ Northeastern +15.75 (58-80) · 🎙 3/3 lock
+✅ Prairie View A&M +16.5 (68-75)
+✅ Utah St. +6 (95-82) · 🎙 2/3 lock
+❌ New Haven -2.5 (63-60)
+✅ The Citadel +15.5 (62-71)
+✅ Arkansas Pine Bluff +44.5 (67-103)
 
-Notes:
-• WARNING: stored Torvik copy is 19 hours old (the scheduled refresh may have failed); projections may be stale.
