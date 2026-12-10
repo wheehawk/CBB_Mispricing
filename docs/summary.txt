@@ -1,78 +1,33 @@
-🏀 CBB SCREENER · Wed Dec 9
-6 plays · 1 with podcast lock · 1 conf home dogs
+🏀 CBB SCREENER · Thu Dec 10
+3 plays · 0 with podcast lock · 0 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-🔥 TOP PLAYS — models + podcast lock
-────────────────────────
-𝐍𝐨𝐫𝐭𝐡𝐞𝐚𝐬𝐭𝐞𝐫𝐧 +15
-   at Boston College · Wed 9:00 PM
-   Best +15 (-106) LowVig.ag
-   Torvik +11.4 (edge 3.6)
-   KenPom +13.0 (edge 2.0)
-   🎙 Podcast AGREES: 3/3 lock Northeastern
-
-────────────────────────
-📊 OTHER PLAYS (5)
+📊 PLAYS (3)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐏𝐫𝐚𝐢𝐫𝐢𝐞 𝐕𝐢𝐞𝐰 𝐀&𝐌 +18.5
-   at Pepperdine · Wed 9:30 PM
-   Best +19.5 (-118) BetRivers
-   Torvik +13.3 (edge 5.2)
-   KenPom +10.0 (edge 8.5)
+★ 𝐃𝐞𝐥𝐚𝐰𝐚𝐫𝐞 +2
+   vs William & Mary (home) · Thu 7:00 PM
+   Best +2.5 (-120) FanDuel
+   Torvik -1.2 (edge 3.2)
+   KenPom -2.0 (edge 4.0)
 
 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +1.5
    vs Mount St. Mary's (home) · Thu 7:00 PM
-   Best +1.5 (-106) LowVig.ag
+   Best +1.5 (-115) Bovada
    Torvik -1.5 (edge 3.0)
-   KenPom -2.1 (edge 3.6)
-
-𝐌𝐚𝐫𝐲𝐥𝐚𝐧𝐝 𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐒𝐡𝐨𝐫𝐞 +36.5
-   at Virginia Tech · Thu 7:00 PM
-   Best +36.5 (-101) LowVig.ag
-   Torvik +34.6 (edge 1.9)
-   KenPom +29.7 (edge 6.8)
-
-𝐌𝐞𝐫𝐫𝐢𝐦𝐚𝐜𝐤 -3.5
-   vs Vermont (home) · Thu 7:00 PM
-   Best -3.5 (-106) LowVig.ag
-   Torvik -5.3 (edge 1.8)
-   KenPom -5.8 (edge 2.3)
+   KenPom -1.0 (edge 2.5)
 
 𝐒𝐨𝐮𝐭𝐡𝐞𝐚𝐬𝐭𝐞𝐫𝐧 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 +20.5
    at California · Thu 10:00 PM
    Best +21.5 (-106) LowVig.ag
    Torvik +18.1 (edge 2.4)
-   KenPom +17.5 (edge 3.0)
+   KenPom +17.0 (edge 3.5)
 
 ────────────────────────
-🎙 PODCAST LOCKS (6)
+🏠 CONF GAMES, HOME UNDERDOG (0)
 ────────────────────────
-3/3 lock: Robert Morris +9.5
-   Wed 8:30 PM · models: Torvik +0.7, KenPom +1.5
-
-3/3 lock: Northeastern +15
-   Wed 9:00 PM · ✅ models agree
-
-2/3 lock: Maryland +3.5
-   Wed 8:30 PM · models: Torvik -0.4, KenPom -1.5
-
-2/3 lock: Cal Baptist +13.5
-   Wed 9:00 PM · models: Torvik +1.5, KenPom +0.5
-
-2/3 lock: Utah St. +5
-   Wed 10:00 PM · models: Torvik +0.7, KenPom +2.0
-
-2/3 lock: Loyola Marymount +13.5
-   Wed 10:00 PM · models: Torvik +1.0, KenPom +0.5
-
-────────────────────────
-🏠 CONF GAMES, HOME UNDERDOG (1)
-────────────────────────
-Michigan St. at Maryland (Big Ten)
-   Wed 8:30 PM · Maryland +3.5
-   ML: Michigan St. -185 / Maryland +155
+None on today's slate.
 
 ────────────────────────
 📈 RESULTS
@@ -83,29 +38,6 @@ GAS games since 11/17/2026: 42-33 (56%) · +5.18u
    3/3 lock: 13-11 (54%) · +0.82u
    2/2 agree: 13-8 (62%) · +3.82u
    2/3 lock: 16-14 (53%) · +0.54u
-Yesterday: 12-12 · -1.09u
-❌ Houston -10.5 (78-84) · 🎙 2/2 agree
-✅ Evansville +2.5 (76-67)
-❌ Fairfield +23.5 (56-93)
-❌ Minnesota +11.5 (91-77) · 🎙 2/2 agree
-❌ Nebraska Omaha +32.5 (38-79)
-✅ South Dakota St. -5.5 (76-84)
-❌ Mercer +19.5 (63-88)
-✅ Long Beach St. +10.5 (71-80) · 🎙 vs 2/2 agree
-✅ Wagner +40.5 (55-85)
-✅ Cornell -10.5 (70-89)
-✅ Bethune Cookman +33.5 (42-70)
-❌ Colgate +14.5 (57-81) · 🎙 2/2 agree
-✅ Morgan St. +29.5 (64-93)
-❌ LIU +26 (46-80)
-✅ Mississippi Valley St. +44 (50-86)
-❌ Alabama St. +31.5 (51-88)
-❌ Jackson St. +40.5 (41-83)
-❌ Texas St. -13.5 (51-57)
-✅ Maine +29.5 (52-74)
-✅ Northwestern St. +24.5 (54-70)
-❌ Montana -3.5 (65-58)
-✅ Belmont +6.5 (68-62)
-✅ Saint Joseph's -8.5 (63-74)
-❌ Binghamton +1.5 (57-74)
 
+Notes:
+• WARNING: stored Torvik copy is 19 hours old (the scheduled refresh may have failed); projections may be stale.
