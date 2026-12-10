@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T16:00+00:00",
+ "generated_utc": "2026-12-10T01:25+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -28,18 +28,18 @@
     "team": "Northeastern",
     "team_bold": "\ud835\udc0d\ud835\udc28\ud835\udc2b\ud835\udc2d\ud835\udc21\ud835\udc1e\ud835\udc1a\ud835\udc2c\ud835\udc2d\ud835\udc1e\ud835\udc2b\ud835\udc27",
     "side": "away",
-    "market_line": 15.5,
+    "market_line": 15.0,
     "best": [
-     16.0,
+     15.0,
      -106,
      "LowVig.ag"
     ]
    },
    "models": {
     "torvik_line": 11.4,
-    "torvik_edge": 4.1,
+    "torvik_edge": 3.6,
     "kenpom_line": 13.0,
-    "kenpom_edge": 2.5,
+    "kenpom_edge": 2.0,
     "kenpom_source": "FanMatch",
     "torvik_total": 141.8,
     "kenpom_total": 145.0,
@@ -72,23 +72,23 @@
      "conf": "CAA",
      "arena": "Cabot Center, Boston, MA",
      "ratings": {
-      "AdjEM": -5.6415,
-      "RankAdjEM": 226,
-      "AdjOE": 107.099,
+      "AdjEM": -5.6636,
+      "RankAdjEM": 225,
+      "AdjOE": 106.92,
       "RankAdjOE": 177,
-      "AdjDE": 112.74,
-      "RankAdjDE": 281,
-      "AdjTempo": 70.3244,
-      "RankAdjTempo": 79,
-      "SOS": 0.1718,
-      "RankSOS": 164,
+      "AdjDE": 112.584,
+      "RankAdjDE": 282,
+      "AdjTempo": 70.2957,
+      "RankAdjTempo": 77,
+      "SOS": 0.1444,
+      "RankSOS": 161,
       "Luck": -0.0236
      },
      "four_factors": {
       "eFG_Pct": 52.3689,
-      "RankeFG_Pct": 137,
+      "RankeFG_Pct": 138,
       "TO_Pct": 17.522,
-      "RankTO_Pct": 167,
+      "RankTO_Pct": 166,
       "OR_Pct": 25.5319,
       "RankOR_Pct": 323,
       "FT_Rate": 28.088,
@@ -96,7 +96,7 @@
       "DeFG_Pct": 53.2415,
       "RankDeFG_Pct": 275,
       "DTO_Pct": 17.1015,
-      "RankDTO_Pct": 210,
+      "RankDTO_Pct": 211,
       "DOR_Pct": 31.6092,
       "RankDOR_Pct": 176,
       "DFT_Rate": 29.6596,
@@ -104,13 +104,13 @@
      },
      "shooting": {
       "FG3Pct": 34.434,
-      "RankFG3Pct": 130,
+      "RankFG3Pct": 129,
       "FG2Pct": 52.7704,
       "FTPct": 81.9277,
       "F3GRate": 35.8714,
       "RankF3GRate": 293,
       "OppFG3Pct": 34.1365,
-      "RankOppFG3Pct": 232,
+      "RankOppFG3Pct": 233,
       "BlockPct": 13.3152,
       "StlRate": 0.0897,
       "ARate": 49.8168
@@ -133,35 +133,35 @@
      "conf": "ACC",
      "arena": "Conte Forum, Chestnut Hill, MA",
      "ratings": {
-      "AdjEM": 9.5085,
+      "AdjEM": 9.4935,
       "RankAdjEM": 95,
-      "AdjOE": 112.928,
+      "AdjOE": 112.812,
       "RankAdjOE": 91,
-      "AdjDE": 103.42,
-      "RankAdjDE": 99,
-      "AdjTempo": 62.733,
+      "AdjDE": 103.318,
+      "RankAdjDE": 100,
+      "AdjTempo": 62.7164,
       "RankAdjTempo": 361,
-      "SOS": -5.3832,
-      "RankSOS": 301,
+      "SOS": -5.4149,
+      "RankSOS": 299,
       "Luck": 0.0087
      },
      "four_factors": {
       "eFG_Pct": 48.556,
-      "RankeFG_Pct": 252,
+      "RankeFG_Pct": 251,
       "TO_Pct": 17.4423,
       "RankTO_Pct": 161,
       "OR_Pct": 41.6413,
       "RankOR_Pct": 11,
       "FT_Rate": 40.2527,
-      "RankFT_Rate": 99,
+      "RankFT_Rate": 98,
       "DeFG_Pct": 45.4545,
-      "RankDeFG_Pct": 37,
+      "RankDeFG_Pct": 36,
       "DTO_Pct": 19.1866,
       "RankDTO_Pct": 110,
       "DOR_Pct": 31.5634,
       "RankDOR_Pct": 175,
       "DFT_Rate": 39.6518,
-      "RankDFT_Rate": 259
+      "RankDFT_Rate": 258
      },
      "shooting": {
       "FG3Pct": 26.6129,
@@ -171,7 +171,7 @@
       "F3GRate": 44.7653,
       "RankF3GRate": 93,
       "OppFG3Pct": 30.9524,
-      "RankOppFG3Pct": 105,
+      "RankOppFG3Pct": 104,
       "BlockPct": 10.8883,
       "StlRate": 0.1094,
       "ARate": 52.9661
@@ -184,191 +184,6 @@
       "ExpRank": 38,
       "Bench": 29.1,
       "Continuity": 0
-     }
-    }
-   },
-   "players": null
-  },
-  {
-   "id": "74cd421b4c91910e7af1f819e0aa445c",
-   "priority": [
-    2,
-    1
-   ],
-   "date": "2026-12-09",
-   "tip_et": "Wed Dec 9, 7:00 PM ET",
-   "away": "Jacksonville",
-   "home": "South Florida",
-   "neutral": false,
-   "venue": {
-    "name": "Yuengling Center",
-    "city": "Tampa, FL",
-    "neutral": false,
-    "tv": [
-     "ESPN+"
-    ],
-    "note": ""
-   },
-   "home_arena_kenpom": "Yuengling Center, Tampa, FL",
-   "pick": {
-    "team": "Jacksonville",
-    "team_bold": "\ud835\udc09\ud835\udc1a\ud835\udc1c\ud835\udc24\ud835\udc2c\ud835\udc28\ud835\udc27\ud835\udc2f\ud835\udc22\ud835\udc25\ud835\udc25\ud835\udc1e",
-    "side": "away",
-    "market_line": 18.5,
-    "best": [
-     19.5,
-     -115,
-     "BetRivers"
-    ]
-   },
-   "models": {
-    "torvik_line": 16.8,
-    "torvik_edge": 1.7,
-    "kenpom_line": 17.0,
-    "kenpom_edge": 1.5,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 156.7,
-    "kenpom_total": 155.0,
-    "market_total": null,
-    "torvik_tempo": 69.6,
-    "kenpom_tempo": 69.0,
-    "kenpom_home_win_prob": 93.0
-   },
-   "flagged": true,
-   "star": false,
-   "podcast": {
-    "category": "2/2 agree",
-    "side": "away",
-    "team": "Jacksonville",
-    "hosts": [
-     "Mac",
-     "Noah"
-    ],
-    "line": "+20",
-    "label": "2/2 agree: Jacksonville"
-   },
-   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
-   "teams": {
-    "away": {
-     "name": "Jacksonville",
-     "kenpom_url": "https://kenpom.com/team.php?team=Jacksonville",
-     "record": "3-7",
-     "coach": "Jordan Mincy",
-     "conf": "ASun",
-     "arena": "Swisher Gymnasium, Jacksonville, FL",
-     "ratings": {
-      "AdjEM": -9.5659,
-      "RankAdjEM": 271,
-      "AdjOE": 104.872,
-      "RankAdjOE": 228,
-      "AdjDE": 114.438,
-      "RankAdjDE": 316,
-      "AdjTempo": 66.1677,
-      "RankAdjTempo": 289,
-      "SOS": 7.6392,
-      "RankSOS": 38,
-      "Luck": -0.0852
-     },
-     "four_factors": {
-      "eFG_Pct": 45.0212,
-      "RankeFG_Pct": 322,
-      "TO_Pct": 13.0656,
-      "RankTO_Pct": 8,
-      "OR_Pct": 27.6817,
-      "RankOR_Pct": 291,
-      "FT_Rate": 36.8644,
-      "RankFT_Rate": 157,
-      "DeFG_Pct": 55.1836,
-      "RankDeFG_Pct": 317,
-      "DTO_Pct": 14.5378,
-      "RankDTO_Pct": 328,
-      "DOR_Pct": 38.2022,
-      "RankDOR_Pct": 338,
-      "DFT_Rate": 46.0043,
-      "RankDFT_Rate": 329
-     },
-     "shooting": {
-      "FG3Pct": 30.5699,
-      "RankFG3Pct": 263,
-      "FG2Pct": 44.4444,
-      "FTPct": 71.8391,
-      "F3GRate": 40.8898,
-      "RankF3GRate": 176,
-      "OppFG3Pct": 34.8018,
-      "RankOppFG3Pct": 263,
-      "BlockPct": 5.9322,
-      "StlRate": 0.1012,
-      "ARate": 44.2623
-     },
-     "size": {
-      "AvgHgt": 77.1,
-      "AvgHgtRank": 243,
-      "HgtEff": -0.13,
-      "Exp": 1.5039,
-      "ExpRank": 153,
-      "Bench": 36.06,
-      "Continuity": 0.2209
-     }
-    },
-    "home": {
-     "name": "South Florida",
-     "kenpom_url": "https://kenpom.com/team.php?team=South+Florida",
-     "record": "6-3",
-     "coach": "Chris Mack",
-     "conf": "Amer",
-     "arena": "Yuengling Center, Tampa, FL",
-     "ratings": {
-      "AdjEM": 10.9145,
-      "RankAdjEM": 91,
-      "AdjOE": 116.009,
-      "RankAdjOE": 61,
-      "AdjDE": 105.094,
-      "RankAdjDE": 117,
-      "AdjTempo": 71.0808,
-      "RankAdjTempo": 54,
-      "SOS": -3.721,
-      "RankSOS": 257,
-      "Luck": -0.107
-     },
-     "four_factors": {
-      "eFG_Pct": 54.34,
-      "RankeFG_Pct": 82,
-      "TO_Pct": 16.7148,
-      "RankTO_Pct": 126,
-      "OR_Pct": 33.9744,
-      "RankOR_Pct": 121,
-      "FT_Rate": 39.4213,
-      "RankFT_Rate": 110,
-      "DeFG_Pct": 46.7712,
-      "RankDeFG_Pct": 58,
-      "DTO_Pct": 17.3226,
-      "RankDTO_Pct": 203,
-      "DOR_Pct": 28.7324,
-      "RankDOR_Pct": 87,
-      "DFT_Rate": 39.4834,
-      "RankDFT_Rate": 257
-     },
-     "shooting": {
-      "FG3Pct": 35,
-      "RankFG3Pct": 112,
-      "FG2Pct": 55.5556,
-      "FTPct": 78.4404,
-      "F3GRate": 39.783,
-      "RankF3GRate": 203,
-      "OppFG3Pct": 31.6514,
-      "RankOppFG3Pct": 132,
-      "BlockPct": 9.8765,
-      "StlRate": 0.1003,
-      "ARate": 54.1985
-     },
-     "size": {
-      "AvgHgt": 77.17,
-      "AvgHgtRank": 226,
-      "HgtEff": -0.14,
-      "Exp": 2.3293,
-      "ExpRank": 26,
-      "Bench": 27.51,
-      "Continuity": 0.1051
      }
     }
    },
