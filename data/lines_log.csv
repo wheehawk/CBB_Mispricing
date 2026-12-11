@@ -7621,3 +7621,17 @@ run_utc,event_id,start_utc,away,home,neutral,spread,total,torvik_margin,torvik_t
 2026-12-10T21:51+00:00,e93e8a035074c342ac4a658dfdc4688e,2026-12-12T01:30:00+00:00,Wichita St Shockers,Kansas St Wildcats,0,7.75,,-3.94,151.71,-7.49,153.32,ratings,4
 2026-12-10T21:51+00:00,58fc8471afe11898959b6534f15cb1c2,2026-12-12T03:00:00+00:00,Montana St Bobcats,San Diego St Aztecs,0,-13.5,,14.42,145.06,12.32,145.68,ratings,3
 2026-12-10T21:51+00:00,b464ae57f9535d0f7ebd67c98340d571,2026-12-12T03:00:00+00:00,Northern Iowa Panthers,UC Irvine Anteaters,0,-11.0,,13.13,146.82,11.87,147.99,ratings,3
+2026-12-11T04:18+00:00,15f4c68ab0ac2904ba3b8ae784653f4f,2026-12-11T17:00:00+00:00,Denver Pioneers,UTSA Roadrunners,0,-2.5,,1.92,143.2,0.1,144.25,ratings,8
+2026-12-11T04:18+00:00,e1091f31d4ae8e1e43076ded5e7eba25,2026-12-12T00:00:00+00:00,Army Knights,Columbia Lions,0,-9.5,,12.64,132.58,13.51,135.99,ratings,6
+2026-12-11T04:18+00:00,d02196aaf65f15effe54aa59e1b9a38d,2026-12-12T00:00:00+00:00,UNC Greensboro Spartans,NC State Wolfpack,0,-24.5,,26.37,153.3,21.45,154.23,ratings,7
+2026-12-11T04:18+00:00,d5ac1b0d08861581572acb32e34e2068,2026-12-12T00:00:00+00:00,South Carolina St Bulldogs,Northern Kentucky Norse,0,-8.5,,7.07,145.49,8.5,142.91,ratings,5
+2026-12-11T04:18+00:00,b7cefeac1ab4006e71d0204c1b0a43f7,2026-12-12T00:00:00+00:00,Tennessee St Tigers,Western Illinois Leathernecks,0,12.5,,-9.01,137.45,-8.72,140.12,ratings,7
+2026-12-11T04:18+00:00,e3e934e2463106124ce7782a613b0c3c,2026-12-12T00:30:00+00:00,North Carolina Central Eagles,Drake Bulldogs,0,-18.5,,16.18,135.65,15.16,134.69,ratings,5
+2026-12-11T04:18+00:00,adf01c25c0ca7bdb5fbf0f78b54f5fe9,2026-12-12T01:00:00+00:00,Wyoming Cowboys,Colorado St Rams,0,-1.5,,0.05,147.02,-0.62,148.19,ratings,8
+2026-12-11T04:18+00:00,4bf35402a7af7ef573ee538a47451c0a,2026-12-12T01:00:00+00:00,Grand Canyon Antelopes,Memphis Tigers,0,-1.5,,4.81,163.97,2.23,163.84,ratings,8
+2026-12-11T04:18+00:00,8eb168de756f44b82d9c27855be6d213,2026-12-12T01:00:00+00:00,Tennessee Volunteers,Purdue Boilermakers,0,1.5,,-0.43,130.35,-1.68,131.61,ratings,7
+2026-12-11T04:18+00:00,e93e8a035074c342ac4a658dfdc4688e,2026-12-12T01:30:00+00:00,Wichita St Shockers,Kansas St Wildcats,0,7.5,,-3.94,151.71,-7.56,153.55,ratings,8
+2026-12-11T04:18+00:00,e0f08ede4b58f9b29e8eb7f1be85089e,2026-12-12T02:30:00+00:00,Lamar Cardinals,Oregon St Beavers,0,-13.0,,16.72,171.55,13.25,168.88,ratings,5
+2026-12-11T04:18+00:00,b6d59cdd50c7ad2922d41b3678c8af35,2026-12-12T02:30:00+00:00,Prairie View Panthers,San Diego Toreros,0,-17.5,,16.53,138.8,15.34,137.49,ratings,6
+2026-12-11T04:18+00:00,58fc8471afe11898959b6534f15cb1c2,2026-12-12T03:00:00+00:00,Montana St Bobcats,San Diego St Aztecs,0,-14.5,,14.42,145.06,12.57,146.03,ratings,8
+2026-12-11T04:18+00:00,b464ae57f9535d0f7ebd67c98340d571,2026-12-12T03:00:00+00:00,Northern Iowa Panthers,UC Irvine Anteaters,0,-11.5,,13.13,146.82,11.9,148.11,ratings,7
