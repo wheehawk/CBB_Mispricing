@@ -1,62 +1,86 @@
-🏀 CBB SCREENER · Thu Dec 10
-3 plays · 0 with podcast lock · 1 conf home dogs
+🏀 CBB SCREENER · Fri Dec 11
+5 plays · 1 with podcast lock · 1 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (3)
+🔥 TOP PLAYS — models + podcast lock
+────────────────────────
+𝐌𝐞𝐦𝐩𝐡𝐢𝐬 -1.5
+   vs Grand Canyon (home) · Fri 8:00 PM
+   Best -1.5 (-103) LowVig.ag
+   Torvik -4.8 (edge 3.3)
+   KenPom -4.0 (edge 2.5)
+   🎙 Podcast AGREES: 2/3 lock Memphis
+
+────────────────────────
+📊 OTHER PLAYS (4)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐂𝐨𝐥𝐮𝐦𝐛𝐢𝐚 -9.5
    vs Army (home) · Fri 7:00 PM
-   Best -9.5 (-106) LowVig.ag
-   Torvik -12.6 (edge 3.1)
-   KenPom -13.5 (edge 4.0)
+   Best -9.5 (-111) LowVig.ag
+   Torvik -12.8 (edge 3.3)
+   KenPom -13.0 (edge 3.5)
 
-★ 𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐥𝐥𝐢𝐧𝐨𝐢𝐬 +12.5
+𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐥𝐥𝐢𝐧𝐨𝐢𝐬 +12.5
    vs Tennessee St. (home) · Fri 7:00 PM
    Best +12.5 (-114) BetRivers
    Torvik +9.0 (edge 3.5)
-   KenPom +8.7 (edge 3.8)
+   KenPom +10.0 (edge 2.5)
 
-𝐍𝐨𝐫𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 +18.5
-   at Drake · Fri 7:30 PM
+𝐏𝐮𝐫𝐝𝐮𝐞 +2.5
+   vs Tennessee (home) · Fri 8:00 PM
+   Best +2.5 (-106) LowVig.ag
+   Torvik +0.4 (edge 2.1)
+   KenPom +1.0 (edge 1.5)
+
+𝐏𝐫𝐚𝐢𝐫𝐢𝐞 𝐕𝐢𝐞𝐰 𝐀&𝐌 +18.5
+   at San Diego · Fri 9:30 PM
    Best +18.5 (-106) LowVig.ag
-   Torvik +16.2 (edge 2.3)
-   KenPom +15.2 (edge 3.3)
+   Torvik +16.8 (edge 1.7)
+   KenPom +14.0 (edge 4.5)
+
+────────────────────────
+🎙 PODCAST LOCKS (6)
+────────────────────────
+3/3 lock: North Carolina Central +17.5
+   Fri 7:30 PM · models: Torvik +1.3, KenPom +1.5
+
+3/3 lock: Montana St. +14.5
+   Fri 10:00 PM · models: Torvik -0.1, KenPom +1.5
+
+2/3 lock: Colorado St. PK
+   Fri 8:00 PM · models: Torvik +0.2, KenPom +1.0
+
+2/3 lock: Memphis -1.5
+   Fri 8:00 PM · ✅ models agree
+
+2/3 lock: Wichita St. -6.5
+   Fri 8:30 PM · models: Torvik -2.4, KenPom +4.5
+
+2/3 lock: Oregon St. -13.5
+   Fri 9:30 PM · models: Torvik +3.8, KenPom +0.5
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (1)
 ────────────────────────
 Tennessee St. at Western Illinois (Ohio Valley)
    Fri 7:00 PM · Western Illinois +12.5
-   ML: Tennessee St. -800 / Western Illinois +570
+   ML: Tennessee St. -800 / Western Illinois +561
 
 ────────────────────────
 📈 RESULTS
 ────────────────────────
-Season: 306-288 · -9.85u
-Since 11/15/2026: 245-215-3 (53%) · +7.71u
+Season: 310-289 · -7.21u
+Since 11/15/2026: 249-216-3 (54%) · +10.34u
 GAS games since 11/17/2026: 46-35 (57%) · +6.81u
    3/3 lock: 13-13 (50%) · -1.18u
    2/2 agree: 14-8 (64%) · +4.73u
    2/3 lock: 19-14 (58%) · +3.27u
-Yesterday: 8-10 · -2.73u
-✅ Rutgers +4.5 (73-83)
-❌ Central Michigan +4 (86-71)
-❌ Purdue Fort Wayne +26.25 (55-95)
-❌ North Alabama +4 (83-67)
-❌ Robert Morris +10.5 (43-66) · 🎙 3/3 lock
-✅ Cal Baptist +14 (80-77) · 🎙 2/3 lock
-✅ Loyola Marymount +14 (68-78) · 🎙 2/3 lock
-❌ Pittsburgh +2.5 (93-59) · 🎙 vs 3/3 lock
-❌ Georgia St. +1.5 (75-73)
-✅ Jacksonville +18.5 (82-85) · 🎙 2/2 agree
-❌ North Carolina A&T +5.5 (78-65) · 🎙 vs 2/2 agree
-❌ New Hampshire +33 (45-96)
-❌ Northeastern +15.75 (58-80) · 🎙 3/3 lock
-✅ Prairie View A&M +16.5 (68-75)
-✅ Utah St. +6 (95-82) · 🎙 2/3 lock
-❌ New Haven -2.5 (63-60)
-✅ The Citadel +15.5 (62-71)
-✅ Arkansas Pine Bluff +44.5 (67-103)
+Yesterday: 4-1 · +2.64u
+✅ Coppin St. +1.5 (60-63) · 🎙 vs 2/2 agree
+✅ Maryland Eastern Shore +36.5 (51-83)
+❌ Merrimack -3.5 (84-74)
+✅ Southeastern Louisiana +20.5 (62-77)
+✅ Delaware +2 (69-84)
 
