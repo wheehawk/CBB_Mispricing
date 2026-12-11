@@ -5,38 +5,38 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 ────────────────────────
 🔥 TOP PLAYS — models + podcast lock
 ────────────────────────
-𝐌𝐞𝐦𝐩𝐡𝐢𝐬 -1.5
+𝐌𝐞𝐦𝐩𝐡𝐢𝐬 -2
    vs Grand Canyon (home) · Fri 8:00 PM
-   Best -1.5 (-103) LowVig.ag
-   Torvik -4.8 (edge 3.3)
-   KenPom -4.0 (edge 2.5)
+   Best -1.5 (-118) DraftKings
+   Torvik -4.8 (edge 2.8)
+   KenPom -4.0 (edge 2.0)
    🎙 Podcast AGREES: 2/3 lock Memphis
 
 ────────────────────────
 📊 OTHER PLAYS (4)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐂𝐨𝐥𝐮𝐦𝐛𝐢𝐚 -9.5
+𝐂𝐨𝐥𝐮𝐦𝐛𝐢𝐚 -10.5
    vs Army (home) · Fri 7:00 PM
-   Best -9.5 (-111) LowVig.ag
-   Torvik -12.8 (edge 3.3)
-   KenPom -13.0 (edge 3.5)
+   Best -10 (-114) LowVig.ag
+   Torvik -12.8 (edge 2.3)
+   KenPom -13.0 (edge 2.5)
 
-𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐥𝐥𝐢𝐧𝐨𝐢𝐬 +12
+𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐥𝐥𝐢𝐧𝐨𝐢𝐬 +11.5
    vs Tennessee St. (home) · Fri 7:00 PM
-   Best +12.5 (-114) BetRivers
-   Torvik +9.0 (edge 3.0)
-   KenPom +10.0 (edge 2.0)
+   Best +11.5 (-112) DraftKings
+   Torvik +9.0 (edge 2.5)
+   KenPom +10.0 (edge 1.5)
 
 𝐏𝐮𝐫𝐝𝐮𝐞 +2.5
    vs Tennessee (home) · Fri 8:00 PM
-   Best +2.5 (-106) LowVig.ag
+   Best +2.5 (-105) FanDuel
    Torvik +0.4 (edge 2.1)
    KenPom +1.0 (edge 1.5)
 
 𝐏𝐫𝐚𝐢𝐫𝐢𝐞 𝐕𝐢𝐞𝐰 𝐀&𝐌 +18.5
    at San Diego · Fri 9:30 PM
-   Best +18.5 (-106) LowVig.ag
+   Best +18.5 (-104) BetRivers
    Torvik +16.8 (edge 1.7)
    KenPom +14.0 (edge 4.5)
 
@@ -46,17 +46,17 @@ Both models 1.5+ off · ★ = both 3+
 3/3 lock: North Carolina Central +17.5
    Fri 7:30 PM · models: Torvik +1.3, KenPom +1.5
 
-3/3 lock: Montana St. +14.5
-   Fri 10:00 PM · models: Torvik -0.1, KenPom +1.5
+3/3 lock: Montana St. +13.5
+   Fri 10:00 PM · models: Torvik -1.1, KenPom +0.5
 
-2/3 lock: Colorado St. PK
-   Fri 8:00 PM · models: Torvik +0.2, KenPom +1.0
+2/3 lock: Colorado St. +1
+   Fri 8:00 PM · models: Torvik +1.2, KenPom +2.0
 
-2/3 lock: Memphis -1.5
+2/3 lock: Memphis -2
    Fri 8:00 PM · ✅ models agree
 
-2/3 lock: Wichita St. -6.5
-   Fri 8:30 PM · models: Torvik -2.4, KenPom +4.5
+2/3 lock: Wichita St. -6
+   Fri 8:30 PM · models: Torvik -1.9, KenPom +5.0
 
 2/3 lock: Oregon St. -13.5
    Fri 9:30 PM · models: Torvik +3.8, KenPom +0.5
@@ -65,8 +65,8 @@ Both models 1.5+ off · ★ = both 3+
 🏠 CONF GAMES, HOME UNDERDOG (1)
 ────────────────────────
 Tennessee St. at Western Illinois (Ohio Valley)
-   Fri 7:00 PM · Western Illinois +12
-   ML: Tennessee St. -800 / Western Illinois +561
+   Fri 7:00 PM · Western Illinois +11.5
+   ML: Tennessee St. -715 / Western Illinois +505
 
 ────────────────────────
 📈 RESULTS

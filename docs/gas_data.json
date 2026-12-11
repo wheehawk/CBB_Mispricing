@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T11:59+00:00",
+ "generated_utc": "2026-12-11T15:57+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -20,18 +20,18 @@
     "team": "Memphis",
     "team_bold": "\ud835\udc0c\ud835\udc1e\ud835\udc26\ud835\udc29\ud835\udc21\ud835\udc22\ud835\udc2c",
     "side": "home",
-    "market_line": -1.5,
+    "market_line": -2.0,
     "best": [
      -1.5,
-     -103,
-     "LowVig.ag"
+     -118,
+     "DraftKings"
     ]
    },
    "models": {
     "torvik_line": -4.8,
-    "torvik_edge": 3.3,
+    "torvik_edge": 2.8,
     "kenpom_line": -4.0,
-    "kenpom_edge": 2.5,
+    "kenpom_edge": 2.0,
     "kenpom_source": "FanMatch",
     "torvik_total": 164.0,
     "kenpom_total": 162.0,
