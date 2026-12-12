@@ -15280,6 +15280,1214 @@
    "episode_date": "2026-12-11",
    "skipped": "same picks as 3-53be-bd87-56106ad65ded",
    "games": []
+  },
+  "a-5a16-a970-752832825cc7": {
+   "title": "College Basketball Picks For December 12th - NCAA Basketball Banter & Best Bets (Ep. 1312)",
+   "url": "https://www.sportsgamblingpodcast.com/2026/12/12/college-basketball-picks-for-december-12th-ncaa-basketball-banter-best-bets-ep-1312/",
+   "episode_date": "2026-12-12",
+   "hosts": [
+    "Colby (moderator)",
+    "Moneyline Mac",
+    "Noah (Bieniek)"
+   ],
+   "processed_utc": "2026-12-12T11:27:55Z",
+   "games": [
+    {
+     "date": "2026-12-12",
+     "away": "North Carolina",
+     "home": "Georgetown",
+     "pick": "Georgetown",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "-1.5",
+     "quote": "[0:33:50] Colby 'Georgetown lay one and a half. Lock it.' / Mac 'Lot. Hoyas.' / [0:34:17] Noah 'Lock it up.' ... [2:41:30] Noah best bet"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Old Dominion",
+     "home": "George Mason",
+     "pick": "Old Dominion",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "+10.5",
+     "quote": "[0:36:14] Mac 'I'll bet ODU' / [0:37:23] 'Double lock of monarchs' / [0:37:30] 'Oh fuck it. I'll join you guys.'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Missouri St.",
+     "home": "Tarleton St.",
+     "pick": "Tarleton St.",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "-8.5",
+     "quote": "[0:49:49] Colby 'I'll lay the eight and a half of Tarleton' / Mac 'let's lock up the Texans' / [0:50:30] 'are you locking up Tarleton State with us?' Noah 'sure'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Minnesota",
+     "home": "SMU",
+     "pick": "Minnesota",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "-1.5",
+     "quote": "[0:54:03] 'I like Minnesota here' 'Me too' / [0:54:39] 'So triple lock on the gophers'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Purdue Fort Wayne",
+     "home": "Buffalo",
+     "pick": "Purdue Fort Wayne",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "+7.5",
+     "quote": "[1:10:02] Colby 'I will lock up Fort Wayne' / [1:10:17] Noah 'I am with you guys. Let's lock up the Mastodons.' ... Colby best bet"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Butler",
+     "home": "Providence",
+     "pick": "Providence",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "-6.5",
+     "quote": "[1:10:52] Colby 'This is a lock for me' / [1:11:16] 'Lock, Providence' / [1:11:23] 'I'm with you guys' / [1:11:46] 'Triple lock on the Friars'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Louisville",
+     "home": "Kentucky",
+     "pick": "Louisville",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "-1.5",
+     "quote": "[1:37:34] Colby 'Give me the cards' / [1:38:21] Mac 'Louisville, lace it up' / [1:39:40] 'this is a triple lock' / [1:40:26] 'Anyway, triple lock.'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Norfolk St.",
+     "home": "Hampton",
+     "pick": "Norfolk St.",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "+5.5",
+     "quote": "[1:42:27] 'Give me the points, lock it up' / [1:42:39] 'Triple lock. Everybody.' ... Noah and Colby best bets"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "East Tennessee St.",
+     "home": "Jacksonville St.",
+     "pick": "Jacksonville St.",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "+1.5",
+     "quote": "[2:05:59] Noah 'I'm locking up Jack State' / [2:06:11] 'I'll join you... This is a triple lock too' / [2:06:34] 'triple lock on Jack State'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Saint Mary's",
+     "home": "New Mexico",
+     "pick": "New Mexico",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "-4.5",
+     "quote": "[2:14:20] Colby 'another lock of mine... Lock it up' / [2:15:01] Mac 'New Mexico. Lock.' / [2:41:02] Noah best bet #2 New Mexico"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "South Florida",
+     "home": "Dayton",
+     "pick": "Dayton",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "-2.5",
+     "quote": "[2:17:12] 'Dayton minus two and a half. Lock it up.' / [2:17:20] 'I'm with you. Lock, Dayton.' / [2:17:25] 'Triple Lock on the Flyers'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Siena",
+     "home": "Albany",
+     "pick": "Albany",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "+11.5",
+     "quote": "[2:19:01] 'Albany plus 11. Let's go.' / [2:19:09] 'Foxhole lock Albany' / [2:19:50] 'Triple lock with the Great Danes'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Massachusetts",
+     "home": "Kent St.",
+     "pick": "Kent St.",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "-5.5",
+     "quote": "[2:20:59] 'Lock Kent' / [2:21:10] 'I'll do it' / [2:21:21] Noah 'Lay it. Lock it. Kent State.' ... Noah best bet #4"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Murray St.",
+     "home": "Santa Clara",
+     "pick": "Santa Clara",
+     "category": "3/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac",
+      "Noah"
+     ],
+     "line": "+3.5",
+     "quote": "[2:38:41] Colby 'I'm going to go Santa Clara... I'm going to bet this' / [2:38:55] Mac 'I'm on Santa Clara locking up' / [2:39:09] Noah 'I'm locking it up'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "High Point",
+     "home": "Miami OH",
+     "pick": "Miami OH",
+     "category": "2/3 lock",
+     "hosts": [
+      "Mac",
+      "Noah"
+     ],
+     "line": "+10.5",
+     "quote": "[0:41:39] Mac 'This is a lock right here... locking up the Redskins and the points' / [0:43:32] Noah 'I'll join the market... I'm going to bet it now' ... Mac best-bet dog"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Penn St.",
+     "home": "Illinois",
+     "pick": "Penn St.",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "+30.5",
+     "quote": "[1:12:55] 'Penn State. Lock it up.' / [1:12:59] Noah 'Pass' / [1:13:03] 'This is hitting double lock. Penn State 30 and a half.' ... Colby best bet"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Florida Atlantic",
+     "home": "VCU",
+     "pick": "Florida Atlantic",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "+10.5",
+     "quote": "[1:20:14] Colby 'Give me Florida Atlantic and the points' / [1:20:26] Mac 'I'm with you, lock FAU' / Noah VCU / [1:20:37] 'Double lock'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Louisiana",
+     "home": "Oral Roberts",
+     "pick": "Louisiana",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "+5.5",
+     "quote": "[1:27:30] Colby 'Give me the Ragin Cajuns. This is a money line play' / [1:27:39] Mac 'This is a lock' / Noah 'you guys have fun with the lock' / [1:27:57] 'Double lock'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Illinois Chicago",
+     "home": "Milwaukee",
+     "pick": "Milwaukee",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "+5.5",
+     "quote": "[1:28:50] Colby 'I'll bet Milwaukee plus five and a half' / Mac 'money line play too' / Noah UIC / [1:29:25] 'Double lock on the Panthers'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Texas Southern",
+     "home": "Georgia St.",
+     "pick": "Texas Southern",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "+14.5",
+     "quote": "[1:32:59] Colby 'Give me Texas Southern in the points... Should we bet this?' / [1:33:24] Mac 'I'm in. Let's go. Let's bet Texas Southern.' / Noah 'I'll pass'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Stephen F. Austin",
+     "home": "Louisiana Tech",
+     "pick": "Stephen F. Austin",
+     "category": "2/3 lock",
+     "hosts": [
+      "Mac",
+      "Noah"
+     ],
+     "line": "-1.5",
+     "quote": "[1:41:09] Mac 'Lot. Stephen F.' / Colby no bet / [1:42:05] Noah 'I'll bet it with you, Matt'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Youngstown St.",
+     "home": "South Carolina",
+     "pick": "Youngstown St.",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "+17.5",
+     "quote": "[1:45:19] Colby 'I will lock up Youngstown State' / [1:46:24] Mac 'give me my penguins... Let's lock it' / [1:46:44] Noah 'Locking up the cocks'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "USC Upstate",
+     "home": "Davidson",
+     "pick": "USC Upstate",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "+21.5",
+     "quote": "[1:47:26] 'Give me the points' / Noah 'I'm going to sit this one out' / [1:48:05] 'Double lock on Upstate plus 21 and a half'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Clemson",
+     "home": "TCU",
+     "pick": "Clemson",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "+10.5",
+     "quote": "[1:52:53] Colby 'I'll lock up Clemson' / Mac 'I will too' / Noah waits / [1:53:22] 'Double lock on the Clemson Tigers'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Seton Hall",
+     "home": "Rutgers",
+     "pick": "Seton Hall",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "ML (dog)",
+     "quote": "[1:54:32] Colby 'Seton Hall is going to win this thing on the Moneyline' / [1:55:08] Mac 'Lock.' / Noah 'Pirates, no bet' / [1:56:07] 'Double lock, Seton Hall'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Northwestern",
+     "home": "Michigan",
+     "pick": "Northwestern",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "+17.5",
+     "quote": "[1:56:37] 'I'll go in on Northwestern. Give me 17 and a half' / 'I'm all over Northwestern' / Noah Michigan / [1:57:59] 'Double lock on the Wildcats'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Justice U.",
+     "home": "Idaho St.",
+     "pick": "Idaho St.",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "-7.5",
+     "quote": "[2:13:17] Colby 'I bet this right after the SGP show' / [2:13:48] Mac 'is a lock for me' / Noah 'I'm not betting' / [2:13:59] 'Double lock on Idaho State'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "UAB",
+     "home": "Western Kentucky",
+     "pick": "UAB",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "+7.5",
+     "quote": "[2:20:14] 'This is when we back him every time he's a dog' / Noah 'I'm going to stay away' / [2:20:43] 'Double lock on the Blazers... from Mac and Dundee' ... Colby & Mac best bets"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Kansas",
+     "home": "Connecticut",
+     "pick": "Kansas",
+     "category": "2/3 lock",
+     "hosts": [
+      "Mac",
+      "Noah"
+     ],
+     "line": "+3.5",
+     "quote": "[2:28:04] Mac 'Kansas better. Revenge' / Noah 'My pick is Kansas' / [2:29:19] 'I'm with the J-Hawk. I'll bet the J-Hawk' (after Self return news) ... Mac best bet Kansas; Colby on UConn"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "UC Santa Barbara",
+     "home": "Yale",
+     "pick": "Yale",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "+7.5",
+     "quote": "[2:31:17] Colby 'I will lock up Yale' / Mac 'I'm in on that too' / [2:31:34] 'Double lock on the Yale Bulldogs'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Southern Utah",
+     "home": "San Jose St.",
+     "pick": "Southern Utah",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "+14.5",
+     "quote": "[2:32:12] Colby 'Give me the 14 and a half T-birds lock' / [2:32:31] Mac 'Lock it up' / Noah 'no bet' / [2:32:37] 'Double lock on the T-birds'"
+    },
+    {
+     "date": "2026-12-12",
+     "away": "Sam Houston St.",
+     "home": "Nevada",
+     "pick": "Sam Houston St.",
+     "category": "2/3 lock",
+     "hosts": [
+      "Colby",
+      "Mac"
+     ],
+     "line": "",
+     "quote": "[2:33:14] 'I'm locking up Sam Houston' / 'All right. I'll join you.' / [2:33:19] 'Double lock on the Bearkats' / Noah Nevada"
+    }
+   ],
+   "all_picks": [
+    {
+     "game": "North Carolina at Georgetown",
+     "host": "Colby",
+     "team": "Georgetown",
+     "lock": true,
+     "quote": "[0:33:50] Colby 'Georgetown lay one and a half. Lock it.' / Mac 'Lot. Hoyas.' / [0:34:17] Noah 'Lock it up.' ... [2:41:30] Noah best bet"
+    },
+    {
+     "game": "North Carolina at Georgetown",
+     "host": "Mac",
+     "team": "Georgetown",
+     "lock": true,
+     "quote": "[0:33:50] Colby 'Georgetown lay one and a half. Lock it.' / Mac 'Lot. Hoyas.' / [0:34:17] Noah 'Lock it up.' ... [2:41:30] Noah best bet"
+    },
+    {
+     "game": "North Carolina at Georgetown",
+     "host": "Noah",
+     "team": "Georgetown",
+     "lock": true,
+     "quote": "[0:33:50] Colby 'Georgetown lay one and a half. Lock it.' / Mac 'Lot. Hoyas.' / [0:34:17] Noah 'Lock it up.' ... [2:41:30] Noah best bet"
+    },
+    {
+     "game": "Old Dominion at George Mason",
+     "host": "Colby",
+     "team": "Old Dominion",
+     "lock": true,
+     "quote": "[0:36:14] Mac 'I'll bet ODU' / [0:37:23] 'Double lock of monarchs' / [0:37:30] 'Oh fuck it. I'll join you guys.'"
+    },
+    {
+     "game": "Old Dominion at George Mason",
+     "host": "Mac",
+     "team": "Old Dominion",
+     "lock": true,
+     "quote": "[0:36:14] Mac 'I'll bet ODU' / [0:37:23] 'Double lock of monarchs' / [0:37:30] 'Oh fuck it. I'll join you guys.'"
+    },
+    {
+     "game": "Old Dominion at George Mason",
+     "host": "Noah",
+     "team": "Old Dominion",
+     "lock": true,
+     "quote": "[0:36:14] Mac 'I'll bet ODU' / [0:37:23] 'Double lock of monarchs' / [0:37:30] 'Oh fuck it. I'll join you guys.'"
+    },
+    {
+     "game": "Missouri St. at Tarleton St.",
+     "host": "Colby",
+     "team": "Tarleton St.",
+     "lock": true,
+     "quote": "[0:49:49] Colby 'I'll lay the eight and a half of Tarleton' / Mac 'let's lock up the Texans' / [0:50:30] 'are you locking up Tarleton State with us?' Noah 'sure"
+    },
+    {
+     "game": "Missouri St. at Tarleton St.",
+     "host": "Mac",
+     "team": "Tarleton St.",
+     "lock": true,
+     "quote": "[0:49:49] Colby 'I'll lay the eight and a half of Tarleton' / Mac 'let's lock up the Texans' / [0:50:30] 'are you locking up Tarleton State with us?' Noah 'sure"
+    },
+    {
+     "game": "Missouri St. at Tarleton St.",
+     "host": "Noah",
+     "team": "Tarleton St.",
+     "lock": true,
+     "quote": "[0:49:49] Colby 'I'll lay the eight and a half of Tarleton' / Mac 'let's lock up the Texans' / [0:50:30] 'are you locking up Tarleton State with us?' Noah 'sure"
+    },
+    {
+     "game": "Minnesota at SMU",
+     "host": "Colby",
+     "team": "Minnesota",
+     "lock": true,
+     "quote": "[0:54:03] 'I like Minnesota here' 'Me too' / [0:54:39] 'So triple lock on the gophers'"
+    },
+    {
+     "game": "Minnesota at SMU",
+     "host": "Mac",
+     "team": "Minnesota",
+     "lock": true,
+     "quote": "[0:54:03] 'I like Minnesota here' 'Me too' / [0:54:39] 'So triple lock on the gophers'"
+    },
+    {
+     "game": "Minnesota at SMU",
+     "host": "Noah",
+     "team": "Minnesota",
+     "lock": true,
+     "quote": "[0:54:03] 'I like Minnesota here' 'Me too' / [0:54:39] 'So triple lock on the gophers'"
+    },
+    {
+     "game": "Purdue Fort Wayne at Buffalo",
+     "host": "Colby",
+     "team": "Purdue Fort Wayne",
+     "lock": true,
+     "quote": "[1:10:02] Colby 'I will lock up Fort Wayne' / [1:10:17] Noah 'I am with you guys. Let's lock up the Mastodons.' ... Colby best bet"
+    },
+    {
+     "game": "Purdue Fort Wayne at Buffalo",
+     "host": "Mac",
+     "team": "Purdue Fort Wayne",
+     "lock": true,
+     "quote": "[1:10:02] Colby 'I will lock up Fort Wayne' / [1:10:17] Noah 'I am with you guys. Let's lock up the Mastodons.' ... Colby best bet"
+    },
+    {
+     "game": "Purdue Fort Wayne at Buffalo",
+     "host": "Noah",
+     "team": "Purdue Fort Wayne",
+     "lock": true,
+     "quote": "[1:10:02] Colby 'I will lock up Fort Wayne' / [1:10:17] Noah 'I am with you guys. Let's lock up the Mastodons.' ... Colby best bet"
+    },
+    {
+     "game": "Butler at Providence",
+     "host": "Colby",
+     "team": "Providence",
+     "lock": true,
+     "quote": "[1:10:52] Colby 'This is a lock for me' / [1:11:16] 'Lock, Providence' / [1:11:23] 'I'm with you guys' / [1:11:46] 'Triple lock on the Friars'"
+    },
+    {
+     "game": "Butler at Providence",
+     "host": "Mac",
+     "team": "Providence",
+     "lock": true,
+     "quote": "[1:10:52] Colby 'This is a lock for me' / [1:11:16] 'Lock, Providence' / [1:11:23] 'I'm with you guys' / [1:11:46] 'Triple lock on the Friars'"
+    },
+    {
+     "game": "Butler at Providence",
+     "host": "Noah",
+     "team": "Providence",
+     "lock": true,
+     "quote": "[1:10:52] Colby 'This is a lock for me' / [1:11:16] 'Lock, Providence' / [1:11:23] 'I'm with you guys' / [1:11:46] 'Triple lock on the Friars'"
+    },
+    {
+     "game": "Louisville at Kentucky",
+     "host": "Colby",
+     "team": "Louisville",
+     "lock": true,
+     "quote": "[1:37:34] Colby 'Give me the cards' / [1:38:21] Mac 'Louisville, lace it up' / [1:39:40] 'this is a triple lock' / [1:40:26] 'Anyway, triple lock.'"
+    },
+    {
+     "game": "Louisville at Kentucky",
+     "host": "Mac",
+     "team": "Louisville",
+     "lock": true,
+     "quote": "[1:37:34] Colby 'Give me the cards' / [1:38:21] Mac 'Louisville, lace it up' / [1:39:40] 'this is a triple lock' / [1:40:26] 'Anyway, triple lock.'"
+    },
+    {
+     "game": "Louisville at Kentucky",
+     "host": "Noah",
+     "team": "Louisville",
+     "lock": true,
+     "quote": "[1:37:34] Colby 'Give me the cards' / [1:38:21] Mac 'Louisville, lace it up' / [1:39:40] 'this is a triple lock' / [1:40:26] 'Anyway, triple lock.'"
+    },
+    {
+     "game": "Norfolk St. at Hampton",
+     "host": "Colby",
+     "team": "Norfolk St.",
+     "lock": true,
+     "quote": "[1:42:27] 'Give me the points, lock it up' / [1:42:39] 'Triple lock. Everybody.' ... Noah and Colby best bets"
+    },
+    {
+     "game": "Norfolk St. at Hampton",
+     "host": "Mac",
+     "team": "Norfolk St.",
+     "lock": true,
+     "quote": "[1:42:27] 'Give me the points, lock it up' / [1:42:39] 'Triple lock. Everybody.' ... Noah and Colby best bets"
+    },
+    {
+     "game": "Norfolk St. at Hampton",
+     "host": "Noah",
+     "team": "Norfolk St.",
+     "lock": true,
+     "quote": "[1:42:27] 'Give me the points, lock it up' / [1:42:39] 'Triple lock. Everybody.' ... Noah and Colby best bets"
+    },
+    {
+     "game": "East Tennessee St. at Jacksonville St.",
+     "host": "Colby",
+     "team": "Jacksonville St.",
+     "lock": true,
+     "quote": "[2:05:59] Noah 'I'm locking up Jack State' / [2:06:11] 'I'll join you... This is a triple lock too' / [2:06:34] 'triple lock on Jack State'"
+    },
+    {
+     "game": "East Tennessee St. at Jacksonville St.",
+     "host": "Mac",
+     "team": "Jacksonville St.",
+     "lock": true,
+     "quote": "[2:05:59] Noah 'I'm locking up Jack State' / [2:06:11] 'I'll join you... This is a triple lock too' / [2:06:34] 'triple lock on Jack State'"
+    },
+    {
+     "game": "East Tennessee St. at Jacksonville St.",
+     "host": "Noah",
+     "team": "Jacksonville St.",
+     "lock": true,
+     "quote": "[2:05:59] Noah 'I'm locking up Jack State' / [2:06:11] 'I'll join you... This is a triple lock too' / [2:06:34] 'triple lock on Jack State'"
+    },
+    {
+     "game": "Saint Mary's at New Mexico",
+     "host": "Colby",
+     "team": "New Mexico",
+     "lock": true,
+     "quote": "[2:14:20] Colby 'another lock of mine... Lock it up' / [2:15:01] Mac 'New Mexico. Lock.' / [2:41:02] Noah best bet #2 New Mexico"
+    },
+    {
+     "game": "Saint Mary's at New Mexico",
+     "host": "Mac",
+     "team": "New Mexico",
+     "lock": true,
+     "quote": "[2:14:20] Colby 'another lock of mine... Lock it up' / [2:15:01] Mac 'New Mexico. Lock.' / [2:41:02] Noah best bet #2 New Mexico"
+    },
+    {
+     "game": "Saint Mary's at New Mexico",
+     "host": "Noah",
+     "team": "New Mexico",
+     "lock": true,
+     "quote": "[2:14:20] Colby 'another lock of mine... Lock it up' / [2:15:01] Mac 'New Mexico. Lock.' / [2:41:02] Noah best bet #2 New Mexico"
+    },
+    {
+     "game": "South Florida at Dayton",
+     "host": "Colby",
+     "team": "Dayton",
+     "lock": true,
+     "quote": "[2:17:12] 'Dayton minus two and a half. Lock it up.' / [2:17:20] 'I'm with you. Lock, Dayton.' / [2:17:25] 'Triple Lock on the Flyers'"
+    },
+    {
+     "game": "South Florida at Dayton",
+     "host": "Mac",
+     "team": "Dayton",
+     "lock": true,
+     "quote": "[2:17:12] 'Dayton minus two and a half. Lock it up.' / [2:17:20] 'I'm with you. Lock, Dayton.' / [2:17:25] 'Triple Lock on the Flyers'"
+    },
+    {
+     "game": "South Florida at Dayton",
+     "host": "Noah",
+     "team": "Dayton",
+     "lock": true,
+     "quote": "[2:17:12] 'Dayton minus two and a half. Lock it up.' / [2:17:20] 'I'm with you. Lock, Dayton.' / [2:17:25] 'Triple Lock on the Flyers'"
+    },
+    {
+     "game": "Siena at Albany",
+     "host": "Colby",
+     "team": "Albany",
+     "lock": true,
+     "quote": "[2:19:01] 'Albany plus 11. Let's go.' / [2:19:09] 'Foxhole lock Albany' / [2:19:50] 'Triple lock with the Great Danes'"
+    },
+    {
+     "game": "Siena at Albany",
+     "host": "Mac",
+     "team": "Albany",
+     "lock": true,
+     "quote": "[2:19:01] 'Albany plus 11. Let's go.' / [2:19:09] 'Foxhole lock Albany' / [2:19:50] 'Triple lock with the Great Danes'"
+    },
+    {
+     "game": "Siena at Albany",
+     "host": "Noah",
+     "team": "Albany",
+     "lock": true,
+     "quote": "[2:19:01] 'Albany plus 11. Let's go.' / [2:19:09] 'Foxhole lock Albany' / [2:19:50] 'Triple lock with the Great Danes'"
+    },
+    {
+     "game": "Massachusetts at Kent St.",
+     "host": "Colby",
+     "team": "Kent St.",
+     "lock": true,
+     "quote": "[2:20:59] 'Lock Kent' / [2:21:10] 'I'll do it' / [2:21:21] Noah 'Lay it. Lock it. Kent State.' ... Noah best bet #4"
+    },
+    {
+     "game": "Massachusetts at Kent St.",
+     "host": "Mac",
+     "team": "Kent St.",
+     "lock": true,
+     "quote": "[2:20:59] 'Lock Kent' / [2:21:10] 'I'll do it' / [2:21:21] Noah 'Lay it. Lock it. Kent State.' ... Noah best bet #4"
+    },
+    {
+     "game": "Massachusetts at Kent St.",
+     "host": "Noah",
+     "team": "Kent St.",
+     "lock": true,
+     "quote": "[2:20:59] 'Lock Kent' / [2:21:10] 'I'll do it' / [2:21:21] Noah 'Lay it. Lock it. Kent State.' ... Noah best bet #4"
+    },
+    {
+     "game": "Murray St. at Santa Clara",
+     "host": "Colby",
+     "team": "Santa Clara",
+     "lock": true,
+     "quote": "[2:38:41] Colby 'I'm going to go Santa Clara... I'm going to bet this' / [2:38:55] Mac 'I'm on Santa Clara locking up' / [2:39:09] Noah 'I'm locking it up'"
+    },
+    {
+     "game": "Murray St. at Santa Clara",
+     "host": "Mac",
+     "team": "Santa Clara",
+     "lock": true,
+     "quote": "[2:38:41] Colby 'I'm going to go Santa Clara... I'm going to bet this' / [2:38:55] Mac 'I'm on Santa Clara locking up' / [2:39:09] Noah 'I'm locking it up'"
+    },
+    {
+     "game": "Murray St. at Santa Clara",
+     "host": "Noah",
+     "team": "Santa Clara",
+     "lock": true,
+     "quote": "[2:38:41] Colby 'I'm going to go Santa Clara... I'm going to bet this' / [2:38:55] Mac 'I'm on Santa Clara locking up' / [2:39:09] Noah 'I'm locking it up'"
+    },
+    {
+     "game": "High Point at Miami OH",
+     "host": "Mac",
+     "team": "Miami OH",
+     "lock": true,
+     "quote": "[0:41:39] Mac 'This is a lock right here... locking up the Redskins and the points' / [0:43:32] Noah 'I'll join the market... I'm going to bet it now' ... Mac b"
+    },
+    {
+     "game": "High Point at Miami OH",
+     "host": "Noah",
+     "team": "Miami OH",
+     "lock": true,
+     "quote": "[0:41:39] Mac 'This is a lock right here... locking up the Redskins and the points' / [0:43:32] Noah 'I'll join the market... I'm going to bet it now' ... Mac b"
+    },
+    {
+     "game": "Penn St. at Illinois",
+     "host": "Colby",
+     "team": "Penn St.",
+     "lock": true,
+     "quote": "[1:12:55] 'Penn State. Lock it up.' / [1:12:59] Noah 'Pass' / [1:13:03] 'This is hitting double lock. Penn State 30 and a half.' ... Colby best bet"
+    },
+    {
+     "game": "Penn St. at Illinois",
+     "host": "Mac",
+     "team": "Penn St.",
+     "lock": true,
+     "quote": "[1:12:55] 'Penn State. Lock it up.' / [1:12:59] Noah 'Pass' / [1:13:03] 'This is hitting double lock. Penn State 30 and a half.' ... Colby best bet"
+    },
+    {
+     "game": "Florida Atlantic at VCU",
+     "host": "Colby",
+     "team": "Florida Atlantic",
+     "lock": true,
+     "quote": "[1:20:14] Colby 'Give me Florida Atlantic and the points' / [1:20:26] Mac 'I'm with you, lock FAU' / Noah VCU / [1:20:37] 'Double lock'"
+    },
+    {
+     "game": "Florida Atlantic at VCU",
+     "host": "Mac",
+     "team": "Florida Atlantic",
+     "lock": true,
+     "quote": "[1:20:14] Colby 'Give me Florida Atlantic and the points' / [1:20:26] Mac 'I'm with you, lock FAU' / Noah VCU / [1:20:37] 'Double lock'"
+    },
+    {
+     "game": "Louisiana at Oral Roberts",
+     "host": "Colby",
+     "team": "Louisiana",
+     "lock": true,
+     "quote": "[1:27:30] Colby 'Give me the Ragin Cajuns. This is a money line play' / [1:27:39] Mac 'This is a lock' / Noah 'you guys have fun with the lock' / [1:27:57] 'Dou"
+    },
+    {
+     "game": "Louisiana at Oral Roberts",
+     "host": "Mac",
+     "team": "Louisiana",
+     "lock": true,
+     "quote": "[1:27:30] Colby 'Give me the Ragin Cajuns. This is a money line play' / [1:27:39] Mac 'This is a lock' / Noah 'you guys have fun with the lock' / [1:27:57] 'Dou"
+    },
+    {
+     "game": "Illinois Chicago at Milwaukee",
+     "host": "Colby",
+     "team": "Milwaukee",
+     "lock": true,
+     "quote": "[1:28:50] Colby 'I'll bet Milwaukee plus five and a half' / Mac 'money line play too' / Noah UIC / [1:29:25] 'Double lock on the Panthers'"
+    },
+    {
+     "game": "Illinois Chicago at Milwaukee",
+     "host": "Mac",
+     "team": "Milwaukee",
+     "lock": true,
+     "quote": "[1:28:50] Colby 'I'll bet Milwaukee plus five and a half' / Mac 'money line play too' / Noah UIC / [1:29:25] 'Double lock on the Panthers'"
+    },
+    {
+     "game": "Texas Southern at Georgia St.",
+     "host": "Colby",
+     "team": "Texas Southern",
+     "lock": true,
+     "quote": "[1:32:59] Colby 'Give me Texas Southern in the points... Should we bet this?' / [1:33:24] Mac 'I'm in. Let's go. Let's bet Texas Southern.' / Noah 'I'll pass'"
+    },
+    {
+     "game": "Texas Southern at Georgia St.",
+     "host": "Mac",
+     "team": "Texas Southern",
+     "lock": true,
+     "quote": "[1:32:59] Colby 'Give me Texas Southern in the points... Should we bet this?' / [1:33:24] Mac 'I'm in. Let's go. Let's bet Texas Southern.' / Noah 'I'll pass'"
+    },
+    {
+     "game": "Stephen F. Austin at Louisiana Tech",
+     "host": "Mac",
+     "team": "Stephen F. Austin",
+     "lock": true,
+     "quote": "[1:41:09] Mac 'Lot. Stephen F.' / Colby no bet / [1:42:05] Noah 'I'll bet it with you, Matt'"
+    },
+    {
+     "game": "Stephen F. Austin at Louisiana Tech",
+     "host": "Noah",
+     "team": "Stephen F. Austin",
+     "lock": true,
+     "quote": "[1:41:09] Mac 'Lot. Stephen F.' / Colby no bet / [1:42:05] Noah 'I'll bet it with you, Matt'"
+    },
+    {
+     "game": "Youngstown St. at South Carolina",
+     "host": "Colby",
+     "team": "Youngstown St.",
+     "lock": true,
+     "quote": "[1:45:19] Colby 'I will lock up Youngstown State' / [1:46:24] Mac 'give me my penguins... Let's lock it' / [1:46:44] Noah 'Locking up the cocks'"
+    },
+    {
+     "game": "Youngstown St. at South Carolina",
+     "host": "Mac",
+     "team": "Youngstown St.",
+     "lock": true,
+     "quote": "[1:45:19] Colby 'I will lock up Youngstown State' / [1:46:24] Mac 'give me my penguins... Let's lock it' / [1:46:44] Noah 'Locking up the cocks'"
+    },
+    {
+     "game": "USC Upstate at Davidson",
+     "host": "Colby",
+     "team": "USC Upstate",
+     "lock": true,
+     "quote": "[1:47:26] 'Give me the points' / Noah 'I'm going to sit this one out' / [1:48:05] 'Double lock on Upstate plus 21 and a half'"
+    },
+    {
+     "game": "USC Upstate at Davidson",
+     "host": "Mac",
+     "team": "USC Upstate",
+     "lock": true,
+     "quote": "[1:47:26] 'Give me the points' / Noah 'I'm going to sit this one out' / [1:48:05] 'Double lock on Upstate plus 21 and a half'"
+    },
+    {
+     "game": "Clemson at TCU",
+     "host": "Colby",
+     "team": "Clemson",
+     "lock": true,
+     "quote": "[1:52:53] Colby 'I'll lock up Clemson' / Mac 'I will too' / Noah waits / [1:53:22] 'Double lock on the Clemson Tigers'"
+    },
+    {
+     "game": "Clemson at TCU",
+     "host": "Mac",
+     "team": "Clemson",
+     "lock": true,
+     "quote": "[1:52:53] Colby 'I'll lock up Clemson' / Mac 'I will too' / Noah waits / [1:53:22] 'Double lock on the Clemson Tigers'"
+    },
+    {
+     "game": "Seton Hall at Rutgers",
+     "host": "Colby",
+     "team": "Seton Hall",
+     "lock": true,
+     "quote": "[1:54:32] Colby 'Seton Hall is going to win this thing on the Moneyline' / [1:55:08] Mac 'Lock.' / Noah 'Pirates, no bet' / [1:56:07] 'Double lock, Seton Hall'"
+    },
+    {
+     "game": "Seton Hall at Rutgers",
+     "host": "Mac",
+     "team": "Seton Hall",
+     "lock": true,
+     "quote": "[1:54:32] Colby 'Seton Hall is going to win this thing on the Moneyline' / [1:55:08] Mac 'Lock.' / Noah 'Pirates, no bet' / [1:56:07] 'Double lock, Seton Hall'"
+    },
+    {
+     "game": "Northwestern at Michigan",
+     "host": "Colby",
+     "team": "Northwestern",
+     "lock": true,
+     "quote": "[1:56:37] 'I'll go in on Northwestern. Give me 17 and a half' / 'I'm all over Northwestern' / Noah Michigan / [1:57:59] 'Double lock on the Wildcats'"
+    },
+    {
+     "game": "Northwestern at Michigan",
+     "host": "Mac",
+     "team": "Northwestern",
+     "lock": true,
+     "quote": "[1:56:37] 'I'll go in on Northwestern. Give me 17 and a half' / 'I'm all over Northwestern' / Noah Michigan / [1:57:59] 'Double lock on the Wildcats'"
+    },
+    {
+     "game": "Justice U. at Idaho St.",
+     "host": "Colby",
+     "team": "Idaho St.",
+     "lock": true,
+     "quote": "[2:13:17] Colby 'I bet this right after the SGP show' / [2:13:48] Mac 'is a lock for me' / Noah 'I'm not betting' / [2:13:59] 'Double lock on Idaho State'"
+    },
+    {
+     "game": "Justice U. at Idaho St.",
+     "host": "Mac",
+     "team": "Idaho St.",
+     "lock": true,
+     "quote": "[2:13:17] Colby 'I bet this right after the SGP show' / [2:13:48] Mac 'is a lock for me' / Noah 'I'm not betting' / [2:13:59] 'Double lock on Idaho State'"
+    },
+    {
+     "game": "UAB at Western Kentucky",
+     "host": "Colby",
+     "team": "UAB",
+     "lock": true,
+     "quote": "[2:20:14] 'This is when we back him every time he's a dog' / Noah 'I'm going to stay away' / [2:20:43] 'Double lock on the Blazers... from Mac and Dundee' ... C"
+    },
+    {
+     "game": "UAB at Western Kentucky",
+     "host": "Mac",
+     "team": "UAB",
+     "lock": true,
+     "quote": "[2:20:14] 'This is when we back him every time he's a dog' / Noah 'I'm going to stay away' / [2:20:43] 'Double lock on the Blazers... from Mac and Dundee' ... C"
+    },
+    {
+     "game": "Kansas at Connecticut",
+     "host": "Mac",
+     "team": "Kansas",
+     "lock": true,
+     "quote": "[2:28:04] Mac 'Kansas better. Revenge' / Noah 'My pick is Kansas' / [2:29:19] 'I'm with the J-Hawk. I'll bet the J-Hawk' (after Self return news) ... Mac best b"
+    },
+    {
+     "game": "Kansas at Connecticut",
+     "host": "Noah",
+     "team": "Kansas",
+     "lock": true,
+     "quote": "[2:28:04] Mac 'Kansas better. Revenge' / Noah 'My pick is Kansas' / [2:29:19] 'I'm with the J-Hawk. I'll bet the J-Hawk' (after Self return news) ... Mac best b"
+    },
+    {
+     "game": "UC Santa Barbara at Yale",
+     "host": "Colby",
+     "team": "Yale",
+     "lock": true,
+     "quote": "[2:31:17] Colby 'I will lock up Yale' / Mac 'I'm in on that too' / [2:31:34] 'Double lock on the Yale Bulldogs'"
+    },
+    {
+     "game": "UC Santa Barbara at Yale",
+     "host": "Mac",
+     "team": "Yale",
+     "lock": true,
+     "quote": "[2:31:17] Colby 'I will lock up Yale' / Mac 'I'm in on that too' / [2:31:34] 'Double lock on the Yale Bulldogs'"
+    },
+    {
+     "game": "Southern Utah at San Jose St.",
+     "host": "Colby",
+     "team": "Southern Utah",
+     "lock": true,
+     "quote": "[2:32:12] Colby 'Give me the 14 and a half T-birds lock' / [2:32:31] Mac 'Lock it up' / Noah 'no bet' / [2:32:37] 'Double lock on the T-birds'"
+    },
+    {
+     "game": "Southern Utah at San Jose St.",
+     "host": "Mac",
+     "team": "Southern Utah",
+     "lock": true,
+     "quote": "[2:32:12] Colby 'Give me the 14 and a half T-birds lock' / [2:32:31] Mac 'Lock it up' / Noah 'no bet' / [2:32:37] 'Double lock on the T-birds'"
+    },
+    {
+     "game": "Sam Houston St. at Nevada",
+     "host": "Colby",
+     "team": "Sam Houston St.",
+     "lock": true,
+     "quote": "[2:33:14] 'I'm locking up Sam Houston' / 'All right. I'll join you.' / [2:33:19] 'Double lock on the Bearkats' / Noah Nevada"
+    },
+    {
+     "game": "Sam Houston St. at Nevada",
+     "host": "Mac",
+     "team": "Sam Houston St.",
+     "lock": true,
+     "quote": "[2:33:14] 'I'm locking up Sam Houston' / 'All right. I'll join you.' / [2:33:19] 'Double lock on the Bearkats' / Noah Nevada"
+    },
+    {
+     "game": "George Washington at Boston College",
+     "host": "Colby",
+     "team": "Boston College",
+     "lock": true,
+     "quote": "[0:26:40] Colby 'I'll go Boston College' (lock battle)"
+    },
+    {
+     "game": "George Washington at Boston College",
+     "host": "Mac",
+     "team": "George Washington",
+     "lock": true,
+     "quote": "[0:26:55] 'Lock battle. GW wins on the money line'"
+    },
+    {
+     "game": "UCF at Indiana",
+     "host": "Mac",
+     "team": "UCF",
+     "lock": true,
+     "quote": "[0:28:46] Mac 'Lock UCF' +14.5; Colby/Noah UCF no bet"
+    },
+    {
+     "game": "Wisconsin at Villanova",
+     "host": "Mac",
+     "team": "Wisconsin",
+     "lock": true,
+     "quote": "[0:33:14] 'McIntosh locking up the Badgers'; Noah Wisconsin no bet"
+    },
+    {
+     "game": "Rhode Island at Tulane",
+     "host": "Mac",
+     "team": "Tulane",
+     "lock": true,
+     "quote": "[0:57:38] Mac 'Lock it up Tulane'; Colby Tulane no bet; Noah URI no bet"
+    },
+    {
+     "game": "Princeton at LIU",
+     "host": "Mac",
+     "team": "LIU",
+     "lock": true,
+     "quote": "[0:47:00] Mac 'Yeah, lock. LIU' +5.5; Colby/Noah LIU no bet"
+    },
+    {
+     "game": "St. Bonaventure at Temple",
+     "host": "Noah",
+     "team": "St. Bonaventure",
+     "lock": true,
+     "quote": "[0:59:41] Noah 'Give me the bunnies. Lock it up.'; Colby/Mac Temple no bet"
+    },
+    {
+     "game": "Central Michigan at Eastern Michigan",
+     "host": "Mac",
+     "team": "Central Michigan",
+     "lock": true,
+     "quote": "[1:05:32] 'McIntosh is locking up the Chippewas'"
+    },
+    {
+     "game": "La Salle at Stony Brook",
+     "host": "Mac",
+     "team": "La Salle",
+     "lock": true,
+     "quote": "[1:09:34] Mac 'I'm locking up LaSalle'"
+    },
+    {
+     "game": "North Florida at South Dakota",
+     "host": "Mac",
+     "team": "South Dakota",
+     "lock": true,
+     "quote": "[1:17:28] 'Mac is locking up the Yotes'"
+    },
+    {
+     "game": "Oklahoma at Oklahoma St.",
+     "host": "Colby",
+     "team": "Oklahoma",
+     "lock": true,
+     "quote": "[1:18:00] Colby 'I will lock up the Sooners' (battle)"
+    },
+    {
+     "game": "Oklahoma at Oklahoma St.",
+     "host": "Mac",
+     "team": "Oklahoma St.",
+     "lock": true,
+     "quote": "[1:18:27] Mac 'I will battle you... give me the Pokes'"
+    },
+    {
+     "game": "Florida St. at Texas A&M",
+     "host": "Noah",
+     "team": "Texas A&M",
+     "lock": true,
+     "quote": "[1:26:09] Noah 'I'm locking this... lock it up'"
+    },
+    {
+     "game": "Florida St. at Texas A&M",
+     "host": "Mac",
+     "team": "Florida St.",
+     "lock": true,
+     "quote": "[2:44:22] Mac best bet 'We're going to take Florida State'"
+    },
+    {
+     "game": "Chicago St. at Valparaiso",
+     "host": "Colby",
+     "team": "Chicago St.",
+     "lock": true,
+     "quote": "[1:29:40] Colby 'Give me my Coogs plus 15 and a half... Solo play for me'"
+    },
+    {
+     "game": "Arkansas St. at St. Thomas",
+     "host": "Noah",
+     "team": "Arkansas St.",
+     "lock": true,
+     "quote": "[1:31:56] Noah 'I'm going to bet the Red Wolves' ... Noah best bet #5"
+    },
+    {
+     "game": "Alabama at St. John's",
+     "host": "Colby",
+     "team": "Alabama",
+     "lock": true,
+     "quote": "[1:34:59] Colby 'I'm locking up the Tide' (battle)"
+    },
+    {
+     "game": "Alabama at St. John's",
+     "host": "Mac",
+     "team": "St. John's",
+     "lock": true,
+     "quote": "[1:35:31] Mac 'Lock. St. John's' ... Mac best bet"
+    },
+    {
+     "game": "Cal St. Fullerton at BYU",
+     "host": "Noah",
+     "team": "BYU",
+     "lock": true,
+     "quote": "[2:39:49] Noah 'My favorite lock of the day is BYU'; Colby 'We got to lay it with BYU, right?' (lock not clear)"
+    },
+    {
+     "game": "Indiana St. at Oregon",
+     "host": "Colby",
+     "team": "Indiana St.",
+     "lock": false,
+     "quote": "[1:49:02] 'Lock me up the Sycamores'? garbled, speaker unclear"
+    },
+    {
+     "game": "Miami FL at Texas",
+     "host": "Colby",
+     "team": "Texas",
+     "lock": true,
+     "quote": "[2:07:02] Colby 'I did bet this game... I'm on the horns' (lock battle)"
+    },
+    {
+     "game": "Miami FL at Texas",
+     "host": "Mac",
+     "team": "Miami FL",
+     "lock": true,
+     "quote": "[2:08:02] Mac 'lock, lock battle. I like the U' ... Mac top pick"
+    },
+    {
+     "game": "DePaul at Saint Louis",
+     "host": "Mac",
+     "team": "DePaul",
+     "lock": true,
+     "quote": "[2:16:45] 'Mac... Lock it up. The Blue Demons'"
+    },
+    {
+     "game": "Missouri at Nebraska",
+     "host": "Mac",
+     "team": "Missouri",
+     "lock": true,
+     "quote": "[2:23:27] 'McIntosh is locking up the Zou'"
+    },
+    {
+     "game": "IU Indy at Loyola Chicago",
+     "host": "Noah",
+     "team": "IU Indy",
+     "lock": true,
+     "quote": "[2:30:03] Noah 'I'm locking up the Jaguars... +13.5'"
+    },
+    {
+     "game": "Gonzaga at Creighton",
+     "host": "Colby",
+     "team": "Creighton",
+     "lock": true,
+     "quote": "[2:34:26] Colby 'I got to bet this... I'm in' (Creighton)"
+    },
+    {
+     "game": "Winthrop at Utah St.",
+     "host": "Colby",
+     "team": "Winthrop",
+     "lock": true,
+     "quote": "[2:36:00] Colby 'All right. I'll bet... 32 and a half'"
+    },
+    {
+     "game": "North Dakota at Cal St. Northridge",
+     "host": "Noah",
+     "team": "Cal St. Northridge",
+     "lock": true,
+     "quote": "[2:36:25] 'Locking up Northridge'"
+    },
+    {
+     "game": "Southeastern Louisiana at Hawaii",
+     "host": "Colby",
+     "team": "Southeastern Louisiana",
+     "lock": true,
+     "quote": "[2:37:18] Colby 'I'm betting [SE Louisiana]... give me the 11 and a half' (battle vs Mac)"
+    },
+    {
+     "game": "Kansas at Connecticut",
+     "host": "Colby",
+     "team": "Connecticut",
+     "lock": false,
+     "quote": "[2:27:36] Colby 'I'm on UConn. I'm going to lay three and a half'"
+    }
+   ],
+   "unmatched": []
+  },
+  "5-57d1-8ee4-228065312475": {
+   "title": "College Basketball Best Bets For December 11th - Spread & Moneyline Betting Picks | TCE Trims (Ep. 1311)",
+   "episode_date": "2026-12-11",
+   "skipped": "same picks as 3-53be-bd87-56106ad65ded",
+   "games": []
   }
  }
 }
