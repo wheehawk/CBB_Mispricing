@@ -1,5 +1,5 @@
 🏀 CBB SCREENER · Sat Dec 12
-29 plays · 9 with podcast lock · 0 conf home dogs
+30 plays · 10 with podcast lock · 0 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
@@ -7,16 +7,16 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 ────────────────────────
 𝐎𝐥𝐝 𝐃𝐨𝐦𝐢𝐧𝐢𝐨𝐧 +11
    at George Mason · Sat 12:30 PM
-   Best +11.5 (-115) BetMGM
+   Best +11.5 (-112) BetRivers
    Torvik +8.2 (edge 2.8)
    KenPom +7.0 (edge 4.0)
    🎙 Podcast AGREES: 3/3 lock Old Dominion
 
-𝐓𝐚𝐫𝐥𝐞𝐭𝐨𝐧 𝐒𝐭. -7.5
+𝐓𝐚𝐫𝐥𝐞𝐭𝐨𝐧 𝐒𝐭. -6.5
    vs Missouri St. (home) · Sat 1:00 PM
-   Best -7.5 (-106) LowVig.ag
-   Torvik -11.7 (edge 4.2)
-   KenPom -9.0 (edge 1.5)
+   Best -6 (-106) LowVig.ag
+   Torvik -11.7 (edge 5.2)
+   KenPom -9.0 (edge 2.5)
    🎙 Podcast AGREES: 3/3 lock Tarleton St.
 
 𝐉𝐚𝐜𝐤𝐬𝐨𝐧𝐯𝐢𝐥𝐥𝐞 𝐒𝐭. +1
@@ -26,46 +26,53 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
    KenPom -1.0 (edge 2.0)
    🎙 Podcast AGREES: 3/3 lock Jacksonville St.
 
-★ 𝐏𝐞𝐧𝐧 𝐒𝐭. +30.5
+𝐒𝐚𝐧𝐭𝐚 𝐂𝐥𝐚𝐫𝐚 +4
+   vs Murray St. (neutral) · Sat 11:59 PM
+   Best +4.5 (-108) LowVig.ag
+   Torvik +2.1 (edge 2.2)
+   KenPom +2.0 (edge 2.2)
+   🎙 Podcast AGREES: 3/3 lock Santa Clara
+
+★ 𝐏𝐞𝐧𝐧 𝐒𝐭. +29.5
    at Illinois · Sat 2:00 PM
-   Best +30.5 (-110) FanDuel
-   Torvik +26.2 (edge 4.3)
-   KenPom +26.0 (edge 4.5)
+   Best +29.5 (-106) LowVig.ag
+   Torvik +26.2 (edge 3.3)
+   KenPom +26.0 (edge 3.5)
    🎙 Podcast AGREES: 2/3 lock Penn St.
 
 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 𝐀𝐭𝐥𝐚𝐧𝐭𝐢𝐜 +10.5
    vs VCU (neutral) · Sat 2:30 PM
-   Best +10.5 (-106) FanDuel
+   Best +10.5 (-103) LowVig.ag
    Torvik +8.1 (edge 2.4)
    KenPom +9.0 (edge 1.5)
    🎙 Podcast AGREES: 2/3 lock Florida Atlantic
 
 𝐒𝐭𝐞𝐩𝐡𝐞𝐧 𝐅. 𝐀𝐮𝐬𝐭𝐢𝐧 +1.5
    at Louisiana Tech · Sat 4:00 PM
-   Best +1.5 (-108) DraftKings
+   Best +1.5 (-102) FanDuel
    Torvik -0.9 (edge 2.4)
    KenPom -1.0 (edge 2.5)
    🎙 Podcast AGREES: 2/3 lock Stephen F. Austin
 
 ★ 𝐍𝐨𝐫𝐭𝐡𝐰𝐞𝐬𝐭𝐞𝐫𝐧 +17.5
    at Michigan · Sat 4:30 PM
-   Best +17.5 (-101) LowVig.ag
+   Best +18 (-115) Bovada
    Torvik +12.6 (edge 4.9)
    KenPom +14.0 (edge 3.5)
    🎙 Podcast AGREES: 2/3 lock Northwestern
 
-★ 𝐊𝐚𝐧𝐬𝐚𝐬 +3.5
+★ 𝐊𝐚𝐧𝐬𝐚𝐬 +4.5
    at Connecticut · Sat 8:00 PM
-   Best +4 (-102) LowVig.ag
-   Torvik -0.0 (edge 3.5)
-   KenPom -1.0 (edge 4.5)
+   Best +4.5 (-106) LowVig.ag
+   Torvik -0.0 (edge 4.5)
+   KenPom -1.0 (edge 5.5)
    🎙 Podcast AGREES: 2/3 lock Kansas
 
-𝐒𝐚𝐦 𝐇𝐨𝐮𝐬𝐭𝐨𝐧 𝐒𝐭. +13.5
+★ 𝐒𝐚𝐦 𝐇𝐨𝐮𝐬𝐭𝐨𝐧 𝐒𝐭. +14.5
    at Nevada · Sat 10:00 PM
-   Best +14.5 (-111) LowVig.ag
-   Torvik +11.4 (edge 2.1)
-   KenPom +11.0 (edge 2.5)
+   Best +14.5 (-108) LowVig.ag
+   Torvik +11.4 (edge 3.1)
+   KenPom +11.0 (edge 3.5)
    🎙 Podcast AGREES: 2/3 lock Sam Houston St.
 
 ────────────────────────
@@ -74,153 +81,152 @@ Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐍𝐞𝐰 𝐇𝐚𝐦𝐩𝐬𝐡𝐢𝐫𝐞 +1.5
    vs Dartmouth (home) · Sat 1:00 PM
-   Best +1.5 (-110) Bovada
+   Best +2 (-115) Bovada
    Torvik -4.4 (edge 5.9)
    KenPom -3.0 (edge 4.5)
 
-★ 𝐌𝐞𝐫𝐫𝐢𝐦𝐚𝐜𝐤 +28.5
+★ 𝐌𝐞𝐫𝐫𝐢𝐦𝐚𝐜𝐤 +28
    at Michigan St. · Sat 2:00 PM
-   Best +28.5 (-111) LowVig.ag
-   Torvik +24.3 (edge 4.2)
-   KenPom +22.0 (edge 6.5)
+   Best +28.5 (-111) DraftKings
+   Torvik +24.3 (edge 3.7)
+   KenPom +22.0 (edge 6.0)
 
-★ 𝐖𝐞𝐬𝐭 𝐆𝐞𝐨𝐫𝐠𝐢𝐚 +42.5
+★ 𝐖𝐞𝐬𝐭 𝐆𝐞𝐨𝐫𝐠𝐢𝐚 +42
    at Vanderbilt · Sat 2:00 PM
    Best +42.5 (-110) FanDuel
-   Torvik +37.4 (edge 5.1)
-   KenPom +39.0 (edge 3.5)
+   Torvik +37.4 (edge 4.9)
+   KenPom +39.0 (edge 3.2)
 
 ★ 𝐀𝐫𝐤𝐚𝐧𝐬𝐚𝐬 𝐏𝐢𝐧𝐞 𝐁𝐥𝐮𝐟𝐟 +13.5
    at Eastern Illinois · Sat 3:00 PM
-   Best +14 (-106) LowVig.ag
+   Best +14 (-115) Bovada
    Torvik +10.0 (edge 3.5)
    KenPom +7.0 (edge 6.5)
 
-★ 𝐂𝐡𝐢𝐜𝐚𝐠𝐨 𝐒𝐭. +15.5
+★ 𝐂𝐡𝐢𝐜𝐚𝐠𝐨 𝐒𝐭. +16
    at Valparaiso · Sat 3:00 PM
-   Best +15.5 (-110) FanDuel
-   Torvik +11.1 (edge 4.4)
-   KenPom +11.0 (edge 4.5)
+   Best +16.5 (-109) BetRivers
+   Torvik +11.1 (edge 4.9)
+   KenPom +11.0 (edge 5.0)
 
 ★ 𝐅𝐈𝐔 +23.5
    at Xavier · Sat 6:00 PM
-   Best +23.5 (-106) BetRivers
+   Best +24 (-104) LowVig.ag
    Torvik +20.3 (edge 3.2)
    KenPom +19.0 (edge 4.5)
 
-𝐍𝐨𝐫𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 +1.5
+𝐕𝐢𝐥𝐥𝐚𝐧𝐨𝐯𝐚 -3.5
+   vs Wisconsin (home) · Sat 12:00 PM
+   Best -3.5 (-103) LowVig.ag
+   Torvik -8.0 (edge 4.5)
+   KenPom -5.0 (edge 1.5)
+
+𝐍𝐨𝐫𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 +2
    at Georgetown · Sat 12:00 PM
-   Best +1.5 (-106) LowVig.ag
-   Torvik -0.3 (edge 1.8)
-   KenPom -1.0 (edge 2.5)
+   Best +2 (-110) MyBookie.ag
+   Torvik -0.3 (edge 2.3)
+   KenPom -1.0 (edge 3.0)
    🎙 Podcast OPPOSES: 3/3 lock Georgetown
 
-𝐌𝐚𝐢𝐧𝐞 +5
+𝐆𝐞𝐨𝐫𝐠𝐢𝐚 𝐓𝐞𝐜𝐡 +24.5
+   vs Florida (neutral) · Sat 12:00 PM
+   Best +24.5 (-104) LowVig.ag
+   Torvik +20.9 (edge 3.6)
+   KenPom +23.0 (edge 1.5)
+
+𝐌𝐚𝐢𝐧𝐞 +5.5
    vs Boston University (home) · Sat 1:00 PM
-   Best +5.5 (-110) FanDuel
-   Torvik +2.0 (edge 3.0)
-   KenPom +3.0 (edge 2.0)
+   Best +5.5 (-109) BetRivers
+   Torvik +2.0 (edge 3.5)
+   KenPom +3.0 (edge 2.5)
 
-𝐖𝐚𝐠𝐧𝐞𝐫 +1.5
-   vs UMBC (home) · Sat 1:00 PM
-   Best +1.5 (-120) Bovada
-   Torvik -0.0 (edge 1.5)
-   KenPom -1.0 (edge 2.5)
-
-𝐁𝐮𝐭𝐥𝐞𝐫 +7.5
+𝐁𝐮𝐭𝐥𝐞𝐫 +8.5
    at Providence · Sat 2:00 PM
-   Best +7.5 (-105) Bovada
-   Torvik +5.5 (edge 2.0)
-   KenPom +6.0 (edge 1.5)
+   Best +9.5 (-109) BetRivers
+   Torvik +5.5 (edge 3.0)
+   KenPom +6.0 (edge 2.5)
    🎙 Podcast OPPOSES: 3/3 lock Providence
 
-𝐓𝐞𝐱𝐚𝐬 𝐀&𝐌 𝐂𝐨𝐫𝐩𝐮𝐬 𝐂𝐡𝐫𝐢𝐬 +17
+𝐓𝐞𝐱𝐚𝐬 𝐀&𝐌 𝐂𝐨𝐫𝐩𝐮𝐬 𝐂𝐡𝐫𝐢𝐬 +18
    at Boise St. · Sat 2:30 PM
-   Best +17.5 (-102) FanDuel
-   Torvik +14.9 (edge 2.3)
-   KenPom +13.0 (edge 4.2)
+   Best +18 (-106) LowVig.ag
+   Torvik +14.9 (edge 2.8)
+   KenPom +13.0 (edge 4.8)
 
-𝐍𝐨𝐫𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐀&𝐓 +11.5
-   at Furman · Sat 4:00 PM
-   Best +11.5 (-106) LowVig.ag
-   Torvik +9.4 (edge 2.1)
-   KenPom +9.0 (edge 2.5)
+𝐎𝐤𝐥𝐚𝐡𝐨𝐦𝐚 𝐒𝐭. -6.5
+   vs Oklahoma (neutral) · Sat 2:30 PM
+   Best -6.5 (-110) Bovada
+   Torvik -8.5 (edge 2.0)
+   KenPom -8.0 (edge 1.5)
 
 𝐂𝐚𝐥 𝐒𝐭. 𝐅𝐮𝐥𝐥𝐞𝐫𝐭𝐨𝐧 +22.5
    at BYU · Sat 4:30 PM
-   Best +22.5 (-110) FanDuel
+   Best +22.5 (-109) BetRivers
    Torvik +20.2 (edge 2.3)
    KenPom +18.0 (edge 4.5)
 
 𝐓𝐂𝐔 -9.5
    vs Clemson (home) · Sat 4:30 PM
-   Best -9.5 (-106) LowVig.ag
+   Best -9 (-106) LowVig.ag
    Torvik -12.3 (edge 2.8)
    KenPom -12.0 (edge 2.5)
    🎙 Podcast OPPOSES: 2/3 lock Clemson
 
-𝐂𝐚𝐥 𝐏𝐨𝐥𝐲 -4
-   vs Montana (home) · Sat 5:30 PM
-   Best -3.5 (-115) BetRivers
-   Torvik -7.2 (edge 3.2)
-   KenPom -6.0 (edge 2.0)
+𝐔𝐍𝐂 𝐖𝐢𝐥𝐦𝐢𝐧𝐠𝐭𝐨𝐧 -6
+   at Georgia Southern · Sat 5:00 PM
+   Best -5.5 (-116) DraftKings
+   Torvik -8.3 (edge 2.3)
+   KenPom -8.0 (edge 2.0)
 
-𝐒𝐚𝐢𝐧𝐭 𝐌𝐚𝐫𝐲'𝐬 +5
+𝐒𝐚𝐢𝐧𝐭 𝐌𝐚𝐫𝐲'𝐬 +6
    at New Mexico · Sat 6:30 PM
-   Best +5.5 (-115) DraftKings
-   Torvik +3.2 (edge 1.8)
-   KenPom +1.0 (edge 4.0)
+   Best +6 (-108) LowVig.ag
+   Torvik +3.2 (edge 2.8)
+   KenPom +1.0 (edge 5.0)
    🎙 Podcast OPPOSES: 3/3 lock New Mexico
 
-𝐒𝐢𝐞𝐧𝐚 -9.5
-   at Albany · Sat 7:00 PM
-   Best -9 (-106) LowVig.ag
-   Torvik -12.7 (edge 3.2)
-   KenPom -12.0 (edge 2.5)
-   🎙 Podcast OPPOSES: 3/3 lock Albany
-
-𝐂𝐚𝐧𝐢𝐬𝐢𝐮𝐬 +21.5
+𝐂𝐚𝐧𝐢𝐬𝐢𝐮𝐬 +22
    at Duquesne · Sat 7:30 PM
-   Best +21.5 (-102) FanDuel
-   Torvik +19.5 (edge 2.0)
-   KenPom +19.0 (edge 2.5)
+   Best +22.5 (-110) MyBookie.ag
+   Torvik +19.5 (edge 2.5)
+   KenPom +19.0 (edge 3.0)
 
 𝐔𝐂 𝐒𝐚𝐧𝐭𝐚 𝐁𝐚𝐫𝐛𝐚𝐫𝐚 -7.5
    vs Yale (neutral) · Sat 8:00 PM
-   Best -7.5 (-106) LowVig.ag
+   Best -7 (-110) Bovada
    Torvik -9.7 (edge 2.2)
    KenPom -9.0 (edge 1.5)
    🎙 Podcast OPPOSES: 2/3 lock Yale
 
 𝐒𝐨𝐮𝐭𝐡𝐞𝐚𝐬𝐭𝐞𝐫𝐧 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 +11.5
    at Hawaii · Sat 11:59 PM
-   Best +11.5 (-109) BetRivers
+   Best +12 (-115) Bovada
    Torvik +9.3 (edge 2.2)
    KenPom +7.0 (edge 4.5)
 
 ────────────────────────
 🎙 PODCAST LOCKS (29)
 ────────────────────────
-3/3 lock: Georgetown -1.5
+3/3 lock: Georgetown -2
    Sat 12:00 PM · ❌ models on other side
 
 3/3 lock: Old Dominion +11
    Sat 12:30 PM · ✅ models agree
 
-3/3 lock: Tarleton St. -7.5
+3/3 lock: Tarleton St. -6.5
    Sat 1:00 PM · ✅ models agree
 
-3/3 lock: Minnesota -1.5
-   Sat 1:30 PM · models: Torvik -2.1, KenPom +1.5
+3/3 lock: Minnesota -2
+   Sat 1:30 PM · models: Torvik -2.6, KenPom +1.0
 
-3/3 lock: Purdue Fort Wayne +7
-   Sat 2:00 PM · models: Torvik -0.9, KenPom +0.0
+3/3 lock: Purdue Fort Wayne +7.5
+   Sat 2:00 PM · models: Torvik -0.4, KenPom +0.5
 
-3/3 lock: Providence -7.5
+3/3 lock: Providence -8.5
    Sat 2:00 PM · ❌ models on other side
 
-3/3 lock: Norfolk St. +4.5
-   Sat 4:00 PM · models: Torvik -1.7, KenPom +0.5
+3/3 lock: Norfolk St. +3.5
+   Sat 4:00 PM · models: Torvik -2.7, KenPom -0.5
 
 3/3 lock: Louisville -2.5
    Sat 4:00 PM · models: Torvik -0.6, KenPom -1.5
@@ -228,25 +234,25 @@ Both models 1.5+ off · ★ = both 3+
 3/3 lock: Jacksonville St. +1
    Sat 5:00 PM · ✅ models agree
 
-3/3 lock: New Mexico -5
+3/3 lock: New Mexico -6
    Sat 6:30 PM · ❌ models on other side
 
-3/3 lock: Albany +9.5
-   Sat 7:00 PM · ❌ models on other side
+3/3 lock: Albany +11
+   Sat 7:00 PM · models: Torvik -1.9, KenPom -1.2
 
-3/3 lock: Dayton -2.5
-   Sat 7:00 PM · models: Torvik +1.5, KenPom -1.5
+3/3 lock: Dayton -2
+   Sat 7:00 PM · models: Torvik +2.0, KenPom -1.0
 
 3/3 lock: Kent St. -5.5
    Sat 7:00 PM · models: Torvik -1.2, KenPom -0.5
 
-3/3 lock: Santa Clara +3.5
-   Sat 11:59 PM · models: Torvik +1.4, KenPom +1.5
+3/3 lock: Santa Clara +4
+   Sat 11:59 PM · ✅ models agree
 
-2/3 lock: Miami OH +9.5
-   Sat 1:00 PM · models: Torvik +2.6, KenPom +0.5
+2/3 lock: Miami OH +9
+   Sat 1:00 PM · models: Torvik +2.1, KenPom +0.0
 
-2/3 lock: Penn St. +30.5
+2/3 lock: Penn St. +29.5
    Sat 2:00 PM · ✅ models agree
 
 2/3 lock: Florida Atlantic +10.5
@@ -255,8 +261,8 @@ Both models 1.5+ off · ★ = both 3+
 2/3 lock: Texas Southern +14
    Sat 3:00 PM · models: Torvik -1.4, KenPom +2.0
 
-2/3 lock: Louisiana +5.5
-   Sat 3:00 PM · models: Torvik -4.2, KenPom -0.5
+2/3 lock: Louisiana +6
+   Sat 3:00 PM · models: Torvik -3.7, KenPom +0.0
 
 2/3 lock: Stephen F. Austin +1.5
    Sat 4:00 PM · ✅ models agree
@@ -276,7 +282,7 @@ Both models 1.5+ off · ★ = both 3+
 2/3 lock: UAB +7.5
    Sat 7:00 PM · models: Torvik -1.3, KenPom -1.5
 
-2/3 lock: Kansas +3.5
+2/3 lock: Kansas +4.5
    Sat 8:00 PM · ✅ models agree
 
 2/3 lock: Yale +7.5
@@ -285,7 +291,7 @@ Both models 1.5+ off · ★ = both 3+
 2/3 lock: Southern Utah +14
    Sat 9:00 PM · models: Torvik +1.8, KenPom +0.0
 
-2/3 lock: Sam Houston St. +13.5
+2/3 lock: Sam Houston St. +14.5
    Sat 10:00 PM · ✅ models agree
 
 ────────────────────────
