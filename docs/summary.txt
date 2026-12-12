@@ -1,15 +1,15 @@
 🏀 CBB SCREENER · Sat Dec 12
-30 plays · 9 with podcast lock · 0 conf home dogs
+29 plays · 9 with podcast lock · 0 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
 🔥 TOP PLAYS — models + podcast lock
 ────────────────────────
-★ 𝐎𝐥𝐝 𝐃𝐨𝐦𝐢𝐧𝐢𝐨𝐧 +11
+𝐎𝐥𝐝 𝐃𝐨𝐦𝐢𝐧𝐢𝐨𝐧 +11
    at George Mason · Sat 12:30 PM
-   Best +11.5 (-110) MyBookie.ag
-   Torvik +8.2 (edge 3.1)
-   KenPom +7.0 (edge 4.2)
+   Best +11.5 (-115) BetMGM
+   Torvik +8.2 (edge 2.8)
+   KenPom +7.0 (edge 4.0)
    🎙 Podcast AGREES: 3/3 lock Old Dominion
 
 𝐓𝐚𝐫𝐥𝐞𝐭𝐨𝐧 𝐒𝐭. -7.5
@@ -42,16 +42,16 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 𝐒𝐭𝐞𝐩𝐡𝐞𝐧 𝐅. 𝐀𝐮𝐬𝐭𝐢𝐧 +1.5
    at Louisiana Tech · Sat 4:00 PM
-   Best +1.5 (+100) Bovada
+   Best +1.5 (-108) DraftKings
    Torvik -0.9 (edge 2.4)
    KenPom -1.0 (edge 2.5)
    🎙 Podcast AGREES: 2/3 lock Stephen F. Austin
 
-★ 𝐍𝐨𝐫𝐭𝐡𝐰𝐞𝐬𝐭𝐞𝐫𝐧 +17
+★ 𝐍𝐨𝐫𝐭𝐡𝐰𝐞𝐬𝐭𝐞𝐫𝐧 +17.5
    at Michigan · Sat 4:30 PM
-   Best +17.5 (-110) FanDuel
-   Torvik +12.6 (edge 4.6)
-   KenPom +14.0 (edge 3.2)
+   Best +17.5 (-101) LowVig.ag
+   Torvik +12.6 (edge 4.9)
+   KenPom +14.0 (edge 3.5)
    🎙 Podcast AGREES: 2/3 lock Northwestern
 
 ★ 𝐊𝐚𝐧𝐬𝐚𝐬 +3.5
@@ -63,13 +63,13 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 𝐒𝐚𝐦 𝐇𝐨𝐮𝐬𝐭𝐨𝐧 𝐒𝐭. +13.5
    at Nevada · Sat 10:00 PM
-   Best +14.5 (-106) LowVig.ag
+   Best +14.5 (-111) LowVig.ag
    Torvik +11.4 (edge 2.1)
    KenPom +11.0 (edge 2.5)
    🎙 Podcast AGREES: 2/3 lock Sam Houston St.
 
 ────────────────────────
-📊 OTHER PLAYS (21)
+📊 OTHER PLAYS (20)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐍𝐞𝐰 𝐇𝐚𝐦𝐩𝐬𝐡𝐢𝐫𝐞 +1.5
@@ -129,7 +129,7 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐁𝐮𝐭𝐥𝐞𝐫 +7.5
    at Providence · Sat 2:00 PM
-   Best +7.5 (-106) LowVig.ag
+   Best +7.5 (-105) Bovada
    Torvik +5.5 (edge 2.0)
    KenPom +6.0 (edge 1.5)
    🎙 Podcast OPPOSES: 3/3 lock Providence
@@ -178,13 +178,6 @@ Both models 1.5+ off · ★ = both 3+
    Torvik -12.7 (edge 3.2)
    KenPom -12.0 (edge 2.5)
    🎙 Podcast OPPOSES: 3/3 lock Albany
-
-𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐊𝐞𝐧𝐭𝐮𝐜𝐤𝐲 -6.5
-   vs UAB (home) · Sat 7:00 PM
-   Best -6.5 (-111) DraftKings
-   Torvik -8.8 (edge 2.3)
-   KenPom -9.0 (edge 2.5)
-   🎙 Podcast OPPOSES: 2/3 lock UAB
 
 𝐂𝐚𝐧𝐢𝐬𝐢𝐮𝐬 +21.5
    at Duquesne · Sat 7:30 PM
@@ -274,14 +267,14 @@ Both models 1.5+ off · ★ = both 3+
 2/3 lock: Clemson +9.5
    Sat 4:30 PM · ❌ models on other side
 
-2/3 lock: Northwestern +17
+2/3 lock: Northwestern +17.5
    Sat 4:30 PM · ✅ models agree
 
 2/3 lock: Seton Hall +2.5
    Sat 4:30 PM · models: Torvik +0.9, KenPom -2.5
 
-2/3 lock: UAB +6.5
-   Sat 7:00 PM · ❌ models on other side
+2/3 lock: UAB +7.5
+   Sat 7:00 PM · models: Torvik -1.3, KenPom -1.5
 
 2/3 lock: Kansas +3.5
    Sat 8:00 PM · ✅ models agree
