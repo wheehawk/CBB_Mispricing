@@ -1,6 +1,1675 @@
 {
- "generated_utc": "2026-12-12T04:05+00:00",
+ "generated_utc": "2026-12-12T11:28+00:00",
  "max_games": 15,
  "omitted": 0,
- "games": []
+ "games": [
+  {
+   "id": "0140fc0780c7ba92df408feb9c231668",
+   "priority": [
+    0,
+    0
+   ],
+   "date": "2026-12-12",
+   "tip_et": "Sat Dec 12, 12:30 PM ET",
+   "away": "Old Dominion",
+   "home": "George Mason",
+   "neutral": false,
+   "venue": {
+    "name": "EagleBank Arena",
+    "city": "Fairfax, VA",
+    "neutral": false,
+    "tv": [
+     "USA Net"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "EagleBank Arena, Fairfax, VA",
+   "pick": {
+    "team": "Old Dominion",
+    "team_bold": "\ud835\udc0e\ud835\udc25\ud835\udc1d \ud835\udc03\ud835\udc28\ud835\udc26\ud835\udc22\ud835\udc27\ud835\udc22\ud835\udc28\ud835\udc27",
+    "side": "away",
+    "market_line": 11.2,
+    "best": [
+     11.5,
+     -110,
+     "MyBookie.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": 8.2,
+    "torvik_edge": 3.1,
+    "kenpom_line": 7.0,
+    "kenpom_edge": 4.2,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 126.9,
+    "kenpom_total": 129.0,
+    "market_total": null,
+    "torvik_tempo": 61.1,
+    "kenpom_tempo": 62.0,
+    "kenpom_home_win_prob": 73.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "away",
+    "team": "Old Dominion",
+    "hosts": [
+     "Colby",
+     "Mac",
+     "Noah"
+    ],
+    "line": "+10.5",
+    "label": "3/3 lock: Old Dominion"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Old Dominion",
+     "kenpom_url": "https://kenpom.com/team.php?team=Old+Dominion",
+     "record": "8-2",
+     "coach": "Mike K. Jones",
+     "conf": "SB",
+     "arena": "Chartway Arena, Norfolk, VA",
+     "ratings": {
+      "AdjEM": 2.1578,
+      "RankAdjEM": 130,
+      "AdjOE": 107.728,
+      "RankAdjOE": 162,
+      "AdjDE": 105.57,
+      "RankAdjDE": 123,
+      "AdjTempo": 63.3895,
+      "RankAdjTempo": 358,
+      "SOS": -4.2711,
+      "RankSOS": 266,
+      "Luck": 0.1055
+     },
+     "four_factors": {
+      "eFG_Pct": 55.3419,
+      "RankeFG_Pct": 58,
+      "TO_Pct": 20.7931,
+      "RankTO_Pct": 314,
+      "OR_Pct": 36.1217,
+      "RankOR_Pct": 67,
+      "FT_Rate": 30.7692,
+      "RankFT_Rate": 276,
+      "DeFG_Pct": 47.1154,
+      "RankDeFG_Pct": 65,
+      "DTO_Pct": 17.7719,
+      "RankDTO_Pct": 172,
+      "DOR_Pct": 28.7129,
+      "RankDOR_Pct": 85,
+      "DFT_Rate": 38.6752,
+      "RankDFT_Rate": 242
+     },
+     "shooting": {
+      "FG3Pct": 40.2062,
+      "RankFG3Pct": 11,
+      "FG2Pct": 51.8248,
+      "FTPct": 72.2222,
+      "F3GRate": 41.453,
+      "RankF3GRate": 160,
+      "OppFG3Pct": 31.7073,
+      "RankOppFG3Pct": 136,
+      "BlockPct": 10.6464,
+      "StlRate": 0.0906,
+      "ARate": 53.6364
+     },
+     "size": {
+      "AvgHgt": 77.72,
+      "AvgHgtRank": 130,
+      "HgtEff": 0.24,
+      "Exp": 1.7814,
+      "ExpRank": 98,
+      "Bench": 27.54,
+      "Continuity": 0.249
+     }
+    },
+    "home": {
+     "name": "George Mason",
+     "kenpom_url": "https://kenpom.com/team.php?team=George+Mason",
+     "record": "8-2",
+     "coach": "Tony Skinn",
+     "conf": "A10",
+     "arena": "EagleBank Arena, Fairfax, VA",
+     "ratings": {
+      "AdjEM": 8.075,
+      "RankAdjEM": 98,
+      "AdjOE": 108.009,
+      "RankAdjOE": 156,
+      "AdjDE": 99.9345,
+      "RankAdjDE": 53,
+      "AdjTempo": 66.2995,
+      "RankAdjTempo": 289,
+      "SOS": -13.2726,
+      "RankSOS": 365,
+      "Luck": -0.005
+     },
+     "four_factors": {
+      "eFG_Pct": 50.0891,
+      "RankeFG_Pct": 217,
+      "TO_Pct": 16.0341,
+      "RankTO_Pct": 86,
+      "OR_Pct": 36.1516,
+      "RankOR_Pct": 65,
+      "FT_Rate": 46.8806,
+      "RankFT_Rate": 25,
+      "DeFG_Pct": 44.8864,
+      "RankDeFG_Pct": 21,
+      "DTO_Pct": 22.715,
+      "RankDTO_Pct": 28,
+      "DOR_Pct": 22.8916,
+      "RankDOR_Pct": 1,
+      "DFT_Rate": 28.7879,
+      "RankDFT_Rate": 52
+     },
+     "shooting": {
+      "FG3Pct": 31.5271,
+      "RankFG3Pct": 236,
+      "FG2Pct": 51.676,
+      "FTPct": 72.6236,
+      "F3GRate": 36.1854,
+      "RankF3GRate": 284,
+      "OppFG3Pct": 32.5123,
+      "RankOppFG3Pct": 171,
+      "BlockPct": 8,
+      "StlRate": 0.1217,
+      "ARate": 55.0201
+     },
+     "size": {
+      "AvgHgt": 77.83,
+      "AvgHgtRank": 119,
+      "HgtEff": -0.3,
+      "Exp": 1.983,
+      "ExpRank": 77,
+      "Bench": 35.63,
+      "Continuity": 0.1332
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "b2ebd22056bc2c56ecf96dc8576621be",
+   "priority": [
+    0,
+    1
+   ],
+   "date": "2026-12-12",
+   "tip_et": "Sat Dec 12, 1:00 PM ET",
+   "away": "Missouri St.",
+   "home": "Tarleton St.",
+   "neutral": false,
+   "venue": {
+    "name": "EECU Center",
+    "city": "Stephenville, TX",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "EECU Center, Stephenville, TX",
+   "pick": {
+    "team": "Tarleton St.",
+    "team_bold": "\ud835\udc13\ud835\udc1a\ud835\udc2b\ud835\udc25\ud835\udc1e\ud835\udc2d\ud835\udc28\ud835\udc27 \ud835\udc12\ud835\udc2d.",
+    "side": "home",
+    "market_line": -7.5,
+    "best": [
+     -7.5,
+     -106,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": -11.7,
+    "torvik_edge": 4.2,
+    "kenpom_line": -9.0,
+    "kenpom_edge": 1.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 136.7,
+    "kenpom_total": 139.0,
+    "market_total": null,
+    "torvik_tempo": 67.4,
+    "kenpom_tempo": 68.0,
+    "kenpom_home_win_prob": 80.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "home",
+    "team": "Tarleton St.",
+    "hosts": [
+     "Colby",
+     "Mac",
+     "Noah"
+    ],
+    "line": "-8.5",
+    "label": "3/3 lock: Tarleton St."
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Missouri St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Missouri+St.",
+     "record": "5-4",
+     "coach": "Cuonzo Martin",
+     "conf": "CUSA",
+     "arena": "Great Southern Bank Arena, Springfield, MO",
+     "ratings": {
+      "AdjEM": -13.8034,
+      "RankAdjEM": 316,
+      "AdjOE": 98.43,
+      "RankAdjOE": 314,
+      "AdjDE": 112.233,
+      "RankAdjDE": 268,
+      "AdjTempo": 66.4846,
+      "RankAdjTempo": 281,
+      "SOS": -4.7732,
+      "RankSOS": 283,
+      "Luck": 0.0995
+     },
+     "four_factors": {
+      "eFG_Pct": 46.1538,
+      "RankeFG_Pct": 298,
+      "TO_Pct": 19.0529,
+      "RankTO_Pct": 257,
+      "OR_Pct": 34.3612,
+      "RankOR_Pct": 112,
+      "FT_Rate": 31.9088,
+      "RankFT_Rate": 256,
+      "DeFG_Pct": 50.5666,
+      "RankDeFG_Pct": 167,
+      "DTO_Pct": 15.8362,
+      "RankDTO_Pct": 270,
+      "DOR_Pct": 35.9813,
+      "RankDOR_Pct": 306,
+      "DFT_Rate": 38.8102,
+      "RankDFT_Rate": 245
+     },
+     "shooting": {
+      "FG3Pct": 29.5652,
+      "RankFG3Pct": 295,
+      "FG2Pct": 47.0339,
+      "FTPct": 55.3571,
+      "F3GRate": 32.7635,
+      "RankF3GRate": 339,
+      "OppFG3Pct": 30.8219,
+      "RankOppFG3Pct": 97,
+      "BlockPct": 10.1449,
+      "StlRate": 0.0792,
+      "ARate": 40.6897
+     },
+     "size": {
+      "AvgHgt": 77.9,
+      "AvgHgtRank": 112,
+      "HgtEff": 0.23,
+      "Exp": 0.4014,
+      "ExpRank": 357,
+      "Bench": 31.35,
+      "Continuity": 0.187
+     }
+    },
+    "home": {
+     "name": "Tarleton St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Tarleton+St.",
+     "record": "7-4",
+     "coach": "Eric Haut",
+     "conf": "UAC",
+     "arena": "EECU Center, Stephenville, TX",
+     "ratings": {
+      "AdjEM": -4.4868,
+      "RankAdjEM": 205,
+      "AdjOE": 102.766,
+      "RankAdjOE": 259,
+      "AdjDE": 107.253,
+      "RankAdjDE": 156,
+      "AdjTempo": 69.4009,
+      "RankAdjTempo": 114,
+      "SOS": 2.7387,
+      "RankSOS": 110,
+      "Luck": 0.042
+     },
+     "four_factors": {
+      "eFG_Pct": 52.9793,
+      "RankeFG_Pct": 122,
+      "TO_Pct": 21.34,
+      "RankTO_Pct": 330,
+      "OR_Pct": 24.7863,
+      "RankOR_Pct": 333,
+      "FT_Rate": 42.7461,
+      "RankFT_Rate": 68,
+      "DeFG_Pct": 48.3759,
+      "RankDeFG_Pct": 98,
+      "DTO_Pct": 19.802,
+      "RankDTO_Pct": 79,
+      "DOR_Pct": 36.5672,
+      "RankDOR_Pct": 312,
+      "DFT_Rate": 42.4594,
+      "RankDFT_Rate": 303
+     },
+     "shooting": {
+      "FG3Pct": 31.5436,
+      "RankFG3Pct": 235,
+      "FG2Pct": 56.5401,
+      "FTPct": 61.2121,
+      "F3GRate": 38.601,
+      "RankF3GRate": 235,
+      "OppFG3Pct": 29.8429,
+      "RankOppFG3Pct": 55,
+      "BlockPct": 13.75,
+      "StlRate": 0.123,
+      "ARate": 53.0387
+     },
+     "size": {
+      "AvgHgt": 77.52,
+      "AvgHgtRank": 169,
+      "HgtEff": -0.48,
+      "Exp": 0.9463,
+      "ExpRank": 275,
+      "Bench": 31.57,
+      "Continuity": 0.0972
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "892b73db9934539495db461d7914071e",
+   "priority": [
+    0,
+    1
+   ],
+   "date": "2026-12-12",
+   "tip_et": "Sat Dec 12, 5:00 PM ET",
+   "away": "East Tennessee St.",
+   "home": "Jacksonville St.",
+   "neutral": false,
+   "venue": {
+    "name": "Pete Mathews Coliseum",
+    "city": "Jacksonville, AL",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Mathews Coliseum, Jacksonville, AL",
+   "pick": {
+    "team": "Jacksonville St.",
+    "team_bold": "\ud835\udc09\ud835\udc1a\ud835\udc1c\ud835\udc24\ud835\udc2c\ud835\udc28\ud835\udc27\ud835\udc2f\ud835\udc22\ud835\udc25\ud835\udc25\ud835\udc1e \ud835\udc12\ud835\udc2d.",
+    "side": "home",
+    "market_line": 1.0,
+    "best": [
+     1.5,
+     -115,
+     "FanDuel"
+    ]
+   },
+   "models": {
+    "torvik_line": -2.6,
+    "torvik_edge": 3.6,
+    "kenpom_line": -1.0,
+    "kenpom_edge": 2.0,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 132.8,
+    "kenpom_total": 137.0,
+    "market_total": null,
+    "torvik_tempo": 61.6,
+    "kenpom_tempo": 63.0,
+    "kenpom_home_win_prob": 55.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "home",
+    "team": "Jacksonville St.",
+    "hosts": [
+     "Colby",
+     "Mac",
+     "Noah"
+    ],
+    "line": "+1.5",
+    "label": "3/3 lock: Jacksonville St."
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "East Tennessee St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=East+Tennessee+St.",
+     "record": "7-4",
+     "coach": "Brooks Savage",
+     "conf": "SC",
+     "arena": "Freedom Hall Civic Center, Johnson City, TN",
+     "ratings": {
+      "AdjEM": -4.3181,
+      "RankAdjEM": 202,
+      "AdjOE": 105.279,
+      "RankAdjOE": 218,
+      "AdjDE": 109.597,
+      "RankAdjDE": 207,
+      "AdjTempo": 65.779,
+      "RankAdjTempo": 312,
+      "SOS": -4.5729,
+      "RankSOS": 276,
+      "Luck": 0.1051
+     },
+     "four_factors": {
+      "eFG_Pct": 48.972,
+      "RankeFG_Pct": 244,
+      "TO_Pct": 15.8677,
+      "RankTO_Pct": 80,
+      "OR_Pct": 33.9339,
+      "RankOR_Pct": 127,
+      "FT_Rate": 28.785,
+      "RankFT_Rate": 310,
+      "DeFG_Pct": 52.7559,
+      "RankDeFG_Pct": 251,
+      "DTO_Pct": 20.2566,
+      "RankDTO_Pct": 65,
+      "DOR_Pct": 32.107,
+      "RankDOR_Pct": 192,
+      "DFT_Rate": 26.378,
+      "RankDFT_Rate": 21
+     },
+     "shooting": {
+      "FG3Pct": 32.2275,
+      "RankFG3Pct": 211,
+      "FG2Pct": 49.3827,
+      "FTPct": 69.4805,
+      "F3GRate": 39.4393,
+      "RankF3GRate": 216,
+      "OppFG3Pct": 36.3636,
+      "RankOppFG3Pct": 302,
+      "BlockPct": 10.6557,
+      "StlRate": 0.1334,
+      "ARate": 46.0526
+     },
+     "size": {
+      "AvgHgt": 76.42,
+      "AvgHgtRank": 331,
+      "HgtEff": -1.16,
+      "Exp": 1.6254,
+      "ExpRank": 133,
+      "Bench": 31.82,
+      "Continuity": 0.1196
+     }
+    },
+    "home": {
+     "name": "Jacksonville St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Jacksonville+St.",
+     "record": "5-6",
+     "coach": "Ray Harper",
+     "conf": "CUSA",
+     "arena": "Mathews Coliseum, Jacksonville, AL",
+     "ratings": {
+      "AdjEM": -5.9758,
+      "RankAdjEM": 230,
+      "AdjOE": 105.976,
+      "RankAdjOE": 202,
+      "AdjDE": 111.952,
+      "RankAdjDE": 263,
+      "AdjTempo": 64.5647,
+      "RankAdjTempo": 346,
+      "SOS": -3.3031,
+      "RankSOS": 245,
+      "Luck": 0.0308
+     },
+     "four_factors": {
+      "eFG_Pct": 51.1818,
+      "RankeFG_Pct": 174,
+      "TO_Pct": 19.7512,
+      "RankTO_Pct": 281,
+      "OR_Pct": 31.5476,
+      "RankOR_Pct": 187,
+      "FT_Rate": 32,
+      "RankFT_Rate": 252,
+      "DeFG_Pct": 53.6458,
+      "RankDeFG_Pct": 280,
+      "DTO_Pct": 15.0048,
+      "RankDTO_Pct": 315,
+      "DOR_Pct": 32.7217,
+      "RankDOR_Pct": 213,
+      "DFT_Rate": 30.2083,
+      "RankDFT_Rate": 78
+     },
+     "shooting": {
+      "FG3Pct": 33.1897,
+      "RankFG3Pct": 177,
+      "FG2Pct": 52.2013,
+      "FTPct": 69.3182,
+      "F3GRate": 42.1818,
+      "RankF3GRate": 144,
+      "OppFG3Pct": 33.0357,
+      "RankOppFG3Pct": 199,
+      "BlockPct": 10.5114,
+      "StlRate": 0.0873,
+      "ARate": 50.6173
+     },
+     "size": {
+      "AvgHgt": 78.13,
+      "AvgHgtRank": 70,
+      "HgtEff": -0.39,
+      "Exp": 1.2774,
+      "ExpRank": 200,
+      "Bench": 25.2,
+      "Continuity": 0
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "eff344dcfb92244cc913097823949646",
+   "priority": [
+    1,
+    0
+   ],
+   "date": "2026-12-12",
+   "tip_et": "Sat Dec 12, 2:00 PM ET",
+   "away": "Penn St.",
+   "home": "Illinois",
+   "neutral": false,
+   "venue": {
+    "name": "State Farm Center",
+    "city": "Champaign, IL",
+    "neutral": false,
+    "tv": [
+     "FS1"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "State Farm Center, Champaign, IL",
+   "pick": {
+    "team": "Penn St.",
+    "team_bold": "\ud835\udc0f\ud835\udc1e\ud835\udc27\ud835\udc27 \ud835\udc12\ud835\udc2d.",
+    "side": "away",
+    "market_line": 30.5,
+    "best": [
+     30.5,
+     -110,
+     "FanDuel"
+    ]
+   },
+   "models": {
+    "torvik_line": 26.2,
+    "torvik_edge": 4.3,
+    "kenpom_line": 26.0,
+    "kenpom_edge": 4.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 177.8,
+    "kenpom_total": 172.0,
+    "market_total": null,
+    "torvik_tempo": 76.9,
+    "kenpom_tempo": 74.0,
+    "kenpom_home_win_prob": 99.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "Penn St.",
+    "hosts": [
+     "Colby",
+     "Mac"
+    ],
+    "line": "+30.5",
+    "label": "2/3 lock: Penn St."
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Penn St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Penn+St.",
+     "record": "7-3",
+     "coach": "Mike Rhoades",
+     "conf": "B10",
+     "arena": "Bryce Jordan Center, University Park, PA",
+     "ratings": {
+      "AdjEM": 6.8635,
+      "RankAdjEM": 103,
+      "AdjOE": 113.05,
+      "RankAdjOE": 86,
+      "AdjDE": 106.187,
+      "RankAdjDE": 134,
+      "AdjTempo": 69.1974,
+      "RankAdjTempo": 121,
+      "SOS": -6.2927,
+      "RankSOS": 314,
+      "Luck": 0.037
+     },
+     "four_factors": {
+      "eFG_Pct": 53.4926,
+      "RankeFG_Pct": 105,
+      "TO_Pct": 18.3591,
+      "RankTO_Pct": 219,
+      "OR_Pct": 35.7143,
+      "RankOR_Pct": 80,
+      "FT_Rate": 55.1471,
+      "RankFT_Rate": 2,
+      "DeFG_Pct": 49.4409,
+      "RankDeFG_Pct": 128,
+      "DTO_Pct": 14.6588,
+      "RankDTO_Pct": 325,
+      "DOR_Pct": 26.2626,
+      "RankDOR_Pct": 31,
+      "DFT_Rate": 26.8371,
+      "RankDFT_Rate": 25
+     },
+     "shooting": {
+      "FG3Pct": 33.79,
+      "RankFG3Pct": 156,
+      "FG2Pct": 55.3846,
+      "FTPct": 77,
+      "F3GRate": 40.2574,
+      "RankF3GRate": 192,
+      "OppFG3Pct": 29.6703,
+      "RankOppFG3Pct": 47,
+      "BlockPct": 7.932,
+      "StlRate": 0.0726,
+      "ARate": 64.1732
+     },
+     "size": {
+      "AvgHgt": 79.16,
+      "AvgHgtRank": 11,
+      "HgtEff": 1.04,
+      "Exp": 1.7327,
+      "ExpRank": 107,
+      "Bench": 31.03,
+      "Continuity": 0.2576
+     }
+    },
+    "home": {
+     "name": "Illinois",
+     "kenpom_url": "https://kenpom.com/team.php?team=Illinois",
+     "record": "9-1",
+     "coach": "Brad Underwood",
+     "conf": "B10",
+     "arena": "State Farm Center, Champaign, IL",
+     "ratings": {
+      "AdjEM": 37.7423,
+      "RankAdjEM": 1,
+      "AdjOE": 132.104,
+      "RankAdjOE": 1,
+      "AdjDE": 94.3618,
+      "RankAdjDE": 17,
+      "AdjTempo": 74.657,
+      "RankAdjTempo": 8,
+      "SOS": 4.6763,
+      "RankSOS": 74,
+      "Luck": -0.0123
+     },
+     "four_factors": {
+      "eFG_Pct": 62.1191,
+      "RankeFG_Pct": 2,
+      "TO_Pct": 13.2474,
+      "RankTO_Pct": 9,
+      "OR_Pct": 43.6975,
+      "RankOR_Pct": 3,
+      "FT_Rate": 30.4709,
+      "RankFT_Rate": 283,
+      "DeFG_Pct": 45.231,
+      "RankDeFG_Pct": 27,
+      "DTO_Pct": 16.6242,
+      "RankDTO_Pct": 240,
+      "DOR_Pct": 25.5869,
+      "RankDOR_Pct": 19,
+      "DFT_Rate": 24.2921,
+      "RankDFT_Rate": 11
+     },
+     "shooting": {
+      "FG3Pct": 37.5676,
+      "RankFG3Pct": 40,
+      "FG2Pct": 68.1818,
+      "FTPct": 74.5455,
+      "F3GRate": 51.2465,
+      "RankF3GRate": 12,
+      "OppFG3Pct": 27.8997,
+      "RankOppFG3Pct": 18,
+      "BlockPct": 13.3523,
+      "StlRate": 0.0987,
+      "ARate": 58.3113
+     },
+     "size": {
+      "AvgHgt": 79.12,
+      "AvgHgtRank": 13,
+      "HgtEff": 1.43,
+      "Exp": 1.3208,
+      "ExpRank": 187,
+      "Bench": 36.23,
+      "Continuity": 0.3123
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "6dfe77dd9bf7bb3ee818d1585e9d34d7",
+   "priority": [
+    1,
+    0
+   ],
+   "date": "2026-12-12",
+   "tip_et": "Sat Dec 12, 4:30 PM ET",
+   "away": "Northwestern",
+   "home": "Michigan",
+   "neutral": false,
+   "venue": {
+    "name": "Crisler Center",
+    "city": "Ann Arbor, MI",
+    "neutral": false,
+    "tv": [
+     "Fox"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Crisler Center, Ann Arbor, MI",
+   "pick": {
+    "team": "Northwestern",
+    "team_bold": "\ud835\udc0d\ud835\udc28\ud835\udc2b\ud835\udc2d\ud835\udc21\ud835\udc30\ud835\udc1e\ud835\udc2c\ud835\udc2d\ud835\udc1e\ud835\udc2b\ud835\udc27",
+    "side": "away",
+    "market_line": 17.2,
+    "best": [
+     17.5,
+     -110,
+     "FanDuel"
+    ]
+   },
+   "models": {
+    "torvik_line": 12.6,
+    "torvik_edge": 4.6,
+    "kenpom_line": 14.0,
+    "kenpom_edge": 3.2,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 149.5,
+    "kenpom_total": 150.0,
+    "market_total": null,
+    "torvik_tempo": 69.3,
+    "kenpom_tempo": 69.0,
+    "kenpom_home_win_prob": 89.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "Northwestern",
+    "hosts": [
+     "Colby",
+     "Mac"
+    ],
+    "line": "+17.5",
+    "label": "2/3 lock: Northwestern"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Northwestern",
+     "kenpom_url": "https://kenpom.com/team.php?team=Northwestern",
+     "record": "5-5",
+     "coach": "Chris Collins",
+     "conf": "B10",
+     "arena": "Welsh-Ryan Arena, Evanston, IL",
+     "ratings": {
+      "AdjEM": 2.7643,
+      "RankAdjEM": 124,
+      "AdjOE": 108.458,
+      "RankAdjOE": 149,
+      "AdjDE": 105.694,
+      "RankAdjDE": 125,
+      "AdjTempo": 64.7128,
+      "RankAdjTempo": 344,
+      "SOS": 0.4926,
+      "RankSOS": 148,
+      "Luck": 0.0207
+     },
+     "four_factors": {
+      "eFG_Pct": 50.5425,
+      "RankeFG_Pct": 206,
+      "TO_Pct": 15.5741,
+      "RankTO_Pct": 61,
+      "OR_Pct": 25.0784,
+      "RankOR_Pct": 330,
+      "FT_Rate": 28.3906,
+      "RankFT_Rate": 313,
+      "DeFG_Pct": 50.2655,
+      "RankDeFG_Pct": 157,
+      "DTO_Pct": 18.3497,
+      "RankDTO_Pct": 143,
+      "DOR_Pct": 35.8824,
+      "RankDOR_Pct": 302,
+      "DFT_Rate": 32.2124,
+      "RankDFT_Rate": 116
+     },
+     "shooting": {
+      "FG3Pct": 33.9207,
+      "RankFG3Pct": 153,
+      "FG2Pct": 50.3067,
+      "FTPct": 77.0701,
+      "F3GRate": 41.0488,
+      "RankF3GRate": 175,
+      "OppFG3Pct": 32.3741,
+      "RankOppFG3Pct": 164,
+      "BlockPct": 7.6655,
+      "StlRate": 0.0756,
+      "ARate": 57.6763
+     },
+     "size": {
+      "AvgHgt": 78.07,
+      "AvgHgtRank": 76,
+      "HgtEff": 0.2,
+      "Exp": 2.0003,
+      "ExpRank": 70,
+      "Bench": 25.97,
+      "Continuity": 0.2188
+     }
+    },
+    "home": {
+     "name": "Michigan",
+     "kenpom_url": "https://kenpom.com/team.php?team=Michigan",
+     "record": "6-5",
+     "coach": "Mike Boynton",
+     "conf": "B10",
+     "arena": "Crisler Center, Ann Arbor, MI",
+     "ratings": {
+      "AdjEM": 18.5484,
+      "RankAdjEM": 42,
+      "AdjOE": 118.278,
+      "RankAdjOE": 44,
+      "AdjDE": 99.7293,
+      "RankAdjDE": 51,
+      "AdjTempo": 73.0148,
+      "RankAdjTempo": 17,
+      "SOS": 12.7064,
+      "RankSOS": 17,
+      "Luck": -0.0502
+     },
+     "four_factors": {
+      "eFG_Pct": 52.8044,
+      "RankeFG_Pct": 126,
+      "TO_Pct": 18.3458,
+      "RankTO_Pct": 217,
+      "OR_Pct": 38.8626,
+      "RankOR_Pct": 29,
+      "FT_Rate": 31.1902,
+      "RankFT_Rate": 270,
+      "DeFG_Pct": 49.711,
+      "RankDeFG_Pct": 137,
+      "DTO_Pct": 17.7384,
+      "RankDTO_Pct": 176,
+      "DOR_Pct": 31.6901,
+      "RankDOR_Pct": 176,
+      "DFT_Rate": 35.5491,
+      "RankDFT_Rate": 180
+     },
+     "shooting": {
+      "FG3Pct": 30.5476,
+      "RankFG3Pct": 265,
+      "FG2Pct": 59.1146,
+      "FTPct": 71.9298,
+      "F3GRate": 47.4692,
+      "RankF3GRate": 43,
+      "OppFG3Pct": 35.6436,
+      "RankOppFG3Pct": 284,
+      "BlockPct": 13.1105,
+      "StlRate": 0.0923,
+      "ARate": 66.3664
+     },
+     "size": {
+      "AvgHgt": 78.49,
+      "AvgHgtRank": 40,
+      "HgtEff": 2.38,
+      "Exp": 2.1893,
+      "ExpRank": 49,
+      "Bench": 34.41,
+      "Continuity": 0.3582
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "d64d91fa755cd70d0be7edd0c70a9376",
+   "priority": [
+    1,
+    0
+   ],
+   "date": "2026-12-12",
+   "tip_et": "Sat Dec 12, 8:00 PM ET",
+   "away": "Kansas",
+   "home": "Connecticut",
+   "neutral": false,
+   "venue": {
+    "name": "M&T Bank Center at Gampel Pavilion",
+    "city": "Storrs, CT",
+    "neutral": false,
+    "tv": [
+     "Fox"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Gampel Pavilion, Storrs, CT",
+   "pick": {
+    "team": "Kansas",
+    "team_bold": "\ud835\udc0a\ud835\udc1a\ud835\udc27\ud835\udc2c\ud835\udc1a\ud835\udc2c",
+    "side": "away",
+    "market_line": 3.5,
+    "best": [
+     4.0,
+     -102,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": -0.0,
+    "torvik_edge": 3.5,
+    "kenpom_line": -1.0,
+    "kenpom_edge": 4.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 148.8,
+    "kenpom_total": 151.0,
+    "market_total": null,
+    "torvik_tempo": 70.6,
+    "kenpom_tempo": 70.0,
+    "kenpom_home_win_prob": 44.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "Kansas",
+    "hosts": [
+     "Mac",
+     "Noah"
+    ],
+    "line": "+3.5",
+    "label": "2/3 lock: Kansas"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Kansas",
+     "kenpom_url": "https://kenpom.com/team.php?team=Kansas",
+     "record": "9-1",
+     "coach": "Bill Self",
+     "conf": "B12",
+     "arena": "Allen Fieldhouse, Lawrence, KS",
+     "ratings": {
+      "AdjEM": 32.9721,
+      "RankAdjEM": 3,
+      "AdjOE": 123.502,
+      "RankAdjOE": 8,
+      "AdjDE": 90.53,
+      "RankAdjDE": 5,
+      "AdjTempo": 72.4552,
+      "RankAdjTempo": 28,
+      "SOS": 8.6739,
+      "RankSOS": 33,
+      "Luck": -0.0127
+     },
+     "four_factors": {
+      "eFG_Pct": 56.2193,
+      "RankeFG_Pct": 38,
+      "TO_Pct": 16.7735,
+      "RankTO_Pct": 128,
+      "OR_Pct": 37.6093,
+      "RankOR_Pct": 42,
+      "FT_Rate": 44.5172,
+      "RankFT_Rate": 41,
+      "DeFG_Pct": 42.0927,
+      "RankDeFG_Pct": 3,
+      "DTO_Pct": 17.5984,
+      "RankDTO_Pct": 183,
+      "DOR_Pct": 30.0469,
+      "RankDOR_Pct": 134,
+      "DFT_Rate": 32.1086,
+      "RankDFT_Rate": 111
+     },
+     "shooting": {
+      "FG3Pct": 33.6585,
+      "RankFG3Pct": 165,
+      "FG2Pct": 59.1133,
+      "FTPct": 67.2794,
+      "F3GRate": 33.5516,
+      "RankF3GRate": 330,
+      "OppFG3Pct": 26.9076,
+      "RankOppFG3Pct": 10,
+      "BlockPct": 12.4668,
+      "StlRate": 0.0907,
+      "ARate": 57.2816
+     },
+     "size": {
+      "AvgHgt": 78.33,
+      "AvgHgtRank": 51,
+      "HgtEff": 0.81,
+      "Exp": 2.3708,
+      "ExpRank": 25,
+      "Bench": 31.39,
+      "Continuity": 0.1935
+     }
+    },
+    "home": {
+     "name": "Connecticut",
+     "kenpom_url": "https://kenpom.com/team.php?team=Connecticut",
+     "record": "6-3",
+     "coach": "Dan Hurley",
+     "conf": "BE",
+     "arena": "Gampel Pavilion, Storrs, CT",
+     "ratings": {
+      "AdjEM": 25.5277,
+      "RankAdjEM": 17,
+      "AdjOE": 121.087,
+      "RankAdjOE": 17,
+      "AdjDE": 95.5591,
+      "RankAdjDE": 20,
+      "AdjTempo": 66.0786,
+      "RankAdjTempo": 299,
+      "SOS": 6.0248,
+      "RankSOS": 54,
+      "Luck": -0.0662
+     },
+     "four_factors": {
+      "eFG_Pct": 52.6364,
+      "RankeFG_Pct": 132,
+      "TO_Pct": 15.2765,
+      "RankTO_Pct": 45,
+      "OR_Pct": 39.2971,
+      "RankOR_Pct": 22,
+      "FT_Rate": 36.9091,
+      "RankFT_Rate": 152,
+      "DeFG_Pct": 47.5941,
+      "RankDeFG_Pct": 81,
+      "DTO_Pct": 24.0523,
+      "RankDTO_Pct": 9,
+      "DOR_Pct": 31.8644,
+      "RankDOR_Pct": 184,
+      "DFT_Rate": 35.7741,
+      "RankDFT_Rate": 182
+     },
+     "shooting": {
+      "FG3Pct": 31.5985,
+      "RankFG3Pct": 233,
+      "FG2Pct": 57.6512,
+      "FTPct": 77.8325,
+      "F3GRate": 48.9091,
+      "RankF3GRate": 25,
+      "OppFG3Pct": 34.2697,
+      "RankOppFG3Pct": 240,
+      "BlockPct": 16.3333,
+      "StlRate": 0.1365,
+      "ARate": 62.753
+     },
+     "size": {
+      "AvgHgt": 78.8,
+      "AvgHgtRank": 22,
+      "HgtEff": 0.61,
+      "Exp": 1.6473,
+      "ExpRank": 130,
+      "Bench": 26.61,
+      "Continuity": 0.3548
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "ec9793201fc719ca4297f49877367274",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-12",
+   "tip_et": "Sat Dec 12, 10:00 PM ET",
+   "away": "Sam Houston St.",
+   "home": "Nevada",
+   "neutral": false,
+   "venue": {
+    "name": "Lawlor Events Center",
+    "city": "Reno, NV",
+    "neutral": false,
+    "tv": [
+     "MW+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Lawlor Events Center, Reno, NV",
+   "pick": {
+    "team": "Sam Houston St.",
+    "team_bold": "\ud835\udc12\ud835\udc1a\ud835\udc26 \ud835\udc07\ud835\udc28\ud835\udc2e\ud835\udc2c\ud835\udc2d\ud835\udc28\ud835\udc27 \ud835\udc12\ud835\udc2d.",
+    "side": "away",
+    "market_line": 13.5,
+    "best": [
+     14.5,
+     -106,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": 11.4,
+    "torvik_edge": 2.1,
+    "kenpom_line": 11.0,
+    "kenpom_edge": 2.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 153.5,
+    "kenpom_total": 151.0,
+    "market_total": null,
+    "torvik_tempo": 73.1,
+    "kenpom_tempo": 72.0,
+    "kenpom_home_win_prob": 82.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "Sam Houston St.",
+    "hosts": [
+     "Colby",
+     "Mac"
+    ],
+    "line": "",
+    "label": "2/3 lock: Sam Houston St."
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Sam Houston St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Sam+Houston+St.",
+     "record": "5-5",
+     "coach": "Chris Mudge",
+     "conf": "CUSA",
+     "arena": "Johnson Coliseum, Huntsville, TX",
+     "ratings": {
+      "AdjEM": 4.0783,
+      "RankAdjEM": 118,
+      "AdjOE": 108.352,
+      "RankAdjOE": 150,
+      "AdjDE": 104.274,
+      "RankAdjDE": 110,
+      "AdjTempo": 71.9228,
+      "RankAdjTempo": 42,
+      "SOS": 11.9397,
+      "RankSOS": 21,
+      "Luck": -0.0397
+     },
+     "four_factors": {
+      "eFG_Pct": 52.4291,
+      "RankeFG_Pct": 138,
+      "TO_Pct": 20.3468,
+      "RankTO_Pct": 298,
+      "OR_Pct": 30.6897,
+      "RankOR_Pct": 215,
+      "FT_Rate": 30.5668,
+      "RankFT_Rate": 279,
+      "DeFG_Pct": 51.2597,
+      "RankDeFG_Pct": 194,
+      "DTO_Pct": 14.1251,
+      "RankDTO_Pct": 342,
+      "DOR_Pct": 29.0735,
+      "RankDOR_Pct": 98,
+      "DFT_Rate": 33.7209,
+      "RankDFT_Rate": 143
+     },
+     "shooting": {
+      "FG3Pct": 39.2523,
+      "RankFG3Pct": 17,
+      "FG2Pct": 47.5,
+      "FTPct": 72.8477,
+      "F3GRate": 43.3198,
+      "RankF3GRate": 123,
+      "OppFG3Pct": 33.0317,
+      "RankOppFG3Pct": 198,
+      "BlockPct": 10.1695,
+      "StlRate": 0.0807,
+      "ARate": 58.5253
+     },
+     "size": {
+      "AvgHgt": 76.92,
+      "AvgHgtRank": 274,
+      "HgtEff": -0.11,
+      "Exp": 0.6859,
+      "ExpRank": 329,
+      "Bench": 31.73,
+      "Continuity": 0.2316
+     }
+    },
+    "home": {
+     "name": "Nevada",
+     "kenpom_url": "https://kenpom.com/team.php?team=Nevada",
+     "record": "8-2",
+     "coach": "Steve Alford",
+     "conf": "MWC",
+     "arena": "Lawlor Events Center, Reno, NV",
+     "ratings": {
+      "AdjEM": 12.6805,
+      "RankAdjEM": 76,
+      "AdjOE": 112.132,
+      "RankAdjOE": 102,
+      "AdjDE": 99.4513,
+      "RankAdjDE": 48,
+      "AdjTempo": 69.2577,
+      "RankAdjTempo": 118,
+      "SOS": 0.1083,
+      "RankSOS": 163,
+      "Luck": 0.017
+     },
+     "four_factors": {
+      "eFG_Pct": 51.4679,
+      "RankeFG_Pct": 168,
+      "TO_Pct": 14.2667,
+      "RankTO_Pct": 20,
+      "OR_Pct": 34.8485,
+      "RankOR_Pct": 105,
+      "FT_Rate": 42.9358,
+      "RankFT_Rate": 64,
+      "DeFG_Pct": 48.3235,
+      "RankDeFG_Pct": 96,
+      "DTO_Pct": 21.9487,
+      "RankDTO_Pct": 34,
+      "DOR_Pct": 28.5714,
+      "RankDOR_Pct": 78,
+      "DFT_Rate": 35.1085,
+      "RankDFT_Rate": 169
+     },
+     "shooting": {
+      "FG3Pct": 30.4813,
+      "RankFG3Pct": 269,
+      "FG2Pct": 54.4693,
+      "FTPct": 67.9487,
+      "F3GRate": 34.3119,
+      "RankF3GRate": 322,
+      "OppFG3Pct": 31.2796,
+      "RankOppFG3Pct": 119,
+      "BlockPct": 8.1081,
+      "StlRate": 0.1239,
+      "ARate": 64.6825
+     },
+     "size": {
+      "AvgHgt": 77.67,
+      "AvgHgtRank": 139,
+      "HgtEff": 0.58,
+      "Exp": 1.6751,
+      "ExpRank": 123,
+      "Bench": 32.02,
+      "Continuity": 0.3588
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "98552b879a845ca3f8dc3c731f96e3e7",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-12",
+   "tip_et": "Sat Dec 12, 2:30 PM ET",
+   "away": "VCU",
+   "home": "Florida Atlantic",
+   "neutral": true,
+   "venue": {
+    "name": "Kia Center",
+    "city": "Orlando, FL",
+    "neutral": true,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": "Hall of Fame Series - Orlando"
+   },
+   "home_arena_kenpom": "Baldwin Arena, Boca Raton, FL",
+   "pick": {
+    "team": "Florida Atlantic",
+    "team_bold": "\ud835\udc05\ud835\udc25\ud835\udc28\ud835\udc2b\ud835\udc22\ud835\udc1d\ud835\udc1a \ud835\udc00\ud835\udc2d\ud835\udc25\ud835\udc1a\ud835\udc27\ud835\udc2d\ud835\udc22\ud835\udc1c",
+    "side": "home",
+    "market_line": 10.5,
+    "best": [
+     10.5,
+     -106,
+     "FanDuel"
+    ]
+   },
+   "models": {
+    "torvik_line": 8.1,
+    "torvik_edge": 2.4,
+    "kenpom_line": 9.0,
+    "kenpom_edge": 1.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 155.8,
+    "kenpom_total": 157.0,
+    "market_total": null,
+    "torvik_tempo": 69.0,
+    "kenpom_tempo": 69.0,
+    "kenpom_home_win_prob": 21.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "home",
+    "team": "Florida Atlantic",
+    "hosts": [
+     "Colby",
+     "Mac"
+    ],
+    "line": "+10.5",
+    "label": "2/3 lock: Florida Atlantic"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "VCU",
+     "kenpom_url": "https://kenpom.com/team.php?team=VCU",
+     "record": "7-2",
+     "coach": "Phil Martelli Jr.",
+     "conf": "A10",
+     "arena": "Siegel Center, Richmond, VA",
+     "ratings": {
+      "AdjEM": 15.4095,
+      "RankAdjEM": 59,
+      "AdjOE": 117.665,
+      "RankAdjOE": 48,
+      "AdjDE": 102.255,
+      "RankAdjDE": 79,
+      "AdjTempo": 67.0738,
+      "RankAdjTempo": 250,
+      "SOS": -1.2656,
+      "RankSOS": 201,
+      "Luck": -0.0018
+     },
+     "four_factors": {
+      "eFG_Pct": 55.6298,
+      "RankeFG_Pct": 52,
+      "TO_Pct": 14.9679,
+      "RankTO_Pct": 34,
+      "OR_Pct": 32.0388,
+      "RankOR_Pct": 173,
+      "FT_Rate": 45.8015,
+      "RankFT_Rate": 32,
+      "DeFG_Pct": 50.7042,
+      "RankDeFG_Pct": 168,
+      "DTO_Pct": 20.7002,
+      "RankDTO_Pct": 51,
+      "DOR_Pct": 30.7958,
+      "RankDOR_Pct": 150,
+      "DFT_Rate": 36.0161,
+      "RankDFT_Rate": 192
+     },
+     "shooting": {
+      "FG3Pct": 36.7965,
+      "RankFG3Pct": 56,
+      "FG2Pct": 55.9727,
+      "FTPct": 72.0833,
+      "F3GRate": 44.084,
+      "RankF3GRate": 109,
+      "OppFG3Pct": 39.5349,
+      "RankOppFG3Pct": 350,
+      "BlockPct": 12,
+      "StlRate": 0.1051,
+      "ARate": 64.257
+     },
+     "size": {
+      "AvgHgt": 77.95,
+      "AvgHgtRank": 102,
+      "HgtEff": 0.77,
+      "Exp": 2.082,
+      "ExpRank": 58,
+      "Bench": 30.3,
+      "Continuity": 0.5544
+     }
+    },
+    "home": {
+     "name": "Florida Atlantic",
+     "kenpom_url": "https://kenpom.com/team.php?team=Florida+Atlantic",
+     "record": "7-3",
+     "coach": "John Jakus",
+     "conf": "Amer",
+     "arena": "Baldwin Arena, Boca Raton, FL",
+     "ratings": {
+      "AdjEM": 2.343,
+      "RankAdjEM": 127,
+      "AdjOE": 112.306,
+      "RankAdjOE": 98,
+      "AdjDE": 109.963,
+      "RankAdjDE": 220,
+      "AdjTempo": 70.8152,
+      "RankAdjTempo": 69,
+      "SOS": -2.4543,
+      "RankSOS": 229,
+      "Luck": 0.0721
+     },
+     "four_factors": {
+      "eFG_Pct": 51.6194,
+      "RankeFG_Pct": 162,
+      "TO_Pct": 16.9177,
+      "RankTO_Pct": 135,
+      "OR_Pct": 35.6667,
+      "RankOR_Pct": 83,
+      "FT_Rate": 40.081,
+      "RankFT_Rate": 98,
+      "DeFG_Pct": 50.9804,
+      "RankDeFG_Pct": 183,
+      "DTO_Pct": 13.6377,
+      "RankDTO_Pct": 350,
+      "DOR_Pct": 31.1475,
+      "RankDOR_Pct": 161,
+      "DFT_Rate": 35.2941,
+      "RankDFT_Rate": 173
+     },
+     "shooting": {
+      "FG3Pct": 36.0248,
+      "RankFG3Pct": 81,
+      "FG2Pct": 50.4505,
+      "FTPct": 76.7677,
+      "F3GRate": 32.5911,
+      "RankF3GRate": 340,
+      "OppFG3Pct": 33.3333,
+      "RankOppFG3Pct": 204,
+      "BlockPct": 5.6604,
+      "StlRate": 0.0829,
+      "ARate": 50.4425
+     },
+     "size": {
+      "AvgHgt": 78.75,
+      "AvgHgtRank": 27,
+      "HgtEff": 1.37,
+      "Exp": 1.4902,
+      "ExpRank": 157,
+      "Bench": 27.05,
+      "Continuity": 0.1343
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "b94d68ab24c9820c7d3255829c76ee90",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-12",
+   "tip_et": "Sat Dec 12, 4:00 PM ET",
+   "away": "Stephen F. Austin",
+   "home": "Louisiana Tech",
+   "neutral": false,
+   "venue": {
+    "name": "Thomas Assembly Center",
+    "city": "Ruston, LA",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Thomas Assembly Center, Ruston, LA",
+   "pick": {
+    "team": "Stephen F. Austin",
+    "team_bold": "\ud835\udc12\ud835\udc2d\ud835\udc1e\ud835\udc29\ud835\udc21\ud835\udc1e\ud835\udc27 \ud835\udc05. \ud835\udc00\ud835\udc2e\ud835\udc2c\ud835\udc2d\ud835\udc22\ud835\udc27",
+    "side": "away",
+    "market_line": 1.5,
+    "best": [
+     1.5,
+     100,
+     "Bovada"
+    ]
+   },
+   "models": {
+    "torvik_line": -0.9,
+    "torvik_edge": 2.4,
+    "kenpom_line": -1.0,
+    "kenpom_edge": 2.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 139.0,
+    "kenpom_total": 145.0,
+    "market_total": null,
+    "torvik_tempo": 67.4,
+    "kenpom_tempo": 68.0,
+    "kenpom_home_win_prob": 49.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "Stephen F. Austin",
+    "hosts": [
+     "Mac",
+     "Noah"
+    ],
+    "line": "-1.5",
+    "label": "2/3 lock: Stephen F. Austin"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Stephen F. Austin",
+     "kenpom_url": "https://kenpom.com/team.php?team=Stephen+F.+Austin",
+     "record": "8-2",
+     "coach": "Matt Braeuer",
+     "conf": "Slnd",
+     "arena": "Johnson Coliseum, Nacogdoches, TX",
+     "ratings": {
+      "AdjEM": 1.78,
+      "RankAdjEM": 133,
+      "AdjOE": 109.389,
+      "RankAdjOE": 139,
+      "AdjDE": 107.609,
+      "RankAdjDE": 161,
+      "AdjTempo": 68.8439,
+      "RankAdjTempo": 141,
+      "SOS": -2.9692,
+      "RankSOS": 239,
+      "Luck": -0.004
+     },
+     "four_factors": {
+      "eFG_Pct": 52.4731,
+      "RankeFG_Pct": 137,
+      "TO_Pct": 16.4912,
+      "RankTO_Pct": 112,
+      "OR_Pct": 33.4545,
+      "RankOR_Pct": 135,
+      "FT_Rate": 44.086,
+      "RankFT_Rate": 52,
+      "DeFG_Pct": 49.2045,
+      "RankDeFG_Pct": 123,
+      "DTO_Pct": 19.2982,
+      "RankDTO_Pct": 99,
+      "DOR_Pct": 31.2727,
+      "RankDOR_Pct": 166,
+      "DFT_Rate": 53.4091,
+      "RankDFT_Rate": 355
+     },
+     "shooting": {
+      "FG3Pct": 37.1257,
+      "RankFG3Pct": 48,
+      "FG2Pct": 50.6711,
+      "FTPct": 76.0976,
+      "F3GRate": 35.914,
+      "RankF3GRate": 291,
+      "OppFG3Pct": 32.5444,
+      "RankOppFG3Pct": 174,
+      "BlockPct": 11.4391,
+      "StlRate": 0.0789,
+      "ARate": 51.1737
+     },
+     "size": {
+      "AvgHgt": 75.61,
+      "AvgHgtRank": 362,
+      "HgtEff": -1.76,
+      "Exp": 0.8376,
+      "ExpRank": 303,
+      "Bench": 39.04,
+      "Continuity": 0.2386
+     }
+    },
+    "home": {
+     "name": "Louisiana Tech",
+     "kenpom_url": "https://kenpom.com/team.php?team=Louisiana+Tech",
+     "record": "7-4",
+     "coach": "Talvin Hester",
+     "conf": "SB",
+     "arena": "Thomas Assembly Center, Ruston, LA",
+     "ratings": {
+      "AdjEM": -3.2163,
+      "RankAdjEM": 191,
+      "AdjOE": 103.391,
+      "RankAdjOE": 249,
+      "AdjDE": 106.608,
+      "RankAdjDE": 145,
+      "AdjTempo": 67.3505,
+      "RankAdjTempo": 238,
+      "SOS": -1.5089,
+      "RankSOS": 210,
+      "Luck": 0.0497
+     },
+     "four_factors": {
+      "eFG_Pct": 48.2857,
+      "RankeFG_Pct": 260,
+      "TO_Pct": 19.2644,
+      "RankTO_Pct": 264,
+      "OR_Pct": 36.5559,
+      "RankOR_Pct": 56,
+      "FT_Rate": 34.2857,
+      "RankFT_Rate": 211,
+      "DeFG_Pct": 49.3042,
+      "RankDeFG_Pct": 127,
+      "DTO_Pct": 19.2644,
+      "RankDTO_Pct": 103,
+      "DOR_Pct": 29.7468,
+      "RankDOR_Pct": 122,
+      "DFT_Rate": 34.3936,
+      "RankDFT_Rate": 158
+     },
+     "shooting": {
+      "FG3Pct": 29.5337,
+      "RankFG3Pct": 297,
+      "FG2Pct": 50.6024,
+      "FTPct": 66.1111,
+      "F3GRate": 36.7619,
+      "RankF3GRate": 272,
+      "OppFG3Pct": 35.1852,
+      "RankOppFG3Pct": 274,
+      "BlockPct": 5.9234,
+      "StlRate": 0.1136,
+      "ARate": 56.4444
+     },
+     "size": {
+      "AvgHgt": 76.63,
+      "AvgHgtRank": 312,
+      "HgtEff": -1.46,
+      "Exp": 0.2976,
+      "ExpRank": 360,
+      "Bench": 29.14,
+      "Continuity": 0.1002
+     }
+    }
+   },
+   "players": null
+  }
+ ]
 }
