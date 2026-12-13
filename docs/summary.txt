@@ -1,5 +1,5 @@
 🏀 CBB SCREENER · Sun Dec 13
-10 plays · 1 with podcast lock · 1 conf home dogs
+13 plays · 1 with podcast lock · 1 conf home dogs · 7 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
@@ -13,7 +13,7 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
    🎙 Podcast AGREES: 2/2 agree Coppin St.
 
 ────────────────────────
-📊 OTHER PLAYS (9)
+📊 OTHER PLAYS (12)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐀&𝐌 +29
@@ -28,6 +28,18 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +27.6 (edge 8.9)
    KenPom +29.0 (edge 7.5)
 
+★ 𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐊𝐞𝐧𝐭𝐮𝐜𝐤𝐲 +1
+   vs Lipscomb (home) · Sun 4:00 PM
+   Best +1.5 (-113) DraftKings
+   Torvik -3.1 (edge 4.1)
+   KenPom -2.0 (edge 3.0)
+
+★ 𝐔𝐓 𝐀𝐫𝐥𝐢𝐧𝐠𝐭𝐨𝐧 +24.5
+   at Arkansas · Sun 5:00 PM
+   Best +25 (-107) LowVig.ag
+   Torvik +21.2 (edge 3.3)
+   KenPom +20.0 (edge 4.5)
+
 ★ 𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐥𝐥𝐢𝐧𝐨𝐢𝐬 +33
    at Iowa · Sun 6:00 PM
    Best +33.5 (-111) LowVig.ag
@@ -40,27 +52,22 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +36.0 (edge 4.5)
    KenPom +35.0 (edge 5.5)
 
-𝐀𝐥𝐜𝐨𝐫𝐧 𝐒𝐭. +19.5
-   at Florida Gulf Coast · Sun 12:00 PM
-   Best +20.5 (-120) BetRivers
-   Torvik +17.5 (edge 2.0)
-   KenPom +13.0 (edge 6.5)
+★ 𝐎𝐫𝐞𝐠𝐨𝐧 𝐒𝐭. +1.5
+   vs Arizona St. (home) · Mon 10:00 PM
+   Best +1.5 (+100) LowVig.ag
+   Torvik -3.6 (edge 5.1)
+   KenPom -2.3 (edge 3.8)
 
-𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐊𝐞𝐧𝐭𝐮𝐜𝐤𝐲 PK
-   vs Lipscomb (home) · Sun 4:00 PM
-   Best +1.5 (-110) BetMGM
-   Torvik -3.1 (edge 3.1)
-   KenPom -2.0 (edge 2.0)
-
-𝐔𝐓 𝐀𝐫𝐥𝐢𝐧𝐠𝐭𝐨𝐧 +24
-   at Arkansas · Sun 5:00 PM
-   Best +24.5 (-115) Bovada
-   Torvik +21.2 (edge 2.8)
-   KenPom +20.0 (edge 4.0)
+𝐔𝐒𝐂 +6.5
+   vs Texas Tech (neutral) · Sun 2:00 PM
+   Best +6.5 (-103) LowVig.ag
+   Torvik +4.6 (edge 1.9)
+   KenPom +4.0 (edge 2.5)
+   🎙 Podcast OPPOSES: 2/2 agree Texas Tech
 
 𝐒𝐚𝐜𝐫𝐚𝐦𝐞𝐧𝐭𝐨 𝐒𝐭. +3.5
    vs Pepperdine (home) · Sun 5:00 PM
-   Best +4 (-108) LowVig.ag
+   Best +4 (-115) Bovada
    Torvik +0.0 (edge 3.5)
    KenPom +2.0 (edge 1.5)
 
@@ -70,14 +77,26 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +6.0 (edge 3.5)
    KenPom +8.0 (edge 1.5)
 
+𝐁𝐞𝐥𝐦𝐨𝐧𝐭 PK
+   vs Charleston (home) · Mon 7:30 PM
+   Best PK (-111) LowVig.ag
+   Torvik -3.7 (edge 3.7)
+   KenPom -1.9 (edge 1.9)
+
+𝐔𝐂 𝐃𝐚𝐯𝐢𝐬 -2
+   vs Cal Baptist (home) · Mon 9:00 PM
+   Best -2 (-101) LowVig.ag
+   Torvik -4.2 (edge 2.2)
+   KenPom -4.6 (edge 2.6)
+
 ────────────────────────
 🎙 PODCAST LOCKS (6)
 ────────────────────────
 2/2 agree: West Florida -4.5
    Sun 1:00 PM · models: Torvik +1.2, KenPom -1.5
 
-2/2 agree: Texas Tech -6
-   Sun 2:00 PM · models: Torvik -1.4, KenPom -2.0
+2/2 agree: Texas Tech -6.5
+   Sun 2:00 PM · ❌ models on other side
 
 2/2 agree: Abilene Christian +12
    Sun 3:00 PM · models: Torvik +1.0, KenPom +3.0
@@ -88,8 +107,8 @@ Both models 1.5+ off · ★ = both 3+
 2/2 agree: Illinois St. -13.5
    Sun 5:00 PM · models: Torvik +0.5, KenPom -0.5
 
-2/2 agree: McNeese St. -3.5
-   Sun 7:00 PM · models: Torvik -1.4, KenPom -0.5
+2/2 agree: McNeese St. -4
+   Sun 7:00 PM · models: Torvik -1.9, KenPom -1.0
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (1)
@@ -97,6 +116,37 @@ Both models 1.5+ off · ★ = both 3+
 UCLA at Washington (Big Ten)
    Sun 8:00 PM · Washington +9.5
    ML: UCLA -500 / Washington +375
+
+────────────────────────
+🏠 NON-CONF HOME UNDERDOG (7)
+────────────────────────
+American at Maryland Eastern Shore (PL at MEAC)
+   Sun 2:00 PM · Maryland Eastern Shore +13
+   ML: American -1100 / Maryland Eastern Shore +686
+
+Monmouth at Robert Morris (CAA at Horizon)
+   Sun 2:00 PM · Robert Morris +1.5
+   ML: Monmouth -120 / Robert Morris +100
+
+Drexel at NJIT (CAA at America East)
+   Sun 4:00 PM · NJIT +3.5
+   ML: Drexel -170 / NJIT +145
+
+Lipscomb at Eastern Kentucky (ASUN at UAC)
+   Sun 4:00 PM · Eastern Kentucky +1
+   ML: Lipscomb -118 / Eastern Kentucky -102
+
+Central Connecticut at Loyola MD (NEC at PL)
+   Sun 5:00 PM · Loyola MD +1.5
+   ML: Central Connecticut -125 / Loyola MD +102
+
+Pepperdine at Sacramento St. (West Coast at Big West)
+   Sun 5:00 PM · Sacramento St. +3.5
+   ML: Pepperdine -170 / Sacramento St. +140
+
+Arizona St. at Oregon St. (Big 12 at P12)
+   Mon 10:00 PM · Oregon St. +1.5
+   ML: Arizona St. — / Oregon St. —
 
 ────────────────────────
 📈 RESULTS
@@ -152,3 +202,5 @@ Yesterday: 20-22 · -3.82u
 ✅ UNC Wilmington -6 (78-68)
 ❌ Santa Clara +4.25 (83-65) · 🎙 3/3 lock
 
+Notes:
+• Unmatched game: N Colorado Bears at Stanford Cardinal (add to data/aliases.json if needed)
