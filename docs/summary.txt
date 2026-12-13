@@ -1,9 +1,19 @@
 🏀 CBB SCREENER · Sun Dec 13
-10 plays · 0 with podcast lock · 1 conf home dogs
+10 plays · 1 with podcast lock · 1 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (10)
+🔥 TOP PLAYS — models + podcast lock
+────────────────────────
+★ 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +40
+   at West Virginia · Sun 3:00 PM
+   Best +40.5 (-115) Bovada
+   Torvik +34.5 (edge 5.5)
+   KenPom +34.0 (edge 6.0)
+   🎙 Podcast AGREES: 2/2 agree Coppin St.
+
+────────────────────────
+📊 OTHER PLAYS (9)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐀𝐥𝐜𝐨𝐫𝐧 𝐒𝐭. +20.5
@@ -12,23 +22,17 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +17.5 (edge 3.0)
    KenPom +13.0 (edge 7.5)
 
-★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐀&𝐌 +29
+★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐀&𝐌 +29.5
    at Georgia · Sun 2:00 PM
-   Best +29.5 (-116) DraftKings
-   Torvik +22.3 (edge 6.5)
-   KenPom +21.0 (edge 7.8)
+   Best +29.5 (+104) LowVig.ag
+   Torvik +22.3 (edge 7.2)
+   KenPom +21.0 (edge 8.5)
 
-★ 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +40
-   at West Virginia · Sun 3:00 PM
-   Best +40.5 (-115) Bovada
-   Torvik +34.5 (edge 5.5)
-   KenPom +34.0 (edge 6.0)
-
-★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +36.5
+★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +37.5
    at Auburn · Sun 4:00 PM
-   Best +37 (-106) LowVig.ag
-   Torvik +27.6 (edge 8.9)
-   KenPom +29.0 (edge 7.5)
+   Best +37.5 (-106) LowVig.ag
+   Torvik +27.6 (edge 9.9)
+   KenPom +29.0 (edge 8.5)
 
 ★ 𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐥𝐥𝐢𝐧𝐨𝐢𝐬 +33
    at Iowa · Sun 6:00 PM
@@ -62,16 +66,37 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐖𝐚𝐬𝐡𝐢𝐧𝐠𝐭𝐨𝐧 +9.5
    vs UCLA (home) · Sun 8:00 PM
-   Best +9.5 (-110) MyBookie.ag
+   Best +9.5 (-113) BetRivers
    Torvik +6.0 (edge 3.5)
    KenPom +8.0 (edge 1.5)
+
+────────────────────────
+🎙 PODCAST LOCKS (6)
+────────────────────────
+2/2 agree: West Florida -4.5
+   Sun 1:00 PM · models: Torvik +1.2, KenPom -1.5
+
+2/2 agree: Texas Tech -6
+   Sun 2:00 PM · models: Torvik -1.4, KenPom -2.0
+
+2/2 agree: Abilene Christian +12
+   Sun 3:00 PM · models: Torvik +1.0, KenPom +3.0
+
+2/2 agree: Coppin St. +40
+   Sun 3:00 PM · ✅ models agree
+
+2/2 agree: Illinois St. -12.5
+   Sun 5:00 PM · models: Torvik +1.5, KenPom +0.5
+
+2/2 agree: McNeese St. -2.5
+   Sun 7:00 PM · models: Torvik -0.4, KenPom +0.5
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (1)
 ────────────────────────
 UCLA at Washington (Big Ten)
    Sun 8:00 PM · Washington +9.5
-   ML: UCLA -430 / Washington +334
+   ML: UCLA -450 / Washington +340
 
 ────────────────────────
 📈 RESULTS

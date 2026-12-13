@@ -1,6 +1,192 @@
 {
- "generated_utc": "2026-12-13T09:58+00:00",
+ "generated_utc": "2026-12-13T11:24+00:00",
  "max_games": 15,
  "omitted": 0,
- "games": []
+ "games": [
+  {
+   "id": "ca17eab887577e9a72fef49efa359014",
+   "priority": [
+    2,
+    0
+   ],
+   "date": "2026-12-13",
+   "tip_et": "Sun Dec 13, 3:00 PM ET",
+   "away": "Coppin St.",
+   "home": "West Virginia",
+   "neutral": false,
+   "venue": {
+    "name": "Hope Coliseum",
+    "city": "Morgantown, WV",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Hope Coliseum, Morgantown, WV",
+   "pick": {
+    "team": "Coppin St.",
+    "team_bold": "\ud835\udc02\ud835\udc28\ud835\udc29\ud835\udc29\ud835\udc22\ud835\udc27 \ud835\udc12\ud835\udc2d.",
+    "side": "away",
+    "market_line": 40.0,
+    "best": [
+     40.5,
+     -115,
+     "Bovada"
+    ]
+   },
+   "models": {
+    "torvik_line": 34.5,
+    "torvik_edge": 5.5,
+    "kenpom_line": 34.0,
+    "kenpom_edge": 6.0,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 135.3,
+    "kenpom_total": 132.0,
+    "market_total": null,
+    "torvik_tempo": 64.4,
+    "kenpom_tempo": 65.0,
+    "kenpom_home_win_prob": 100.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/2 agree",
+    "side": "away",
+    "team": "Coppin St.",
+    "hosts": [
+     "Colby",
+     "Noah"
+    ],
+    "line": "+40.5",
+    "label": "2/2 agree: Coppin St."
+   },
+   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
+   "teams": {
+    "away": {
+     "name": "Coppin St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Coppin+St.",
+     "record": "3-9",
+     "coach": "Larry Stewart",
+     "conf": "MEAC",
+     "arena": "Physical Education Complex Arena, Baltimore, MD",
+     "ratings": {
+      "AdjEM": -19.3758,
+      "RankAdjEM": 351,
+      "AdjOE": 91.0136,
+      "RankAdjOE": 360,
+      "AdjDE": 110.389,
+      "RankAdjDE": 230,
+      "AdjTempo": 67.237,
+      "RankAdjTempo": 245,
+      "SOS": 6.4718,
+      "RankSOS": 55,
+      "Luck": -0.0162
+     },
+     "four_factors": {
+      "eFG_Pct": 43.4066,
+      "RankeFG_Pct": 346,
+      "TO_Pct": 21.8949,
+      "RankTO_Pct": 344,
+      "OR_Pct": 25.5682,
+      "RankOR_Pct": 325,
+      "FT_Rate": 33.6996,
+      "RankFT_Rate": 226,
+      "DeFG_Pct": 51.209,
+      "RankDeFG_Pct": 191,
+      "DTO_Pct": 20.4545,
+      "RankDTO_Pct": 51,
+      "DOR_Pct": 41.2281,
+      "RankDOR_Pct": 358,
+      "DFT_Rate": 41.1054,
+      "RankDFT_Rate": 288
+     },
+     "shooting": {
+      "FG3Pct": 28.9855,
+      "RankFG3Pct": 314,
+      "FG2Pct": 43.3824,
+      "FTPct": 68.4783,
+      "F3GRate": 25.2747,
+      "RankF3GRate": 365,
+      "OppFG3Pct": 34.764,
+      "RankOppFG3Pct": 261,
+      "BlockPct": 9.5376,
+      "StlRate": 0.0922,
+      "ARate": 41.0138
+     },
+     "size": {
+      "AvgHgt": 77.38,
+      "AvgHgtRank": 191,
+      "HgtEff": -1.11,
+      "Exp": 1.2556,
+      "ExpRank": 203,
+      "Bench": 31.74,
+      "Continuity": 0.4012
+     }
+    },
+    "home": {
+     "name": "West Virginia",
+     "kenpom_url": "https://kenpom.com/team.php?team=West+Virginia",
+     "record": "8-2",
+     "coach": "Ross Hodge",
+     "conf": "B12",
+     "arena": "Hope Coliseum, Morgantown, WV",
+     "ratings": {
+      "AdjEM": 26.4554,
+      "RankAdjEM": 14,
+      "AdjOE": 121.171,
+      "RankAdjOE": 17,
+      "AdjDE": 94.7151,
+      "RankAdjDE": 21,
+      "AdjTempo": 65.3246,
+      "RankAdjTempo": 330,
+      "SOS": 8.3859,
+      "RankSOS": 36,
+      "Luck": -0.0156
+     },
+     "four_factors": {
+      "eFG_Pct": 54.0171,
+      "RankeFG_Pct": 88,
+      "TO_Pct": 15.1353,
+      "RankTO_Pct": 43,
+      "OR_Pct": 37.9412,
+      "RankOR_Pct": 40,
+      "FT_Rate": 38.9744,
+      "RankFT_Rate": 113,
+      "DeFG_Pct": 48.855,
+      "RankDeFG_Pct": 107,
+      "DTO_Pct": 23.8269,
+      "RankDTO_Pct": 12,
+      "DOR_Pct": 28.6154,
+      "RankDOR_Pct": 80,
+      "DFT_Rate": 31.8702,
+      "RankDFT_Rate": 104
+     },
+     "shooting": {
+      "FG3Pct": 33.8462,
+      "RankFG3Pct": 150,
+      "FG2Pct": 56.6154,
+      "FTPct": 75,
+      "F3GRate": 44.4444,
+      "RankF3GRate": 100,
+      "OppFG3Pct": 30,
+      "RankOppFG3Pct": 59,
+      "BlockPct": 8.8816,
+      "StlRate": 0.1349,
+      "ARate": 50
+     },
+     "size": {
+      "AvgHgt": 77.81,
+      "AvgHgtRank": 122,
+      "HgtEff": 0.9,
+      "Exp": 2.1988,
+      "ExpRank": 47,
+      "Bench": 37.13,
+      "Continuity": 0.1246
+     }
+    }
+   },
+   "players": null
+  }
+ ]
 }
