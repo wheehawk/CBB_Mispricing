@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-13T11:24+00:00",
+ "generated_utc": "2026-12-13T15:56+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -28,18 +28,18 @@
     "team": "Coppin St.",
     "team_bold": "\ud835\udc02\ud835\udc28\ud835\udc29\ud835\udc29\ud835\udc22\ud835\udc27 \ud835\udc12\ud835\udc2d.",
     "side": "away",
-    "market_line": 40.0,
+    "market_line": 38.5,
     "best": [
-     40.5,
-     -115,
-     "Bovada"
+     38.5,
+     -104,
+     "FanDuel"
     ]
    },
    "models": {
     "torvik_line": 34.5,
-    "torvik_edge": 5.5,
+    "torvik_edge": 4.0,
     "kenpom_line": 34.0,
-    "kenpom_edge": 6.0,
+    "kenpom_edge": 4.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 135.3,
     "kenpom_total": 132.0,
