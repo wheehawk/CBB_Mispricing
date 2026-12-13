@@ -25,6 +25,7 @@ CONF_NAMES = {
     "OVC": "Ohio Valley", "Pat": "Patriot League", "SB": "Sun Belt",
     "SC": "Southern (SoCon)", "SEC": "SEC", "Slnd": "Southland", "Sum": "Summit League",
     "SWAC": "SWAC", "WAC": "WAC", "WCC": "West Coast",
+    "PL": "Patriot League", "P12": "Pac-12", "UAC": "United Athletic", "ASUN": "ASUN",
 }
 
 
