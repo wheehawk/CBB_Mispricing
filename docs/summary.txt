@@ -1,87 +1,129 @@
-🏀 CBB SCREENER · Sat Dec 12
-7 plays · 1 with podcast lock · 1 conf home dogs
+🏀 CBB SCREENER · Sun Dec 13
+10 plays · 0 with podcast lock · 1 conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-🔥 TOP PLAYS — models + podcast lock
-────────────────────────
-★ 𝐒𝐚𝐦 𝐇𝐨𝐮𝐬𝐭𝐨𝐧 𝐒𝐭. +15.5
-   at Nevada · Sat 10:00 PM
-   Best +15.5 (-109) LowVig.ag
-   Torvik +11.4 (edge 4.1)
-   KenPom +11.0 (edge 4.5)
-   🎙 Podcast AGREES: 2/3 lock Sam Houston St.
-
-────────────────────────
-📊 OTHER PLAYS (6)
+📊 PLAYS (10)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐥𝐥𝐢𝐧𝐨𝐢𝐬 +32.5
+★ 𝐀𝐥𝐜𝐨𝐫𝐧 𝐒𝐭. +20.5
+   at Florida Gulf Coast · Sun 12:00 PM
+   Best +20.5 (-110) BetMGM
+   Torvik +17.5 (edge 3.0)
+   KenPom +13.0 (edge 7.5)
+
+★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐀&𝐌 +29
+   at Georgia · Sun 2:00 PM
+   Best +29.5 (-116) DraftKings
+   Torvik +22.3 (edge 6.5)
+   KenPom +21.0 (edge 7.8)
+
+★ 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +40
+   at West Virginia · Sun 3:00 PM
+   Best +40.5 (-115) Bovada
+   Torvik +34.5 (edge 5.5)
+   KenPom +34.0 (edge 6.0)
+
+★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +36.5
+   at Auburn · Sun 4:00 PM
+   Best +37 (-106) LowVig.ag
+   Torvik +27.6 (edge 8.9)
+   KenPom +29.0 (edge 7.5)
+
+★ 𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐥𝐥𝐢𝐧𝐨𝐢𝐬 +33
    at Iowa · Sun 6:00 PM
-   Best +32.5 (-103) BetRivers
-   Torvik +26.6 (edge 5.9)
-   KenPom +26.1 (edge 6.4)
+   Best +33.5 (-115) BetMGM
+   Torvik +26.7 (edge 6.3)
+   KenPom +27.0 (edge 6.0)
 
-𝐒𝐨𝐮𝐭𝐡𝐞𝐚𝐬𝐭𝐞𝐫𝐧 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 +11.5
-   at Hawaii · Sat 11:59 PM
-   Best +12 (-115) Bovada
-   Torvik +9.3 (edge 2.2)
-   KenPom +7.0 (edge 4.5)
+★ 𝐍𝐨𝐫𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 +41.5
+   at Iowa St. · Sun 6:00 PM
+   Best +41.5 (-109) BetRivers
+   Torvik +36.0 (edge 5.5)
+   KenPom +35.0 (edge 6.5)
 
-𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 +28.5
-   at Virginia · Sun 12:00 PM
-   Best +28.5 (-101) LowVig.ag
-   Torvik +26.3 (edge 2.2)
-   KenPom +23.9 (edge 4.6)
+𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐊𝐞𝐧𝐭𝐮𝐜𝐤𝐲 PK
+   vs Lipscomb (home) · Sun 4:00 PM
+   Best +1.5 (-115) BetMGM
+   Torvik -3.1 (edge 3.1)
+   KenPom -2.0 (edge 2.0)
 
-𝐔𝐓 𝐀𝐫𝐥𝐢𝐧𝐠𝐭𝐨𝐧 +23
+𝐔𝐓 𝐀𝐫𝐥𝐢𝐧𝐠𝐭𝐨𝐧 +24
    at Arkansas · Sun 5:00 PM
-   Best +23.5 (-110) BetMGM
-   Torvik +21.1 (edge 2.2)
-   KenPom +20.4 (edge 2.9)
+   Best +24 (-106) LowVig.ag
+   Torvik +21.2 (edge 2.5)
+   KenPom +20.0 (edge 3.8)
 
-𝐒𝐚𝐜𝐫𝐚𝐦𝐞𝐧𝐭𝐨 𝐒𝐭. +4.5
+𝐒𝐚𝐜𝐫𝐚𝐦𝐞𝐧𝐭𝐨 𝐒𝐭. +4
    vs Pepperdine (home) · Sun 5:00 PM
-   Best +4.5 (-101) LowVig.ag
-   Torvik -0.2 (edge 4.7)
-   KenPom +1.8 (edge 2.7)
+   Best +4.5 (-110) MyBookie.ag
+   Torvik +0.0 (edge 4.0)
+   KenPom +2.0 (edge 2.0)
 
-𝐖𝐚𝐬𝐡𝐢𝐧𝐠𝐭𝐨𝐧 +9
+𝐖𝐚𝐬𝐡𝐢𝐧𝐠𝐭𝐨𝐧 +9.5
    vs UCLA (home) · Sun 8:00 PM
-   Best +9.5 (-115) DraftKings
-   Torvik +6.0 (edge 3.2)
-   KenPom +7.5 (edge 1.7)
-
-────────────────────────
-🎙 PODCAST LOCKS (2)
-────────────────────────
-3/3 lock: Santa Clara +3.5
-   Sat 11:59 PM · models: Torvik +1.4, KenPom +1.5
-
-2/3 lock: Sam Houston St. +15.5
-   Sat 10:00 PM · ✅ models agree
+   Best +9.5 (-110) MyBookie.ag
+   Torvik +6.0 (edge 3.5)
+   KenPom +8.0 (edge 1.5)
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (1)
 ────────────────────────
 UCLA at Washington (Big Ten)
-   Sun 8:00 PM · Washington +9
-   ML: UCLA -438 / Washington +340
+   Sun 8:00 PM · Washington +9.5
+   ML: UCLA -430 / Washington +334
 
 ────────────────────────
 📈 RESULTS
 ────────────────────────
-Season: 312-293 · -9.39u
-Since 11/15/2026: 251-220-3 (53%) · +8.16u
-GAS games since 11/17/2026: 47-36 (57%) · +6.72u
-   3/3 lock: 14-13 (52%) · -0.27u
+Season: 332-315 · -13.21u
+Since 11/15/2026: 271-242-4 (53%) · +4.34u
+GAS games since 11/17/2026: 51-43 (54%) · +3.36u
+   3/3 lock: 17-14 (55%) · +1.45u
    2/2 agree: 14-8 (64%) · +4.73u
-   2/3 lock: 19-15 (56%) · +2.27u
-Yesterday: 2-4 · -2.18u
-❌ Columbia -9.5 (82-88)
-❌ Western Illinois +12.5 (70-56)
-✅ North Carolina Central +18.5 (67-85) · 🎙 3/3 lock
-❌ Memphis -1.5 (84-78) · 🎙 2/3 lock
-✅ Purdue +2.5 (63-90)
-❌ Prairie View A&M +18.5 (66-87)
+   2/3 lock: 20-21 (49%) · -2.82u
+Yesterday: 20-22 · -3.82u
+✅ Villanova -3.5 (52-60)
+✅ North Carolina +1.5 (79-71) · 🎙 vs 3/3 lock
+✅ Georgia Tech +23.5 (77-92)
+✅ Old Dominion +11 (70-79) · 🎙 3/3 lock
+❌ Maine +6.5 (75-49)
+✅ Gardner Webb +8 (75-71)
+❌ New Hampshire +2 (87-75)
+❌ Miami OH +9.5 (69-92) · 🎙 2/3 lock
+✅ Tarleton St. -7.5 (58-66) · 🎙 3/3 lock
+❌ Penn St. +30 (63-115) · 🎙 2/3 lock
+➖ Merrimack +28 (55-83)
+✅ Louisiana Monroe +30.5 (58-85)
+❌ West Georgia +42.5 (59-109)
+❌ Arkansas Pine Bluff +12.5 (47-68)
+❌ Chicago St. +15 (57-87)
+✅ Texas A&M -4.5 (90-95)
+❌ UNLV -5.5 (72-66)
+❌ North Carolina A&T +11.5 (76-91)
+❌ Stephen F. Austin +2 (61-64) · 🎙 2/3 lock
+❌ Cal St. Fullerton +22.5 (57-98)
+❌ Fresno St. -2.5 (64-52)
+✅ Northwestern +17.5 (74-90) · 🎙 2/3 lock
+✅ Jacksonville St. +1 (72-75) · 🎙 3/3 lock
+❌ Mercyhurst +25 (51-91)
+❌ Cal Poly -4 (61-60)
+✅ FIU +23.5 (73-92)
+✅ Saint Mary's +4.75 (91-92) · 🎙 vs 3/3 lock
+✅ Siena -10.75 (104-72) · 🎙 vs 3/3 lock
+✅ Presbyterian +3 (57-73)
+✅ Western Kentucky -7 (68-89) · 🎙 vs 2/3 lock
+✅ Canisius +21.5 (67-85)
+❌ Kansas +3.5 (77-84) · 🎙 2/3 lock
+✅ UC Santa Barbara -7.5 (51-60) · 🎙 vs 2/3 lock
+❌ Sam Houston St. +13.5 (64-79) · 🎙 2/3 lock
+❌ Southeastern Louisiana +11 (55-81)
+✅ Wagner +1.5 (51-62)
+❌ Butler +7.5 (67-97) · 🎙 vs 3/3 lock
+❌ Texas A&M Corpus Chris +17.25 (62-94)
+❌ Florida Atlantic +10.5 (82-71) · 🎙 2/3 lock
+✅ TCU -9.5 (53-69) · 🎙 vs 2/3 lock
+❌ Oklahoma St. -6.5 (75-79)
+✅ UNC Wilmington -6 (78-68)
+❌ Santa Clara +4.25 (83-65) · 🎙 3/3 lock
 
