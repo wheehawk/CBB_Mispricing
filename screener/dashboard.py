@@ -132,9 +132,11 @@ def text_summary(rows: list[dict], picks: list[dict], cfg: dict, now: dt.datetim
     pods = [r for r in rows if r.get("podcast")]
     dogs = sorted([r for r in rows if r.get("conf_home") and r.get("conf_home") == r.get("conf_away")
                    and not r.get("neutral") and r.get("spread") is not None and r["spread"] > 0], key=lambda r: r["start"])
+    nc_dogs = sorted([r for r in rows if not r.get("neutral") and r.get("spread") is not None and r["spread"] > 0
+                      and r not in dogs], key=lambda r: r["start"])
 
     out = [f"🏀 CBB SCREENER · {now.astimezone(tz).strftime('%a %b %-d')}",
-           f"{len(plays)} plays · {len(top)} with podcast lock · {len(dogs)} conf home dogs",
+           f"{len(plays)} plays · {len(top)} with podcast lock · {len(dogs)} conf home dogs · {len(nc_dogs)} non-conf home dogs",
            "Dashboard: https://wheehawk.github.io/CBB_Mispricing/", ""]
 
     def play_block(r):
@@ -187,6 +189,16 @@ def text_summary(rows: list[dict], picks: list[dict], cfg: dict, now: dt.datetim
                 f"   {tip(r)} · {r['torvik_home']} {sp(r['spread'])}",
                 f"   ML: {r['torvik_away']} {ml(r.get('ml_away'))} / {r['torvik_home']} {ml(r.get('ml_home'))}", ""]
     if not dogs:
+        out += ["None on today's slate.", ""]
+
+    out += [rule, f"🏠 NON-CONF HOME UNDERDOG ({len(nc_dogs)})", rule]
+    for r in nc_dogs:
+        ca, ch = r.get("conf_away"), r.get("conf_home")
+        confs = f" ({conf_name(ca)} at {conf_name(ch)})" if ca and ch else ""
+        out += [f"{r['torvik_away']} at {r['torvik_home']}{confs}",
+                f"   {tip(r)} · {r['torvik_home']} {sp(r['spread'])}",
+                f"   ML: {r['torvik_away']} {ml(r.get('ml_away'))} / {r['torvik_home']} {ml(r.get('ml_home'))}", ""]
+    if not nc_dogs:
         out += ["None on today's slate.", ""]
 
     graded = [p for p in picks if p["status"] in ("win", "loss", "push") and p["market"] in th.get("markets", ["spread"])]
