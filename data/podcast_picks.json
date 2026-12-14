@@ -16825,6 +16825,326 @@
       "episode_date": "2026-12-13",
       "skipped": "same picks as e-5833-b6c8-a259fd85bae0",
       "games": []
+    },
+    "d-5fc5-9b44-cf75cc3fe9ba": {
+      "title": "College Basketball Best Bets For December 13th - Spread & Moneyline Betting Picks | TCE Trims (Ep. 1317)",
+      "episode_date": "2026-12-13",
+      "skipped": "same picks as e-5833-b6c8-a259fd85bae0",
+      "games": []
+    },
+    "4-562d-a9ae-1e3e9d342891": {
+      "title": "College Basketball Picks For December 14th - NCAA Basketball Banter & Best Bets (Ep. 1318)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/13/college-basketball-picks-for-december-14th-ncaa-basketball-banter-best-bets-ep-1318/",
+      "episode_date": "2026-12-14",
+      "hosts": [
+        "Colby (moderator)",
+        "Moneyline Mac",
+        "Noah (Bieniek)"
+      ],
+      "processed_utc": "2026-12-14T11:22:54Z",
+      "games": [
+        {
+          "date": "2026-12-14",
+          "away": "Charleston",
+          "home": "Belmont",
+          "pick": "Belmont",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Moneyline Mac",
+            "Noah"
+          ],
+          "line": "+1.5",
+          "quote": "[0:55:05] 'Give me Belmont, lock it up' / [0:55:17] 'Locking up the Bruins too' / [0:56:15] 'Is this a triple? Yeah' (Noah best bet ML; Mac 'I love Belmont as a lock' [1:17:13])"
+        },
+        {
+          "date": "2026-12-14",
+          "away": "McNeese St.",
+          "home": "Santa Clara",
+          "pick": "Santa Clara",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Moneyline Mac",
+            "Noah"
+          ],
+          "line": "-4.5",
+          "quote": "[1:09:15] 'It's a lock... Give me Santa Clara' / [1:09:22] 'I'm on the Broncos here too' / [1:09:38] 'A trip[le]' (Mac best bet 'Lock Santa Clara laid the number'; Noah 'second favorite lock is Santa Clara minus four and a half')"
+        },
+        {
+          "date": "2026-12-14",
+          "away": "Northwestern St.",
+          "home": "Tennessee Martin",
+          "pick": "Northwestern St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Moneyline Mac"
+          ],
+          "line": "+9.5",
+          "quote": "[0:51:45] 'too many points. Lock it out. Northwestern State' / [0:52:03] 'Double lock. Northwestern State' (Noah: 'not going to bet it'; Colby best bet #1)"
+        },
+        {
+          "date": "2026-12-14",
+          "away": "Northern Colorado",
+          "home": "Stanford",
+          "pick": "Northern Colorado",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Moneyline Mac"
+          ],
+          "line": "+21.5",
+          "quote": "[1:11:10] 'I will lock up Northern Colorado plus 21 and a half' / [1:11:25] 'Yeah, lock' / [1:11:44] 'Double lock up Northern Colorado' (Noah: 'taking the Bears, no bet')"
+        },
+        {
+          "date": "2026-12-14",
+          "away": "Queens",
+          "home": "Sacred Heart",
+          "pick": "Sacred Heart",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Moneyline Mac"
+          ],
+          "line": "+6.5",
+          "quote": "[0:45:05] 'I'm all over Sacred Heart in the six and a half. Lock it up. Lock battle' / [0:46:06] 'Dundee and Mac ... on Sacred Heart, Bieniek on the Royals' (Colby best bet: Sacred Heart ML)"
+        },
+        {
+          "date": "2026-12-14",
+          "away": "Arizona St.",
+          "home": "Oregon St.",
+          "pick": "Arizona St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Moneyline Mac"
+          ],
+          "line": "+1.5",
+          "quote": "[1:13:18] 'So we're all taking Arizona State, huh?' / [1:13:29] 'Arizona State plus one and a half lock' / [1:17:04] Mac best bet 'Arizona State... going to win the game outright, we'll take plus one and a half' (Noah locked Oregon St.)"
+        },
+        {
+          "date": "2026-12-14",
+          "away": "Denver",
+          "home": "Utah Tech",
+          "pick": "Utah Tech",
+          "category": "2/3 lock",
+          "hosts": [
+            "Moneyline Mac",
+            "Noah"
+          ],
+          "line": "-2.5",
+          "quote": "[0:59:25] Colby: 'I want to lock battle against you two buffoons' (Denver) / [1:00:09] 'Give me Dixie State' / [1:01:22] 'Dundee on the Pios... Beanie and Mac on them Trailblazers' (speaker assignment inferred from garbled audio)"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Charleston at Belmont",
+          "host": "Colby",
+          "team": "Belmont",
+          "lock": true,
+          "quote": "[0:55:05] 'Give me Belmont, lock it up' / [0:55:17] 'Locking up the Bruins too' / [0:56:15] 'Is this a triple? Yeah' (Noah best bet ML; Mac 'I love Belmont as a lock' [1:17:13])"
+        },
+        {
+          "game": "Charleston at Belmont",
+          "host": "Moneyline Mac",
+          "team": "Belmont",
+          "lock": true,
+          "quote": "[0:55:05] 'Give me Belmont, lock it up' / [0:55:17] 'Locking up the Bruins too' / [0:56:15] 'Is this a triple? Yeah' (Noah best bet ML; Mac 'I love Belmont as a lock' [1:17:13])"
+        },
+        {
+          "game": "Charleston at Belmont",
+          "host": "Noah",
+          "team": "Belmont",
+          "lock": true,
+          "quote": "[0:55:05] 'Give me Belmont, lock it up' / [0:55:17] 'Locking up the Bruins too' / [0:56:15] 'Is this a triple? Yeah' (Noah best bet ML; Mac 'I love Belmont as a lock' [1:17:13])"
+        },
+        {
+          "game": "McNeese St. at Santa Clara",
+          "host": "Colby",
+          "team": "Santa Clara",
+          "lock": true,
+          "quote": "[1:09:15] 'It's a lock... Give me Santa Clara' / [1:09:22] 'I'm on the Broncos here too' / [1:09:38] 'A trip[le]' (Mac best bet 'Lock Santa Clara laid the number'; Noah 'second favorite lock is Santa Clara minus four and a half')"
+        },
+        {
+          "game": "McNeese St. at Santa Clara",
+          "host": "Moneyline Mac",
+          "team": "Santa Clara",
+          "lock": true,
+          "quote": "[1:09:15] 'It's a lock... Give me Santa Clara' / [1:09:22] 'I'm on the Broncos here too' / [1:09:38] 'A trip[le]' (Mac best bet 'Lock Santa Clara laid the number'; Noah 'second favorite lock is Santa Clara minus four and a half')"
+        },
+        {
+          "game": "McNeese St. at Santa Clara",
+          "host": "Noah",
+          "team": "Santa Clara",
+          "lock": true,
+          "quote": "[1:09:15] 'It's a lock... Give me Santa Clara' / [1:09:22] 'I'm on the Broncos here too' / [1:09:38] 'A trip[le]' (Mac best bet 'Lock Santa Clara laid the number'; Noah 'second favorite lock is Santa Clara minus four and a half')"
+        },
+        {
+          "game": "Northwestern St. at Tennessee Martin",
+          "host": "Colby",
+          "team": "Northwestern St.",
+          "lock": true,
+          "quote": "[0:51:45] 'too many points. Lock it out. Northwestern State' / [0:52:03] 'Double lock. Northwestern State' (Noah: 'not going to bet it'; Colby best bet #1)"
+        },
+        {
+          "game": "Northwestern St. at Tennessee Martin",
+          "host": "Moneyline Mac",
+          "team": "Northwestern St.",
+          "lock": true,
+          "quote": "[0:51:45] 'too many points. Lock it out. Northwestern State' / [0:52:03] 'Double lock. Northwestern State' (Noah: 'not going to bet it'; Colby best bet #1)"
+        },
+        {
+          "game": "Northern Colorado at Stanford",
+          "host": "Colby",
+          "team": "Northern Colorado",
+          "lock": true,
+          "quote": "[1:11:10] 'I will lock up Northern Colorado plus 21 and a half' / [1:11:25] 'Yeah, lock' / [1:11:44] 'Double lock up Northern Colorado' (Noah: 'taking the Bears, no bet')"
+        },
+        {
+          "game": "Northern Colorado at Stanford",
+          "host": "Moneyline Mac",
+          "team": "Northern Colorado",
+          "lock": true,
+          "quote": "[1:11:10] 'I will lock up Northern Colorado plus 21 and a half' / [1:11:25] 'Yeah, lock' / [1:11:44] 'Double lock up Northern Colorado' (Noah: 'taking the Bears, no bet')"
+        },
+        {
+          "game": "Queens at Sacred Heart",
+          "host": "Colby",
+          "team": "Sacred Heart",
+          "lock": true,
+          "quote": "[0:45:05] 'I'm all over Sacred Heart in the six and a half. Lock it up. Lock battle' / [0:46:06] 'Dundee and Mac ... on Sacred Heart, Bieniek on the Royals' (Colby best bet: Sacred Heart ML)"
+        },
+        {
+          "game": "Queens at Sacred Heart",
+          "host": "Moneyline Mac",
+          "team": "Sacred Heart",
+          "lock": true,
+          "quote": "[0:45:05] 'I'm all over Sacred Heart in the six and a half. Lock it up. Lock battle' / [0:46:06] 'Dundee and Mac ... on Sacred Heart, Bieniek on the Royals' (Colby best bet: Sacred Heart ML)"
+        },
+        {
+          "game": "Arizona St. at Oregon St.",
+          "host": "Colby",
+          "team": "Arizona St.",
+          "lock": true,
+          "quote": "[1:13:18] 'So we're all taking Arizona State, huh?' / [1:13:29] 'Arizona State plus one and a half lock' / [1:17:04] Mac best bet 'Arizona State... going to win the game outright, we'll take plus one and a half' (Noah locked Oregon St.)"
+        },
+        {
+          "game": "Arizona St. at Oregon St.",
+          "host": "Moneyline Mac",
+          "team": "Arizona St.",
+          "lock": true,
+          "quote": "[1:13:18] 'So we're all taking Arizona State, huh?' / [1:13:29] 'Arizona State plus one and a half lock' / [1:17:04] Mac best bet 'Arizona State... going to win the game outright, we'll take plus one and a half' (Noah locked Oregon St.)"
+        },
+        {
+          "game": "Denver at Utah Tech",
+          "host": "Moneyline Mac",
+          "team": "Utah Tech",
+          "lock": true,
+          "quote": "[0:59:25] Colby: 'I want to lock battle against you two buffoons' (Denver) / [1:00:09] 'Give me Dixie State' / [1:01:22] 'Dundee on the Pios... Beanie and Mac on them Trailblazers' (speaker assignment inferred from garbled audio)"
+        },
+        {
+          "game": "Denver at Utah Tech",
+          "host": "Noah",
+          "team": "Utah Tech",
+          "lock": true,
+          "quote": "[0:59:25] Colby: 'I want to lock battle against you two buffoons' (Denver) / [1:00:09] 'Give me Dixie State' / [1:01:22] 'Dundee on the Pios... Beanie and Mac on them Trailblazers' (speaker assignment inferred from garbled audio)"
+        },
+        {
+          "game": "Northwestern St. at Tennessee Martin",
+          "host": "Noah",
+          "team": "Tennessee Martin",
+          "lock": false,
+          "quote": "[0:51:49] 'Ultimately didn't get there and I'm not going to bet it with you guys' (no side)"
+        },
+        {
+          "game": "Northern Colorado at Stanford",
+          "host": "Noah",
+          "team": "Northern Colorado",
+          "lock": false,
+          "quote": "[1:11:27] 'I'm taking the Bears no bet'"
+        },
+        {
+          "game": "Queens at Sacred Heart",
+          "host": "Noah",
+          "team": "Queens",
+          "lock": true,
+          "quote": "[0:45:41] 'I'm going to bet the Royals' / [0:46:08] lock battle: Bieniek on the Royals with Queens"
+        },
+        {
+          "game": "Arizona St. at Oregon St.",
+          "host": "Noah",
+          "team": "Oregon St.",
+          "lock": true,
+          "quote": "[1:14:01] 'I'm locking up the bees' (Beavers); best bet #1 Oregon St."
+        },
+        {
+          "game": "Denver at Utah Tech",
+          "host": "Colby",
+          "team": "Denver",
+          "lock": true,
+          "quote": "[0:59:25] 'Denver is very kind to me... lock battle against you two buffoons'"
+        },
+        {
+          "game": "Towson at Howard",
+          "host": "Moneyline Mac",
+          "team": "Howard",
+          "lock": true,
+          "quote": "[0:53:56] 'I'll lock it... Give me Howard to win the game outright'"
+        },
+        {
+          "game": "Towson at Howard",
+          "host": "Colby",
+          "team": "Towson",
+          "lock": false,
+          "quote": "[0:53:05] 'I'm on Towson. Don't love it... No bet'"
+        },
+        {
+          "game": "Cal Baptist at UC Davis",
+          "host": "Noah",
+          "team": "Cal Baptist",
+          "lock": true,
+          "quote": "[1:18:46] best bet #3 'Cal Baptist plus three and a half against Davis'"
+        },
+        {
+          "game": "Cal Baptist at UC Davis",
+          "host": "Colby",
+          "team": "Cal Baptist",
+          "lock": false,
+          "quote": "[1:02:09] 'Baptist. Give me the three and a half' (no lock; ML 'yapper')"
+        },
+        {
+          "game": "Cal Baptist at UC Davis",
+          "host": "Moneyline Mac",
+          "team": "UC Davis",
+          "lock": false,
+          "quote": "[1:04:54] 'UC Davis wins by nine'"
+        },
+        {
+          "game": "Winthrop at Wyoming",
+          "host": "Colby",
+          "team": "Winthrop",
+          "lock": false,
+          "quote": "[0:58:24] 'I'll take the 21 and a half. Fuck it.' (no lock)"
+        },
+        {
+          "game": "Winthrop at Wyoming",
+          "host": "Noah",
+          "team": "Wyoming",
+          "lock": false,
+          "quote": "[0:59:12] 'Lock? No, I can't get there'"
+        },
+        {
+          "game": "Stetson at Cincinnati",
+          "host": "Noah",
+          "team": "Cincinnati",
+          "lock": false,
+          "quote": "[0:50:23] 'Cincinnati for me... 25 point win' (no lock)"
+        }
+      ],
+      "unmatched": [
+        "Troy (producer) also backed Northwestern St. +9.5 / ML and Northern Colorado; not counted as a host"
+      ]
     }
   }
 }
