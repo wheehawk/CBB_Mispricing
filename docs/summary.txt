@@ -1,23 +1,16 @@
 🏀 CBB SCREENER · Mon Dec 14
-5 plays · 2 with podcast lock · 0 conf home dogs · 3 non-conf home dogs
+4 plays · 1 with podcast lock · 0 conf home dogs · 3 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
 🔥 TOP PLAYS — models + podcast lock
 ────────────────────────
-★ 𝐁𝐞𝐥𝐦𝐨𝐧𝐭 +1
+★ 𝐁𝐞𝐥𝐦𝐨𝐧𝐭 +1.5
    vs Charleston (home) · Mon 7:30 PM
-   Best +1.5 (-120) BetMGM
-   Torvik -3.6 (edge 4.6)
-   KenPom -2.0 (edge 3.0)
+   Best +1.5 (-115) FanDuel
+   Torvik -3.6 (edge 5.1)
+   KenPom -2.0 (edge 3.5)
    🎙 Podcast AGREES: 3/3 lock Belmont
-
-𝐍𝐨𝐫𝐭𝐡𝐰𝐞𝐬𝐭𝐞𝐫𝐧 𝐒𝐭. +9.5
-   at Tennessee Martin · Mon 7:00 PM
-   Best +9.5 (-113) BetRivers
-   Torvik +7.4 (edge 2.1)
-   KenPom +8.0 (edge 1.5)
-   🎙 Podcast AGREES: 2/3 lock Northwestern St.
 
 ────────────────────────
 📊 OTHER PLAYS (3)
@@ -25,42 +18,42 @@ Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐇𝐨𝐰𝐚𝐫𝐝 +1.5
    vs Towson (home) · Mon 7:00 PM
-   Best +1.5 (-120) BetMGM
+   Best +1.5 (-115) Bovada
    Torvik -1.8 (edge 3.3)
    KenPom -2.0 (edge 3.5)
 
-𝐒𝐭𝐞𝐭𝐬𝐨𝐧 +30.5
+𝐒𝐭𝐞𝐭𝐬𝐨𝐧 +30
    at Cincinnati · Mon 7:00 PM
-   Best +30.5 (-110) FanDuel
-   Torvik +28.4 (edge 2.1)
-   KenPom +26.0 (edge 4.5)
+   Best +30.5 (-110) BetRivers
+   Torvik +28.4 (edge 1.6)
+   KenPom +26.0 (edge 4.0)
 
-𝐎𝐫𝐞𝐠𝐨𝐧 𝐒𝐭. -1.5
+𝐎𝐫𝐞𝐠𝐨𝐧 𝐒𝐭. -1
    vs Arizona St. (home) · Mon 10:00 PM
-   Best PK (-111) LowVig.ag
-   Torvik -3.5 (edge 2.0)
-   KenPom -3.0 (edge 1.5)
+   Best +1.5 (-130) Bovada
+   Torvik -3.5 (edge 2.5)
+   KenPom -3.0 (edge 2.0)
    🎙 Podcast OPPOSES: 2/3 lock Arizona St.
 
 ────────────────────────
 🎙 PODCAST LOCKS (6)
 ────────────────────────
-3/3 lock: Belmont +1
+3/3 lock: Belmont +1.5
    Mon 7:30 PM · ✅ models agree
 
-3/3 lock: Santa Clara -4.5
-   Mon 9:00 PM · models: Torvik -0.5, KenPom -1.5
+3/3 lock: Santa Clara -3.5
+   Mon 9:00 PM · models: Torvik +0.5, KenPom -0.5
 
-2/3 lock: Sacred Heart +5.5
-   Mon 11:00 AM · models: Torvik +0.3, KenPom -0.5
+2/3 lock: Sacred Heart +6.5
+   Mon 11:00 AM · models: Torvik +1.3, KenPom +0.5
 
-2/3 lock: Northwestern St. +9.5
-   Mon 7:00 PM · ✅ models agree
+2/3 lock: Northwestern St. +8.5
+   Mon 7:00 PM · models: Torvik +1.1, KenPom +0.5
 
 2/3 lock: Utah Tech -2
    Mon 9:00 PM · models: Torvik -1.0, KenPom -1.0
 
-2/3 lock: Arizona St. +1.5
+2/3 lock: Arizona St. +1
    Mon 10:00 PM · ❌ models on other side
 
 ────────────────────────
@@ -72,16 +65,16 @@ None on today's slate.
 🏠 NON-CONF HOME UNDERDOG (3)
 ────────────────────────
 Queens at Sacred Heart (ASUN at MAAC)
-   Mon 11:00 AM · Sacred Heart +5.5
-   ML: Queens -235 / Sacred Heart +195
+   Mon 11:00 AM · Sacred Heart +6.5
+   ML: Queens -290 / Sacred Heart +230
 
 Towson at Howard (CAA at MEAC)
    Mon 7:00 PM · Howard +1.5
-   ML: Towson -114 / Howard -105
+   ML: Towson -115 / Howard -105
 
 Charleston at Belmont (CAA at Missouri Valley)
-   Mon 7:30 PM · Belmont +1
-   ML: Charleston -115 / Belmont -106
+   Mon 7:30 PM · Belmont +1.5
+   ML: Charleston -112 / Belmont -108
 
 ────────────────────────
 📈 RESULTS
