@@ -8191,3 +8191,13 @@ run_utc,event_id,start_utc,away,home,neutral,spread,total,torvik_margin,torvik_t
 2026-12-14T10:39+00:00,72ba8af4650cc37abe168217149f248b,2026-12-15T02:00:00+00:00,Denver Pioneers,Utah Tech Trailblazers,0,-2.0,,1.03,138.17,1.0,145.0,FanMatch,9
 2026-12-14T10:39+00:00,8967de45fc89cfc8d5ee0ef7321f96b4,2026-12-15T02:00:00+00:00,McNeese Cowboys,Santa Clara Broncos,1,-4.5,,5.52,156.11,3.0,155.0,FanMatch,7
 2026-12-14T10:39+00:00,8fc026fa8e872d36f2492b3fd25d326c,2026-12-15T03:00:00+00:00,Arizona St Sun Devils,Oregon St Beavers,0,-1.0,,3.57,153.38,3.0,153.0,FanMatch,9
+2026-12-14T11:23+00:00,ade0901d6061c1bd87c96db1f08147af,2026-12-14T16:00:00+00:00,Queens University Royals,Sacred Heart Pioneers,0,5.5,,-5.23,168.22,-6.0,170.0,FanMatch,7
+2026-12-14T11:23+00:00,d31ae923e22244bddf001a7903c090ea,2026-12-15T00:00:00+00:00,Stetson Hatters,Cincinnati Bearcats,0,-30.5,,28.35,149.71,26.0,148.0,FanMatch,6
+2026-12-14T11:23+00:00,552f77d3391bce3b40165e8ae40f8220,2026-12-15T00:00:00+00:00,Towson Tigers,Howard Bison,0,1.5,,1.76,133.86,2.0,134.0,FanMatch,5
+2026-12-14T11:23+00:00,88205a7c65a254c1bbb2729cd125dc05,2026-12-15T00:00:00+00:00,Northwestern St Demons,Tenn-Martin Skyhawks,0,-9.5,,7.41,127.8,8.0,130.0,FanMatch,7
+2026-12-14T11:23+00:00,961eb66f4e44f40fb414036958624ee0,2026-12-15T00:30:00+00:00,Charleston Cougars,Belmont Bruins,0,1.0,,3.56,153.03,2.0,154.0,FanMatch,9
+2026-12-14T11:23+00:00,c92f2f1a5173a24390d2cd240f45db5f,2026-12-15T01:30:00+00:00,Winthrop Eagles,Wyoming Cowboys,0,-21.5,,22.78,159.26,20.0,160.0,FanMatch,7
+2026-12-14T11:23+00:00,89593ae8eeeffb9c47ef5f8b672514f8,2026-12-15T02:00:00+00:00,Cal Baptist Lancers,UC Davis Aggies,0,-3.0,,4.15,136.75,3.0,141.0,FanMatch,9
+2026-12-14T11:23+00:00,72ba8af4650cc37abe168217149f248b,2026-12-15T02:00:00+00:00,Denver Pioneers,Utah Tech Trailblazers,0,-2.0,,0.97,137.99,1.0,145.0,FanMatch,9
+2026-12-14T11:23+00:00,8967de45fc89cfc8d5ee0ef7321f96b4,2026-12-15T02:00:00+00:00,McNeese Cowboys,Santa Clara Broncos,1,-4.5,,3.99,153.85,3.0,155.0,FanMatch,7
+2026-12-14T11:23+00:00,8fc026fa8e872d36f2492b3fd25d326c,2026-12-15T03:00:00+00:00,Arizona St Sun Devils,Oregon St Beavers,0,-1.5,,3.54,153.31,3.0,153.0,FanMatch,9

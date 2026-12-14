@@ -1,6 +1,370 @@
 {
- "generated_utc": "2026-12-14T10:39+00:00",
+ "generated_utc": "2026-12-14T11:23+00:00",
  "max_games": 15,
  "omitted": 0,
- "games": []
+ "games": [
+  {
+   "id": "961eb66f4e44f40fb414036958624ee0",
+   "priority": [
+    0,
+    0
+   ],
+   "date": "2026-12-14",
+   "tip_et": "Mon Dec 14, 7:30 PM ET",
+   "away": "Charleston",
+   "home": "Belmont",
+   "neutral": false,
+   "venue": {
+    "name": "Curb Event Center Arena",
+    "city": "Nashville, TN",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Curb Event Center, Nashville, TN",
+   "pick": {
+    "team": "Belmont",
+    "team_bold": "\ud835\udc01\ud835\udc1e\ud835\udc25\ud835\udc26\ud835\udc28\ud835\udc27\ud835\udc2d",
+    "side": "home",
+    "market_line": 1.0,
+    "best": [
+     1.5,
+     -120,
+     "BetMGM"
+    ]
+   },
+   "models": {
+    "torvik_line": -3.6,
+    "torvik_edge": 4.6,
+    "kenpom_line": -2.0,
+    "kenpom_edge": 3.0,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 153.0,
+    "kenpom_total": 154.0,
+    "market_total": null,
+    "torvik_tempo": 70.6,
+    "kenpom_tempo": 71.0,
+    "kenpom_home_win_prob": 56.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "home",
+    "team": "Belmont",
+    "hosts": [
+     "Colby",
+     "Moneyline Mac",
+     "Noah"
+    ],
+    "line": "+1.5",
+    "label": "3/3 lock: Belmont"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Charleston",
+     "kenpom_url": "https://kenpom.com/team.php?team=Charleston",
+     "record": "7-4",
+     "coach": "John Groce",
+     "conf": "CAA",
+     "arena": "TD Arena, Charleston, SC",
+     "ratings": {
+      "AdjEM": 0.5272,
+      "RankAdjEM": 148,
+      "AdjOE": 110.078,
+      "RankAdjOE": 129,
+      "AdjDE": 109.551,
+      "RankAdjDE": 209,
+      "AdjTempo": 72.9311,
+      "RankAdjTempo": 20,
+      "SOS": -0.2772,
+      "RankSOS": 177,
+      "Luck": 0.0075
+     },
+     "four_factors": {
+      "eFG_Pct": 51.848,
+      "RankeFG_Pct": 159,
+      "TO_Pct": 16.9402,
+      "RankTO_Pct": 132,
+      "OR_Pct": 30.7958,
+      "RankOR_Pct": 212,
+      "FT_Rate": 41.2731,
+      "RankFT_Rate": 79,
+      "DeFG_Pct": 50.7561,
+      "RankDeFG_Pct": 173,
+      "DTO_Pct": 16.7708,
+      "RankDTO_Pct": 228,
+      "DOR_Pct": 35.9621,
+      "RankDOR_Pct": 301,
+      "DFT_Rate": 29.1115,
+      "RankDFT_Rate": 55
+     },
+     "shooting": {
+      "FG3Pct": 26.7016,
+      "RankFG3Pct": 348,
+      "FG2Pct": 59.4595,
+      "FTPct": 67.6617,
+      "F3GRate": 39.2197,
+      "RankF3GRate": 226,
+      "OppFG3Pct": 32.9949,
+      "RankOppFG3Pct": 188,
+      "BlockPct": 10.241,
+      "StlRate": 0.0881,
+      "ARate": 47.5771
+     },
+     "size": {
+      "AvgHgt": 77.3,
+      "AvgHgtRank": 207,
+      "HgtEff": 0.17,
+      "Exp": 1.7501,
+      "ExpRank": 103,
+      "Bench": 30.83,
+      "Continuity": 0.134
+     }
+    },
+    "home": {
+     "name": "Belmont",
+     "kenpom_url": "https://kenpom.com/team.php?team=Belmont",
+     "record": "7-4",
+     "coach": "Evan Bradds",
+     "conf": "MVC",
+     "arena": "Curb Event Center, Nashville, TN",
+     "ratings": {
+      "AdjEM": -1.0024,
+      "RankAdjEM": 164,
+      "AdjOE": 105.237,
+      "RankAdjOE": 217,
+      "AdjDE": 106.239,
+      "RankAdjDE": 135,
+      "AdjTempo": 67.0195,
+      "RankAdjTempo": 252,
+      "SOS": -1.3902,
+      "RankSOS": 205,
+      "Luck": 0.0715
+     },
+     "four_factors": {
+      "eFG_Pct": 54.7722,
+      "RankeFG_Pct": 66,
+      "TO_Pct": 21.9337,
+      "RankTO_Pct": 345,
+      "OR_Pct": 27.1375,
+      "RankOR_Pct": 301,
+      "FT_Rate": 36.8764,
+      "RankFT_Rate": 149,
+      "DeFG_Pct": 48.3395,
+      "RankDeFG_Pct": 96,
+      "DTO_Pct": 16.7826,
+      "RankDTO_Pct": 226,
+      "DOR_Pct": 31.9648,
+      "RankDOR_Pct": 187,
+      "DFT_Rate": 26.7528,
+      "RankDFT_Rate": 28
+     },
+     "shooting": {
+      "FG3Pct": 32.7586,
+      "RankFG3Pct": 193,
+      "FG2Pct": 58.1882,
+      "FTPct": 67.6471,
+      "F3GRate": 37.744,
+      "RankF3GRate": 255,
+      "OppFG3Pct": 29.7521,
+      "RankOppFG3Pct": 48,
+      "BlockPct": 7.6667,
+      "StlRate": 0.0881,
+      "ARate": 53.5714
+     },
+     "size": {
+      "AvgHgt": 77.48,
+      "AvgHgtRank": 171,
+      "HgtEff": 0.62,
+      "Exp": 0.8657,
+      "ExpRank": 292,
+      "Bench": 38.58,
+      "Continuity": 0.3812
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "88205a7c65a254c1bbb2729cd125dc05",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-14",
+   "tip_et": "Mon Dec 14, 7:00 PM ET",
+   "away": "Northwestern St.",
+   "home": "Tennessee Martin",
+   "neutral": false,
+   "venue": null,
+   "home_arena_kenpom": "Elam Center, Martin, TN",
+   "pick": {
+    "team": "Northwestern St.",
+    "team_bold": "\ud835\udc0d\ud835\udc28\ud835\udc2b\ud835\udc2d\ud835\udc21\ud835\udc30\ud835\udc1e\ud835\udc2c\ud835\udc2d\ud835\udc1e\ud835\udc2b\ud835\udc27 \ud835\udc12\ud835\udc2d.",
+    "side": "away",
+    "market_line": 9.5,
+    "best": [
+     9.5,
+     -113,
+     "BetRivers"
+    ]
+   },
+   "models": {
+    "torvik_line": 7.4,
+    "torvik_edge": 2.1,
+    "kenpom_line": 8.0,
+    "kenpom_edge": 1.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 127.8,
+    "kenpom_total": 130.0,
+    "market_total": null,
+    "torvik_tempo": 62.5,
+    "kenpom_tempo": 63.0,
+    "kenpom_home_win_prob": 77.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "Northwestern St.",
+    "hosts": [
+     "Colby",
+     "Moneyline Mac"
+    ],
+    "line": "+9.5",
+    "label": "2/3 lock: Northwestern St."
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Northwestern St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Northwestern+St.",
+     "record": "4-6",
+     "coach": "Rick Cabrera",
+     "conf": "Slnd",
+     "arena": "Prather Coliseum, Natchitoches, LA",
+     "ratings": {
+      "AdjEM": -9.66,
+      "RankAdjEM": 270,
+      "AdjOE": 99.7655,
+      "RankAdjOE": 305,
+      "AdjDE": 109.425,
+      "RankAdjDE": 207,
+      "AdjTempo": 64.1454,
+      "RankAdjTempo": 351,
+      "SOS": 7.4631,
+      "RankSOS": 46,
+      "Luck": -0.0051
+     },
+     "four_factors": {
+      "eFG_Pct": 46.1358,
+      "RankeFG_Pct": 305,
+      "TO_Pct": 17.9281,
+      "RankTO_Pct": 199,
+      "OR_Pct": 26.9231,
+      "RankOR_Pct": 307,
+      "FT_Rate": 45.4333,
+      "RankFT_Rate": 35,
+      "DeFG_Pct": 50.54,
+      "RankDeFG_Pct": 165,
+      "DTO_Pct": 16.4495,
+      "RankDTO_Pct": 242,
+      "DOR_Pct": 35.3535,
+      "RankDOR_Pct": 288,
+      "DFT_Rate": 43.6285,
+      "RankDFT_Rate": 317
+     },
+     "shooting": {
+      "FG3Pct": 32.0611,
+      "RankFG3Pct": 225,
+      "FG2Pct": 45.2703,
+      "FTPct": 64.9485,
+      "F3GRate": 30.6792,
+      "RankF3GRate": 356,
+      "OppFG3Pct": 31.1111,
+      "RankOppFG3Pct": 106,
+      "BlockPct": 7.4205,
+      "StlRate": 0.109,
+      "ARate": 50.5682
+     },
+     "size": {
+      "AvgHgt": 77.12,
+      "AvgHgtRank": 239,
+      "HgtEff": -1.27,
+      "Exp": 0.8933,
+      "ExpRank": 285,
+      "Bench": 33.72,
+      "Continuity": 0.1592
+     }
+    },
+    "home": {
+     "name": "Tennessee Martin",
+     "kenpom_url": "https://kenpom.com/team.php?team=Tennessee+Martin",
+     "record": "8-4",
+     "coach": "Jeremy Shulman",
+     "conf": "OVC",
+     "arena": "Elam Center, Martin, TN",
+     "ratings": {
+      "AdjEM": -0.3831,
+      "RankAdjEM": 158,
+      "AdjOE": 105.769,
+      "RankAdjOE": 204,
+      "AdjDE": 106.152,
+      "RankAdjDE": 133,
+      "AdjTempo": 66.1057,
+      "RankAdjTempo": 301,
+      "SOS": 0.2869,
+      "RankSOS": 162,
+      "Luck": -0.1403
+     },
+     "four_factors": {
+      "eFG_Pct": 53.2609,
+      "RankeFG_Pct": 113,
+      "TO_Pct": 21.0913,
+      "RankTO_Pct": 326,
+      "OR_Pct": 37.5405,
+      "RankOR_Pct": 43,
+      "FT_Rate": 48.6166,
+      "RankFT_Rate": 16,
+      "DeFG_Pct": 46.6912,
+      "RankDeFG_Pct": 53,
+      "DTO_Pct": 13.2797,
+      "RankDTO_Pct": 357,
+      "DOR_Pct": 27.5766,
+      "RankDOR_Pct": 50,
+      "DFT_Rate": 41.9118,
+      "RankDFT_Rate": 298
+     },
+     "shooting": {
+      "FG3Pct": 36.7647,
+      "RankFG3Pct": 56,
+      "FG2Pct": 51.9868,
+      "FTPct": 68.6992,
+      "F3GRate": 40.3162,
+      "RankF3GRate": 197,
+      "OppFG3Pct": 31.6602,
+      "RankOppFG3Pct": 128,
+      "BlockPct": 10.5263,
+      "StlRate": 0.0766,
+      "ARate": 54.3103
+     },
+     "size": {
+      "AvgHgt": 79.12,
+      "AvgHgtRank": 14,
+      "HgtEff": 1.31,
+      "Exp": 0.3332,
+      "ExpRank": 359,
+      "Bench": 39.04,
+      "Continuity": 0.1499
+     }
+    }
+   },
+   "players": null
+  }
+ ]
 }
