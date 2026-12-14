@@ -1,22 +1,40 @@
-🏀 CBB SCREENER · Sun Dec 13
-2 plays · 0 with podcast lock · 0 conf home dogs · 2 non-conf home dogs
+🏀 CBB SCREENER · Mon Dec 14
+5 plays · 0 with podcast lock · 0 conf home dogs · 3 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (2)
+📊 PLAYS (5)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
+★ 𝐇𝐨𝐰𝐚𝐫𝐝 +1.5
+   vs Towson (home) · Mon 7:00 PM
+   Best +1.5 (-120) BetMGM
+   Torvik -1.9 (edge 3.4)
+   KenPom -2.0 (edge 3.5)
+
+★ 𝐁𝐞𝐥𝐦𝐨𝐧𝐭 +1
+   vs Charleston (home) · Mon 7:30 PM
+   Best +1.5 (-120) BetMGM
+   Torvik -3.7 (edge 4.7)
+   KenPom -2.0 (edge 3.0)
+
 𝐒𝐭𝐞𝐭𝐬𝐨𝐧 +30.5
    at Cincinnati · Mon 7:00 PM
    Best +30.5 (-110) FanDuel
    Torvik +28.3 (edge 2.2)
    KenPom +26.0 (edge 4.5)
 
-𝐇𝐨𝐰𝐚𝐫𝐝 +0.5
-   vs Towson (home) · Mon 7:00 PM
-   Best +1.5 (-120) BetMGM
-   Torvik -1.9 (edge 2.4)
-   KenPom -1.0 (edge 1.5)
+𝐍𝐨𝐫𝐭𝐡𝐰𝐞𝐬𝐭𝐞𝐫𝐧 𝐒𝐭. +9.5
+   at Tennessee Martin · Mon 7:00 PM
+   Best +9.5 (-113) BetRivers
+   Torvik +7.4 (edge 2.1)
+   KenPom +8.0 (edge 1.5)
+
+𝐎𝐫𝐞𝐠𝐨𝐧 𝐒𝐭. -1
+   vs Arizona St. (home) · Mon 10:00 PM
+   Best PK (-111) LowVig.ag
+   Torvik -3.6 (edge 2.6)
+   KenPom -3.0 (edge 2.0)
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (0)
@@ -24,15 +42,19 @@ Both models 1.5+ off · ★ = both 3+
 None on today's slate.
 
 ────────────────────────
-🏠 NON-CONF HOME UNDERDOG (2)
+🏠 NON-CONF HOME UNDERDOG (3)
 ────────────────────────
 Queens at Sacred Heart (ASUN at MAAC)
    Mon 11:00 AM · Sacred Heart +5.5
-   ML: Queens -228 / Sacred Heart +188
+   ML: Queens -235 / Sacred Heart +195
 
 Towson at Howard (CAA at MEAC)
-   Mon 7:00 PM · Howard +0.5
-   ML: Towson -112 / Howard -108
+   Mon 7:00 PM · Howard +1.5
+   ML: Towson -114 / Howard -105
+
+Charleston at Belmont (CAA at Missouri Valley)
+   Mon 7:30 PM · Belmont +1
+   ML: Charleston -115 / Belmont -106
 
 ────────────────────────
 📈 RESULTS
@@ -43,50 +65,7 @@ GAS games since 11/17/2026: 51-43 (54%) · +3.36u
    3/3 lock: 17-14 (55%) · +1.45u
    2/2 agree: 14-8 (64%) · +4.73u
    2/3 lock: 20-21 (49%) · -2.82u
-Yesterday: 20-22 · -3.82u
-✅ Villanova -3.5 (52-60)
-✅ North Carolina +1.5 (79-71) · 🎙 vs 3/3 lock
-✅ Georgia Tech +23.5 (77-92)
-✅ Old Dominion +11 (70-79) · 🎙 3/3 lock
-❌ Maine +6.5 (75-49)
-✅ Gardner Webb +8 (75-71)
-❌ New Hampshire +2 (87-75)
-❌ Miami OH +9.5 (69-92) · 🎙 2/3 lock
-✅ Tarleton St. -7.5 (58-66) · 🎙 3/3 lock
-❌ Penn St. +30 (63-115) · 🎙 2/3 lock
-➖ Merrimack +28 (55-83)
-✅ Louisiana Monroe +30.5 (58-85)
-❌ West Georgia +42.5 (59-109)
-❌ Arkansas Pine Bluff +12.5 (47-68)
-❌ Chicago St. +15 (57-87)
-✅ Texas A&M -4.5 (90-95)
-❌ UNLV -5.5 (72-66)
-❌ North Carolina A&T +11.5 (76-91)
-❌ Stephen F. Austin +2 (61-64) · 🎙 2/3 lock
-❌ Cal St. Fullerton +22.5 (57-98)
-❌ Fresno St. -2.5 (64-52)
-✅ Northwestern +17.5 (74-90) · 🎙 2/3 lock
-✅ Jacksonville St. +1 (72-75) · 🎙 3/3 lock
-❌ Mercyhurst +25 (51-91)
-❌ Cal Poly -4 (61-60)
-✅ FIU +23.5 (73-92)
-✅ Saint Mary's +4.75 (91-92) · 🎙 vs 3/3 lock
-✅ Siena -10.75 (104-72) · 🎙 vs 3/3 lock
-✅ Presbyterian +3 (57-73)
-✅ Western Kentucky -7 (68-89) · 🎙 vs 2/3 lock
-✅ Canisius +21.5 (67-85)
-❌ Kansas +3.5 (77-84) · 🎙 2/3 lock
-✅ UC Santa Barbara -7.5 (51-60) · 🎙 vs 2/3 lock
-❌ Sam Houston St. +13.5 (64-79) · 🎙 2/3 lock
-❌ Southeastern Louisiana +11 (55-81)
-✅ Wagner +1.5 (51-62)
-❌ Butler +7.5 (67-97) · 🎙 vs 3/3 lock
-❌ Texas A&M Corpus Chris +17.25 (62-94)
-❌ Florida Atlantic +10.5 (82-71) · 🎙 2/3 lock
-✅ TCU -9.5 (53-69) · 🎙 vs 2/3 lock
-❌ Oklahoma St. -6.5 (75-79)
-✅ UNC Wilmington -6 (78-68)
-❌ Santa Clara +4.25 (83-65) · 🎙 3/3 lock
 
 Notes:
+• WARNING: stored Torvik copy is 19 hours old (the scheduled refresh may have failed); projections may be stale.
 • Unmatched game: N Colorado Bears at Stanford Cardinal (add to data/aliases.json if needed)
