@@ -1,50 +1,44 @@
 🏀 CBB SCREENER · Tue Dec 15
-16 plays · 3 with podcast lock · 1 conf home dogs · 3 non-conf home dogs
+14 plays · 3 with podcast lock · 1 conf home dogs · 2 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
 🔥 TOP PLAYS — models + podcast lock
 ────────────────────────
-𝐌𝐨𝐧𝐦𝐨𝐮𝐭𝐡 +6.5
-   vs Siena (home) · Tue 5:00 PM
-   Best +6.5 (-110) FanDuel
-   Torvik +3.3 (edge 3.2)
-   KenPom +5.0 (edge 1.5)
-   🎙 Podcast AGREES: 2/3 lock Monmouth
+𝐘𝐨𝐮𝐧𝐠𝐬𝐭𝐨𝐰𝐧 𝐒𝐭. +27.5
+   at Mississippi · Tue 7:00 PM
+   Best +27.5 (-105) FanDuel
+   Torvik +26.0 (edge 1.5)
+   KenPom +25.0 (edge 2.5)
+   🎙 Podcast AGREES: 3/3 lock Youngstown St.
 
-𝐍𝐨𝐫𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 +31.5
-   at High Point · Tue 7:00 PM
-   Best +31.5 (-110) DraftKings
-   Torvik +29.8 (edge 1.7)
-   KenPom +28.0 (edge 3.5)
-   🎙 Podcast AGREES: 2/3 lock North Carolina Central
+𝐌𝐨𝐧𝐦𝐨𝐮𝐭𝐡 +7
+   vs Siena (home) · Tue 5:00 PM
+   Best +7.5 (-115) BetRivers
+   Torvik +3.3 (edge 3.7)
+   KenPom +5.0 (edge 2.0)
+   🎙 Podcast AGREES: 2/3 lock Monmouth
 
 𝐄𝐯𝐚𝐧𝐬𝐯𝐢𝐥𝐥𝐞 +3.5
    vs Drake (home) · Tue 8:00 PM
-   Best +3.5 (-106) LowVig.ag
+   Best +4 (-110) MyBookie.ag
    Torvik +0.7 (edge 2.8)
    KenPom -2.0 (edge 5.5)
    🎙 Podcast AGREES: 2/3 lock Evansville
 
 ────────────────────────
-📊 OTHER PLAYS (13)
+📊 OTHER PLAYS (11)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐂𝐚𝐦𝐩𝐛𝐞𝐥𝐥 +32.5
-   at Duke · Tue 7:00 PM
-   Best +32.5 (-108) DraftKings
-   Torvik +27.1 (edge 5.4)
-   KenPom +29.0 (edge 3.5)
-
 ★ 𝐃𝐞𝐥𝐚𝐰𝐚𝐫𝐞 𝐒𝐭. +42.5
    at Connecticut · Tue 7:00 PM
-   Best +43.5 (-118) BetMGM
+   Best +42.5 (-101) LowVig.ag
    Torvik +31.6 (edge 10.9)
    KenPom +33.0 (edge 9.5)
 
 ★ 𝐌𝐢𝐬𝐬𝐢𝐬𝐬𝐢𝐩𝐩𝐢 𝐕𝐚𝐥𝐥𝐞𝐲 𝐒𝐭. +32.5
    at Mississippi St. · Tue 7:30 PM
-   Best +32.5 (-104) FanDuel
+   Best +32.5 (-106) LowVig.ag
    Torvik +24.7 (edge 7.8)
    KenPom +27.0 (edge 5.5)
 
@@ -54,33 +48,27 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +15.0 (edge 7.5)
    KenPom +18.0 (edge 4.5)
 
-★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +24.5
+★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +23.5
    at Tulsa · Tue 8:00 PM
-   Best +24.5 (-110) Bovada
-   Torvik +19.7 (edge 4.8)
-   KenPom +18.0 (edge 6.5)
+   Best +24.5 (-120) BetRivers
+   Torvik +19.7 (edge 3.8)
+   KenPom +18.0 (edge 5.5)
 
-★ 𝐖𝐞𝐛𝐞𝐫 𝐒𝐭. +34
+★ 𝐖𝐞𝐛𝐞𝐫 𝐒𝐭. +34.5
    at BYU · Tue 9:00 PM
-   Best +34.5 (-107) BetRivers
-   Torvik +29.2 (edge 4.8)
-   KenPom +30.0 (edge 4.0)
+   Best +34.5 (-104) LowVig.ag
+   Torvik +29.2 (edge 5.3)
+   KenPom +30.0 (edge 4.5)
 
-𝐌𝐨𝐫𝐞𝐡𝐞𝐚𝐝 𝐒𝐭. +1.5
-   vs North Alabama (home) · Tue 5:00 PM
-   Best +1.5 (-110) FanDuel
-   Torvik -2.1 (edge 3.6)
-   KenPom -1.0 (edge 2.5)
-
-𝐒𝐭𝐨𝐧𝐲 𝐁𝐫𝐨𝐨𝐤 +20
-   at Ohio St. · Tue 6:00 PM
-   Best +20.5 (-115) FanDuel
-   Torvik +18.2 (edge 1.8)
-   KenPom +16.0 (edge 4.0)
+𝐂𝐚𝐦𝐩𝐛𝐞𝐥𝐥 +31
+   at Duke · Tue 7:00 PM
+   Best +31.5 (-104) FanDuel
+   Torvik +27.1 (edge 4.2)
+   KenPom +29.0 (edge 2.2)
 
 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 𝐂𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐜𝐮𝐭 +28.5
    at VCU · Tue 7:00 PM
-   Best +28.5 (-106) LowVig.ag
+   Best +29.5 (-115) DraftKings
    Torvik +25.5 (edge 3.0)
    KenPom +23.0 (edge 5.5)
 
@@ -90,22 +78,22 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +5.2 (edge 2.8)
    KenPom +4.0 (edge 4.0)
 
-𝐈𝐧𝐜𝐚𝐫𝐧𝐚𝐭𝐞 𝐖𝐨𝐫𝐝 +35
+𝐈𝐧𝐜𝐚𝐫𝐧𝐚𝐭𝐞 𝐖𝐨𝐫𝐝 +34.5
    at Texas Tech · Tue 7:30 PM
-   Best +35.5 (-110) FanDuel
-   Torvik +32.5 (edge 2.5)
-   KenPom +29.0 (edge 6.0)
+   Best +34.5 (-102) FanDuel
+   Torvik +32.5 (edge 2.0)
+   KenPom +29.0 (edge 5.5)
    🎙 Podcast OPPOSES: 2/3 lock Texas Tech
 
-𝐅𝐥𝐨𝐫𝐢𝐝𝐚 𝐀&𝐌 +40.5
+𝐅𝐥𝐨𝐫𝐢𝐝𝐚 𝐀&𝐌 +40
    at Saint Louis · Tue 8:00 PM
-   Best +41 (-106) LowVig.ag
-   Torvik +38.0 (edge 2.5)
-   KenPom +33.0 (edge 7.5)
+   Best +40.5 (-115) DraftKings
+   Torvik +38.0 (edge 2.0)
+   KenPom +33.0 (edge 7.0)
 
 𝐒𝐨𝐮𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 -3.5
    vs Clemson (home) · Tue 9:00 PM
-   Best -3 (-110) MyBookie.ag
+   Best -2.5 (-112) BetRivers
    Torvik -6.1 (edge 2.6)
    KenPom -6.0 (edge 2.5)
    🎙 Podcast OPPOSES: 2/3 lock Clemson
@@ -113,37 +101,37 @@ Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 🎙 PODCAST LOCKS (15)
 ────────────────────────
-3/3 lock: East Tennessee St. -7
-   Tue 7:00 PM · models: Torvik +0.6, KenPom -1.0
+3/3 lock: East Tennessee St. -7.5
+   Tue 7:00 PM · models: Torvik +0.1, KenPom -1.5
 
-3/3 lock: Youngstown St. +27
-   Tue 7:00 PM · models: Torvik +1.0, KenPom +2.0
+3/3 lock: Youngstown St. +27.5
+   Tue 7:00 PM · ✅ models agree
 
-3/3 lock: St. Thomas -5.5
-   Tue 8:00 PM · models: Torvik +4.4, KenPom -1.5
+3/3 lock: St. Thomas -6
+   Tue 8:00 PM · models: Torvik +3.9, KenPom -2.0
 
 3/3 lock: Nebraska Omaha +5.5
    Tue 8:45 PM · models: Torvik +0.7, KenPom -0.5
 
-2/3 lock: Monmouth +6.5
+2/3 lock: Monmouth +7
    Tue 5:00 PM · ✅ models agree
 
-2/3 lock: Pittsburgh -20.5
-   Tue 7:00 PM · models: Torvik -3.0, KenPom -0.5
+2/3 lock: Pittsburgh -20
+   Tue 7:00 PM · models: Torvik -2.8, KenPom -0.2
 
-2/3 lock: North Carolina Central +31.5
-   Tue 7:00 PM · ✅ models agree
+2/3 lock: North Carolina Central +31
+   Tue 7:00 PM · models: Torvik +1.2, KenPom +3.0
 
-2/3 lock: N.C. State -1
-   Tue 7:00 PM · models: Torvik -0.6, KenPom -0.0
+2/3 lock: N.C. State -1.5
+   Tue 7:00 PM · models: Torvik -1.1, KenPom -0.5
 
-2/3 lock: UNC Greensboro +22.5
-   Tue 7:00 PM · models: Torvik -1.4, KenPom +1.5
+2/3 lock: UNC Greensboro +20.5
+   Tue 7:00 PM · models: Torvik -3.4, KenPom -0.5
 
 2/3 lock: East Texas A&M +12.5
    Tue 7:30 PM · models: Torvik +0.8, KenPom +1.5
 
-2/3 lock: Texas Tech -35
+2/3 lock: Texas Tech -34.5
    Tue 7:30 PM · ❌ models on other side
 
 2/3 lock: Evansville +3.5
@@ -163,22 +151,18 @@ Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 Drake at Evansville (Missouri Valley)
    Tue 8:00 PM · Evansville +3.5
-   ML: Drake -160 / Evansville +138
+   ML: Drake -170 / Evansville +140
 
 ────────────────────────
-🏠 NON-CONF HOME UNDERDOG (3)
+🏠 NON-CONF HOME UNDERDOG (2)
 ────────────────────────
 Siena at Monmouth (MAAC at CAA)
-   Tue 5:00 PM · Monmouth +6.5
-   ML: Siena -264 / Monmouth +215
-
-North Alabama at Morehead St. (United Athletic at Ohio Valley)
-   Tue 5:00 PM · Morehead St. +1.5
-   ML: North Alabama -120 / Morehead St. +100
+   Tue 5:00 PM · Monmouth +7
+   ML: Siena -300 / Monmouth +237
 
 Sam Houston St. at Nebraska Omaha (Conference USA at Summit League)
    Tue 8:45 PM · Nebraska Omaha +5.5
-   ML: Sam Houston St. -220 / Nebraska Omaha +180
+   ML: Sam Houston St. -225 / Nebraska Omaha +185
 
 ────────────────────────
 📈 RESULTS
