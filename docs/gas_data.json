@@ -1,6 +1,562 @@
 {
- "generated_utc": "2026-12-15T08:30+00:00",
+ "generated_utc": "2026-12-15T11:19+00:00",
  "max_games": 15,
  "omitted": 0,
- "games": []
+ "games": [
+  {
+   "id": "abcca95d872c1534c7ab3c6b1812e3f3",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-15",
+   "tip_et": "Tue Dec 15, 5:00 PM ET",
+   "away": "Siena",
+   "home": "Monmouth",
+   "neutral": false,
+   "venue": {
+    "name": "Hackensack Meridian Athletic Center",
+    "city": "West Long Branch, NJ",
+    "neutral": false,
+    "tv": [
+     "FloSports"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "OceanFirst Bank Center, West Long Branch, NJ",
+   "pick": {
+    "team": "Monmouth",
+    "team_bold": "\ud835\udc0c\ud835\udc28\ud835\udc27\ud835\udc26\ud835\udc28\ud835\udc2e\ud835\udc2d\ud835\udc21",
+    "side": "home",
+    "market_line": 6.5,
+    "best": [
+     6.5,
+     -110,
+     "FanDuel"
+    ]
+   },
+   "models": {
+    "torvik_line": 3.3,
+    "torvik_edge": 3.2,
+    "kenpom_line": 5.0,
+    "kenpom_edge": 1.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 169.3,
+    "kenpom_total": 165.0,
+    "market_total": null,
+    "torvik_tempo": 79.6,
+    "kenpom_tempo": 77.0,
+    "kenpom_home_win_prob": 34.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "home",
+    "team": "Monmouth",
+    "hosts": [
+     "Colby",
+     "Moneyline Mac"
+    ],
+    "line": "+6.5",
+    "label": "2/3 lock: Monmouth"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Siena",
+     "kenpom_url": "https://kenpom.com/team.php?team=Siena",
+     "record": "9-3",
+     "coach": "Nevada Smith",
+     "conf": "MC",
+     "arena": "MVP Arena, Albany, NY",
+     "ratings": {
+      "AdjEM": 0.0241,
+      "RankAdjEM": 152,
+      "AdjOE": 112.07,
+      "RankAdjOE": 99,
+      "AdjDE": 112.046,
+      "RankAdjDE": 266,
+      "AdjTempo": 77.2076,
+      "RankAdjTempo": 1,
+      "SOS": -4.3214,
+      "RankSOS": 275,
+      "Luck": 0.1602
+     },
+     "four_factors": {
+      "eFG_Pct": 53.268,
+      "RankeFG_Pct": 114,
+      "TO_Pct": 15.2939,
+      "RankTO_Pct": 50,
+      "OR_Pct": 31.6484,
+      "RankOR_Pct": 187,
+      "FT_Rate": 44.0523,
+      "RankFT_Rate": 45,
+      "DeFG_Pct": 53.1439,
+      "RankDeFG_Pct": 266,
+      "DTO_Pct": 16.8124,
+      "RankDTO_Pct": 228,
+      "DOR_Pct": 32.9876,
+      "RankDOR_Pct": 221,
+      "DFT_Rate": 25.1511,
+      "RankDFT_Rate": 17
+     },
+     "shooting": {
+      "FG3Pct": 34.0764,
+      "RankFG3Pct": 148,
+      "FG2Pct": 54.7672,
+      "FTPct": 72.7003,
+      "F3GRate": 41.0458,
+      "RankF3GRate": 175,
+      "OppFG3Pct": 33.3333,
+      "RankOppFG3Pct": 198,
+      "BlockPct": 8.8496,
+      "StlRate": 0.1117,
+      "ARate": 59.6045
+     },
+     "size": {
+      "AvgHgt": 77.77,
+      "AvgHgtRank": 126,
+      "HgtEff": -0.77,
+      "Exp": 1.1739,
+      "ExpRank": 227,
+      "Bench": 19.7,
+      "Continuity": 0.1616
+     }
+    },
+    "home": {
+     "name": "Monmouth",
+     "kenpom_url": "https://kenpom.com/team.php?team=Monmouth",
+     "record": "1-10",
+     "coach": "King Rice",
+     "conf": "CAA",
+     "arena": "OceanFirst Bank Center, West Long Branch, NJ",
+     "ratings": {
+      "AdjEM": -9.6107,
+      "RankAdjEM": 268,
+      "AdjOE": 97.9883,
+      "RankAdjOE": 318,
+      "AdjDE": 107.599,
+      "RankAdjDE": 169,
+      "AdjTempo": 69.6867,
+      "RankAdjTempo": 101,
+      "SOS": 6.0739,
+      "RankSOS": 56,
+      "Luck": -0.0362
+     },
+     "four_factors": {
+      "eFG_Pct": 42.2901,
+      "RankeFG_Pct": 355,
+      "TO_Pct": 18.5872,
+      "RankTO_Pct": 238,
+      "OR_Pct": 29.6837,
+      "RankOR_Pct": 245,
+      "FT_Rate": 31.9084,
+      "RankFT_Rate": 258,
+      "DeFG_Pct": 50.6808,
+      "RankDeFG_Pct": 166,
+      "DTO_Pct": 16.1683,
+      "RankDTO_Pct": 261,
+      "DOR_Pct": 30.4233,
+      "RankDOR_Pct": 136,
+      "DFT_Rate": 38.1241,
+      "RankDFT_Rate": 237
+     },
+     "shooting": {
+      "FG3Pct": 23.5808,
+      "RankFG3Pct": 363,
+      "FG2Pct": 46.0094,
+      "FTPct": 72.2488,
+      "F3GRate": 34.9618,
+      "RankF3GRate": 312,
+      "OppFG3Pct": 26.9767,
+      "RankOppFG3Pct": 9,
+      "BlockPct": 7.8475,
+      "StlRate": 0.0853,
+      "ARate": 45.6
+     },
+     "size": {
+      "AvgHgt": 78.05,
+      "AvgHgtRank": 80,
+      "HgtEff": 0.52,
+      "Exp": 2.2974,
+      "ExpRank": 34,
+      "Bench": 35.18,
+      "Continuity": 0.2845
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "fd5f5cb6fa0d9816ef3d50647961fa74",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-15",
+   "tip_et": "Tue Dec 15, 7:00 PM ET",
+   "away": "North Carolina Central",
+   "home": "High Point",
+   "neutral": false,
+   "venue": {
+    "name": "Qubein Center",
+    "city": "High Point, NC",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Qubein Center, High Point, NC",
+   "pick": {
+    "team": "North Carolina Central",
+    "team_bold": "\ud835\udc0d\ud835\udc28\ud835\udc2b\ud835\udc2d\ud835\udc21 \ud835\udc02\ud835\udc1a\ud835\udc2b\ud835\udc28\ud835\udc25\ud835\udc22\ud835\udc27\ud835\udc1a \ud835\udc02\ud835\udc1e\ud835\udc27\ud835\udc2d\ud835\udc2b\ud835\udc1a\ud835\udc25",
+    "side": "away",
+    "market_line": 31.5,
+    "best": [
+     31.5,
+     -110,
+     "DraftKings"
+    ]
+   },
+   "models": {
+    "torvik_line": 29.8,
+    "torvik_edge": 1.7,
+    "kenpom_line": 28.0,
+    "kenpom_edge": 3.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 143.0,
+    "kenpom_total": 140.0,
+    "market_total": null,
+    "torvik_tempo": 68.5,
+    "kenpom_tempo": 68.0,
+    "kenpom_home_win_prob": 99.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "North Carolina Central",
+    "hosts": [
+     "Colby",
+     "Moneyline Mac"
+    ],
+    "line": "+31.5",
+    "label": "2/3 lock: North Carolina Central"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "North Carolina Central",
+     "kenpom_url": "https://kenpom.com/team.php?team=North+Carolina+Central",
+     "record": "3-10",
+     "coach": "LeVelle Moton",
+     "conf": "MEAC",
+     "arena": "McLendon-McDougald Gymnasium, Durham, NC",
+     "ratings": {
+      "AdjEM": -20.628,
+      "RankAdjEM": 357,
+      "AdjOE": 93.9113,
+      "RankAdjOE": 348,
+      "AdjDE": 114.539,
+      "RankAdjDE": 322,
+      "AdjTempo": 66.8866,
+      "RankAdjTempo": 259,
+      "SOS": 5.2,
+      "RankSOS": 59,
+      "Luck": -0.0996
+     },
+     "four_factors": {
+      "eFG_Pct": 43.8739,
+      "RankeFG_Pct": 338,
+      "TO_Pct": 20.1712,
+      "RankTO_Pct": 300,
+      "OR_Pct": 28.3333,
+      "RankOR_Pct": 284,
+      "FT_Rate": 31.5315,
+      "RankFT_Rate": 265,
+      "DeFG_Pct": 54.8841,
+      "RankDeFG_Pct": 308,
+      "DTO_Pct": 17.2265,
+      "RankDTO_Pct": 208,
+      "DOR_Pct": 36.3112,
+      "RankDOR_Pct": 305,
+      "DFT_Rate": 31.457,
+      "RankDFT_Rate": 98
+     },
+     "shooting": {
+      "FG3Pct": 29.2517,
+      "RankFG3Pct": 306,
+      "FG2Pct": 43.8725,
+      "FTPct": 69.1429,
+      "F3GRate": 26.4865,
+      "RankF3GRate": 365,
+      "OppFG3Pct": 34.7656,
+      "RankOppFG3Pct": 259,
+      "BlockPct": 12.069,
+      "StlRate": 0.1016,
+      "ARate": 48.1982
+     },
+     "size": {
+      "AvgHgt": 78.37,
+      "AvgHgtRank": 47,
+      "HgtEff": 1.29,
+      "Exp": 0.5428,
+      "ExpRank": 347,
+      "Bench": 34.69,
+      "Continuity": 0.0295
+     }
+    },
+    "home": {
+     "name": "High Point",
+     "kenpom_url": "https://kenpom.com/team.php?team=High+Point",
+     "record": "12-0",
+     "coach": "Flynn Clayman",
+     "conf": "BSth",
+     "arena": "Qubein Center, High Point, NC",
+     "ratings": {
+      "AdjEM": 17.0235,
+      "RankAdjEM": 50,
+      "AdjOE": 114.768,
+      "RankAdjOE": 71,
+      "AdjDE": 97.7449,
+      "RankAdjDE": 38,
+      "AdjTempo": 69.3199,
+      "RankAdjTempo": 114,
+      "SOS": -5.3079,
+      "RankSOS": 303,
+      "Luck": 0.0337
+     },
+     "four_factors": {
+      "eFG_Pct": 53.4127,
+      "RankeFG_Pct": 105,
+      "TO_Pct": 18.2238,
+      "RankTO_Pct": 216,
+      "OR_Pct": 36.5169,
+      "RankOR_Pct": 59,
+      "FT_Rate": 41.746,
+      "RankFT_Rate": 74,
+      "DeFG_Pct": 46.1028,
+      "RankDeFG_Pct": 44,
+      "DTO_Pct": 22.8458,
+      "RankDTO_Pct": 21,
+      "DOR_Pct": 29.6482,
+      "RankDOR_Pct": 114,
+      "DFT_Rate": 32.67,
+      "RankDFT_Rate": 123
+     },
+     "shooting": {
+      "FG3Pct": 30.131,
+      "RankFG3Pct": 286,
+      "FG2Pct": 58.1047,
+      "FTPct": 75.6654,
+      "F3GRate": 36.3492,
+      "RankF3GRate": 280,
+      "OppFG3Pct": 29.3706,
+      "RankOppFG3Pct": 43,
+      "BlockPct": 12.6183,
+      "StlRate": 0.1492,
+      "ARate": 48.6755
+     },
+     "size": {
+      "AvgHgt": 77.66,
+      "AvgHgtRank": 145,
+      "HgtEff": -1.12,
+      "Exp": 2.0884,
+      "ExpRank": 56,
+      "Bench": 35.8,
+      "Continuity": 0.2595
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "4093bbec3321c59e85d15d1ed16da3f6",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-15",
+   "tip_et": "Tue Dec 15, 8:00 PM ET",
+   "away": "Drake",
+   "home": "Evansville",
+   "neutral": false,
+   "venue": {
+    "name": "Ford Center",
+    "city": "Evansville, IN",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Ford Center, Evansville, IN",
+   "pick": {
+    "team": "Evansville",
+    "team_bold": "\ud835\udc04\ud835\udc2f\ud835\udc1a\ud835\udc27\ud835\udc2c\ud835\udc2f\ud835\udc22\ud835\udc25\ud835\udc25\ud835\udc1e",
+    "side": "home",
+    "market_line": 3.5,
+    "best": [
+     3.5,
+     -106,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": 0.7,
+    "torvik_edge": 2.8,
+    "kenpom_line": -2.0,
+    "kenpom_edge": 5.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 141.8,
+    "kenpom_total": 144.0,
+    "market_total": null,
+    "torvik_tempo": 65.2,
+    "kenpom_tempo": 66.0,
+    "kenpom_home_win_prob": 56.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "home",
+    "team": "Evansville",
+    "hosts": [
+     "Colby",
+     "Noah"
+    ],
+    "line": "+3.5",
+    "label": "2/3 lock: Evansville"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Drake",
+     "kenpom_url": "https://kenpom.com/team.php?team=Drake",
+     "record": "6-5",
+     "coach": "Eric Henderson",
+     "conf": "MVC",
+     "arena": "Knapp Center, Des Moines, IA",
+     "ratings": {
+      "AdjEM": -1.202,
+      "RankAdjEM": 167,
+      "AdjOE": 107.517,
+      "RankAdjOE": 170,
+      "AdjDE": 108.719,
+      "RankAdjDE": 189,
+      "AdjTempo": 66.3103,
+      "RankAdjTempo": 287,
+      "SOS": -5.4664,
+      "RankSOS": 306,
+      "Luck": -0.0476
+     },
+     "four_factors": {
+      "eFG_Pct": 51.8486,
+      "RankeFG_Pct": 159,
+      "TO_Pct": 18.4222,
+      "RankTO_Pct": 228,
+      "OR_Pct": 33.9943,
+      "RankOR_Pct": 122,
+      "FT_Rate": 38.0282,
+      "RankFT_Rate": 129,
+      "DeFG_Pct": 54.4677,
+      "RankDeFG_Pct": 298,
+      "DTO_Pct": 19.9079,
+      "RankDTO_Pct": 71,
+      "DOR_Pct": 28.5266,
+      "RankDOR_Pct": 78,
+      "DFT_Rate": 41.0646,
+      "RankDFT_Rate": 288
+     },
+     "shooting": {
+      "FG3Pct": 37.7593,
+      "RankFG3Pct": 36,
+      "FG2Pct": 48.318,
+      "FTPct": 68.9815,
+      "F3GRate": 42.4296,
+      "RankF3GRate": 143,
+      "OppFG3Pct": 36.0731,
+      "RankOppFG3Pct": 299,
+      "BlockPct": 6.5147,
+      "StlRate": 0.1233,
+      "ARate": 57.4297
+     },
+     "size": {
+      "AvgHgt": 76.11,
+      "AvgHgtRank": 351,
+      "HgtEff": -1.22,
+      "Exp": 1.479,
+      "ExpRank": 159,
+      "Bench": 28.66,
+      "Continuity": 0.3988
+     }
+    },
+    "home": {
+     "name": "Evansville",
+     "kenpom_url": "https://kenpom.com/team.php?team=Evansville",
+     "record": "7-4",
+     "coach": "David Ragland",
+     "conf": "MVC",
+     "arena": "Ford Center, Evansville, IN",
+     "ratings": {
+      "AdjEM": -4.2985,
+      "RankAdjEM": 197,
+      "AdjOE": 105.346,
+      "RankAdjOE": 213,
+      "AdjDE": 109.644,
+      "RankAdjDE": 209,
+      "AdjTempo": 67.8749,
+      "RankAdjTempo": 200,
+      "SOS": -2.0076,
+      "RankSOS": 223,
+      "Luck": 0.0586
+     },
+     "four_factors": {
+      "eFG_Pct": 52.994,
+      "RankeFG_Pct": 124,
+      "TO_Pct": 18.67,
+      "RankTO_Pct": 240,
+      "OR_Pct": 28.9308,
+      "RankOR_Pct": 266,
+      "FT_Rate": 40.7186,
+      "RankFT_Rate": 85,
+      "DeFG_Pct": 52.552,
+      "RankDeFG_Pct": 246,
+      "DTO_Pct": 16.5955,
+      "RankDTO_Pct": 239,
+      "DOR_Pct": 27.9874,
+      "RankDOR_Pct": 66,
+      "DFT_Rate": 34.4045,
+      "RankDFT_Rate": 158
+     },
+     "shooting": {
+      "FG3Pct": 36.5546,
+      "RankFG3Pct": 61,
+      "FG2Pct": 51.3308,
+      "FTPct": 69.1176,
+      "F3GRate": 47.505,
+      "RankF3GRate": 44,
+      "OppFG3Pct": 33.8983,
+      "RankOppFG3Pct": 225,
+      "BlockPct": 8.8737,
+      "StlRate": 0.0814,
+      "ARate": 63.0631
+     },
+     "size": {
+      "AvgHgt": 78.16,
+      "AvgHgtRank": 62,
+      "HgtEff": -0.03,
+      "Exp": 0.792,
+      "ExpRank": 315,
+      "Bench": 22.29,
+      "Continuity": 0.2351
+     }
+    }
+   },
+   "players": null
+  }
+ ]
 }
