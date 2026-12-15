@@ -14,7 +14,7 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 𝐌𝐨𝐧𝐦𝐨𝐮𝐭𝐡 +7
    vs Siena (home) · Tue 5:00 PM
-   Best +7.5 (-115) BetRivers
+   Best +7.5 (-114) DraftKings
    Torvik +3.3 (edge 3.7)
    KenPom +5.0 (edge 2.0)
    🎙 Podcast AGREES: 2/3 lock Monmouth
@@ -32,7 +32,7 @@ Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐃𝐞𝐥𝐚𝐰𝐚𝐫𝐞 𝐒𝐭. +42.5
    at Connecticut · Tue 7:00 PM
-   Best +42.5 (-101) LowVig.ag
+   Best +42.5 (-108) LowVig.ag
    Torvik +31.6 (edge 10.9)
    KenPom +33.0 (edge 9.5)
 
@@ -93,7 +93,7 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐒𝐨𝐮𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 -3.5
    vs Clemson (home) · Tue 9:00 PM
-   Best -2.5 (-112) BetRivers
+   Best -3.5 (-105) DraftKings
    Torvik -6.1 (edge 2.6)
    KenPom -6.0 (edge 2.5)
    🎙 Podcast OPPOSES: 2/3 lock Clemson
@@ -119,8 +119,8 @@ Both models 1.5+ off · ★ = both 3+
 2/3 lock: Pittsburgh -20
    Tue 7:00 PM · models: Torvik -2.8, KenPom -0.2
 
-2/3 lock: North Carolina Central +31
-   Tue 7:00 PM · models: Torvik +1.2, KenPom +3.0
+2/3 lock: North Carolina Central +30.5
+   Tue 7:00 PM · models: Torvik +0.7, KenPom +2.5
 
 2/3 lock: N.C. State -1.5
    Tue 7:00 PM · models: Torvik -1.1, KenPom -0.5
@@ -137,8 +137,8 @@ Both models 1.5+ off · ★ = both 3+
 2/3 lock: Evansville +3.5
    Tue 8:00 PM · ✅ models agree
 
-2/3 lock: New Mexico St. -1
-   Tue 8:30 PM · models: Torvik +0.7, KenPom -0.0
+2/3 lock: New Mexico St. -1.5
+   Tue 8:30 PM · models: Torvik +0.2, KenPom -0.5
 
 2/3 lock: Clemson +3.5
    Tue 9:00 PM · ❌ models on other side
@@ -158,11 +158,11 @@ Drake at Evansville (Missouri Valley)
 ────────────────────────
 Siena at Monmouth (MAAC at CAA)
    Tue 5:00 PM · Monmouth +7
-   ML: Siena -300 / Monmouth +237
+   ML: Siena -300 / Monmouth +240
 
 Sam Houston St. at Nebraska Omaha (Conference USA at Summit League)
    Tue 8:45 PM · Nebraska Omaha +5.5
-   ML: Sam Houston St. -225 / Nebraska Omaha +185
+   ML: Sam Houston St. -234 / Nebraska Omaha +188
 
 ────────────────────────
 📈 RESULTS

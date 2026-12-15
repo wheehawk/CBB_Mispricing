@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T15:57+00:00",
+ "generated_utc": "2026-12-15T16:43+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -217,8 +217,8 @@
     "market_line": 7.0,
     "best": [
      7.5,
-     -115,
-     "BetRivers"
+     -114,
+     "DraftKings"
     ]
    },
    "models": {
