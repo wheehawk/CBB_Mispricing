@@ -1,8 +1,380 @@
 {
- "generated_utc": "2026-12-16T11:25+00:00",
+ "generated_utc": "2026-12-16T15:58+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
+  {
+   "id": "bd1ff81ba9c728326c091d9a97660538",
+   "priority": [
+    0,
+    1
+   ],
+   "date": "2026-12-16",
+   "tip_et": "Wed Dec 16, 7:00 PM ET",
+   "away": "Alabama",
+   "home": "South Florida",
+   "neutral": false,
+   "venue": {
+    "name": "Yuengling Center",
+    "city": "Tampa, FL",
+    "neutral": false,
+    "tv": [
+     "ESPN2"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Yuengling Center, Tampa, FL",
+   "pick": {
+    "team": "South Florida",
+    "team_bold": "\ud835\udc12\ud835\udc28\ud835\udc2e\ud835\udc2d\ud835\udc21 \ud835\udc05\ud835\udc25\ud835\udc28\ud835\udc2b\ud835\udc22\ud835\udc1d\ud835\udc1a",
+    "side": "home",
+    "market_line": 7.5,
+    "best": [
+     8.0,
+     -106,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": 2.8,
+    "torvik_edge": 4.7,
+    "kenpom_line": 6.0,
+    "kenpom_edge": 1.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 174.2,
+    "kenpom_total": 174.0,
+    "market_total": null,
+    "torvik_tempo": 76.4,
+    "kenpom_tempo": 75.0,
+    "kenpom_home_win_prob": 30.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "home",
+    "team": "South Florida",
+    "hosts": [
+     "Moneyline Mac",
+     "Troy",
+     "Cannabis Capper"
+    ],
+    "line": "+7.5",
+    "label": "3/3 lock: South Florida"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Alabama",
+     "kenpom_url": "https://kenpom.com/team.php?team=Alabama",
+     "record": "7-4",
+     "coach": "Nate Oats",
+     "conf": "SEC",
+     "arena": "Coleman Coliseum, Tuscaloosa, AL",
+     "ratings": {
+      "AdjEM": 21.6048,
+      "RankAdjEM": 32,
+      "AdjOE": 122.952,
+      "RankAdjOE": 11,
+      "AdjDE": 101.347,
+      "RankAdjDE": 72,
+      "AdjTempo": 74.0574,
+      "RankAdjTempo": 11,
+      "SOS": 11.851,
+      "RankSOS": 17,
+      "Luck": 0.0075
+     },
+     "four_factors": {
+      "eFG_Pct": 53.4935,
+      "RankeFG_Pct": 103,
+      "TO_Pct": 17.1984,
+      "RankTO_Pct": 144,
+      "OR_Pct": 32.5472,
+      "RankOR_Pct": 160,
+      "FT_Rate": 46.2882,
+      "RankFT_Rate": 32,
+      "DeFG_Pct": 48.3871,
+      "RankDeFG_Pct": 96,
+      "DTO_Pct": 16.8426,
+      "RankDTO_Pct": 226,
+      "DOR_Pct": 36.4583,
+      "RankDOR_Pct": 308,
+      "DFT_Rate": 36.828,
+      "RankDFT_Rate": 208
+     },
+     "shooting": {
+      "FG3Pct": 34.8649,
+      "RankFG3Pct": 118,
+      "FG2Pct": 54.8896,
+      "FTPct": 77.3585,
+      "F3GRate": 53.8573,
+      "RankF3GRate": 3,
+      "OppFG3Pct": 34.1772,
+      "RankOppFG3Pct": 232,
+      "BlockPct": 14.7196,
+      "StlRate": 0.0961,
+      "ARate": 62.7063
+     },
+     "size": {
+      "AvgHgt": 78.76,
+      "AvgHgtRank": 28,
+      "HgtEff": 1.04,
+      "Exp": 1.5358,
+      "ExpRank": 148,
+      "Bench": 43.2,
+      "Continuity": 0.3345
+     }
+    },
+    "home": {
+     "name": "South Florida",
+     "kenpom_url": "https://kenpom.com/team.php?team=South+Florida",
+     "record": "8-3",
+     "coach": "Chris Mack",
+     "conf": "Amer",
+     "arena": "Yuengling Center, Tampa, FL",
+     "ratings": {
+      "AdjEM": 9.9794,
+      "RankAdjEM": 91,
+      "AdjOE": 116.35,
+      "RankAdjOE": 60,
+      "AdjDE": 106.371,
+      "RankAdjDE": 136,
+      "AdjTempo": 70.5048,
+      "RankAdjTempo": 77,
+      "SOS": -3.3245,
+      "RankSOS": 256,
+      "Luck": -0.0342
+     },
+     "four_factors": {
+      "eFG_Pct": 54,
+      "RankeFG_Pct": 89,
+      "TO_Pct": 15.9681,
+      "RankTO_Pct": 77,
+      "OR_Pct": 34.2037,
+      "RankOR_Pct": 114,
+      "FT_Rate": 39.8519,
+      "RankFT_Rate": 95,
+      "DeFG_Pct": 47.4227,
+      "RankDeFG_Pct": 67,
+      "DTO_Pct": 16.3453,
+      "RankDTO_Pct": 246,
+      "DOR_Pct": 30.5046,
+      "RankDOR_Pct": 137,
+      "DFT_Rate": 35.9352,
+      "RankDFT_Rate": 189
+     },
+     "shooting": {
+      "FG3Pct": 35.7143,
+      "RankFG3Pct": 91,
+      "FG2Pct": 54.2787,
+      "FTPct": 77.6952,
+      "F3GRate": 39.4074,
+      "RankF3GRate": 221,
+      "OppFG3Pct": 31.5412,
+      "RankOppFG3Pct": 125,
+      "BlockPct": 9.75,
+      "StlRate": 0.0956,
+      "ARate": 52.6814
+     },
+     "size": {
+      "AvgHgt": 77.29,
+      "AvgHgtRank": 211,
+      "HgtEff": 0,
+      "Exp": 2.3527,
+      "ExpRank": 26,
+      "Bench": 24.86,
+      "Continuity": 0.1021
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "9e6564fc834a2f53a556cb914be354f3",
+   "priority": [
+    0,
+    1
+   ],
+   "date": "2026-12-16",
+   "tip_et": "Wed Dec 16, 8:00 PM ET",
+   "away": "Louisiana Monroe",
+   "home": "Louisiana",
+   "neutral": false,
+   "venue": {
+    "name": "Cajundome",
+    "city": "Lafayette, LA",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Cajundome, Lafayette, LA",
+   "pick": {
+    "team": "Louisiana Monroe",
+    "team_bold": "\ud835\udc0b\ud835\udc28\ud835\udc2e\ud835\udc22\ud835\udc2c\ud835\udc22\ud835\udc1a\ud835\udc27\ud835\udc1a \ud835\udc0c\ud835\udc28\ud835\udc27\ud835\udc2b\ud835\udc28\ud835\udc1e",
+    "side": "away",
+    "market_line": 9.5,
+    "best": [
+     9.5,
+     -105,
+     "Bovada"
+    ]
+   },
+   "models": {
+    "torvik_line": 5.9,
+    "torvik_edge": 3.6,
+    "kenpom_line": 8.0,
+    "kenpom_edge": 1.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 133.0,
+    "kenpom_total": 136.0,
+    "market_total": null,
+    "torvik_tempo": 64.7,
+    "kenpom_tempo": 65.0,
+    "kenpom_home_win_prob": 75.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "away",
+    "team": "Louisiana Monroe",
+    "hosts": [
+     "Moneyline Mac",
+     "Troy",
+     "Cannabis Capper"
+    ],
+    "line": "+9.5",
+    "label": "3/3 lock: Louisiana Monroe"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Louisiana Monroe",
+     "kenpom_url": "https://kenpom.com/team.php?team=Louisiana+Monroe",
+     "record": "2-11",
+     "coach": "Ryan Cross",
+     "conf": "SB",
+     "arena": "Fant-Ewing Coliseum, Monroe, LA",
+     "ratings": {
+      "AdjEM": -16.5139,
+      "RankAdjEM": 334,
+      "AdjOE": 100.657,
+      "RankAdjOE": 289,
+      "AdjDE": 117.171,
+      "RankAdjDE": 355,
+      "AdjTempo": 68.4728,
+      "RankAdjTempo": 158,
+      "SOS": 11.9769,
+      "RankSOS": 16,
+      "Luck": -0.0485
+     },
+     "four_factors": {
+      "eFG_Pct": 47.7623,
+      "RankeFG_Pct": 267,
+      "TO_Pct": 21.5603,
+      "RankTO_Pct": 339,
+      "OR_Pct": 29.9754,
+      "RankOR_Pct": 235,
+      "FT_Rate": 30.7099,
+      "RankFT_Rate": 278,
+      "DeFG_Pct": 56.0585,
+      "RankDeFG_Pct": 332,
+      "DTO_Pct": 15.1674,
+      "RankDTO_Pct": 306,
+      "DOR_Pct": 36.5854,
+      "RankDOR_Pct": 313,
+      "DFT_Rate": 33.4262,
+      "RankDFT_Rate": 140
+     },
+     "shooting": {
+      "FG3Pct": 32.3843,
+      "RankFG3Pct": 209,
+      "FG2Pct": 47.139,
+      "FTPct": 68.3417,
+      "F3GRate": 43.3642,
+      "RankF3GRate": 125,
+      "OppFG3Pct": 34.2776,
+      "RankOppFG3Pct": 240,
+      "BlockPct": 11.2329,
+      "StlRate": 0.094,
+      "ARate": 49.6212
+     },
+     "size": {
+      "AvgHgt": 76.33,
+      "AvgHgtRank": 341,
+      "HgtEff": -0.88,
+      "Exp": 0.5706,
+      "ExpRank": 342,
+      "Bench": 36.21,
+      "Continuity": 0
+     }
+    },
+    "home": {
+     "name": "Louisiana",
+     "kenpom_url": "https://kenpom.com/team.php?team=Louisiana",
+     "record": "3-7",
+     "coach": "Quannas White",
+     "conf": "SB",
+     "arena": "Cajundome, Lafayette, LA",
+     "ratings": {
+      "AdjEM": -8.4458,
+      "RankAdjEM": 252,
+      "AdjOE": 98.2911,
+      "RankAdjOE": 315,
+      "AdjDE": 106.737,
+      "RankAdjDE": 144,
+      "AdjTempo": 64.8363,
+      "RankAdjTempo": 340,
+      "SOS": 1.3941,
+      "RankSOS": 142,
+      "Luck": -0.0554
+     },
+     "four_factors": {
+      "eFG_Pct": 45.814,
+      "RankeFG_Pct": 310,
+      "TO_Pct": 23.6675,
+      "RankTO_Pct": 360,
+      "OR_Pct": 33.4532,
+      "RankOR_Pct": 136,
+      "FT_Rate": 35.3488,
+      "RankFT_Rate": 187,
+      "DeFG_Pct": 52.9024,
+      "RankDeFG_Pct": 264,
+      "DTO_Pct": 21.7741,
+      "RankDTO_Pct": 36,
+      "DOR_Pct": 34.7107,
+      "RankDOR_Pct": 268,
+      "DFT_Rate": 62.2691,
+      "RankDFT_Rate": 365
+     },
+     "shooting": {
+      "FG3Pct": 32.967,
+      "RankFG3Pct": 191,
+      "FG2Pct": 43.1452,
+      "FTPct": 63.1579,
+      "F3GRate": 42.3256,
+      "RankF3GRate": 146,
+      "OppFG3Pct": 37.1069,
+      "RankOppFG3Pct": 323,
+      "BlockPct": 11.3636,
+      "StlRate": 0.1231,
+      "ARate": 61.0778
+     },
+     "size": {
+      "AvgHgt": 76.92,
+      "AvgHgtRank": 273,
+      "HgtEff": 0.36,
+      "Exp": 1.5234,
+      "ExpRank": 150,
+      "Bench": 41.23,
+      "Continuity": 0.2677
+     }
+    }
+   },
+   "players": null
+  },
   {
    "id": "af8483d8a7159f73fddd74979251ea1a",
    "priority": [
@@ -31,8 +403,8 @@
     "market_line": 2.5,
     "best": [
      3.0,
-     -110,
-     "MyBookie.ag"
+     -105,
+     "Bovada"
     ]
    },
    "models": {
@@ -214,18 +586,18 @@
     "team": "Portland",
     "team_bold": "\ud835\udc0f\ud835\udc28\ud835\udc2b\ud835\udc2d\ud835\udc25\ud835\udc1a\ud835\udc27\ud835\udc1d",
     "side": "away",
-    "market_line": 11.5,
+    "market_line": 11.0,
     "best": [
      11.5,
-     -111,
-     "LowVig.ag"
+     -110,
+     "BetMGM"
     ]
    },
    "models": {
     "torvik_line": 8.5,
-    "torvik_edge": 3.0,
+    "torvik_edge": 2.5,
     "kenpom_line": 8.0,
-    "kenpom_edge": 3.5,
+    "kenpom_edge": 3.0,
     "kenpom_source": "FanMatch",
     "torvik_total": 143.5,
     "kenpom_total": 144.0,
@@ -400,18 +772,18 @@
     "team": "Southern",
     "team_bold": "\ud835\udc12\ud835\udc28\ud835\udc2e\ud835\udc2d\ud835\udc21\ud835\udc1e\ud835\udc2b\ud835\udc27",
     "side": "away",
-    "market_line": 29.5,
+    "market_line": 29.0,
     "best": [
      29.5,
-     -106,
-     "LowVig.ag"
+     -112,
+     "FanDuel"
     ]
    },
    "models": {
     "torvik_line": 26.5,
-    "torvik_edge": 3.0,
+    "torvik_edge": 2.5,
     "kenpom_line": 22.0,
-    "kenpom_edge": 7.5,
+    "kenpom_edge": 7.0,
     "kenpom_source": "FanMatch",
     "torvik_total": 157.0,
     "kenpom_total": 154.0,

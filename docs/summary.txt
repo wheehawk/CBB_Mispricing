@@ -1,82 +1,97 @@
 🏀 CBB SCREENER · Wed Dec 16
-19 plays · 3 with podcast lock · 4 conf home dogs · 2 non-conf home dogs
+20 plays · 5 with podcast lock · 4 conf home dogs · 2 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
 🔥 TOP PLAYS — models + podcast lock
 ────────────────────────
+𝐒𝐨𝐮𝐭𝐡 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 +7.5
+   vs Alabama (home) · Wed 7:00 PM
+   Best +8 (-106) LowVig.ag
+   Torvik +2.8 (edge 4.7)
+   KenPom +6.0 (edge 1.5)
+   🎙 Podcast AGREES: 3/3 lock South Florida
+
+𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 𝐌𝐨𝐧𝐫𝐨𝐞 +9.5
+   at Louisiana · Wed 8:00 PM
+   Best +9.5 (-105) Bovada
+   Torvik +5.9 (edge 3.6)
+   KenPom +8.0 (edge 1.5)
+   🎙 Podcast AGREES: 3/3 lock Louisiana Monroe
+
 𝐓𝐫𝐨𝐲 +2.5
    vs Louisiana Tech (home) · Wed 8:30 PM
-   Best +3 (-110) MyBookie.ag
+   Best +3 (-105) Bovada
    Torvik -2.1 (edge 4.6)
    KenPom +1.0 (edge 1.5)
    🎙 Podcast AGREES: 3/3 lock Troy
 
-𝐏𝐨𝐫𝐭𝐥𝐚𝐧𝐝 +11.5
+𝐏𝐨𝐫𝐭𝐥𝐚𝐧𝐝 +11
    at Utah · Wed 9:00 PM
-   Best +11.5 (-111) LowVig.ag
-   Torvik +8.5 (edge 3.0)
-   KenPom +8.0 (edge 3.5)
+   Best +11.5 (-110) BetMGM
+   Torvik +8.5 (edge 2.5)
+   KenPom +8.0 (edge 3.0)
    🎙 Podcast AGREES: 3/3 lock Portland
 
-𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 +29.5
+𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 +29
    at Oregon · Wed 10:30 PM
-   Best +29.5 (-106) LowVig.ag
-   Torvik +26.5 (edge 3.0)
-   KenPom +22.0 (edge 7.5)
+   Best +29.5 (-112) FanDuel
+   Torvik +26.5 (edge 2.5)
+   KenPom +22.0 (edge 7.0)
    🎙 Podcast AGREES: 2/3 lock Southern
 
 ────────────────────────
-📊 OTHER PLAYS (16)
+📊 OTHER PLAYS (15)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +4
+★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +4.5
    at West Florida · Wed 7:00 PM
-   Best +4.5 (-115) BetMGM
-   Torvik -0.6 (edge 4.6)
-   KenPom +1.0 (edge 3.0)
+   Best +4.5 (-108) LowVig.ag
+   Torvik -0.6 (edge 5.1)
+   KenPom +1.0 (edge 3.5)
 
 ★ 𝐂𝐚𝐧𝐢𝐬𝐢𝐮𝐬 +32.5
    at Syracuse · Wed 7:00 PM
-   Best +32.5 (-106) LowVig.ag
+   Best +33.5 (-110) BetUS
    Torvik +28.2 (edge 4.3)
    KenPom +29.0 (edge 3.5)
 
-★ 𝐄𝐥𝐨𝐧 -1.5
-   vs Longwood (home) · Wed 7:00 PM
-   Best -1 (-116) LowVig.ag
-   Torvik -6.2 (edge 4.7)
-   KenPom -5.0 (edge 3.5)
-
 ★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧𝐯𝐢𝐥𝐥𝐞 +23.5
    at Florida St. · Wed 7:00 PM
-   Best +23.5 (-106) LowVig.ag
+   Best +23.5 (-110) FanDuel
    Torvik +18.7 (edge 4.8)
    KenPom +20.0 (edge 3.5)
 
-★ 𝐓𝐨𝐥𝐞𝐝𝐨 -5
-   vs Oakland (home) · Wed 7:00 PM
-   Best -4.5 (-120) FanDuel
-   Torvik -8.1 (edge 3.1)
-   KenPom -8.0 (edge 3.0)
+★ 𝐌𝐨𝐫𝐞𝐡𝐞𝐚𝐝 𝐒𝐭. +32.5
+   at Tennessee · Wed 8:00 PM
+   Best +32.5 (-106) LowVig.ag
+   Torvik +29.3 (edge 3.2)
+   KenPom +25.0 (edge 7.5)
+   🎙 Podcast OPPOSES: 2/3 lock Tennessee
 
 ★ 𝐓𝐞𝐱𝐚𝐬 𝐒𝐭. -8.5
    vs San Francisco (home) · Wed 8:30 PM
-   Best -8.5 (-106) FanDuel
+   Best -8.5 (-110) BetRivers
    Torvik -14.1 (edge 5.6)
    KenPom -12.0 (edge 3.5)
 
-★ 𝐋𝐈𝐔 +34.5
+★ 𝐋𝐈𝐔 +34
    at Louisville · Wed 9:00 PM
-   Best +34.5 (-106) LowVig.ag
-   Torvik +29.5 (edge 5.0)
-   KenPom +28.0 (edge 6.5)
+   Best +34.5 (-107) BetRivers
+   Torvik +29.5 (edge 4.5)
+   KenPom +28.0 (edge 6.0)
 
 𝐂𝐨𝐥𝐮𝐦𝐛𝐢𝐚 -10.5
    vs Norfolk St. (home) · Wed 6:00 PM
-   Best -10.5 (-110) BetRivers
+   Best -10.5 (-106) LowVig.ag
    Torvik -13.7 (edge 3.2)
    KenPom -13.0 (edge 2.5)
+
+𝐑𝐮𝐭𝐠𝐞𝐫𝐬 -22
+   vs Saint Peter's (home) · Wed 6:30 PM
+   Best -21.5 (-116) DraftKings
+   Torvik -23.5 (edge 1.5)
+   KenPom -24.0 (edge 2.0)
 
 𝐒𝐭. 𝐁𝐨𝐧𝐚𝐯𝐞𝐧𝐭𝐮𝐫𝐞 -19.5
    vs Albany (home) · Wed 7:00 PM
@@ -84,46 +99,39 @@ Both models 1.5+ off · ★ = both 3+
    Torvik -22.4 (edge 2.9)
    KenPom -21.0 (edge 1.5)
 
-𝐀𝐥𝐜𝐨𝐫𝐧 𝐒𝐭. +47.5
-   at Miami FL · Wed 7:00 PM
-   Best +48.5 (-111) LowVig.ag
-   Torvik +45.3 (edge 2.2)
-   KenPom +38.0 (edge 9.5)
+𝐄𝐥𝐨𝐧 -3.5
+   vs Longwood (home) · Wed 7:00 PM
+   Best -3.5 (-108) BetRivers
+   Torvik -6.2 (edge 2.7)
+   KenPom -5.0 (edge 1.5)
 
-𝐌𝐚𝐫𝐲𝐥𝐚𝐧𝐝 𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐒𝐡𝐨𝐫𝐞 +27.5
-   at Saint Joseph's · Wed 7:00 PM
-   Best +27.5 (-110) FanDuel
-   Torvik +25.9 (edge 1.6)
-   KenPom +24.0 (edge 3.5)
-
-𝐍𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐀𝐫𝐢𝐳𝐨𝐧𝐚 +28
+𝐍𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐀𝐫𝐢𝐳𝐨𝐧𝐚 +29
    at West Virginia · Wed 7:00 PM
-   Best +28.5 (-110) FanDuel
-   Torvik +26.6 (edge 1.6)
-   KenPom +25.0 (edge 3.2)
+   Best +29.5 (-110) BetMGM
+   Torvik +26.6 (edge 2.4)
+   KenPom +25.0 (edge 4.0)
 
-𝐒𝐨𝐮𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐒𝐭. +13.5
-   at Chattanooga · Wed 7:30 PM
-   Best +14 (-106) LowVig.ag
-   Torvik +11.8 (edge 1.7)
-   KenPom +11.0 (edge 2.5)
+𝐓𝐨𝐥𝐞𝐝𝐨 -5.5
+   vs Oakland (home) · Wed 7:00 PM
+   Best -5.5 (-105) FanDuel
+   Torvik -8.1 (edge 2.6)
+   KenPom -8.0 (edge 2.5)
 
-𝐌𝐨𝐫𝐞𝐡𝐞𝐚𝐝 𝐒𝐭. +31.5
-   at Tennessee · Wed 8:00 PM
-   Best +31.5 (-104) FanDuel
-   Torvik +29.3 (edge 2.2)
-   KenPom +25.0 (edge 6.5)
-   🎙 Podcast OPPOSES: 2/3 lock Tennessee
+𝐒𝐨𝐮𝐭𝐡 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 +7.5
+   at Arkansas St. · Wed 8:00 PM
+   Best +7.5 (-109) BetRivers
+   Torvik +5.3 (edge 2.2)
+   KenPom +5.0 (edge 2.5)
 
-𝐓𝐞𝐱𝐚𝐬 𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 +30.5
+𝐓𝐞𝐱𝐚𝐬 𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 +29.5
    at Minnesota · Wed 8:30 PM
-   Best +30.5 (-106) LowVig.ag
-   Torvik +27.9 (edge 2.6)
-   KenPom +28.0 (edge 2.5)
+   Best +30.5 (-110) FanDuel
+   Torvik +27.9 (edge 1.6)
+   KenPom +28.0 (edge 1.5)
 
 𝐔𝐭𝐚𝐡 𝐕𝐚𝐥𝐥𝐞𝐲 +16.5
    at Boise St. · Wed 9:00 PM
-   Best +16.5 (-107) BetRivers
+   Best +16.5 (-103) LowVig.ag
    Torvik +13.8 (edge 2.7)
    KenPom +14.0 (edge 2.5)
    🎙 Podcast OPPOSES: 2/3 lock Boise St.
@@ -135,28 +143,28 @@ Both models 1.5+ off · ★ = both 3+
    Wed 6:30 PM · models: Torvik -0.6, KenPom -2.5
 
 3/3 lock: Georgetown -22
-   Wed 6:30 PM · models: Torvik +1.2, KenPom -2.0
+   Wed 6:30 PM · models: Torvik +1.5, KenPom -1.8
 
-3/3 lock: Tennessee Martin +8.5
-   Wed 6:30 PM · models: Torvik -1.6, KenPom +0.5
+3/3 lock: Tennessee Martin +9
+   Wed 6:30 PM · models: Torvik -1.1, KenPom +1.0
 
-3/3 lock: South Florida +7
-   Wed 7:00 PM · models: Torvik +4.2, KenPom +1.0
+3/3 lock: South Florida +7.5
+   Wed 7:00 PM · ✅ models agree
 
-3/3 lock: Miami OH -2.5
-   Wed 7:00 PM · models: Torvik +0.3, KenPom -0.5
+3/3 lock: Miami OH -1.5
+   Wed 7:00 PM · models: Torvik +1.3, KenPom +0.5
 
 3/3 lock: Georgia St. +7.5
    Wed 7:00 PM · models: Torvik -0.8, KenPom -0.5
 
-3/3 lock: Marshall -2
-   Wed 7:00 PM · models: Torvik -0.3, KenPom -0.0
+3/3 lock: Marshall -2.5
+   Wed 7:00 PM · models: Torvik -0.8, KenPom -0.5
 
 3/3 lock: Wright St. -17.5
    Wed 7:00 PM · models: Torvik +0.8, KenPom -2.5
 
-3/3 lock: Louisiana Monroe +9
-   Wed 8:00 PM · models: Torvik +3.1, KenPom +1.0
+3/3 lock: Louisiana Monroe +9.5
+   Wed 8:00 PM · ✅ models agree
 
 3/3 lock: Troy +2.5
    Wed 8:30 PM · ✅ models agree
@@ -164,19 +172,19 @@ Both models 1.5+ off · ★ = both 3+
 3/3 lock: Memphis +15.5
    Wed 9:00 PM · models: Torvik +1.1, KenPom +1.5
 
-3/3 lock: Portland +11.5
+3/3 lock: Portland +11
    Wed 9:00 PM · ✅ models agree
 
 2/3 lock: Lipscomb +14.5
    Wed 7:30 PM · models: Torvik -1.8, KenPom -0.5
 
-2/3 lock: Tennessee -31.5
+2/3 lock: Tennessee -32.5
    Wed 8:00 PM · ❌ models on other side
 
 2/3 lock: Boise St. -16.5
    Wed 9:00 PM · ❌ models on other side
 
-2/3 lock: Southern +29.5
+2/3 lock: Southern +29
    Wed 10:30 PM · ✅ models agree
 
 ────────────────────────
@@ -184,30 +192,30 @@ Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 Akron at Buffalo (MAC)
    Wed 6:30 PM · Buffalo +4.5
-   ML: Akron -180 / Buffalo +150
+   ML: Akron -182 / Buffalo +155
 
 Ohio at Ball St. (MAC)
-   Wed 7:00 PM · Ball St. +4.5
-   ML: Ohio -200 / Ball St. +165
+   Wed 7:00 PM · Ball St. +5
+   ML: Ohio -208 / Ball St. +173
 
 Miami OH at Bowling Green (MAC)
-   Wed 7:00 PM · Bowling Green +2.5
-   ML: Miami OH -133 / Bowling Green +110
+   Wed 7:00 PM · Bowling Green +1.5
+   ML: Miami OH -125 / Bowling Green +105
 
 Louisiana Tech at Troy (Sun Belt)
    Wed 8:30 PM · Troy +2.5
-   ML: Louisiana Tech -145 / Troy +120
+   ML: Louisiana Tech -150 / Troy +128
 
 ────────────────────────
 🏠 NON-CONF HOME UNDERDOG (2)
 ────────────────────────
 Alabama at South Florida (SEC at American)
-   Wed 7:00 PM · South Florida +7
-   ML: Alabama -305 / South Florida +249
+   Wed 7:00 PM · South Florida +7.5
+   ML: Alabama -350 / South Florida +271
 
 Bellarmine at Southern Indiana (ASUN at Ohio Valley)
    Wed 8:00 PM · Southern Indiana +2.5
-   ML: Bellarmine -146 / Southern Indiana +122
+   ML: Bellarmine -140 / Southern Indiana +116
 
 ────────────────────────
 📈 RESULTS
