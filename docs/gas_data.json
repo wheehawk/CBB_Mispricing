@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T15:58+00:00",
+ "generated_utc": "2026-12-16T20:14+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -28,18 +28,18 @@
     "team": "South Florida",
     "team_bold": "\ud835\udc12\ud835\udc28\ud835\udc2e\ud835\udc2d\ud835\udc21 \ud835\udc05\ud835\udc25\ud835\udc28\ud835\udc2b\ud835\udc22\ud835\udc1d\ud835\udc1a",
     "side": "home",
-    "market_line": 7.5,
+    "market_line": 8.0,
     "best": [
-     8.0,
-     -106,
-     "LowVig.ag"
+     8.5,
+     -112,
+     "DraftKings"
     ]
    },
    "models": {
     "torvik_line": 2.8,
-    "torvik_edge": 4.7,
+    "torvik_edge": 5.2,
     "kenpom_line": 6.0,
-    "kenpom_edge": 1.5,
+    "kenpom_edge": 2.0,
     "kenpom_source": "FanMatch",
     "torvik_total": 174.2,
     "kenpom_total": 174.0,
@@ -72,16 +72,16 @@
      "conf": "SEC",
      "arena": "Coleman Coliseum, Tuscaloosa, AL",
      "ratings": {
-      "AdjEM": 21.6048,
+      "AdjEM": 21.5793,
       "RankAdjEM": 32,
-      "AdjOE": 122.952,
+      "AdjOE": 122.94,
       "RankAdjOE": 11,
-      "AdjDE": 101.347,
+      "AdjDE": 101.361,
       "RankAdjDE": 72,
-      "AdjTempo": 74.0574,
+      "AdjTempo": 74.0564,
       "RankAdjTempo": 11,
-      "SOS": 11.851,
-      "RankSOS": 17,
+      "SOS": 11.7984,
+      "RankSOS": 19,
       "Luck": 0.0075
      },
      "four_factors": {
@@ -214,18 +214,18 @@
     "team": "Louisiana Monroe",
     "team_bold": "\ud835\udc0b\ud835\udc28\ud835\udc2e\ud835\udc22\ud835\udc2c\ud835\udc22\ud835\udc1a\ud835\udc27\ud835\udc1a \ud835\udc0c\ud835\udc28\ud835\udc27\ud835\udc2b\ud835\udc28\ud835\udc1e",
     "side": "away",
-    "market_line": 9.5,
+    "market_line": 10.0,
     "best": [
-     9.5,
-     -105,
-     "Bovada"
+     10.5,
+     -110,
+     "MyBookie.ag"
     ]
    },
    "models": {
     "torvik_line": 5.9,
-    "torvik_edge": 3.6,
+    "torvik_edge": 4.1,
     "kenpom_line": 8.0,
-    "kenpom_edge": 1.5,
+    "kenpom_edge": 2.0,
     "kenpom_source": "FanMatch",
     "torvik_total": 133.0,
     "kenpom_total": 136.0,
@@ -258,7 +258,7 @@
      "conf": "SB",
      "arena": "Fant-Ewing Coliseum, Monroe, LA",
      "ratings": {
-      "AdjEM": -16.5139,
+      "AdjEM": -16.5143,
       "RankAdjEM": 334,
       "AdjOE": 100.657,
       "RankAdjOE": 289,
@@ -266,7 +266,7 @@
       "RankAdjDE": 355,
       "AdjTempo": 68.4728,
       "RankAdjTempo": 158,
-      "SOS": 11.9769,
+      "SOS": 11.9758,
       "RankSOS": 16,
       "Luck": -0.0485
      },
@@ -319,15 +319,15 @@
      "conf": "SB",
      "arena": "Cajundome, Lafayette, LA",
      "ratings": {
-      "AdjEM": -8.4458,
+      "AdjEM": -8.4422,
       "RankAdjEM": 252,
-      "AdjOE": 98.2911,
+      "AdjOE": 98.2931,
       "RankAdjOE": 315,
-      "AdjDE": 106.737,
+      "AdjDE": 106.735,
       "RankAdjDE": 144,
-      "AdjTempo": 64.8363,
+      "AdjTempo": 64.8364,
       "RankAdjTempo": 340,
-      "SOS": 1.3941,
+      "SOS": 1.3989,
       "RankSOS": 142,
       "Luck": -0.0554
      },
@@ -403,8 +403,8 @@
     "market_line": 2.5,
     "best": [
      3.0,
-     -105,
-     "Bovada"
+     -108,
+     "LowVig.ag"
     ]
    },
    "models": {
@@ -444,15 +444,15 @@
      "conf": "SB",
      "arena": "Thomas Assembly Center, Ruston, LA",
      "ratings": {
-      "AdjEM": -2.4054,
+      "AdjEM": -2.4049,
       "RankAdjEM": 181,
-      "AdjOE": 102.915,
+      "AdjOE": 102.916,
       "RankAdjOE": 254,
-      "AdjDE": 105.321,
+      "AdjDE": 105.32,
       "RankAdjDE": 119,
       "AdjTempo": 66.9068,
       "RankAdjTempo": 258,
-      "SOS": -1.3855,
+      "SOS": -1.3848,
       "RankSOS": 204,
       "Luck": 0.0888
      },
@@ -507,13 +507,13 @@
      "ratings": {
       "AdjEM": -6.6016,
       "RankAdjEM": 233,
-      "AdjOE": 105.862,
+      "AdjOE": 105.861,
       "RankAdjOE": 205,
       "AdjDE": 112.463,
       "RankAdjDE": 277,
       "AdjTempo": 64.7558,
       "RankAdjTempo": 342,
-      "SOS": -1.2161,
+      "SOS": -1.2163,
       "RankSOS": 196,
       "Luck": 0.1094
      },
@@ -630,7 +630,7 @@
      "conf": "WCC",
      "arena": "Chiles Center, Portland, OR",
      "ratings": {
-      "AdjEM": -5.4118,
+      "AdjEM": -5.4117,
       "RankAdjEM": 218,
       "AdjOE": 103.844,
       "RankAdjOE": 237,
@@ -638,7 +638,7 @@
       "RankAdjDE": 199,
       "AdjTempo": 70.0577,
       "RankAdjTempo": 92,
-      "SOS": -0.9292,
+      "SOS": -0.929,
       "RankSOS": 191,
       "Luck": 0.0669
      },
@@ -691,7 +691,7 @@
      "conf": "B12",
      "arena": "Huntsman Center, Salt Lake City, UT",
      "ratings": {
-      "AdjEM": -0.1572,
+      "AdjEM": -0.1571,
       "RankAdjEM": 156,
       "AdjOE": 106.508,
       "RankAdjOE": 191,
@@ -699,7 +699,7 @@
       "RankAdjDE": 141,
       "AdjTempo": 66.606,
       "RankAdjTempo": 271,
-      "SOS": -3.9079,
+      "SOS": -3.9078,
       "RankSOS": 265,
       "Luck": -0.0073
      },
@@ -772,18 +772,18 @@
     "team": "Southern",
     "team_bold": "\ud835\udc12\ud835\udc28\ud835\udc2e\ud835\udc2d\ud835\udc21\ud835\udc1e\ud835\udc2b\ud835\udc27",
     "side": "away",
-    "market_line": 29.0,
+    "market_line": 28.5,
     "best": [
-     29.5,
-     -112,
-     "FanDuel"
+     28.5,
+     -106,
+     "LowVig.ag"
     ]
    },
    "models": {
     "torvik_line": 26.5,
-    "torvik_edge": 2.5,
+    "torvik_edge": 2.0,
     "kenpom_line": 22.0,
-    "kenpom_edge": 7.0,
+    "kenpom_edge": 6.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 157.0,
     "kenpom_total": 154.0,
@@ -815,7 +815,7 @@
      "conf": "SWAC",
      "arena": "Clark Activity Center, Baton Rouge, LA",
      "ratings": {
-      "AdjEM": -12.1457,
+      "AdjEM": -12.1458,
       "RankAdjEM": 300,
       "AdjOE": 100.087,
       "RankAdjOE": 297,
@@ -823,7 +823,7 @@
       "RankAdjDE": 268,
       "AdjTempo": 70.6982,
       "RankAdjTempo": 72,
-      "SOS": 22.7448,
+      "SOS": 22.7443,
       "RankSOS": 1,
       "Luck": -0.0364
      },
@@ -878,13 +878,13 @@
      "ratings": {
       "AdjEM": 14.1534,
       "RankAdjEM": 71,
-      "AdjOE": 118.434,
+      "AdjOE": 118.433,
       "RankAdjOE": 42,
       "AdjDE": 104.28,
       "RankAdjDE": 113,
       "AdjTempo": 67.8582,
       "RankAdjTempo": 203,
-      "SOS": 7.8109,
+      "SOS": 7.8114,
       "RankSOS": 39,
       "Luck": -0.1395
      },
