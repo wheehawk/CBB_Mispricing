@@ -1,126 +1,144 @@
-🏀 CBB SCREENER · Tue Dec 15
-15 plays · 0 with podcast lock · 4 conf home dogs · 2 non-conf home dogs
+🏀 CBB SCREENER · Wed Dec 16
+18 plays · 0 with podcast lock · 4 conf home dogs · 2 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (15)
+📊 PLAYS (18)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
+★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +4
+   at West Florida · Wed 7:00 PM
+   Best +4.5 (-115) BetMGM
+   Torvik -0.6 (edge 4.6)
+   KenPom +1.0 (edge 3.0)
+
+★ 𝐂𝐚𝐧𝐢𝐬𝐢𝐮𝐬 +32.5
+   at Syracuse · Wed 7:00 PM
+   Best +32.5 (-106) LowVig.ag
+   Torvik +28.3 (edge 4.2)
+   KenPom +29.0 (edge 3.5)
+
+★ 𝐄𝐥𝐨𝐧 -1.5
+   vs Longwood (home) · Wed 7:00 PM
+   Best PK (-101) LowVig.ag
+   Torvik -6.2 (edge 4.7)
+   KenPom -5.0 (edge 3.5)
+
 ★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧𝐯𝐢𝐥𝐥𝐞 +23.5
    at Florida St. · Wed 7:00 PM
    Best +23.5 (-106) LowVig.ag
    Torvik +18.9 (edge 4.6)
-   KenPom +20.2 (edge 3.3)
+   KenPom +20.0 (edge 3.5)
 
 ★ 𝐓𝐨𝐥𝐞𝐝𝐨 -5
    vs Oakland (home) · Wed 7:00 PM
    Best -4.5 (-120) FanDuel
    Torvik -8.0 (edge 3.0)
-   KenPom -8.8 (edge 3.8)
+   KenPom -8.0 (edge 3.0)
 
 ★ 𝐓𝐞𝐱𝐚𝐬 𝐒𝐭. -8.5
    vs San Francisco (home) · Wed 8:30 PM
-   Best -8 (-112) LowVig.ag
+   Best -8.5 (-106) FanDuel
    Torvik -13.9 (edge 5.4)
-   KenPom -12.3 (edge 3.8)
+   KenPom -12.0 (edge 3.5)
 
-★ 𝐋𝐈𝐔 +33
+★ 𝐋𝐈𝐔 +34.5
    at Louisville · Wed 9:00 PM
-   Best +33.5 (-108) BetRivers
-   Torvik +29.4 (edge 3.6)
-   KenPom +27.0 (edge 6.0)
+   Best +34.5 (-106) LowVig.ag
+   Torvik +29.4 (edge 5.1)
+   KenPom +28.0 (edge 6.5)
 
-𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +4
-   at West Florida · Wed 7:00 PM
-   Best +4.5 (-115) BetMGM
-   Torvik -0.6 (edge 4.6)
-   KenPom +1.4 (edge 2.6)
+𝐂𝐨𝐥𝐮𝐦𝐛𝐢𝐚 -10.5
+   vs Norfolk St. (home) · Wed 6:00 PM
+   Best -10.5 (-110) BetRivers
+   Torvik -13.8 (edge 3.3)
+   KenPom -13.0 (edge 2.5)
+
+𝐒𝐭. 𝐁𝐨𝐧𝐚𝐯𝐞𝐧𝐭𝐮𝐫𝐞 -19.5
+   vs Albany (home) · Wed 7:00 PM
+   Best -19.5 (-111) LowVig.ag
+   Torvik -22.4 (edge 2.9)
+   KenPom -21.0 (edge 1.5)
 
 𝐀𝐥𝐜𝐨𝐫𝐧 𝐒𝐭. +47.5
    at Miami FL · Wed 7:00 PM
-   Best +47.5 (-111) LowVig.ag
+   Best +48.5 (-111) LowVig.ag
    Torvik +45.3 (edge 2.2)
-   KenPom +38.9 (edge 8.6)
-
-𝐂𝐚𝐧𝐢𝐬𝐢𝐮𝐬 +31
-   at Syracuse · Wed 7:00 PM
-   Best +31.5 (-104) FanDuel
-   Torvik +28.3 (edge 3.0)
-   KenPom +28.4 (edge 2.9)
+   KenPom +38.0 (edge 9.5)
 
 𝐌𝐚𝐫𝐲𝐥𝐚𝐧𝐝 𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐒𝐡𝐨𝐫𝐞 +27.5
    at Saint Joseph's · Wed 7:00 PM
    Best +27.5 (-110) FanDuel
    Torvik +25.7 (edge 1.8)
-   KenPom +22.7 (edge 4.8)
+   KenPom +24.0 (edge 3.5)
 
 𝐍𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐀𝐫𝐢𝐳𝐨𝐧𝐚 +28
    at West Virginia · Wed 7:00 PM
    Best +28.5 (-110) FanDuel
    Torvik +26.7 (edge 1.6)
-   KenPom +23.8 (edge 4.5)
+   KenPom +25.0 (edge 3.2)
 
 𝐒𝐨𝐮𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐒𝐭. +13.5
    at Chattanooga · Wed 7:30 PM
-   Best +13.5 (-106) LowVig.ag
+   Best +14 (-106) LowVig.ag
    Torvik +11.7 (edge 1.8)
-   KenPom +12.0 (edge 1.5)
-
-𝐎𝐫𝐚𝐥 𝐑𝐨𝐛𝐞𝐫𝐭𝐬 +24.5
-   at Oklahoma St. · Wed 8:00 PM
-   Best +24.5 (-106) LowVig.ag
-   Torvik +22.7 (edge 1.8)
-   KenPom +23.0 (edge 1.5)
+   KenPom +11.0 (edge 2.5)
 
 𝐓𝐫𝐨𝐲 +2.5
    vs Louisiana Tech (home) · Wed 8:30 PM
-   Best +2.5 (-105) LowVig.ag
+   Best +3 (-110) MyBookie.ag
    Torvik -2.1 (edge 4.6)
-   KenPom -0.5 (edge 3.0)
+   KenPom +1.0 (edge 1.5)
 
 𝐓𝐞𝐱𝐚𝐬 𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 +30.5
    at Minnesota · Wed 8:30 PM
    Best +30.5 (-106) LowVig.ag
    Torvik +27.8 (edge 2.7)
-   KenPom +27.5 (edge 3.0)
+   KenPom +28.0 (edge 2.5)
 
 𝐔𝐭𝐚𝐡 𝐕𝐚𝐥𝐥𝐞𝐲 +16.5
    at Boise St. · Wed 9:00 PM
-   Best +17 (-110) MyBookie.ag
+   Best +16.5 (-107) BetRivers
    Torvik +13.6 (edge 2.9)
-   KenPom +12.9 (edge 3.6)
+   KenPom +14.0 (edge 2.5)
 
 𝐏𝐨𝐫𝐭𝐥𝐚𝐧𝐝 +11.5
    at Utah · Wed 9:00 PM
-   Best +11.5 (-105) BetUS
+   Best +11.5 (-111) LowVig.ag
    Torvik +8.6 (edge 2.9)
-   KenPom +6.6 (edge 4.9)
+   KenPom +8.0 (edge 3.5)
+
+𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 +29.5
+   at Oregon · Wed 10:30 PM
+   Best +29.5 (-106) LowVig.ag
+   Torvik +26.6 (edge 2.9)
+   KenPom +22.0 (edge 7.5)
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (4)
 ────────────────────────
 Akron at Buffalo (MAC)
    Wed 6:30 PM · Buffalo +4.5
-   ML: Akron -180 / Buffalo +152
+   ML: Akron -180 / Buffalo +150
 
 Ohio at Ball St. (MAC)
    Wed 7:00 PM · Ball St. +4.5
-   ML: Ohio -185 / Ball St. +154
+   ML: Ohio -200 / Ball St. +165
 
 Miami OH at Bowling Green (MAC)
    Wed 7:00 PM · Bowling Green +2.5
-   ML: Miami OH -133 / Bowling Green +113
+   ML: Miami OH -133 / Bowling Green +110
 
 Louisiana Tech at Troy (Sun Belt)
    Wed 8:30 PM · Troy +2.5
-   ML: Louisiana Tech -140 / Troy +115
+   ML: Louisiana Tech -145 / Troy +120
 
 ────────────────────────
 🏠 NON-CONF HOME UNDERDOG (2)
 ────────────────────────
 Alabama at South Florida (SEC at American)
    Wed 7:00 PM · South Florida +7
-   ML: Alabama -300 / South Florida +245
+   ML: Alabama -305 / South Florida +249
 
 Bellarmine at Southern Indiana (ASUN at Ohio Valley)
    Wed 8:00 PM · Southern Indiana +2.5
@@ -135,13 +153,7 @@ GAS games since 11/17/2026: 53-44 (55%) · +4.18u
    3/3 lock: 18-14 (56%) · +2.36u
    2/2 agree: 14-9 (61%) · +3.73u
    2/3 lock: 21-21 (50%) · -1.91u
-Yesterday: 5-1 · +3.54u
-✅ Belmont +0 (74-81) · 🎙 3/3 lock
-✅ UC Davis -2 (53-71)
-✅ Oregon St. +1.5 (81-83) · 🎙 vs 2/3 lock
-✅ Stetson +30.5 (64-89)
-❌ Howard +0.5 (78-49)
-✅ Northwestern St. +9.5 (72-65) · 🎙 2/3 lock
 
 Notes:
+• WARNING: stored Torvik copy is 18 hours old (the scheduled refresh may have failed); projections may be stale.
 • Unmatched game: South Carolina Upstate Spartans at Butler Bulldogs (add to data/aliases.json if needed)
