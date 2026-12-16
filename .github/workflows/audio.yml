@@ -1,0 +1,86 @@
+name: Audio report
+
+# Turns the morning's spoken script (docs/audio/<date>.txt, written by the Claude scheduled task)
+# into docs/audio/<date>.mp3, served by GitHub Pages at
+# https://wheehawk.github.io/CBB_Mispricing/audio/<date>.mp3 (player page: .../audio/).
+on:
+  push:
+    branches: [main]
+    paths: ["docs/audio/*.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio
+  cancel-in-progress: false
+
+jobs:
+  speak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install text-to-speech
+        run: pip install edge-tts==7.4.2
+
+      - name: Make MP3s for new scripts
+        run: |
+          set -e
+          shopt -s nullglob
+          for txt in docs/audio/*.txt; do
+            mp3="${txt%.txt}.mp3"
+            # (Re)make the MP3 when it is missing or older than its script.
+            if [ ! -f "$mp3" ] || [ "$(git log -1 --format=%ct -- "$txt")" -gt "$(git log -1 --format=%ct -- "$mp3" 2>/dev/null || echo 0)" ]; then
+              echo "Speaking $txt"
+              ok=0
+              for i in 1 2 3; do
+                edge-tts --voice en-US-AndrewNeural --rate=+8% --file "$txt" --write-media "$mp3" && ok=1 && break
+                echo "edge-tts attempt $i failed; retrying in 15s" >&2; sleep 15
+              done
+              if [ "$ok" != 1 ]; then
+                echo "edge-tts failed; falling back to espeak-ng" >&2
+                sudo apt-get install -y -q espeak-ng >/dev/null
+                espeak-ng -s 165 -f "$txt" -w /tmp/out.wav
+                ffmpeg -y -loglevel error -i /tmp/out.wav -ac 1 -b:a 48k "$mp3"
+              fi
+            fi
+          done
+
+      - name: Build player page
+        run: |
+          python - <<'EOF'
+          import html, pathlib
+          d = pathlib.Path("docs/audio")
+          items = sorted(d.glob("*.mp3"), reverse=True)[:30]
+          rows = "\n".join(
+              f'<li><h2>{html.escape(p.stem)}</h2><audio controls preload="none" src="{p.name}"></audio>'
+              f' <a href="{p.stem}.txt">script</a></li>' for p in items)
+          (d / "index.html").write_text(f"""<!doctype html><html><head><meta charset="utf-8">
+          <meta name="viewport" content="width=device-width,initial-scale=1"><title>CBB audio reports</title>
+          <style>body{{font-family:system-ui,sans-serif;max-width:640px;margin:0 auto;padding:16px;background:#fff;color:#111}}
+          @media (prefers-color-scheme:dark){{body{{background:#111;color:#eee}} a{{color:#8ab4f8}}}}
+          ul{{list-style:none;padding:0}} li{{margin:0 0 24px}} h2{{font-size:1.1rem;margin:0 0 6px}} audio{{width:100%}}</style>
+          </head><body><h1>🎧 CBB audio reports</h1><ul>{rows}</ul></body></html>
+          """)
+          EOF
+
+      - name: Save audio
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add docs/audio
+          git diff --cached --quiet && exit 0
+          git commit -m "Audio report $(TZ=America/New_York date +%F)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            echo "Push attempt $i failed; retrying in 10s" >&2
+            sleep 10
+          done
+          exit 1
