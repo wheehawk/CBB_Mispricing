@@ -1,29 +1,42 @@
 🏀 CBB SCREENER · Thu Dec 17
-3 plays · 0 with podcast lock · 0 conf home dogs · 0 non-conf home dogs
+5 plays · 0 with podcast lock · 0 conf home dogs · 0 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (3)
+📊 PLAYS (5)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +21.5
+★ 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +20.5
    at Liberty · Thu 7:00 PM
-   Best +21.5 (-115) DraftKings
-   Torvik +17.4 (edge 4.1)
-   KenPom +17.0 (edge 4.5)
+   Best +21.5 (-115) BetMGM
+   Torvik +17.4 (edge 3.1)
+   KenPom +17.0 (edge 3.5)
    🎙 Podcast OPPOSES: 2/2 agree Liberty
 
-★ 𝐁𝐞𝐭𝐡𝐮𝐧𝐞 𝐂𝐨𝐨𝐤𝐦𝐚𝐧 +27
+★ 𝐁𝐞𝐭𝐡𝐮𝐧𝐞 𝐂𝐨𝐨𝐤𝐦𝐚𝐧 +25
    at Iowa · Thu 9:00 PM
-   Best +27.5 (-109) BetRivers
-   Torvik +20.7 (edge 6.3)
-   KenPom +18.0 (edge 9.0)
+   Best +25.5 (-114) BetRivers
+   Torvik +20.7 (edge 4.3)
+   KenPom +18.0 (edge 7.0)
 
-★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +27
+★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +26.5
    at Oklahoma · Thu 9:00 PM
-   Best +28.5 (-122) BetRivers
-   Torvik +21.3 (edge 5.7)
-   KenPom +21.0 (edge 6.0)
+   Best +26.5 (-106) LowVig.ag
+   Torvik +21.3 (edge 5.2)
+   KenPom +21.0 (edge 5.5)
+
+𝐇𝐨𝐥𝐲 𝐂𝐫𝐨𝐬𝐬 +44
+   at Texas A&M · Thu 7:00 PM
+   Best +44.5 (-110) FanDuel
+   Torvik +41.4 (edge 2.8)
+   KenPom +39.0 (edge 5.2)
+
+𝐆𝐫𝐚𝐦𝐛𝐥𝐢𝐧𝐠 𝐒𝐭. +35.5
+   at Duke · Thu 8:00 PM
+   Best +35.5 (-106) LowVig.ag
+   Torvik +33.7 (edge 1.8)
+   KenPom +31.0 (edge 4.5)
+   🎙 Podcast OPPOSES: 2/2 agree Duke
 
 ────────────────────────
 🎙 PODCAST LOCKS (7)
@@ -31,23 +44,23 @@ Both models 1.5+ off · ★ = both 3+
 2/2 agree: Illinois St. +9
    Thu 6:00 PM · models: Torvik -0.1, KenPom +0.0
 
-2/2 agree: Liberty -21.5
+2/2 agree: Liberty -20.5
    Thu 7:00 PM · ❌ models on other side
 
-2/2 agree: Mount St. Mary's +34
-   Thu 7:00 PM · models: Torvik -1.2, KenPom +0.0
+2/2 agree: Mount St. Mary's +34.5
+   Thu 7:00 PM · models: Torvik -0.7, KenPom +0.5
 
-2/2 agree: Duke -34.5
-   Thu 8:00 PM · models: Torvik -0.8, KenPom -3.5
+2/2 agree: Duke -35.5
+   Thu 8:00 PM · ❌ models on other side
 
-2/2 agree: Green Bay +1
-   Thu 8:00 PM · models: Torvik +0.9, KenPom +2.0
+2/2 agree: Green Bay +1.5
+   Thu 8:00 PM · models: Torvik +1.4, KenPom +2.5
 
 2/2 agree: North Carolina A&T +6.5
    Thu 8:00 PM · models: Torvik -0.2, KenPom +0.5
 
-2/2 agree: Cleveland St. +21.5
-   Thu 9:30 PM · models: Torvik -2.7, KenPom +0.5
+2/2 agree: Cleveland St. +22.5
+   Thu 9:30 PM · models: Torvik -1.7, KenPom +1.5
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (0)
