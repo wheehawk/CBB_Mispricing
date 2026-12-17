@@ -18555,6 +18555,287 @@
       "episode_date": "2026-12-16",
       "skipped": "same picks as 6-5cc5-853b-b6cde02b2bba",
       "games": []
+    },
+    "6-5d48-9b63-73c8d612a275": {
+      "title": "College Basketball Best Bets For December 16th - Spread & Moneyline Betting Picks | TCE Trims (Ep. 1326)",
+      "episode_date": "2026-12-16",
+      "skipped": "same picks as 6-5cc5-853b-b6cde02b2bba",
+      "games": []
+    },
+    "d-50e2-b54a-e8d085d4a2c6": {
+      "title": "College Basketball Picks For December 17th - NCAA Basketball Banter & Best Bets (Ep. 1327)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/17/college-basketball-picks-for-december-17th-ncaa-basketball-banter-best-bets-ep-1327/",
+      "episode_date": "2026-12-17",
+      "hosts": [
+        "Moneyline Mac (moderator after Colby dropped)",
+        "Troy"
+      ],
+      "processed_utc": "2026-12-17T11:20:10Z",
+      "notes": "Colby Swigga opened the show but his Wi-Fi dropped at ~0:37:48 before picks; picks made by 2 hosts (Mac, Troy).",
+      "games": [
+        {
+          "date": "2026-12-17",
+          "away": "Illinois St.",
+          "home": "Murray St.",
+          "pick": "Illinois St.",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Troy"
+          ],
+          "line": "+9.5",
+          "quote": "[0:41:16] 'Let's lock up Illinois state' / [0:41:54] 'Double lock Illinois. Double lock.'"
+        },
+        {
+          "date": "2026-12-17",
+          "away": "Mount St. Mary's",
+          "home": "Nebraska",
+          "pick": "Mount St. Mary's",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Troy"
+          ],
+          "line": "+34.5",
+          "quote": "[0:44:05] 'I will lock up the Mount getting 34 and a half. Troy, where do you go?' 'I'm locking them [Mount]'"
+        },
+        {
+          "date": "2026-12-17",
+          "away": "Coppin St.",
+          "home": "Liberty",
+          "pick": "Liberty",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Troy"
+          ],
+          "line": "-20.5",
+          "quote": "[0:44:41] 'I'll lay it and lock it' / [0:45:24] 'Yeah. I'll lock Liberty'"
+        },
+        {
+          "date": "2026-12-17",
+          "away": "Grambling St.",
+          "home": "Duke",
+          "pick": "Duke",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Troy"
+          ],
+          "line": "-34",
+          "quote": "[0:49:43] 'Lock Duke. Lock Duke.' / [0:50:07] 'Double lock Duke'"
+        },
+        {
+          "date": "2026-12-17",
+          "away": "Green Bay",
+          "home": "North Dakota",
+          "pick": "Green Bay",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Troy"
+          ],
+          "line": "+1.5",
+          "quote": "[0:52:39] 'we will lock up [Green Bay] here. Double lock. Green Bay.'"
+        },
+        {
+          "date": "2026-12-17",
+          "away": "North Carolina A&T",
+          "home": "Howard",
+          "pick": "North Carolina A&T",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Troy"
+          ],
+          "line": "+6.5",
+          "quote": "[0:52:58] 'I will lock up A&T' / [0:54:01] 'I will lock up A&T. I like your money line angle here too'"
+        },
+        {
+          "date": "2026-12-17",
+          "away": "Cleveland St.",
+          "home": "Oregon St.",
+          "pick": "Cleveland St.",
+          "category": "2/2 agree",
+          "hosts": [
+            "Moneyline Mac",
+            "Troy"
+          ],
+          "line": "",
+          "quote": "[1:00:13] 'This is a lock. Taking the Cleveland State boys... Lock it up' / [1:01:07] 'lock this [one] up for sure'"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Illinois St. at Murray St.",
+          "host": "Moneyline Mac",
+          "team": "Illinois St.",
+          "lock": true,
+          "quote": "[0:41:16] 'Let's lock up Illinois state' / [0:41:54] 'Double lock Illinois. Double lock.'"
+        },
+        {
+          "game": "Illinois St. at Murray St.",
+          "host": "Troy",
+          "team": "Illinois St.",
+          "lock": true,
+          "quote": "[0:41:16] 'Let's lock up Illinois state' / [0:41:54] 'Double lock Illinois. Double lock.'"
+        },
+        {
+          "game": "Mount St. Mary's at Nebraska",
+          "host": "Moneyline Mac",
+          "team": "Mount St. Mary's",
+          "lock": true,
+          "quote": "[0:44:05] 'I will lock up the Mount getting 34 and a half. Troy, where do you go?' 'I'm locking them [Mount]'"
+        },
+        {
+          "game": "Mount St. Mary's at Nebraska",
+          "host": "Troy",
+          "team": "Mount St. Mary's",
+          "lock": true,
+          "quote": "[0:44:05] 'I will lock up the Mount getting 34 and a half. Troy, where do you go?' 'I'm locking them [Mount]'"
+        },
+        {
+          "game": "Coppin St. at Liberty",
+          "host": "Moneyline Mac",
+          "team": "Liberty",
+          "lock": true,
+          "quote": "[0:44:41] 'I'll lay it and lock it' / [0:45:24] 'Yeah. I'll lock Liberty'"
+        },
+        {
+          "game": "Coppin St. at Liberty",
+          "host": "Troy",
+          "team": "Liberty",
+          "lock": true,
+          "quote": "[0:44:41] 'I'll lay it and lock it' / [0:45:24] 'Yeah. I'll lock Liberty'"
+        },
+        {
+          "game": "Grambling St. at Duke",
+          "host": "Moneyline Mac",
+          "team": "Duke",
+          "lock": true,
+          "quote": "[0:49:43] 'Lock Duke. Lock Duke.' / [0:50:07] 'Double lock Duke'"
+        },
+        {
+          "game": "Grambling St. at Duke",
+          "host": "Troy",
+          "team": "Duke",
+          "lock": true,
+          "quote": "[0:49:43] 'Lock Duke. Lock Duke.' / [0:50:07] 'Double lock Duke'"
+        },
+        {
+          "game": "Green Bay at North Dakota",
+          "host": "Moneyline Mac",
+          "team": "Green Bay",
+          "lock": true,
+          "quote": "[0:52:39] 'we will lock up [Green Bay] here. Double lock. Green Bay.'"
+        },
+        {
+          "game": "Green Bay at North Dakota",
+          "host": "Troy",
+          "team": "Green Bay",
+          "lock": true,
+          "quote": "[0:52:39] 'we will lock up [Green Bay] here. Double lock. Green Bay.'"
+        },
+        {
+          "game": "North Carolina A&T at Howard",
+          "host": "Moneyline Mac",
+          "team": "North Carolina A&T",
+          "lock": true,
+          "quote": "[0:52:58] 'I will lock up A&T' / [0:54:01] 'I will lock up A&T. I like your money line angle here too'"
+        },
+        {
+          "game": "North Carolina A&T at Howard",
+          "host": "Troy",
+          "team": "North Carolina A&T",
+          "lock": true,
+          "quote": "[0:52:58] 'I will lock up A&T' / [0:54:01] 'I will lock up A&T. I like your money line angle here too'"
+        },
+        {
+          "game": "Cleveland St. at Oregon St.",
+          "host": "Moneyline Mac",
+          "team": "Cleveland St.",
+          "lock": true,
+          "quote": "[1:00:13] 'This is a lock. Taking the Cleveland State boys... Lock it up' / [1:01:07] 'lock this [one] up for sure'"
+        },
+        {
+          "game": "Cleveland St. at Oregon St.",
+          "host": "Troy",
+          "team": "Cleveland St.",
+          "lock": true,
+          "quote": "[1:00:13] 'This is a lock. Taking the Cleveland State boys... Lock it up' / [1:01:07] 'lock this [one] up for sure'"
+        },
+        {
+          "game": "Manhattan at Wagner",
+          "host": "Troy",
+          "team": "Wagner",
+          "lock": true,
+          "quote": "[0:46:59] 'I'm locking Wagner' / [1:04:00] best bets 'lock Wagner in a telling line spot... going to battle'"
+        },
+        {
+          "game": "Manhattan at Wagner",
+          "host": "Moneyline Mac",
+          "team": "Manhattan",
+          "lock": true,
+          "quote": "[0:47:24] 'I'm locking Manhattan. Yeah, we'll go to battle'"
+        },
+        {
+          "game": "Middle Tennessee at UAB",
+          "host": "Moneyline Mac",
+          "team": "UAB",
+          "lock": true,
+          "quote": "[0:47:54] 'I'll lock up UAB'"
+        },
+        {
+          "game": "Middle Tennessee at UAB",
+          "host": "Troy",
+          "team": "UAB",
+          "lock": false,
+          "quote": "[0:48:04] 'I'm with you on UAB. I'm not locking it though'"
+        },
+        {
+          "game": "Nicholls St. at Houston Christian",
+          "host": "Troy",
+          "team": "Houston Christian",
+          "lock": true,
+          "quote": "[1:03:53] best bets 'I'm going to lock Houston Christian in a drill spot'"
+        },
+        {
+          "game": "Nicholls St. at Houston Christian",
+          "host": "Moneyline Mac",
+          "team": "Houston Christian",
+          "lock": false,
+          "quote": "[0:54:44] 'This is a Houston Christian spot' (lock not clearly stated)"
+        },
+        {
+          "game": "Bethune Cookman at Iowa",
+          "host": "unclear (Mac or Troy)",
+          "team": "Bethune Cookman",
+          "lock": true,
+          "quote": "[0:58:10] 'I'll lock up [Bethune-Cookman]... too many points to lay with Iowa'; other host 'No bet'"
+        },
+        {
+          "game": "Holy Cross at Texas A&M",
+          "host": "both",
+          "team": "",
+          "lock": false,
+          "quote": "[0:46:07] 'Points, no bet'"
+        },
+        {
+          "game": "Jackson St. at Oklahoma",
+          "host": "both",
+          "team": "",
+          "lock": false,
+          "quote": "[0:57:25] 'No bet'"
+        },
+        {
+          "game": "Idaho St. at UC Davis",
+          "host": "both",
+          "team": "",
+          "lock": false,
+          "quote": "[1:00:04] 'No bet'"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
