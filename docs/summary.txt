@@ -1,40 +1,53 @@
-🏀 CBB SCREENER · Wed Dec 16
-4 plays · 0 with podcast lock · 0 conf home dogs · 0 non-conf home dogs
+🏀 CBB SCREENER · Thu Dec 17
+3 plays · 0 with podcast lock · 0 conf home dogs · 0 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (4)
+📊 PLAYS (3)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +21
+★ 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +21.5
    at Liberty · Thu 7:00 PM
    Best +21.5 (-115) DraftKings
-   Torvik +17.4 (edge 3.6)
-   KenPom +16.7 (edge 4.3)
+   Torvik +17.4 (edge 4.1)
+   KenPom +17.0 (edge 4.5)
+   🎙 Podcast OPPOSES: 2/2 agree Liberty
 
-★ 𝐁𝐞𝐭𝐡𝐮𝐧𝐞 𝐂𝐨𝐨𝐤𝐦𝐚𝐧 +27.5
+★ 𝐁𝐞𝐭𝐡𝐮𝐧𝐞 𝐂𝐨𝐨𝐤𝐦𝐚𝐧 +27
    at Iowa · Thu 9:00 PM
-   Best +27.5 (-106) LowVig.ag
-   Torvik +20.8 (edge 6.7)
-   KenPom +17.6 (edge 9.9)
+   Best +27.5 (-109) BetRivers
+   Torvik +20.7 (edge 6.3)
+   KenPom +18.0 (edge 9.0)
 
-★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +27.5
+★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +27
    at Oklahoma · Thu 9:00 PM
    Best +28.5 (-122) BetRivers
-   Torvik +21.2 (edge 6.3)
-   KenPom +20.1 (edge 7.4)
-
-𝐔𝐂 𝐃𝐚𝐯𝐢𝐬 -5
-   vs Idaho St. (home) · Thu 9:00 PM
-   Best -4.5 (-117) DraftKings
-   Torvik -7.4 (edge 2.6)
-   KenPom -6.4 (edge 1.7)
+   Torvik +21.3 (edge 5.7)
+   KenPom +21.0 (edge 6.0)
 
 ────────────────────────
-🎙 PODCAST LOCKS (1)
+🎙 PODCAST LOCKS (7)
 ────────────────────────
-2/3 lock: Southern +27.5
-   Wed 10:30 PM · models: Torvik +1.0, KenPom +5.5
+2/2 agree: Illinois St. +9
+   Thu 6:00 PM · models: Torvik -0.1, KenPom +0.0
+
+2/2 agree: Liberty -21.5
+   Thu 7:00 PM · ❌ models on other side
+
+2/2 agree: Mount St. Mary's +34
+   Thu 7:00 PM · models: Torvik -1.2, KenPom +0.0
+
+2/2 agree: Duke -34.5
+   Thu 8:00 PM · models: Torvik -0.8, KenPom -3.5
+
+2/2 agree: Green Bay +1
+   Thu 8:00 PM · models: Torvik +0.9, KenPom +2.0
+
+2/2 agree: North Carolina A&T +6.5
+   Thu 8:00 PM · models: Torvik -0.2, KenPom +0.5
+
+2/2 agree: Cleveland St. +21.5
+   Thu 9:30 PM · models: Torvik -2.7, KenPom +0.5
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (0)
@@ -49,28 +62,35 @@ None on today's slate.
 ────────────────────────
 📈 RESULTS
 ────────────────────────
-Season: 347-334 · -18.58u
-Since 11/15/2026: 286-261-5 (52%) · -1.03u
-GAS games since 11/17/2026: 55-46 (54%) · +4.00u
-   3/3 lock: 18-15 (55%) · +1.36u
+Season: 359-346 · -19.67u
+Since 11/15/2026: 298-273-5 (52%) · -2.12u
+GAS games since 11/17/2026: 58-48 (55%) · +4.72u
+   3/3 lock: 20-17 (54%) · +1.18u
    2/2 agree: 14-9 (61%) · +3.73u
-   2/3 lock: 23-22 (51%) · -1.09u
-Yesterday: 6-10 · -4.55u
-✅ Morehead St. +1.25 (69-80)
-❌ Stony Brook +20 (76-99)
-✅ Campbell +32.5 (69-80)
-❌ Central Connecticut +28.5 (38-67)
-✅ Delaware +8 (71-68)
-➖ Delaware St. +43 (54-97)
-❌ Incarnate Word +35 (35-79) · 🎙 vs 2/3 lock
-❌ Mississippi Valley St. +32.5 (47-85)
-❌ Middle Tennessee +22.5 (64-87)
-❌ Evansville +3.5 (79-74) · 🎙 2/3 lock
-❌ Florida A&M +41 (51-93)
-✅ Jackson St. +24 (66-86)
-❌ Weber St. +34 (57-106)
-❌ South Carolina -3 (66-57) · 🎙 vs 2/3 lock
-✅ Monmouth +6.5 (78-77) · 🎙 2/3 lock
-✅ North Carolina Central +31.5 (58-86) · 🎙 2/3 lock
-❌ Youngstown St. +27.5 (64-94) · 🎙 3/3 lock
+   2/3 lock: 24-22 (52%) · -0.18u
+Yesterday: 12-12 · -1.09u
+✅ Alabama St. +4 (58-57)
+❌ Alcorn St. +47.5 (56-119)
+❌ Canisius +31.25 (47-104)
+✅ Jacksonville +23.5 (71-84)
+❌ Maryland Eastern Shore +27.5 (41-77)
+✅ Northern Arizona +28.25 (65-82)
+❌ Toledo -5 (83-84)
+✅ South Carolina St. +13.5 (63-74)
+✅ Oral Roberts +24.5 (64-79)
+❌ Troy +2.5 (73-70) · 🎙 3/3 lock
+✅ Texas Southern +30.5 (55-72)
+❌ Texas St. -8.5 (64-52)
+❌ Utah Valley +16.5 (53-87) · 🎙 vs 2/3 lock
+✅ LIU +33 (57-73)
+✅ Portland +11.5 (68-75) · 🎙 3/3 lock
+✅ Columbia -10.5 (77-89)
+❌ St. Bonaventure -19.5 (60-77)
+✅ Elon -1.5 (85-90)
+✅ Southern +29.5 (85-100) · 🎙 2/3 lock
+❌ Morehead St. +31.5 (41-82) · 🎙 vs 2/3 lock
+❌ Rutgers -22 (67-85)
+❌ South Florida +7.5 (102-91) · 🎙 3/3 lock
+❌ South Alabama +7.5 (53-83)
+✅ Louisiana Monroe +9.5 (58-56) · 🎙 3/3 lock
 
