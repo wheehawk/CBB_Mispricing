@@ -2,7 +2,7 @@ name: Audio report
 
 # Turns the morning's spoken script (docs/audio/<date>.txt, written by the Claude scheduled task)
 # into docs/audio/<date>.mp3, served by GitHub Pages at
-# https://wheehawk.github.io/CBB_Mispricing/audio/<date>.mp3 (player page: .../audio/).
+# https://wheehawk.github.io/CBB_Mispricing/docs/audio/<date>.mp3 (player page: .../docs/audio/).
 on:
   push:
     branches: [main]
@@ -41,7 +41,7 @@ jobs:
               echo "Speaking $txt"
               ok=0
               for i in 1 2 3; do
-                edge-tts --voice en-US-AndrewNeural --rate=+8% --file "$txt" --write-media "$mp3" && ok=1 && break
+                edge-tts --voice en-US-AvaNeural --rate=+8% --file "$txt" --write-media "$mp3" && ok=1 && break
                 echo "edge-tts attempt $i failed; retrying in 15s" >&2; sleep 15
               done
               if [ "$ok" != 1 ]; then
