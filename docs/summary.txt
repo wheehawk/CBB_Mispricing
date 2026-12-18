@@ -1,76 +1,108 @@
 🏀 CBB SCREENER · Thu Dec 17
-5 plays · 0 with podcast lock · 0 conf home dogs · 0 non-conf home dogs
+11 plays · 0 with podcast lock · 1 conf home dogs · 4 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (5)
+📊 PLAYS (11)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +20.5
-   at Liberty · Thu 7:00 PM
-   Best +21.5 (-117) BetRivers
-   Torvik +17.4 (edge 3.1)
-   KenPom +17.0 (edge 3.5)
-   🎙 Podcast OPPOSES: 2/2 agree Liberty
+★ 𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 𝐈𝐧𝐝𝐢𝐚𝐧𝐚 +39.5
+   at Vanderbilt · Fri 5:00 PM
+   Best +39.5 (-111) LowVig.ag
+   Torvik +35.1 (edge 4.4)
+   KenPom +34.7 (edge 4.8)
 
-★ 𝐁𝐞𝐭𝐡𝐮𝐧𝐞 𝐂𝐨𝐨𝐤𝐦𝐚𝐧 +25
-   at Iowa · Thu 9:00 PM
-   Best +25.5 (-114) BetRivers
-   Torvik +20.7 (edge 4.3)
-   KenPom +18.0 (edge 7.0)
+★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +8
+   at Air Force · Fri 8:30 PM
+   Best +8 (+104) LowVig.ag
+   Torvik +4.1 (edge 3.9)
+   KenPom +4.8 (edge 3.2)
 
-★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +25.5
-   at Oklahoma · Thu 9:00 PM
-   Best +26.5 (-114) BetRivers
-   Torvik +21.3 (edge 4.2)
-   KenPom +21.0 (edge 4.5)
+★ 𝐌𝐨𝐧𝐭𝐚𝐧𝐚 +4
+   vs Pepperdine (home) · Fri 9:00 PM
+   Best +4.5 (-115) Bovada
+   Torvik +0.4 (edge 3.6)
+   KenPom +0.9 (edge 3.1)
 
-𝐇𝐨𝐥𝐲 𝐂𝐫𝐨𝐬𝐬 +43.5
-   at Texas A&M · Thu 7:00 PM
-   Best +43.5 (-108) BetRivers
-   Torvik +41.4 (edge 2.1)
-   KenPom +39.0 (edge 4.5)
+★ 𝐌𝐢𝐬𝐬𝐨𝐮𝐫𝐢 𝐒𝐭. +31.5
+   vs Iowa St. (neutral) · Fri 9:30 PM
+   Best +31.5 (-106) LowVig.ag
+   Torvik +26.7 (edge 4.8)
+   KenPom +25.8 (edge 5.7)
 
-𝐆𝐫𝐚𝐦𝐛𝐥𝐢𝐧𝐠 𝐒𝐭. +35.5
-   at Duke · Thu 8:00 PM
-   Best +35.5 (-106) LowVig.ag
-   Torvik +33.7 (edge 1.8)
-   KenPom +31.0 (edge 4.5)
-   🎙 Podcast OPPOSES: 2/2 agree Duke
+★ 𝐔𝐂 𝐈𝐫𝐯𝐢𝐧𝐞 +4.5
+   vs New Mexico (home) · Fri 10:00 PM
+   Best +5 (-106) LowVig.ag
+   Torvik -2.7 (edge 7.2)
+   KenPom +1.0 (edge 3.5)
+
+𝐅𝐥𝐨𝐫𝐢𝐝𝐚 𝐀𝐭𝐥𝐚𝐧𝐭𝐢𝐜 +2.5
+   vs Loyola Chicago (neutral) · Fri 2:00 PM
+   Best +2.5 (-113) DraftKings
+   Torvik +0.7 (edge 1.8)
+   KenPom +0.8 (edge 1.7)
+
+𝐍𝐞𝐰 𝐇𝐚𝐯𝐞𝐧 +15
+   at Stony Brook · Fri 6:30 PM
+   Best +15 (-101) LowVig.ag
+   Torvik +10.8 (edge 4.2)
+   KenPom +13.4 (edge 1.6)
+
+𝐒𝐈𝐔 𝐄𝐝𝐰𝐚𝐫𝐝𝐬𝐯𝐢𝐥𝐥𝐞 +12.5
+   at Valparaiso · Fri 7:00 PM
+   Best +12.5 (-101) LowVig.ag
+   Torvik +10.2 (edge 2.3)
+   KenPom +10.6 (edge 1.9)
+
+𝐁𝐞𝐥𝐦𝐨𝐧𝐭 -2.5
+   at Bradley · Fri 8:00 PM
+   Best -2.5 (-106) LowVig.ag
+   Torvik -4.1 (edge 1.6)
+   KenPom -4.3 (edge 1.8)
+
+𝐔𝐭𝐚𝐡 𝐓𝐞𝐜𝐡 +4.5
+   at UC Riverside · Fri 8:00 PM
+   Best +4.5 (-106) LowVig.ag
+   Torvik +2.8 (edge 1.7)
+   KenPom +2.4 (edge 2.1)
+
+𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 +15.5
+   at Pacific · Fri 11:00 PM
+   Best +15.5 (-101) LowVig.ag
+   Torvik +13.1 (edge 2.4)
+   KenPom +12.0 (edge 3.5)
 
 ────────────────────────
-🎙 PODCAST LOCKS (7)
+🎙 PODCAST LOCKS (1)
 ────────────────────────
-2/2 agree: Illinois St. +9
-   Thu 6:00 PM · models: Torvik -0.1, KenPom +0.0
-
-2/2 agree: Liberty -20.5
-   Thu 7:00 PM · ❌ models on other side
-
-2/2 agree: Mount St. Mary's +34.5
-   Thu 7:00 PM · models: Torvik -0.7, KenPom +0.5
-
-2/2 agree: Duke -35.5
-   Thu 8:00 PM · ❌ models on other side
-
-2/2 agree: Green Bay +1.5
-   Thu 8:00 PM · models: Torvik +1.4, KenPom +2.5
-
-2/2 agree: North Carolina A&T +6.5
-   Thu 8:00 PM · models: Torvik -0.2, KenPom +0.5
-
 2/2 agree: Cleveland St. +22.5
    Thu 9:30 PM · models: Torvik -1.7, KenPom +1.5
 
 ────────────────────────
-🏠 CONF GAMES, HOME UNDERDOG (0)
+🏠 CONF GAMES, HOME UNDERDOG (1)
 ────────────────────────
-None on today's slate.
+Belmont at Bradley (Missouri Valley)
+   Fri 8:00 PM · Bradley +2.5
+   ML: Belmont -150 / Bradley +125
 
 ────────────────────────
-🏠 NON-CONF HOME UNDERDOG (0)
+🏠 NON-CONF HOME UNDERDOG (4)
 ────────────────────────
-None on today's slate.
+South Dakota St. at Eastern Kentucky (Summit League at United Athletic)
+   Fri 7:00 PM · Eastern Kentucky +3.5
+   ML: South Dakota St. -154 / Eastern Kentucky +130
+
+Fairleigh Dickinson at Loyola MD (NEC at Patriot League)
+   Fri 7:00 PM · Loyola MD +2
+   ML: Fairleigh Dickinson — / Loyola MD —
+
+Pepperdine at Montana (West Coast at Big Sky)
+   Fri 9:00 PM · Montana +4
+   ML: Pepperdine -176 / Montana +149
+
+New Mexico at UC Irvine (Mountain West at Big West)
+   Fri 10:00 PM · UC Irvine +4.5
+   ML: New Mexico -183 / UC Irvine +155
 
 ────────────────────────
 📈 RESULTS
@@ -107,3 +139,7 @@ Yesterday: 12-12 · -1.09u
 ❌ South Alabama +7.5 (53-83)
 ✅ Louisiana Monroe +9.5 (58-56) · 🎙 3/3 lock
 
+Notes:
+• Unmatched game: Charlotte 49ers at UIC Flames (add to data/aliases.json if needed)
+• Unmatched game: N Colorado Bears at Charleston Cougars (add to data/aliases.json if needed)
+• Unmatched game: Arkansas-Little Rock Trojans at Kansas St Wildcats (add to data/aliases.json if needed)
