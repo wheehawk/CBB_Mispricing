@@ -1,5 +1,5 @@
 🏀 CBB SCREENER · Fri Dec 18
-14 plays · 0 with podcast lock · 1 conf home dogs · 4 non-conf home dogs
+14 plays · 0 with podcast lock · 1 conf home dogs · 5 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
@@ -12,24 +12,12 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +35.1 (edge 4.4)
    KenPom +35.0 (edge 4.5)
 
-★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +9.5
+★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +10
    at Air Force · Fri 8:30 PM
-   Best +9.5 (-106) LowVig.ag
-   Torvik +4.0 (edge 5.5)
-   KenPom +5.0 (edge 4.5)
+   Best +10.5 (-112) DraftKings
+   Torvik +4.0 (edge 6.0)
+   KenPom +5.0 (edge 5.0)
    🎙 Podcast OPPOSES: 3/3 lock Air Force
-
-★ 𝐌𝐨𝐧𝐭𝐚𝐧𝐚 +4
-   vs Pepperdine (home) · Fri 9:00 PM
-   Best +4.5 (-120) FanDuel
-   Torvik +0.3 (edge 3.7)
-   KenPom +1.0 (edge 3.0)
-
-★ 𝐌𝐢𝐬𝐬𝐨𝐮𝐫𝐢 𝐒𝐭. +30
-   vs Iowa St. (neutral) · Fri 9:30 PM
-   Best +31.5 (-120) FanDuel
-   Torvik +26.9 (edge 3.1)
-   KenPom +26.0 (edge 4.0)
 
 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 𝐀𝐭𝐥𝐚𝐧𝐭𝐢𝐜 +2.5
    vs Loyola Chicago (neutral) · Fri 2:00 PM
@@ -38,23 +26,30 @@ Both models 1.5+ off · ★ = both 3+
    KenPom +1.0 (edge 1.5)
    🎙 Podcast OPPOSES: 2/3 lock Loyola Chicago
 
+𝐆𝐫𝐚𝐧𝐝 𝐂𝐚𝐧𝐲𝐨𝐧 +11.5
+   vs Florida (neutral) · Fri 6:00 PM
+   Best +12 (-115) Bovada
+   Torvik +9.7 (edge 1.8)
+   KenPom +10.0 (edge 1.5)
+
 𝐍𝐞𝐰 𝐇𝐚𝐯𝐞𝐧 +15.5
    at Stony Brook · Fri 6:30 PM
    Best +15.5 (-106) LowVig.ag
    Torvik +10.8 (edge 4.7)
    KenPom +13.0 (edge 2.5)
 
-𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐊𝐞𝐧𝐭𝐮𝐜𝐤𝐲 +3.5
-   vs South Dakota St. (home) · Fri 7:00 PM
-   Best +3.5 (-103) LowVig.ag
-   Torvik -0.2 (edge 3.7)
-   KenPom +2.0 (edge 1.5)
-
 𝐆𝐞𝐨𝐫𝐠𝐢𝐚 𝐒𝐭. +20.5
    at Pittsburgh · Fri 7:00 PM
    Best +20.5 (-110) FanDuel
    Torvik +18.6 (edge 1.9)
    KenPom +19.0 (edge 1.5)
+
+𝐑𝐢𝐜𝐡𝐦𝐨𝐧𝐝 -5.5
+   vs William & Mary (home) · Fri 7:00 PM
+   Best -5.5 (-110) MyBookie.ag
+   Torvik -8.1 (edge 2.6)
+   KenPom -7.0 (edge 1.5)
+   🎙 Podcast OPPOSES: 3/3 lock William & Mary
 
 𝐒𝐈𝐔 𝐄𝐝𝐰𝐚𝐫𝐝𝐬𝐯𝐢𝐥𝐥𝐞 +12.5
    at Valparaiso · Fri 7:00 PM
@@ -64,7 +59,7 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐁𝐞𝐥𝐦𝐨𝐧𝐭 -2.5
    at Bradley · Fri 8:00 PM
-   Best -2 (-115) Bovada
+   Best -2.5 (-106) LowVig.ag
    Torvik -4.2 (edge 1.7)
    KenPom -4.0 (edge 1.5)
 
@@ -77,21 +72,27 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐔𝐭𝐚𝐡 𝐓𝐞𝐜𝐡 +4.5
    at UC Riverside · Fri 8:00 PM
-   Best +4.5 (-105) Bovada
+   Best +4.5 (-106) LowVig.ag
    Torvik +2.8 (edge 1.7)
    KenPom +2.0 (edge 2.5)
+
+𝐌𝐨𝐧𝐭𝐚𝐧𝐚 +3
+   vs Pepperdine (home) · Fri 9:00 PM
+   Best +3.5 (-114) DraftKings
+   Torvik +0.3 (edge 2.7)
+   KenPom +1.0 (edge 2.0)
+
+𝐌𝐢𝐬𝐬𝐨𝐮𝐫𝐢 𝐒𝐭. +30
+   vs Iowa St. (neutral) · Fri 9:30 PM
+   Best +31.5 (-120) FanDuel
+   Torvik +26.9 (edge 2.9)
+   KenPom +26.0 (edge 3.8)
 
 𝐔𝐂 𝐈𝐫𝐯𝐢𝐧𝐞 +4.5
    vs New Mexico (home) · Fri 10:00 PM
    Best +4.5 (-106) LowVig.ag
    Torvik -2.8 (edge 7.3)
    KenPom +2.0 (edge 2.5)
-
-𝐆𝐨𝐧𝐳𝐚𝐠𝐚 +2.5
-   vs Michigan St. (neutral) · Sat 5:00 PM
-   Best +2.5 (-114) DraftKings
-   Torvik -0.6 (edge 3.1)
-   KenPom +0.6 (edge 1.9)
 
 ────────────────────────
 🎙 PODCAST LOCKS (13)
@@ -102,8 +103,8 @@ Both models 1.5+ off · ★ = both 3+
 3/3 lock: Davidson -4
    Fri 7:00 PM · models: Torvik +0.9, KenPom +2.0
 
-3/3 lock: William & Mary +6.5
-   Fri 7:00 PM · models: Torvik -1.6, KenPom -0.5
+3/3 lock: William & Mary +5.5
+   Fri 7:00 PM · ❌ models on other side
 
 3/3 lock: Mississippi Valley St. +13.5
    Fri 7:30 PM · models: Torvik +0.6, KenPom -0.5
@@ -111,7 +112,7 @@ Both models 1.5+ off · ★ = both 3+
 3/3 lock: High Point +7.5
    Fri 8:00 PM · ❌ models on other side
 
-3/3 lock: Air Force -9.5
+3/3 lock: Air Force -10
    Fri 8:30 PM · ❌ models on other side
 
 3/3 lock: San Jose St. +11.5
@@ -140,22 +141,26 @@ Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 Belmont at Bradley (Missouri Valley)
    Fri 8:00 PM · Bradley +2.5
-   ML: Belmont -145 / Bradley +124
+   ML: Belmont -145 / Bradley +125
 
 ────────────────────────
-🏠 NON-CONF HOME UNDERDOG (4)
+🏠 NON-CONF HOME UNDERDOG (5)
 ────────────────────────
+Campbell at East Carolina (CAA at American)
+   Fri 7:00 PM · East Carolina +1.5
+   ML: Campbell -125 / East Carolina +105
+
 South Dakota St. at Eastern Kentucky (Summit League at United Athletic)
-   Fri 7:00 PM · Eastern Kentucky +3.5
-   ML: South Dakota St. -170 / Eastern Kentucky +145
+   Fri 7:00 PM · Eastern Kentucky +3
+   ML: South Dakota St. -159 / Eastern Kentucky +132
 
 Fairleigh Dickinson at Loyola MD (NEC at Patriot League)
    Fri 7:00 PM · Loyola MD +1.5
-   ML: Fairleigh Dickinson -132 / Loyola MD +110
+   ML: Fairleigh Dickinson -115 / Loyola MD -105
 
 Pepperdine at Montana (West Coast at Big Sky)
-   Fri 9:00 PM · Montana +4
-   ML: Pepperdine -175 / Montana +147
+   Fri 9:00 PM · Montana +3
+   ML: Pepperdine -155 / Montana +130
 
 New Mexico at UC Irvine (Mountain West at Big West)
    Fri 10:00 PM · UC Irvine +4.5
