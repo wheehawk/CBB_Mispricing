@@ -19642,6 +19642,1788 @@
       "episode_date": "2026-12-18",
       "skipped": "same picks as 2-5668-8b39-e6646677fd48",
       "games": []
+    },
+    "d-5b24-b7ef-2abc84ed127c": {
+      "title": "College Basketball Picks For December 18th - NCAA Basketball Banter & Best Bets (Ep. 1333)",
+      "url": "https://www.sportsgamblingpodcast.com",
+      "episode_date": "2026-12-19",
+      "hosts": [
+        "Colby",
+        "Mac",
+        "Troy"
+      ],
+      "processed_utc": "2026-12-19T12:16:56Z",
+      "notes": "Title says Dec 18 but the show opens with 'preview and picks episode for Saturday, December 19th'. Georgia Tech-Butler (double lock Georgia Tech, hosts unclear), East Texas A&M and Kentucky-North Carolina were discussed with unclear lock attribution and are not in games.",
+      "games": [
+        {
+          "date": "2026-12-19",
+          "away": "Kansas",
+          "home": "Ohio St.",
+          "pick": "Kansas",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "-6",
+          "quote": "[0:32:29] 'Kansas lock' / [0:33:06] 'Triple lock'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Providence",
+          "home": "Syracuse",
+          "pick": "Syracuse",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "+4.5",
+          "quote": "[0:36:24] 'They win the game outright... Lock that' / [0:36:30] 'Triple lock'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Seton Hall",
+          "home": "Georgetown",
+          "pick": "Georgetown",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Troy"
+          ],
+          "line": "",
+          "quote": "[0:38:50] 'that's why I'm locking up Sacks of Hoya' / [0:39:32] 'Truning, are you locking up the Hoyas with them? Yeah'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Chicago St.",
+          "home": "South Dakota",
+          "pick": "Chicago St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Troy"
+          ],
+          "line": "",
+          "quote": "[0:46:00] 'I'm going to lock Chicago State' / [0:46:27] 'Truning, Dundee on ... Chicago State, McIntosh on the Coyotes'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Maryland",
+          "home": "South Carolina",
+          "pick": "Maryland",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "-6.5",
+          "quote": "[0:51:28] 'Lock Maryland' / [0:52:04] 'Triple lock'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Stonehill",
+          "home": "Massachusetts",
+          "pick": "Stonehill",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Troy"
+          ],
+          "line": "+13.5",
+          "quote": "[0:54:04] 'Lock it up, Stonehill' / [0:54:55] 'We'll lock up Stonehill'; Colby: 'I'm not touching this'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Monmouth",
+          "home": "Penn",
+          "pick": "Monmouth",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "+8.5",
+          "quote": "[0:55:45] 'lock Monmouth' / [0:56:00] 'Monmouth, lock it up' / Troy best bets [2:59:42] 'I like Syracuse and Monmouth'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Rhode Island",
+          "home": "Northeastern",
+          "pick": "Northeastern",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+3.5",
+          "quote": "[0:58:16] 'Double lock on Northeastern'; Troy not in"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Eastern Michigan",
+          "home": "Louisville",
+          "pick": "Louisville",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Troy"
+          ],
+          "line": "-23.5",
+          "quote": "[1:01:38] 'double lock here. Mac and Troy locking up' / [1:01:52] 'Double lock on the Cards'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Bowling Green",
+          "home": "Akron",
+          "pick": "Bowling Green",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+9.5",
+          "quote": "[1:07:24] 'Double lock up Bowling Green for Mac and Dundee'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "West Florida",
+          "home": "West Georgia",
+          "pick": "West Florida",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Troy"
+          ],
+          "line": "+3.5",
+          "quote": "[1:11:35] 'Double lock there on West Florida from Troy and McIntosh'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Tarleton St.",
+          "home": "Florida Gulf Coast",
+          "pick": "Florida Gulf Coast",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Troy"
+          ],
+          "line": "",
+          "quote": "[1:20:31] 'Double lock from Mac and Troy on the Eagles'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "James Madison",
+          "home": "Southern Miss",
+          "pick": "James Madison",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Troy"
+          ],
+          "line": "-3.5",
+          "quote": "[1:35:12] 'Double lock... Truning and Dundee locking it up'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Georgia Southern",
+          "home": "Arkansas St.",
+          "pick": "Georgia Southern",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Troy"
+          ],
+          "line": "+13.5",
+          "quote": "[1:38:05] 'Double lock on Southern from Mac and Troy' (Troy: first half)"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Eastern Illinois",
+          "home": "Northern Illinois",
+          "pick": "Eastern Illinois",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Troy"
+          ],
+          "line": "+13.5",
+          "quote": "[1:41:48] 'Double lock... from Truning and McIntosh' on EIU"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Rice",
+          "home": "Denver",
+          "pick": "Denver",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "",
+          "quote": "[1:44:37] 'Triple lock on Denver'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Mississippi St.",
+          "home": "VCU",
+          "pick": "VCU",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "",
+          "quote": "[1:45:44] 'Triple lock on VCU'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "George Mason",
+          "home": "Towson",
+          "pick": "Towson",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+6.5",
+          "quote": "[1:48:14] 'Double lock. The Towson Tigers plus six and a half'; Troy: 'I'll take the points, but I don't think Towson wins'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Wake Forest",
+          "home": "West Virginia",
+          "pick": "West Virginia",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "",
+          "quote": "[1:52:19] 'Triple lock'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "UNC Greensboro",
+          "home": "East Tennessee St.",
+          "pick": "UNC Greensboro",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "+9.5",
+          "quote": "[1:59:36] 'Triple lock on Greensboro'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Appalachian St.",
+          "home": "Louisiana Tech",
+          "pick": "Appalachian St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "+3.5",
+          "quote": "[2:00:32] 'I'm on App moneyline' / [2:00:46] 'Triple lock? They fade Louisiana Tech'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Marshall",
+          "home": "Louisiana",
+          "pick": "Louisiana",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "",
+          "quote": "[2:02:24] 'Triple lock again, Ragin Cajuns'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Queens",
+          "home": "North Alabama",
+          "pick": "North Alabama",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "+5.5",
+          "quote": "[2:03:38] 'Triple lock on the Lions of North Alabama'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "McNeese St.",
+          "home": "Northwestern St.",
+          "pick": "Northwestern St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "+8.5",
+          "quote": "[2:10:39] 'Triple lock'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Nicholls St.",
+          "home": "Incarnate Word",
+          "pick": "Nicholls St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Troy"
+          ],
+          "line": "",
+          "quote": "[2:23:01] 'I will lock up' / [2:23:20] 'Lock'; Mac and Troy"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Gonzaga",
+          "home": "Michigan St.",
+          "pick": "Gonzaga",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "+1.5",
+          "quote": "[2:26:20] 'Triple locking on the Zags'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Colorado",
+          "home": "Purdue",
+          "pick": "Colorado",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "+7.5",
+          "quote": "[2:28:28] 'Triple lock on the Buffs'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Stephen F. Austin",
+          "home": "UT Rio Grande Valley",
+          "pick": "UT Rio Grande Valley",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Troy"
+          ],
+          "line": "",
+          "quote": "[2:31:50] 'Double lock from Troy and Mac'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Dayton",
+          "home": "Liberty",
+          "pick": "Liberty",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "+1.5",
+          "quote": "[2:34:58] 'Triple lock on the Flames'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "George Washington",
+          "home": "San Francisco",
+          "pick": "George Washington",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "-7.5",
+          "quote": "[2:37:01] 'Triple lock on the Colonials'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Arizona",
+          "home": "Arkansas",
+          "pick": "Arkansas",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "+7.5",
+          "quote": "[2:38:29] 'Triple lock, all on the Razorbacks'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Xavier",
+          "home": "Marquette",
+          "pick": "Xavier",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+5.5",
+          "quote": "[2:39:48] 'Xavier moneyline... one of my favorite plays'; top-5/dog picks of Colby and Mac [2:56:54], [2:58:02]"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Sam Houston St.",
+          "home": "Utah",
+          "pick": "Sam Houston St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Troy"
+          ],
+          "line": "+4.5",
+          "quote": "[2:41:20] 'We got a battle. Troy and Dundee on the Bearkats'; Mac: 'I will lock up Utah'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Mississippi",
+          "home": "N.C. State",
+          "pick": "N.C. State",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Troy"
+          ],
+          "line": "",
+          "quote": "[2:42:25] 'Double lock, Troy and Mac on NC State'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Seattle",
+          "home": "Washington St.",
+          "pick": "Washington St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Troy"
+          ],
+          "line": "+5.5",
+          "quote": "[2:43:08] 'Wazzu, lock it up' / [2:43:37] 'So triple'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Tulsa",
+          "home": "Utah St.",
+          "pick": "Tulsa",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+13",
+          "quote": "[2:48:25] 'Dundee and Mac on the Golden Hurricane, Truning on the Aggies'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Cincinnati",
+          "home": "Clemson",
+          "pick": "Clemson",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Troy"
+          ],
+          "line": "+7.5",
+          "quote": "[2:51:01] 'Clemson, lock' / [2:51:29] 'Lock Clemson'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "BYU",
+          "home": "San Diego St.",
+          "pick": "San Diego St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+4.5",
+          "quote": "[2:53:44] 'I'm going to lock up San Diego State' / [2:54:31] 'We got a battle. Dundee, Mac on the Aztecs, Troy on the [Cougars]'"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Kansas at Ohio St.",
+          "host": "Colby",
+          "team": "Kansas",
+          "lock": true,
+          "quote": "[0:32:29] 'Kansas lock' / [0:33:06] 'Triple lock'"
+        },
+        {
+          "game": "Kansas at Ohio St.",
+          "host": "Mac",
+          "team": "Kansas",
+          "lock": true,
+          "quote": "[0:32:29] 'Kansas lock' / [0:33:06] 'Triple lock'"
+        },
+        {
+          "game": "Kansas at Ohio St.",
+          "host": "Troy",
+          "team": "Kansas",
+          "lock": true,
+          "quote": "[0:32:29] 'Kansas lock' / [0:33:06] 'Triple lock'"
+        },
+        {
+          "game": "Providence at Syracuse",
+          "host": "Colby",
+          "team": "Syracuse",
+          "lock": true,
+          "quote": "[0:36:24] 'They win the game outright... Lock that' / [0:36:30] 'Triple lock'"
+        },
+        {
+          "game": "Providence at Syracuse",
+          "host": "Mac",
+          "team": "Syracuse",
+          "lock": true,
+          "quote": "[0:36:24] 'They win the game outright... Lock that' / [0:36:30] 'Triple lock'"
+        },
+        {
+          "game": "Providence at Syracuse",
+          "host": "Troy",
+          "team": "Syracuse",
+          "lock": true,
+          "quote": "[0:36:24] 'They win the game outright... Lock that' / [0:36:30] 'Triple lock'"
+        },
+        {
+          "game": "Seton Hall at Georgetown",
+          "host": "Mac",
+          "team": "Georgetown",
+          "lock": true,
+          "quote": "[0:38:50] 'that's why I'm locking up Sacks of Hoya' / [0:39:32] 'Truning, are you locking up the Hoyas with them? Yeah'"
+        },
+        {
+          "game": "Seton Hall at Georgetown",
+          "host": "Troy",
+          "team": "Georgetown",
+          "lock": true,
+          "quote": "[0:38:50] 'that's why I'm locking up Sacks of Hoya' / [0:39:32] 'Truning, are you locking up the Hoyas with them? Yeah'"
+        },
+        {
+          "game": "Seton Hall at Georgetown",
+          "host": "Colby",
+          "team": "Seton Hall",
+          "lock": false,
+          "quote": "[0:38:50] 'that's why I'm locking up Sacks of Hoya' / [0:39:32] 'Truning, are you locking up the Hoyas with them? Yeah'"
+        },
+        {
+          "game": "Chicago St. at South Dakota",
+          "host": "Colby",
+          "team": "Chicago St.",
+          "lock": true,
+          "quote": "[0:46:00] 'I'm going to lock Chicago State' / [0:46:27] 'Truning, Dundee on ... Chicago State, McIntosh on the Coyotes'"
+        },
+        {
+          "game": "Chicago St. at South Dakota",
+          "host": "Troy",
+          "team": "Chicago St.",
+          "lock": true,
+          "quote": "[0:46:00] 'I'm going to lock Chicago State' / [0:46:27] 'Truning, Dundee on ... Chicago State, McIntosh on the Coyotes'"
+        },
+        {
+          "game": "Chicago St. at South Dakota",
+          "host": "Mac",
+          "team": "South Dakota",
+          "lock": true,
+          "quote": "[0:46:00] 'I'm going to lock Chicago State' / [0:46:27] 'Truning, Dundee on ... Chicago State, McIntosh on the Coyotes'"
+        },
+        {
+          "game": "Ball St. at Miami OH",
+          "host": "Colby",
+          "team": "Miami OH",
+          "lock": false,
+          "quote": "[0:47:33] no bets"
+        },
+        {
+          "game": "Ball St. at Miami OH",
+          "host": "Troy",
+          "team": "Ball St.",
+          "lock": false,
+          "quote": "[0:47:33] no bets"
+        },
+        {
+          "game": "Tennessee Tech at The Citadel",
+          "host": "Colby",
+          "team": "Tennessee Tech",
+          "lock": false,
+          "quote": "[0:49:41] 'a lock, Tennessee Tech'"
+        },
+        {
+          "game": "Tennessee Tech at The Citadel",
+          "host": "Mac",
+          "team": "Tennessee Tech",
+          "lock": true,
+          "quote": "[0:49:41] 'a lock, Tennessee Tech'"
+        },
+        {
+          "game": "Tennessee Tech at The Citadel",
+          "host": "Troy",
+          "team": "Tennessee Tech",
+          "lock": false,
+          "quote": "[0:49:41] 'a lock, Tennessee Tech'"
+        },
+        {
+          "game": "Maryland at South Carolina",
+          "host": "Colby",
+          "team": "Maryland",
+          "lock": true,
+          "quote": "[0:51:28] 'Lock Maryland' / [0:52:04] 'Triple lock'"
+        },
+        {
+          "game": "Maryland at South Carolina",
+          "host": "Mac",
+          "team": "Maryland",
+          "lock": true,
+          "quote": "[0:51:28] 'Lock Maryland' / [0:52:04] 'Triple lock'"
+        },
+        {
+          "game": "Maryland at South Carolina",
+          "host": "Troy",
+          "team": "Maryland",
+          "lock": true,
+          "quote": "[0:51:28] 'Lock Maryland' / [0:52:04] 'Triple lock'"
+        },
+        {
+          "game": "Stonehill at Massachusetts",
+          "host": "Mac",
+          "team": "Stonehill",
+          "lock": true,
+          "quote": "[0:54:04] 'Lock it up, Stonehill' / [0:54:55] 'We'll lock up Stonehill'; Colby: 'I'm not touching this'"
+        },
+        {
+          "game": "Stonehill at Massachusetts",
+          "host": "Troy",
+          "team": "Stonehill",
+          "lock": true,
+          "quote": "[0:54:04] 'Lock it up, Stonehill' / [0:54:55] 'We'll lock up Stonehill'; Colby: 'I'm not touching this'"
+        },
+        {
+          "game": "Monmouth at Penn",
+          "host": "Colby",
+          "team": "Monmouth",
+          "lock": true,
+          "quote": "[0:55:45] 'lock Monmouth' / [0:56:00] 'Monmouth, lock it up' / Troy best bets [2:59:42] 'I like Syracuse and Monmouth'"
+        },
+        {
+          "game": "Monmouth at Penn",
+          "host": "Mac",
+          "team": "Monmouth",
+          "lock": true,
+          "quote": "[0:55:45] 'lock Monmouth' / [0:56:00] 'Monmouth, lock it up' / Troy best bets [2:59:42] 'I like Syracuse and Monmouth'"
+        },
+        {
+          "game": "Monmouth at Penn",
+          "host": "Troy",
+          "team": "Monmouth",
+          "lock": true,
+          "quote": "[0:55:45] 'lock Monmouth' / [0:56:00] 'Monmouth, lock it up' / Troy best bets [2:59:42] 'I like Syracuse and Monmouth'"
+        },
+        {
+          "game": "Rhode Island at Northeastern",
+          "host": "Colby",
+          "team": "Northeastern",
+          "lock": true,
+          "quote": "[0:58:16] 'Double lock on Northeastern'; Troy not in"
+        },
+        {
+          "game": "Rhode Island at Northeastern",
+          "host": "Mac",
+          "team": "Northeastern",
+          "lock": true,
+          "quote": "[0:58:16] 'Double lock on Northeastern'; Troy not in"
+        },
+        {
+          "game": "Murray St. at Indiana St.",
+          "host": "Colby",
+          "team": "Indiana St.",
+          "lock": false,
+          "quote": "[1:00:22] 'I'll lock Indiana State'"
+        },
+        {
+          "game": "Murray St. at Indiana St.",
+          "host": "Mac",
+          "team": "Indiana St.",
+          "lock": false,
+          "quote": "[1:00:22] 'I'll lock Indiana State'"
+        },
+        {
+          "game": "Murray St. at Indiana St.",
+          "host": "Troy",
+          "team": "Indiana St.",
+          "lock": true,
+          "quote": "[1:00:22] 'I'll lock Indiana State'"
+        },
+        {
+          "game": "Eastern Michigan at Louisville",
+          "host": "Mac",
+          "team": "Louisville",
+          "lock": true,
+          "quote": "[1:01:38] 'double lock here. Mac and Troy locking up' / [1:01:52] 'Double lock on the Cards'"
+        },
+        {
+          "game": "Eastern Michigan at Louisville",
+          "host": "Troy",
+          "team": "Louisville",
+          "lock": true,
+          "quote": "[1:01:38] 'double lock here. Mac and Troy locking up' / [1:01:52] 'Double lock on the Cards'"
+        },
+        {
+          "game": "Eastern Michigan at Louisville",
+          "host": "Colby",
+          "team": "Louisville",
+          "lock": false,
+          "quote": "[1:01:38] 'double lock here. Mac and Troy locking up' / [1:01:52] 'Double lock on the Cards'"
+        },
+        {
+          "game": "Radford at UNC Wilmington",
+          "host": "Colby",
+          "team": "Radford",
+          "lock": false,
+          "quote": "[1:02:38] 'I'm gonna lock this. Lay these points'"
+        },
+        {
+          "game": "Radford at UNC Wilmington",
+          "host": "Mac",
+          "team": "UNC Wilmington",
+          "lock": false,
+          "quote": "[1:02:38] 'I'm gonna lock this. Lay these points'"
+        },
+        {
+          "game": "Radford at UNC Wilmington",
+          "host": "Troy",
+          "team": "UNC Wilmington",
+          "lock": true,
+          "quote": "[1:02:38] 'I'm gonna lock this. Lay these points'"
+        },
+        {
+          "game": "Kennesaw St. at South Florida",
+          "host": "Colby",
+          "team": "Kennesaw St.",
+          "lock": false,
+          "quote": "[1:03:54] 'sprinkle the money line, take the points big time' (all sounded on Kennesaw; no lock stated in transcript)"
+        },
+        {
+          "game": "Kennesaw St. at South Florida",
+          "host": "Mac",
+          "team": "Kennesaw St.",
+          "lock": false,
+          "quote": "[1:03:54] 'sprinkle the money line, take the points big time' (all sounded on Kennesaw; no lock stated in transcript)"
+        },
+        {
+          "game": "Kennesaw St. at South Florida",
+          "host": "Troy",
+          "team": "Kennesaw St.",
+          "lock": false,
+          "quote": "[1:03:54] 'sprinkle the money line, take the points big time' (all sounded on Kennesaw; no lock stated in transcript)"
+        },
+        {
+          "game": "Coppin St. at Saint Joseph's",
+          "host": "Mac",
+          "team": "Coppin St.",
+          "lock": false,
+          "quote": "[1:06:03] 'Troy, lock it up, St. Joe's' (a second 'Lock' at 1:05:19 is unattributed)"
+        },
+        {
+          "game": "Coppin St. at Saint Joseph's",
+          "host": "Colby",
+          "team": "Saint Joseph's",
+          "lock": false,
+          "quote": "[1:06:03] 'Troy, lock it up, St. Joe's' (a second 'Lock' at 1:05:19 is unattributed)"
+        },
+        {
+          "game": "Coppin St. at Saint Joseph's",
+          "host": "Troy",
+          "team": "Saint Joseph's",
+          "lock": true,
+          "quote": "[1:06:03] 'Troy, lock it up, St. Joe's' (a second 'Lock' at 1:05:19 is unattributed)"
+        },
+        {
+          "game": "Bowling Green at Akron",
+          "host": "Colby",
+          "team": "Bowling Green",
+          "lock": true,
+          "quote": "[1:07:24] 'Double lock up Bowling Green for Mac and Dundee'"
+        },
+        {
+          "game": "Bowling Green at Akron",
+          "host": "Mac",
+          "team": "Bowling Green",
+          "lock": true,
+          "quote": "[1:07:24] 'Double lock up Bowling Green for Mac and Dundee'"
+        },
+        {
+          "game": "Bowling Green at Akron",
+          "host": "Troy",
+          "team": "Bowling Green",
+          "lock": false,
+          "quote": "[1:07:24] 'Double lock up Bowling Green for Mac and Dundee'"
+        },
+        {
+          "game": "Buffalo at Ohio",
+          "host": "Colby",
+          "team": "Ohio",
+          "lock": false,
+          "quote": "[1:09:35] 'Lock up Buffalo'"
+        },
+        {
+          "game": "Buffalo at Ohio",
+          "host": "Mac",
+          "team": "Buffalo",
+          "lock": false,
+          "quote": "[1:09:35] 'Lock up Buffalo'"
+        },
+        {
+          "game": "Buffalo at Ohio",
+          "host": "Troy",
+          "team": "Buffalo",
+          "lock": true,
+          "quote": "[1:09:35] 'Lock up Buffalo'"
+        },
+        {
+          "game": "Presbyterian at Navy",
+          "host": "Colby",
+          "team": "Presbyterian",
+          "lock": false,
+          "quote": "[1:09:56] no bets"
+        },
+        {
+          "game": "Presbyterian at Navy",
+          "host": "Mac",
+          "team": "Navy",
+          "lock": false,
+          "quote": "[1:09:56] no bets"
+        },
+        {
+          "game": "Presbyterian at Navy",
+          "host": "Troy",
+          "team": "Presbyterian",
+          "lock": false,
+          "quote": "[1:09:56] no bets"
+        },
+        {
+          "game": "West Florida at West Georgia",
+          "host": "Mac",
+          "team": "West Florida",
+          "lock": true,
+          "quote": "[1:11:35] 'Double lock there on West Florida from Troy and McIntosh'"
+        },
+        {
+          "game": "West Florida at West Georgia",
+          "host": "Troy",
+          "team": "West Florida",
+          "lock": true,
+          "quote": "[1:11:35] 'Double lock there on West Florida from Troy and McIntosh'"
+        },
+        {
+          "game": "West Florida at West Georgia",
+          "host": "Colby",
+          "team": "West Georgia",
+          "lock": false,
+          "quote": "[1:11:35] 'Double lock there on West Florida from Troy and McIntosh'"
+        },
+        {
+          "game": "Abilene Christian at Stetson",
+          "host": "Colby",
+          "team": "Stetson",
+          "lock": false,
+          "quote": "[1:12:58] 'Troy, lock it up, the Hatters'"
+        },
+        {
+          "game": "Abilene Christian at Stetson",
+          "host": "Troy",
+          "team": "Stetson",
+          "lock": true,
+          "quote": "[1:12:58] 'Troy, lock it up, the Hatters'"
+        },
+        {
+          "game": "Tarleton St. at Florida Gulf Coast",
+          "host": "Mac",
+          "team": "Florida Gulf Coast",
+          "lock": true,
+          "quote": "[1:20:31] 'Double lock from Mac and Troy on the Eagles'"
+        },
+        {
+          "game": "Tarleton St. at Florida Gulf Coast",
+          "host": "Troy",
+          "team": "Florida Gulf Coast",
+          "lock": true,
+          "quote": "[1:20:31] 'Double lock from Mac and Troy on the Eagles'"
+        },
+        {
+          "game": "Tarleton St. at Florida Gulf Coast",
+          "host": "Colby",
+          "team": "Tarleton St.",
+          "lock": false,
+          "quote": "[1:20:31] 'Double lock from Mac and Troy on the Eagles'"
+        },
+        {
+          "game": "James Madison at Southern Miss",
+          "host": "Colby",
+          "team": "James Madison",
+          "lock": true,
+          "quote": "[1:35:12] 'Double lock... Truning and Dundee locking it up'"
+        },
+        {
+          "game": "James Madison at Southern Miss",
+          "host": "Troy",
+          "team": "James Madison",
+          "lock": true,
+          "quote": "[1:35:12] 'Double lock... Truning and Dundee locking it up'"
+        },
+        {
+          "game": "Georgia Southern at Arkansas St.",
+          "host": "Mac",
+          "team": "Georgia Southern",
+          "lock": true,
+          "quote": "[1:38:05] 'Double lock on Southern from Mac and Troy' (Troy: first half)"
+        },
+        {
+          "game": "Georgia Southern at Arkansas St.",
+          "host": "Troy",
+          "team": "Georgia Southern",
+          "lock": true,
+          "quote": "[1:38:05] 'Double lock on Southern from Mac and Troy' (Troy: first half)"
+        },
+        {
+          "game": "Georgia Southern at Arkansas St.",
+          "host": "Colby",
+          "team": "Arkansas St.",
+          "lock": false,
+          "quote": "[1:38:05] 'Double lock on Southern from Mac and Troy' (Troy: first half)"
+        },
+        {
+          "game": "Eastern Illinois at Northern Illinois",
+          "host": "Mac",
+          "team": "Eastern Illinois",
+          "lock": true,
+          "quote": "[1:41:48] 'Double lock... from Truning and McIntosh' on EIU"
+        },
+        {
+          "game": "Eastern Illinois at Northern Illinois",
+          "host": "Troy",
+          "team": "Eastern Illinois",
+          "lock": true,
+          "quote": "[1:41:48] 'Double lock... from Truning and McIntosh' on EIU"
+        },
+        {
+          "game": "Rice at Denver",
+          "host": "Colby",
+          "team": "Denver",
+          "lock": true,
+          "quote": "[1:44:37] 'Triple lock on Denver'"
+        },
+        {
+          "game": "Rice at Denver",
+          "host": "Mac",
+          "team": "Denver",
+          "lock": true,
+          "quote": "[1:44:37] 'Triple lock on Denver'"
+        },
+        {
+          "game": "Rice at Denver",
+          "host": "Troy",
+          "team": "Denver",
+          "lock": true,
+          "quote": "[1:44:37] 'Triple lock on Denver'"
+        },
+        {
+          "game": "Mississippi St. at VCU",
+          "host": "Colby",
+          "team": "VCU",
+          "lock": true,
+          "quote": "[1:45:44] 'Triple lock on VCU'"
+        },
+        {
+          "game": "Mississippi St. at VCU",
+          "host": "Mac",
+          "team": "VCU",
+          "lock": true,
+          "quote": "[1:45:44] 'Triple lock on VCU'"
+        },
+        {
+          "game": "Mississippi St. at VCU",
+          "host": "Troy",
+          "team": "VCU",
+          "lock": true,
+          "quote": "[1:45:44] 'Triple lock on VCU'"
+        },
+        {
+          "game": "George Mason at Towson",
+          "host": "Colby",
+          "team": "Towson",
+          "lock": true,
+          "quote": "[1:48:14] 'Double lock. The Towson Tigers plus six and a half'; Troy: 'I'll take the points, but I don't think Towson wins'"
+        },
+        {
+          "game": "George Mason at Towson",
+          "host": "Mac",
+          "team": "Towson",
+          "lock": true,
+          "quote": "[1:48:14] 'Double lock. The Towson Tigers plus six and a half'; Troy: 'I'll take the points, but I don't think Towson wins'"
+        },
+        {
+          "game": "George Mason at Towson",
+          "host": "Troy",
+          "team": "Towson",
+          "lock": false,
+          "quote": "[1:48:14] 'Double lock. The Towson Tigers plus six and a half'; Troy: 'I'll take the points, but I don't think Towson wins'"
+        },
+        {
+          "game": "SMU at UNLV",
+          "host": "Colby",
+          "team": "UNLV",
+          "lock": false,
+          "quote": "[1:49:12] 'I'm not betting this'"
+        },
+        {
+          "game": "Wake Forest at West Virginia",
+          "host": "Colby",
+          "team": "West Virginia",
+          "lock": true,
+          "quote": "[1:52:19] 'Triple lock'"
+        },
+        {
+          "game": "Wake Forest at West Virginia",
+          "host": "Mac",
+          "team": "West Virginia",
+          "lock": true,
+          "quote": "[1:52:19] 'Triple lock'"
+        },
+        {
+          "game": "Wake Forest at West Virginia",
+          "host": "Troy",
+          "team": "West Virginia",
+          "lock": true,
+          "quote": "[1:52:19] 'Triple lock'"
+        },
+        {
+          "game": "Auburn at Wisconsin",
+          "host": "Colby",
+          "team": "Auburn",
+          "lock": false,
+          "quote": "[1:55:10] 'A lock of Wisconsin'"
+        },
+        {
+          "game": "Auburn at Wisconsin",
+          "host": "Mac",
+          "team": "Wisconsin",
+          "lock": true,
+          "quote": "[1:55:10] 'A lock of Wisconsin'"
+        },
+        {
+          "game": "Auburn at Wisconsin",
+          "host": "Troy",
+          "team": "Auburn",
+          "lock": false,
+          "quote": "[1:55:10] 'A lock of Wisconsin'"
+        },
+        {
+          "game": "Western Carolina at Furman",
+          "host": "Colby",
+          "team": "Western Carolina",
+          "lock": false,
+          "quote": "[1:57:59] 'Troy locking up the Paladins'"
+        },
+        {
+          "game": "Western Carolina at Furman",
+          "host": "Mac",
+          "team": "Furman",
+          "lock": false,
+          "quote": "[1:57:59] 'Troy locking up the Paladins'"
+        },
+        {
+          "game": "Western Carolina at Furman",
+          "host": "Troy",
+          "team": "Furman",
+          "lock": true,
+          "quote": "[1:57:59] 'Troy locking up the Paladins'"
+        },
+        {
+          "game": "UNC Greensboro at East Tennessee St.",
+          "host": "Colby",
+          "team": "UNC Greensboro",
+          "lock": true,
+          "quote": "[1:59:36] 'Triple lock on Greensboro'"
+        },
+        {
+          "game": "UNC Greensboro at East Tennessee St.",
+          "host": "Mac",
+          "team": "UNC Greensboro",
+          "lock": true,
+          "quote": "[1:59:36] 'Triple lock on Greensboro'"
+        },
+        {
+          "game": "UNC Greensboro at East Tennessee St.",
+          "host": "Troy",
+          "team": "UNC Greensboro",
+          "lock": true,
+          "quote": "[1:59:36] 'Triple lock on Greensboro'"
+        },
+        {
+          "game": "Appalachian St. at Louisiana Tech",
+          "host": "Colby",
+          "team": "Appalachian St.",
+          "lock": true,
+          "quote": "[2:00:32] 'I'm on App moneyline' / [2:00:46] 'Triple lock? They fade Louisiana Tech'"
+        },
+        {
+          "game": "Appalachian St. at Louisiana Tech",
+          "host": "Mac",
+          "team": "Appalachian St.",
+          "lock": true,
+          "quote": "[2:00:32] 'I'm on App moneyline' / [2:00:46] 'Triple lock? They fade Louisiana Tech'"
+        },
+        {
+          "game": "Appalachian St. at Louisiana Tech",
+          "host": "Troy",
+          "team": "Appalachian St.",
+          "lock": true,
+          "quote": "[2:00:32] 'I'm on App moneyline' / [2:00:46] 'Triple lock? They fade Louisiana Tech'"
+        },
+        {
+          "game": "Marshall at Louisiana",
+          "host": "Colby",
+          "team": "Louisiana",
+          "lock": true,
+          "quote": "[2:02:24] 'Triple lock again, Ragin Cajuns'"
+        },
+        {
+          "game": "Marshall at Louisiana",
+          "host": "Mac",
+          "team": "Louisiana",
+          "lock": true,
+          "quote": "[2:02:24] 'Triple lock again, Ragin Cajuns'"
+        },
+        {
+          "game": "Marshall at Louisiana",
+          "host": "Troy",
+          "team": "Louisiana",
+          "lock": true,
+          "quote": "[2:02:24] 'Triple lock again, Ragin Cajuns'"
+        },
+        {
+          "game": "Queens at North Alabama",
+          "host": "Colby",
+          "team": "North Alabama",
+          "lock": true,
+          "quote": "[2:03:38] 'Triple lock on the Lions of North Alabama'"
+        },
+        {
+          "game": "Queens at North Alabama",
+          "host": "Mac",
+          "team": "North Alabama",
+          "lock": true,
+          "quote": "[2:03:38] 'Triple lock on the Lions of North Alabama'"
+        },
+        {
+          "game": "Queens at North Alabama",
+          "host": "Troy",
+          "team": "North Alabama",
+          "lock": true,
+          "quote": "[2:03:38] 'Triple lock on the Lions of North Alabama'"
+        },
+        {
+          "game": "New Orleans at Houston Christian",
+          "host": "Colby",
+          "team": "Houston Christian",
+          "lock": false,
+          "quote": "[2:04:52] 'we'll lock HCU'"
+        },
+        {
+          "game": "New Orleans at Houston Christian",
+          "host": "Mac",
+          "team": "Houston Christian",
+          "lock": false,
+          "quote": "[2:04:52] 'we'll lock HCU'"
+        },
+        {
+          "game": "New Orleans at Houston Christian",
+          "host": "Troy",
+          "team": "Houston Christian",
+          "lock": true,
+          "quote": "[2:04:52] 'we'll lock HCU'"
+        },
+        {
+          "game": "Virginia Tech at UCF",
+          "host": "Colby",
+          "team": "Virginia Tech",
+          "lock": false,
+          "quote": "[2:06:00] no bets"
+        },
+        {
+          "game": "Virginia Tech at UCF",
+          "host": "Troy",
+          "team": "Virginia Tech",
+          "lock": false,
+          "quote": "[2:06:00] no bets"
+        },
+        {
+          "game": "Jacksonville at USC",
+          "host": "Colby",
+          "team": "Jacksonville",
+          "lock": false,
+          "quote": "[2:07:51] no bets"
+        },
+        {
+          "game": "Jacksonville at USC",
+          "host": "Troy",
+          "team": "Jacksonville",
+          "lock": false,
+          "quote": "[2:07:51] no bets"
+        },
+        {
+          "game": "McNeese St. at Northwestern St.",
+          "host": "Colby",
+          "team": "Northwestern St.",
+          "lock": true,
+          "quote": "[2:10:39] 'Triple lock'"
+        },
+        {
+          "game": "McNeese St. at Northwestern St.",
+          "host": "Mac",
+          "team": "Northwestern St.",
+          "lock": true,
+          "quote": "[2:10:39] 'Triple lock'"
+        },
+        {
+          "game": "McNeese St. at Northwestern St.",
+          "host": "Troy",
+          "team": "Northwestern St.",
+          "lock": true,
+          "quote": "[2:10:39] 'Triple lock'"
+        },
+        {
+          "game": "Quinnipiac at UCLA",
+          "host": "Colby",
+          "team": "Quinnipiac",
+          "lock": true,
+          "quote": "[2:13:32] 'I'll bet Quinnipiac' and Colby top-5 play [2:56:11]; others 'I'm with you... fade Mick Cronin' but no lock stated"
+        },
+        {
+          "game": "Quinnipiac at UCLA",
+          "host": "Mac",
+          "team": "Quinnipiac",
+          "lock": false,
+          "quote": "[2:13:32] 'I'll bet Quinnipiac' and Colby top-5 play [2:56:11]; others 'I'm with you... fade Mick Cronin' but no lock stated"
+        },
+        {
+          "game": "Quinnipiac at UCLA",
+          "host": "Troy",
+          "team": "Quinnipiac",
+          "lock": false,
+          "quote": "[2:13:32] 'I'll bet Quinnipiac' and Colby top-5 play [2:56:11]; others 'I'm with you... fade Mick Cronin' but no lock stated"
+        },
+        {
+          "game": "Alabama A&M at Tennessee St.",
+          "host": "Colby",
+          "team": "Tennessee St.",
+          "lock": false,
+          "quote": "[2:17:06] no bets"
+        },
+        {
+          "game": "Alabama A&M at Tennessee St.",
+          "host": "Mac",
+          "team": "Alabama A&M",
+          "lock": false,
+          "quote": "[2:17:06] no bets"
+        },
+        {
+          "game": "Alabama A&M at Tennessee St.",
+          "host": "Troy",
+          "team": "Tennessee St.",
+          "lock": false,
+          "quote": "[2:17:06] no bets"
+        },
+        {
+          "game": "Coastal Carolina at Troy",
+          "host": "Colby",
+          "team": "Coastal Carolina",
+          "lock": false,
+          "quote": "[2:20:02] 'Troy's locking up Troy'"
+        },
+        {
+          "game": "Coastal Carolina at Troy",
+          "host": "Troy",
+          "team": "Troy",
+          "lock": true,
+          "quote": "[2:20:02] 'Troy's locking up Troy'"
+        },
+        {
+          "game": "Holy Cross at TCU",
+          "host": "Troy",
+          "team": "Holy Cross",
+          "lock": true,
+          "quote": "[2:21:36] 'take the points with Holy Cross. Lock it up' (also Troy best bet)"
+        },
+        {
+          "game": "Holy Cross at TCU",
+          "host": "Mac",
+          "team": "TCU",
+          "lock": false,
+          "quote": "[2:21:36] 'take the points with Holy Cross. Lock it up' (also Troy best bet)"
+        },
+        {
+          "game": "Nicholls St. at Incarnate Word",
+          "host": "Mac",
+          "team": "Nicholls St.",
+          "lock": true,
+          "quote": "[2:23:01] 'I will lock up' / [2:23:20] 'Lock'; Mac and Troy"
+        },
+        {
+          "game": "Nicholls St. at Incarnate Word",
+          "host": "Troy",
+          "team": "Nicholls St.",
+          "lock": true,
+          "quote": "[2:23:01] 'I will lock up' / [2:23:20] 'Lock'; Mac and Troy"
+        },
+        {
+          "game": "Nicholls St. at Incarnate Word",
+          "host": "Colby",
+          "team": "Nicholls St.",
+          "lock": false,
+          "quote": "[2:23:01] 'I will lock up' / [2:23:20] 'Lock'; Mac and Troy"
+        },
+        {
+          "game": "Wofford at Samford",
+          "host": "Colby",
+          "team": "Samford",
+          "lock": false,
+          "quote": "[2:24:33] 'Mac's locking up the Terriers'"
+        },
+        {
+          "game": "Wofford at Samford",
+          "host": "Mac",
+          "team": "Wofford",
+          "lock": true,
+          "quote": "[2:24:33] 'Mac's locking up the Terriers'"
+        },
+        {
+          "game": "Gonzaga at Michigan St.",
+          "host": "Colby",
+          "team": "Gonzaga",
+          "lock": true,
+          "quote": "[2:26:20] 'Triple locking on the Zags'"
+        },
+        {
+          "game": "Gonzaga at Michigan St.",
+          "host": "Mac",
+          "team": "Gonzaga",
+          "lock": true,
+          "quote": "[2:26:20] 'Triple locking on the Zags'"
+        },
+        {
+          "game": "Gonzaga at Michigan St.",
+          "host": "Troy",
+          "team": "Gonzaga",
+          "lock": true,
+          "quote": "[2:26:20] 'Triple locking on the Zags'"
+        },
+        {
+          "game": "Southeast Missouri St. at Lipscomb",
+          "host": "Colby",
+          "team": "Lipscomb",
+          "lock": false,
+          "quote": "[2:26:57] no bets"
+        },
+        {
+          "game": "Southeast Missouri St. at Lipscomb",
+          "host": "Mac",
+          "team": "Southeast Missouri St.",
+          "lock": false,
+          "quote": "[2:26:57] no bets"
+        },
+        {
+          "game": "Southeast Missouri St. at Lipscomb",
+          "host": "Troy",
+          "team": "Lipscomb",
+          "lock": false,
+          "quote": "[2:26:57] no bets"
+        },
+        {
+          "game": "Colorado at Purdue",
+          "host": "Colby",
+          "team": "Colorado",
+          "lock": true,
+          "quote": "[2:28:28] 'Triple lock on the Buffs'"
+        },
+        {
+          "game": "Colorado at Purdue",
+          "host": "Mac",
+          "team": "Colorado",
+          "lock": true,
+          "quote": "[2:28:28] 'Triple lock on the Buffs'"
+        },
+        {
+          "game": "Colorado at Purdue",
+          "host": "Troy",
+          "team": "Colorado",
+          "lock": true,
+          "quote": "[2:28:28] 'Triple lock on the Buffs'"
+        },
+        {
+          "game": "Old Dominion at South Alabama",
+          "host": "Colby",
+          "team": "Old Dominion",
+          "lock": false,
+          "quote": "[2:29:10] 'I will lay it with ODU'"
+        },
+        {
+          "game": "Old Dominion at South Alabama",
+          "host": "Troy",
+          "team": "Old Dominion",
+          "lock": false,
+          "quote": "[2:29:10] 'I will lay it with ODU'"
+        },
+        {
+          "game": "Stephen F. Austin at UT Rio Grande Valley",
+          "host": "Mac",
+          "team": "UT Rio Grande Valley",
+          "lock": true,
+          "quote": "[2:31:50] 'Double lock from Troy and Mac'"
+        },
+        {
+          "game": "Stephen F. Austin at UT Rio Grande Valley",
+          "host": "Troy",
+          "team": "UT Rio Grande Valley",
+          "lock": true,
+          "quote": "[2:31:50] 'Double lock from Troy and Mac'"
+        },
+        {
+          "game": "Stephen F. Austin at UT Rio Grande Valley",
+          "host": "Colby",
+          "team": "Stephen F. Austin",
+          "lock": false,
+          "quote": "[2:31:50] 'Double lock from Troy and Mac'"
+        },
+        {
+          "game": "Dayton at Liberty",
+          "host": "Colby",
+          "team": "Liberty",
+          "lock": true,
+          "quote": "[2:34:58] 'Triple lock on the Flames'"
+        },
+        {
+          "game": "Dayton at Liberty",
+          "host": "Mac",
+          "team": "Liberty",
+          "lock": true,
+          "quote": "[2:34:58] 'Triple lock on the Flames'"
+        },
+        {
+          "game": "Dayton at Liberty",
+          "host": "Troy",
+          "team": "Liberty",
+          "lock": true,
+          "quote": "[2:34:58] 'Triple lock on the Flames'"
+        },
+        {
+          "game": "George Washington at San Francisco",
+          "host": "Colby",
+          "team": "George Washington",
+          "lock": true,
+          "quote": "[2:37:01] 'Triple lock on the Colonials'"
+        },
+        {
+          "game": "George Washington at San Francisco",
+          "host": "Mac",
+          "team": "George Washington",
+          "lock": true,
+          "quote": "[2:37:01] 'Triple lock on the Colonials'"
+        },
+        {
+          "game": "George Washington at San Francisco",
+          "host": "Troy",
+          "team": "George Washington",
+          "lock": true,
+          "quote": "[2:37:01] 'Triple lock on the Colonials'"
+        },
+        {
+          "game": "Arizona at Arkansas",
+          "host": "Colby",
+          "team": "Arkansas",
+          "lock": true,
+          "quote": "[2:38:29] 'Triple lock, all on the Razorbacks'"
+        },
+        {
+          "game": "Arizona at Arkansas",
+          "host": "Mac",
+          "team": "Arkansas",
+          "lock": true,
+          "quote": "[2:38:29] 'Triple lock, all on the Razorbacks'"
+        },
+        {
+          "game": "Arizona at Arkansas",
+          "host": "Troy",
+          "team": "Arkansas",
+          "lock": true,
+          "quote": "[2:38:29] 'Triple lock, all on the Razorbacks'"
+        },
+        {
+          "game": "Xavier at Marquette",
+          "host": "Colby",
+          "team": "Xavier",
+          "lock": true,
+          "quote": "[2:39:48] 'Xavier moneyline... one of my favorite plays'; top-5/dog picks of Colby and Mac [2:56:54], [2:58:02]"
+        },
+        {
+          "game": "Xavier at Marquette",
+          "host": "Mac",
+          "team": "Xavier",
+          "lock": true,
+          "quote": "[2:39:48] 'Xavier moneyline... one of my favorite plays'; top-5/dog picks of Colby and Mac [2:56:54], [2:58:02]"
+        },
+        {
+          "game": "Xavier at Marquette",
+          "host": "Troy",
+          "team": "Xavier",
+          "lock": false,
+          "quote": "[2:39:48] 'Xavier moneyline... one of my favorite plays'; top-5/dog picks of Colby and Mac [2:56:54], [2:58:02]"
+        },
+        {
+          "game": "Sam Houston St. at Utah",
+          "host": "Colby",
+          "team": "Sam Houston St.",
+          "lock": true,
+          "quote": "[2:41:20] 'We got a battle. Troy and Dundee on the Bearkats'; Mac: 'I will lock up Utah'"
+        },
+        {
+          "game": "Sam Houston St. at Utah",
+          "host": "Troy",
+          "team": "Sam Houston St.",
+          "lock": true,
+          "quote": "[2:41:20] 'We got a battle. Troy and Dundee on the Bearkats'; Mac: 'I will lock up Utah'"
+        },
+        {
+          "game": "Sam Houston St. at Utah",
+          "host": "Mac",
+          "team": "Utah",
+          "lock": true,
+          "quote": "[2:41:20] 'We got a battle. Troy and Dundee on the Bearkats'; Mac: 'I will lock up Utah'"
+        },
+        {
+          "game": "Mississippi at N.C. State",
+          "host": "Mac",
+          "team": "N.C. State",
+          "lock": true,
+          "quote": "[2:42:25] 'Double lock, Troy and Mac on NC State'"
+        },
+        {
+          "game": "Mississippi at N.C. State",
+          "host": "Troy",
+          "team": "N.C. State",
+          "lock": true,
+          "quote": "[2:42:25] 'Double lock, Troy and Mac on NC State'"
+        },
+        {
+          "game": "Mississippi at N.C. State",
+          "host": "Colby",
+          "team": "Mississippi",
+          "lock": false,
+          "quote": "[2:42:25] 'Double lock, Troy and Mac on NC State'"
+        },
+        {
+          "game": "Seattle at Washington St.",
+          "host": "Colby",
+          "team": "Washington St.",
+          "lock": true,
+          "quote": "[2:43:08] 'Wazzu, lock it up' / [2:43:37] 'So triple'"
+        },
+        {
+          "game": "Seattle at Washington St.",
+          "host": "Mac",
+          "team": "Washington St.",
+          "lock": true,
+          "quote": "[2:43:08] 'Wazzu, lock it up' / [2:43:37] 'So triple'"
+        },
+        {
+          "game": "Seattle at Washington St.",
+          "host": "Troy",
+          "team": "Washington St.",
+          "lock": true,
+          "quote": "[2:43:08] 'Wazzu, lock it up' / [2:43:37] 'So triple'"
+        },
+        {
+          "game": "Wyoming at Portland",
+          "host": "Colby",
+          "team": "Wyoming",
+          "lock": false,
+          "quote": "[2:45:28] 'Mac locking it up, the Cowboys'"
+        },
+        {
+          "game": "Wyoming at Portland",
+          "host": "Mac",
+          "team": "Wyoming",
+          "lock": true,
+          "quote": "[2:45:28] 'Mac locking it up, the Cowboys'"
+        },
+        {
+          "game": "Wyoming at Portland",
+          "host": "Troy",
+          "team": "Wyoming",
+          "lock": false,
+          "quote": "[2:45:28] 'Mac locking it up, the Cowboys'"
+        },
+        {
+          "game": "Central Arkansas at Oral Roberts",
+          "host": "Colby",
+          "team": "Oral Roberts",
+          "lock": false,
+          "quote": "[2:44:04] no bets"
+        },
+        {
+          "game": "Central Arkansas at Oral Roberts",
+          "host": "Mac",
+          "team": "Oral Roberts",
+          "lock": false,
+          "quote": "[2:44:04] no bets"
+        },
+        {
+          "game": "Villanova at Creighton",
+          "host": "Colby",
+          "team": "Creighton",
+          "lock": true,
+          "quote": "[2:45:50] 'laying the five and a half, lock'"
+        },
+        {
+          "game": "Villanova at Creighton",
+          "host": "Mac",
+          "team": "Villanova",
+          "lock": false,
+          "quote": "[2:45:50] 'laying the five and a half, lock'"
+        },
+        {
+          "game": "Villanova at Creighton",
+          "host": "Troy",
+          "team": "Creighton",
+          "lock": false,
+          "quote": "[2:45:50] 'laying the five and a half, lock'"
+        },
+        {
+          "game": "Tulsa at Utah St.",
+          "host": "Colby",
+          "team": "Tulsa",
+          "lock": true,
+          "quote": "[2:48:25] 'Dundee and Mac on the Golden Hurricane, Truning on the Aggies'"
+        },
+        {
+          "game": "Tulsa at Utah St.",
+          "host": "Mac",
+          "team": "Tulsa",
+          "lock": true,
+          "quote": "[2:48:25] 'Dundee and Mac on the Golden Hurricane, Truning on the Aggies'"
+        },
+        {
+          "game": "Tulsa at Utah St.",
+          "host": "Troy",
+          "team": "Utah St.",
+          "lock": true,
+          "quote": "[2:48:25] 'Dundee and Mac on the Golden Hurricane, Truning on the Aggies'"
+        },
+        {
+          "game": "DePaul at St. John's",
+          "host": "Colby",
+          "team": "St. John's",
+          "lock": false,
+          "quote": "[2:49:29] 'Troy, lock it up, the Red Storm'"
+        },
+        {
+          "game": "DePaul at St. John's",
+          "host": "Troy",
+          "team": "St. John's",
+          "lock": true,
+          "quote": "[2:49:29] 'Troy, lock it up, the Red Storm'"
+        },
+        {
+          "game": "Cincinnati at Clemson",
+          "host": "Mac",
+          "team": "Clemson",
+          "lock": true,
+          "quote": "[2:51:01] 'Clemson, lock' / [2:51:29] 'Lock Clemson'"
+        },
+        {
+          "game": "Cincinnati at Clemson",
+          "host": "Troy",
+          "team": "Clemson",
+          "lock": true,
+          "quote": "[2:51:01] 'Clemson, lock' / [2:51:29] 'Lock Clemson'"
+        },
+        {
+          "game": "Cincinnati at Clemson",
+          "host": "Colby",
+          "team": "Cincinnati",
+          "lock": true,
+          "quote": "[2:51:01] 'Clemson, lock' / [2:51:29] 'Lock Clemson'"
+        },
+        {
+          "game": "Baylor at Washington",
+          "host": "Colby",
+          "team": "Baylor",
+          "lock": true,
+          "quote": "[2:52:46] 'Lay it, lock it' (one host, unattributed; others agreed, no double/triple lock stated)"
+        },
+        {
+          "game": "Baylor at Washington",
+          "host": "Mac",
+          "team": "Baylor",
+          "lock": false,
+          "quote": "[2:52:46] 'Lay it, lock it' (one host, unattributed; others agreed, no double/triple lock stated)"
+        },
+        {
+          "game": "Baylor at Washington",
+          "host": "Troy",
+          "team": "Baylor",
+          "lock": false,
+          "quote": "[2:52:46] 'Lay it, lock it' (one host, unattributed; others agreed, no double/triple lock stated)"
+        },
+        {
+          "game": "BYU at San Diego St.",
+          "host": "Colby",
+          "team": "San Diego St.",
+          "lock": true,
+          "quote": "[2:53:44] 'I'm going to lock up San Diego State' / [2:54:31] 'We got a battle. Dundee, Mac on the Aztecs, Troy on the [Cougars]'"
+        },
+        {
+          "game": "BYU at San Diego St.",
+          "host": "Mac",
+          "team": "San Diego St.",
+          "lock": true,
+          "quote": "[2:53:44] 'I'm going to lock up San Diego State' / [2:54:31] 'We got a battle. Dundee, Mac on the Aztecs, Troy on the [Cougars]'"
+        },
+        {
+          "game": "BYU at San Diego St.",
+          "host": "Troy",
+          "team": "BYU",
+          "lock": true,
+          "quote": "[2:53:44] 'I'm going to lock up San Diego State' / [2:54:31] 'We got a battle. Dundee, Mac on the Aztecs, Troy on the [Cougars]'"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
