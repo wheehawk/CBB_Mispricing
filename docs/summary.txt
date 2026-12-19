@@ -306,7 +306,7 @@ Murray St. at Indiana St. (Missouri Valley)
 
 Tennessee Tech at The Citadel (Southern (SoCon))
    Sat 1:00 PM · The Citadel +14.5
-   ML: Tennessee Tech -1299 / The Citadel +795
+   ML: Tennessee Tech -1250 / The Citadel +795
 
 James Madison at Southern Miss (Sun Belt)
    Sat 3:00 PM · Southern Miss +3.5
@@ -326,7 +326,7 @@ Old Dominion at South Alabama (Sun Belt)
 
 Stephen F. Austin at UT Rio Grande Valley (Southland)
    Sat 5:30 PM · UT Rio Grande Valley +1.5
-   ML: Stephen F. Austin -125 / UT Rio Grande Valley +105
+   ML: Stephen F. Austin -115 / UT Rio Grande Valley -105
 
 ────────────────────────
 🏠 NON-CONF HOME UNDERDOG (9)
@@ -357,7 +357,7 @@ UNC Asheville at Morehead St. (Big South at Ohio Valley)
 
 Virginia Tech at UCF (ACC at Big 12)
    Sat 4:30 PM · UCF +2.5
-   ML: Virginia Tech -140 / UCF +118
+   ML: Virginia Tech -145 / UCF +121
 
 Central Arkansas at Oral Roberts (United Athletic at Summit League)
    Sat 8:00 PM · Oral Roberts +2
