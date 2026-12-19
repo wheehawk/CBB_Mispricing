@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T12:17+00:00",
+ "generated_utc": "2026-12-19T12:19+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -403,8 +403,8 @@
     "market_line": 4.5,
     "best": [
      5.0,
-     -110,
-     "BetUS"
+     -115,
+     "Bovada"
     ]
    },
    "models": {
@@ -589,8 +589,8 @@
     "market_line": 8.5,
     "best": [
      9.0,
-     -106,
-     "LowVig.ag"
+     -110,
+     "BetOnline.ag"
     ]
    },
    "models": {

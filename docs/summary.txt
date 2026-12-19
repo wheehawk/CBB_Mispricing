@@ -21,7 +21,7 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 𝐂𝐡𝐢𝐜𝐚𝐠𝐨 𝐒𝐭. +8.5
    at South Dakota · Sat 12:00 PM
-   Best +9 (-106) LowVig.ag
+   Best +9 (-110) BetOnline.ag
    Torvik +6.8 (edge 1.7)
    KenPom +5.0 (edge 3.5)
    🎙 Podcast AGREES: 2/3 lock Chicago St.
@@ -42,7 +42,7 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 𝐒𝐚𝐧 𝐃𝐢𝐞𝐠𝐨 𝐒𝐭. +4.5
    vs BYU (neutral) · Sat 10:00 PM
-   Best +5 (-110) BetUS
+   Best +5 (-115) Bovada
    Torvik -0.3 (edge 4.8)
    KenPom +3.0 (edge 1.5)
    🎙 Podcast AGREES: 2/3 lock San Diego St.
@@ -93,7 +93,7 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐓𝐡𝐞 𝐂𝐢𝐭𝐚𝐝𝐞𝐥 +13.5
    vs Tennessee Tech (home) · Sat 1:00 PM
-   Best +13.5 (-110) Bovada
+   Best +13.5 (-106) LowVig.ag
    Torvik +10.7 (edge 2.8)
    KenPom +9.0 (edge 4.5)
 
@@ -102,6 +102,7 @@ Both models 1.5+ off · ★ = both 3+
    Best -7.5 (-115) DraftKings
    Torvik -10.5 (edge 3.0)
    KenPom -9.0 (edge 1.5)
+   🎙 Podcast OPPOSES: 2/3 lock Georgia Tech
 
 𝐔𝐍𝐋𝐕 +7.5
    vs SMU (neutral) · Sat 3:30 PM
@@ -148,18 +149,18 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐏𝐨𝐫𝐭𝐥𝐚𝐧𝐝 +10.5
    vs Wyoming (home) · Sat 8:00 PM
-   Best +11 (-109) LowVig.ag
+   Best +10.5 (-106) LowVig.ag
    Torvik +6.0 (edge 4.5)
    KenPom +8.0 (edge 2.5)
 
 𝐖𝐚𝐬𝐡𝐢𝐧𝐠𝐭𝐨𝐧 +8
    vs Baylor (neutral) · Sat 10:00 PM
-   Best +8 (-106) LowVig.ag
+   Best +8.5 (-115) DraftKings
    Torvik +5.2 (edge 2.8)
    KenPom +6.0 (edge 2.0)
 
 ────────────────────────
-🎙 PODCAST LOCKS (37)
+🎙 PODCAST LOCKS (38)
 ────────────────────────
 3/3 lock: Kansas -6.5
    Sat 12:00 PM · models: Torvik +1.4, KenPom +1.5
@@ -239,6 +240,9 @@ Both models 1.5+ off · ★ = both 3+
 2/3 lock: Georgia Southern +13.5
    Sat 3:00 PM · models: Torvik -1.1, KenPom +1.5
 
+2/3 lock: Georgia Tech +7.5
+   Sat 3:00 PM · ❌ models on other side
+
 2/3 lock: Eastern Illinois +13.5
    Sat 3:00 PM · models: Torvik +0.4, KenPom -0.5
 
@@ -297,7 +301,7 @@ McNeese St. at Northwestern St. (Southland)
 
 Old Dominion at South Alabama (Sun Belt)
    Sat 5:30 PM · South Alabama +1.5
-   ML: Old Dominion -124 / South Alabama +103
+   ML: Old Dominion -124 / South Alabama +102
 
 Stephen F. Austin at UT Rio Grande Valley (Southland)
    Sat 5:30 PM · UT Rio Grande Valley +2.5
@@ -336,11 +340,11 @@ Virginia Tech at UCF (ACC at Big 12)
 
 Central Arkansas at Oral Roberts (United Athletic at Summit League)
    Sat 8:00 PM · Oral Roberts +2
-   ML: Central Arkansas -132 / Oral Roberts +110
+   ML: Central Arkansas -131 / Oral Roberts +110
 
 Wyoming at Portland (Mountain West at West Coast)
    Sat 8:00 PM · Portland +10.5
-   ML: Wyoming -590 / Portland +432
+   ML: Wyoming -575 / Portland +415
 
 ────────────────────────
 📈 RESULTS
