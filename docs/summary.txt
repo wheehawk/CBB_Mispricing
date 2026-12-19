@@ -1,243 +1,251 @@
-🏀 CBB SCREENER · Fri Dec 18
-21 plays · 0 with podcast lock · 7 conf home dogs · 11 non-conf home dogs
+🏀 CBB SCREENER · Sat Dec 19
+24 plays · 0 with podcast lock · 7 conf home dogs · 9 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (21)
+📊 PLAYS (24)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐌𝐢𝐬𝐬𝐨𝐮𝐫𝐢 𝐒𝐭. +30
-   vs Iowa St. (neutral) · Fri 9:30 PM
-   Best +30.5 (-115) DraftKings
-   Torvik +26.9 (edge 3.1)
-   KenPom +26.0 (edge 4.0)
-
-★ 𝐔𝐂 𝐈𝐫𝐯𝐢𝐧𝐞 +5
-   vs New Mexico (home) · Fri 10:00 PM
-   Best +5.5 (-114) FanDuel
-   Torvik -2.8 (edge 7.8)
-   KenPom +2.0 (edge 3.0)
-
-★ 𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐌𝐢𝐜𝐡𝐢𝐠𝐚𝐧 +25
+★ 𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐌𝐢𝐜𝐡𝐢𝐠𝐚𝐧 +24.5
    at Louisville · Sat 1:30 PM
-   Best +25.5 (-114) DraftKings
-   Torvik +18.7 (edge 6.3)
-   KenPom +19.1 (edge 5.9)
+   Best +24.5 (-101) LowVig.ag
+   Torvik +18.6 (edge 5.9)
+   KenPom +19.0 (edge 5.5)
 
 ★ 𝐂𝐨𝐩𝐩𝐢𝐧 𝐒𝐭. +23.5
    at Saint Joseph's · Sat 2:00 PM
    Best +23.5 (-101) LowVig.ag
-   Torvik +19.7 (edge 3.8)
-   KenPom +18.9 (edge 4.6)
+   Torvik +19.9 (edge 3.6)
+   KenPom +20.0 (edge 3.5)
 
-★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐀&𝐌 +14
-   at Tennessee St. · Sat 4:30 PM
-   Best +14.5 (-114) DraftKings
-   Torvik +10.9 (edge 3.1)
-   KenPom +10.1 (edge 3.9)
-
-★ 𝐐𝐮𝐢𝐧𝐧𝐢𝐩𝐢𝐚𝐜 +34.5
+★ 𝐐𝐮𝐢𝐧𝐧𝐢𝐩𝐢𝐚𝐜 +34
    at UCLA · Sat 4:30 PM
-   Best +34.5 (-101) LowVig.ag
-   Torvik +30.8 (edge 3.7)
-   KenPom +27.8 (edge 6.7)
+   Best +34.5 (-110) FanDuel
+   Torvik +30.7 (edge 3.3)
+   KenPom +28.0 (edge 6.0)
 
 𝐂𝐡𝐢𝐜𝐚𝐠𝐨 𝐒𝐭. +8.5
    at South Dakota · Sat 12:00 PM
-   Best +8.5 (-106) LowVig.ag
+   Best +9 (-106) LowVig.ag
    Torvik +6.8 (edge 1.7)
-   KenPom +4.9 (edge 3.6)
+   KenPom +5.0 (edge 3.5)
 
 𝐒𝐞𝐭𝐨𝐧 𝐇𝐚𝐥𝐥 +2.5
    at Georgetown · Sat 12:00 PM
    Best +2.5 (-101) LowVig.ag
    Torvik -0.4 (edge 2.9)
-   KenPom -1.4 (edge 3.9)
+   KenPom -1.0 (edge 3.5)
+
+𝐊𝐚𝐧𝐬𝐚𝐬 -6
+   vs Ohio St. (neutral) · Sat 12:00 PM
+   Best -6 (-110) MyBookie.ag
+   Torvik -7.9 (edge 1.9)
+   KenPom -8.0 (edge 2.0)
+
+𝐒𝐲𝐫𝐚𝐜𝐮𝐬𝐞 +3.5
+   vs Providence (neutral) · Sat 12:00 PM
+   Best +3.5 (-101) LowVig.ag
+   Torvik +1.3 (edge 2.2)
+   KenPom +1.0 (edge 2.5)
 
 𝐒𝐨𝐮𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 +5.5
    vs Maryland (neutral) · Sat 1:00 PM
-   Best +6 (-106) LowVig.ag
+   Best +5.5 (-105) Bovada
    Torvik +2.6 (edge 2.9)
-   KenPom +0.8 (edge 4.7)
+   KenPom +2.0 (edge 3.5)
 
-𝐒𝐭𝐨𝐧𝐞𝐡𝐢𝐥𝐥 +13
+𝐒𝐭𝐨𝐧𝐞𝐡𝐢𝐥𝐥 +13.5
    at Massachusetts · Sat 1:00 PM
-   Best +13.5 (-112) DraftKings
-   Torvik +10.8 (edge 2.4)
-   KenPom +11.1 (edge 2.2)
+   Best +13.5 (-110) Bovada
+   Torvik +10.8 (edge 2.7)
+   KenPom +12.0 (edge 1.5)
 
 𝐏𝐞𝐧𝐧 -8.5
    vs Monmouth (home) · Sat 1:00 PM
-   Best -8 (-106) LowVig.ag
+   Best -8 (-103) LowVig.ag
    Torvik -11.5 (edge 3.0)
-   KenPom -10.7 (edge 2.2)
+   KenPom -10.0 (edge 1.5)
 
-𝐒𝐭𝐞𝐭𝐬𝐨𝐧 +2.5
-   vs Abilene Christian (home) · Sat 2:00 PM
-   Best +2.5 (-111) LowVig.ag
-   Torvik -1.4 (edge 3.9)
-   KenPom +0.6 (edge 1.9)
+𝐓𝐡𝐞 𝐂𝐢𝐭𝐚𝐝𝐞𝐥 +13.5
+   vs Tennessee Tech (home) · Sat 1:00 PM
+   Best +13.5 (-115) FanDuel
+   Torvik +10.7 (edge 2.8)
+   KenPom +9.0 (edge 4.5)
 
-𝐓𝐨𝐰𝐬𝐨𝐧 +6
+𝐓𝐨𝐰𝐬𝐨𝐧 +5.5
    vs George Mason (neutral) · Sat 3:30 PM
-   Best +6.5 (-115) DraftKings
-   Torvik +3.7 (edge 2.3)
-   KenPom +3.4 (edge 2.6)
+   Best +6 (-106) LowVig.ag
+   Torvik +3.6 (edge 1.9)
+   KenPom +3.0 (edge 2.5)
 
 𝐔𝐍𝐋𝐕 +7.5
    vs SMU (neutral) · Sat 3:30 PM
    Best +7.5 (-106) LowVig.ag
-   Torvik +5.5 (edge 2.0)
-   KenPom +5.2 (edge 2.3)
+   Torvik +5.6 (edge 1.9)
+   KenPom +6.0 (edge 1.5)
 
 𝐀𝐩𝐩𝐚𝐥𝐚𝐜𝐡𝐢𝐚𝐧 𝐒𝐭. +3.5
    at Louisiana Tech · Sat 4:00 PM
    Best +3.5 (-106) LowVig.ag
-   Torvik +0.4 (edge 3.1)
-   KenPom +0.6 (edge 2.9)
+   Torvik +0.5 (edge 3.0)
+   KenPom +1.0 (edge 2.5)
+
+𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐀&𝐌 +14
+   at Tennessee St. · Sat 4:30 PM
+   Best +14.5 (-120) Bovada
+   Torvik +11.0 (edge 2.8)
+   KenPom +11.0 (edge 2.8)
 
 𝐉𝐚𝐜𝐤𝐬𝐨𝐧𝐯𝐢𝐥𝐥𝐞 +27.5
    at USC · Sat 4:30 PM
    Best +27.5 (-102) FanDuel
    Torvik +25.7 (edge 1.8)
-   KenPom +24.3 (edge 3.2)
+   KenPom +24.0 (edge 3.5)
 
-𝐓𝐫𝐨𝐲 -1.5
-   vs Coastal Carolina (home) · Sat 4:33 PM
-   Best -1.5 (-106) LowVig.ag
-   Torvik -3.2 (edge 1.7)
-   KenPom -3.4 (edge 1.9)
+𝐇𝐨𝐥𝐲 𝐂𝐫𝐨𝐬𝐬 +36.5
+   at TCU · Sat 5:00 PM
+   Best +36.5 (-105) BetMGM
+   Torvik +34.7 (edge 1.8)
+   KenPom +34.0 (edge 2.5)
 
-𝐋𝐢𝐩𝐬𝐜𝐨𝐦𝐛 -5
+𝐋𝐢𝐩𝐬𝐜𝐨𝐦𝐛 -4.5
    vs Southeast Missouri St. (home) · Sat 5:00 PM
-   Best -4.5 (-115) DraftKings
-   Torvik -8.7 (edge 4.0)
-   KenPom -7.5 (edge 2.7)
+   Best -3.5 (-122) BetRivers
+   Torvik -8.9 (edge 4.4)
+   KenPom -6.0 (edge 1.5)
 
 𝐒𝐚𝐦𝐟𝐨𝐫𝐝 -4.5
    vs Wofford (home) · Sat 5:00 PM
    Best -3.5 (-118) BetRivers
-   Torvik -8.0 (edge 3.5)
-   KenPom -6.4 (edge 1.9)
+   Torvik -8.1 (edge 3.6)
+   KenPom -6.0 (edge 1.5)
 
-𝐏𝐨𝐫𝐭𝐥𝐚𝐧𝐝 +9.5
+𝐌𝐚𝐫𝐪𝐮𝐞𝐭𝐭𝐞 -6.5
+   vs Xavier (home) · Sat 6:30 PM
+   Best -6 (-110) LowVig.ag
+   Torvik -9.2 (edge 2.7)
+   KenPom -9.0 (edge 2.5)
+
+𝐒𝐚𝐦 𝐇𝐨𝐮𝐬𝐭𝐨𝐧 𝐒𝐭. +5
+   at Utah · Sat 7:00 PM
+   Best +5.5 (-110) MyBookie.ag
+   Torvik +3.2 (edge 1.8)
+   KenPom +1.0 (edge 4.0)
+
+𝐏𝐨𝐫𝐭𝐥𝐚𝐧𝐝 +10.5
    vs Wyoming (home) · Sat 8:00 PM
-   Best +9.5 (-106) LowVig.ag
-   Torvik +6.0 (edge 3.5)
-   KenPom +7.6 (edge 1.9)
+   Best +10.5 (-109) DraftKings
+   Torvik +6.0 (edge 4.5)
+   KenPom +8.0 (edge 2.5)
 
 𝐒𝐚𝐧 𝐃𝐢𝐞𝐠𝐨 𝐒𝐭. +4.5
    vs BYU (neutral) · Sat 10:00 PM
    Best +5 (-106) LowVig.ag
-   Torvik -0.2 (edge 4.7)
-   KenPom +2.9 (edge 1.6)
+   Torvik -0.3 (edge 4.8)
+   KenPom +3.0 (edge 1.5)
 
-────────────────────────
-🎙 PODCAST LOCKS (3)
-────────────────────────
-3/3 lock: San Jose St. +11.5
-   Fri 10:00 PM · models: Torvik +2.3, KenPom +0.5
-
-3/3 lock: Pacific -13.5
-   Fri 11:00 PM · models: Torvik -0.3, KenPom -2.5
-
-2/3 lock: Saint Mary's -21
-   Fri 10:00 PM · models: Torvik +0.9, KenPom -1.0
+𝐖𝐚𝐬𝐡𝐢𝐧𝐠𝐭𝐨𝐧 +8
+   vs Baylor (neutral) · Sat 10:00 PM
+   Best +8 (-106) LowVig.ag
+   Torvik +5.2 (edge 2.8)
+   KenPom +6.0 (edge 2.0)
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (7)
 ────────────────────────
 Murray St. at Indiana St. (Missouri Valley)
-   Sat 1:00 PM · Indiana St. +15.5
-   ML: Murray St. -1750 / Indiana St. +961
+   Sat 1:00 PM · Indiana St. +16
+   ML: Murray St. -1725 / Indiana St. +928
 
 Tennessee Tech at The Citadel (Southern (SoCon))
-   Sat 1:00 PM · The Citadel +12
-   ML: Tennessee Tech -750 / The Citadel +526
+   Sat 1:00 PM · The Citadel +13.5
+   ML: Tennessee Tech -900 / The Citadel +599
 
 James Madison at Southern Miss (Sun Belt)
-   Sat 3:00 PM · Southern Miss +4.5
-   ML: James Madison -168 / Southern Miss +140
+   Sat 3:00 PM · Southern Miss +3.5
+   ML: James Madison -167 / Southern Miss +140
 
 Marshall at Louisiana (Sun Belt)
-   Sat 4:00 PM · Louisiana +3.5
-   ML: Marshall -160 / Louisiana +140
+   Sat 4:00 PM · Louisiana +2.5
+   ML: Marshall -155 / Louisiana +130
 
 McNeese St. at Northwestern St. (Southland)
    Sat 4:30 PM · Northwestern St. +8.5
-   ML: McNeese St. -375 / Northwestern St. +298
+   ML: McNeese St. -410 / Northwestern St. +320
 
 Old Dominion at South Alabama (Sun Belt)
-   Sat 5:30 PM · South Alabama +1.5
-   ML: Old Dominion -118 / South Alabama -102
+   Sat 5:30 PM · South Alabama +1
+   ML: Old Dominion -119 / South Alabama -102
 
 Stephen F. Austin at UT Rio Grande Valley (Southland)
-   Sat 5:30 PM · UT Rio Grande Valley +3.5
-   ML: Stephen F. Austin -166 / UT Rio Grande Valley +136
+   Sat 5:30 PM · UT Rio Grande Valley +2.5
+   ML: Stephen F. Austin -140 / UT Rio Grande Valley +120
 
 ────────────────────────
-🏠 NON-CONF HOME UNDERDOG (11)
+🏠 NON-CONF HOME UNDERDOG (9)
 ────────────────────────
-New Mexico at UC Irvine (Mountain West at Big West)
-   Fri 10:00 PM · UC Irvine +5
-   ML: New Mexico -210 / UC Irvine +175
-
 Rhode Island at Northeastern (Atlantic 10 at CAA)
    Sat 1:00 PM · Northeastern +4
-   ML: Rhode Island -185 / Northeastern +153
+   ML: Rhode Island -175 / Northeastern +150
 
 Abilene Christian at Stetson (United Athletic at ASUN)
    Sat 2:00 PM · Stetson +2.5
-   ML: Abilene Christian -152 / Stetson +125
+   ML: Abilene Christian -135 / Stetson +113
 
 Presbyterian at Navy (Big South at Patriot League)
    Sat 2:00 PM · Navy +4.5
-   ML: Presbyterian -201 / Navy +165
-
-Wright St. at Temple (Horizon at American)
-   Sat 2:00 PM · Temple +1
-   ML: Wright St. -112 / Temple -108
+   ML: Presbyterian -194 / Navy +159
 
 Rice at Denver (American at West Coast)
-   Sat 3:00 PM · Denver +1.5
-   ML: Rice -125 / Denver +105
+   Sat 3:00 PM · Denver +1
+   ML: Rice -118 / Denver -104
 
 Queens at North Alabama (ASUN at United Athletic)
-   Sat 4:00 PM · North Alabama +6.5
-   ML: Queens -281 / North Alabama +228
+   Sat 4:00 PM · North Alabama +5.5
+   ML: Queens -250 / North Alabama +198
 
 UNC Asheville at Morehead St. (Big South at Ohio Valley)
-   Sat 4:30 PM · Morehead St. +6
-   ML: UNC Asheville -227 / Morehead St. +186
+   Sat 4:30 PM · Morehead St. +5.5
+   ML: UNC Asheville -229 / Morehead St. +188
 
 Virginia Tech at UCF (ACC at Big 12)
    Sat 4:30 PM · UCF +1.5
-   ML: Virginia Tech -132 / UCF +110
+   ML: Virginia Tech -129 / UCF +109
 
 Central Arkansas at Oral Roberts (United Athletic at Summit League)
    Sat 8:00 PM · Oral Roberts +2
-   ML: Central Arkansas -131 / Oral Roberts +111
+   ML: Central Arkansas -132 / Oral Roberts +110
 
 Wyoming at Portland (Mountain West at West Coast)
-   Sat 8:00 PM · Portland +9.5
-   ML: Wyoming -400 / Portland +316
+   Sat 8:00 PM · Portland +10.5
+   ML: Wyoming -562 / Portland +405
 
 ────────────────────────
 📈 RESULTS
 ────────────────────────
-Season: 366-349 · -16.31u
-Since 11/15/2026: 305-276-5 (52%) · +1.25u
+Season: 374-353 · -13.03u
+Since 11/15/2026: 313-280-5 (53%) · +4.52u
 GAS games since 11/17/2026: 58-48 (55%) · +4.72u
    3/3 lock: 20-17 (54%) · +1.18u
    2/2 agree: 14-9 (61%) · +3.73u
    2/3 lock: 24-22 (52%) · -0.18u
-Yesterday: 5-1 · +3.54u
-✅ Coppin St. +20.5 (62-81) · 🎙 vs 2/2 agree
-✅ Bethune Cookman +24.5 (58-66)
-❌ Jackson St. +28.5 (58-100)
-✅ UC Davis -4.75 (58-83)
-✅ Holy Cross +44.25 (70-86)
-✅ Grambling St. +35.5 (64-99) · 🎙 vs 2/2 agree
+Yesterday: 10-6 · +3.09u
+❌ Florida Atlantic +2.5 (72-50) · 🎙 vs 2/3 lock
+✅ Southern Indiana +39.5 (66-93)
+❌ New Haven +15 (53-86)
+✅ SIU Edwardsville +12.5 (70-74)
+✅ Belmont -2.5 (75-68)
+✅ Utah Tech +4.5 (97-93)
+❌ Alabama St. +8 (81-114) · 🎙 vs 3/3 lock
+❌ Montana +4 (71-64)
+✅ Missouri St. +31.5 (69-55)
+✅ UC Irvine +4.5 (79-88)
+✅ Southern +15.5 (83-88) · 🎙 vs 3/3 lock
+❌ Eastern Kentucky +3.5 (69-62)
+✅ LSU -7.5 (74-113) · 🎙 vs 3/3 lock
+✅ Georgia St. +20.5 (70-77)
+✅ Grand Canyon +11.5 (88-92)
+❌ Richmond -5.5 (96-87) · 🎙 vs 3/3 lock
 
 Notes:
 • Unmatched game: San Francisco Dons at GW Revolutionaries (add to data/aliases.json if needed)
