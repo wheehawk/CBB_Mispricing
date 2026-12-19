@@ -19653,7 +19653,7 @@
         "Troy"
       ],
       "processed_utc": "2026-12-19T12:16:56Z",
-      "notes": "Title says Dec 18 but the show opens with 'preview and picks episode for Saturday, December 19th'. Georgia Tech-Butler (double lock Georgia Tech, hosts unclear), East Texas A&M and Kentucky-North Carolina were discussed with unclear lock attribution and are not in games.",
+      "notes": "Title says Dec 18 but the show opens with 'preview and picks episode for Saturday, December 19th'. East Texas A&M and Kentucky-North Carolina were discussed with unclear lock attribution and are not in games.",
       "games": [
         {
           "date": "2026-12-19",
@@ -20166,6 +20166,19 @@
           ],
           "line": "+4.5",
           "quote": "[2:53:44] 'I'm going to lock up San Diego State' / [2:54:31] 'We got a battle. Dundee, Mac on the Aztecs, Troy on the [Cougars]'"
+        },
+        {
+          "date": "2026-12-19",
+          "away": "Butler",
+          "home": "Georgia Tech",
+          "pick": "Georgia Tech",
+          "category": "2/3 lock",
+          "hosts": [
+            "Troy",
+            "second host unclear"
+          ],
+          "line": "+7.5",
+          "quote": "[1:40:06] 'Double lock on the Jackets'; Troy also took Georgia Tech as his outright dog [3:01:16]"
         }
       ],
       "all_picks": [
@@ -21421,6 +21434,13 @@
           "team": "BYU",
           "lock": true,
           "quote": "[2:53:44] 'I'm going to lock up San Diego State' / [2:54:31] 'We got a battle. Dundee, Mac on the Aztecs, Troy on the [Cougars]'"
+        },
+        {
+          "game": "Butler at Georgia Tech",
+          "host": "Troy",
+          "team": "Georgia Tech",
+          "lock": true,
+          "quote": "[1:40:06] 'Double lock on the Jackets'; Troy also took Georgia Tech as his outright dog [3:01:16]"
         }
       ],
       "unmatched": []
