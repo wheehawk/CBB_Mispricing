@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T11:33+00:00",
+ "generated_utc": "2026-12-20T15:54+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -7,7 +7,7 @@
    "id": "37c703451a95daf55f049520ba3d1f49",
    "priority": [
     2,
-    0
+    1
    ],
    "date": "2026-12-20",
    "tip_et": "Sun Dec 20, 1:00 PM ET",
@@ -28,18 +28,18 @@
     "team": "Delaware",
     "team_bold": "\ud835\udc03\ud835\udc1e\ud835\udc25\ud835\udc1a\ud835\udc30\ud835\udc1a\ud835\udc2b\ud835\udc1e",
     "side": "away",
-    "market_line": -1.5,
+    "market_line": -2.5,
     "best": [
-     -1.5,
-     -112,
-     "BetRivers"
+     -2.5,
+     -105,
+     "Bovada"
     ]
    },
    "models": {
     "torvik_line": -4.8,
-    "torvik_edge": 3.3,
+    "torvik_edge": 2.3,
     "kenpom_line": -6.0,
-    "kenpom_edge": 4.5,
+    "kenpom_edge": 3.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 132.0,
     "kenpom_total": 134.0,
@@ -49,7 +49,7 @@
     "kenpom_home_win_prob": 30.0
    },
    "flagged": true,
-   "star": true,
+   "star": false,
    "podcast": {
     "category": "2/2 agree",
     "side": "away",
@@ -215,8 +215,8 @@
     "side": "home",
     "market_line": -1.5,
     "best": [
-     0.0,
-     -111,
+     -1.5,
+     -106,
      "LowVig.ag"
     ]
    },
@@ -401,8 +401,8 @@
     "market_line": 3.5,
     "best": [
      3.5,
-     -106,
-     "LowVig.ag"
+     -110,
+     "FanDuel"
     ]
    },
    "models": {
