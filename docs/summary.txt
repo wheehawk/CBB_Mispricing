@@ -42,12 +42,6 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +20.0 (edge 5.5)
    KenPom +21.0 (edge 4.5)
 
-★ 𝐀𝐥𝐜𝐨𝐫𝐧 𝐒𝐭. +36.5
-   at Minnesota · Sun 2:00 PM
-   Best +36.5 (-111) LowVig.ag
-   Torvik +33.3 (edge 3.2)
-   KenPom +30.0 (edge 6.5)
-
 ★ 𝐑𝐨𝐛𝐞𝐫𝐭 𝐌𝐨𝐫𝐫𝐢𝐬 +1.5
    vs Vermont (home) · Sun 2:00 PM
    Best +1.5 (-108) BetRivers
@@ -68,15 +62,21 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐂𝐨𝐥𝐠𝐚𝐭𝐞 +4.5
    vs Siena (home) · Sun 12:00 PM
-   Best +4.5 (-115) DraftKings
+   Best +4.5 (-110) Bovada
    Torvik +1.6 (edge 2.9)
    KenPom +1.0 (edge 3.5)
 
 𝐔𝐌𝐚𝐬𝐬 𝐋𝐨𝐰𝐞𝐥𝐥 +1.5
    vs Boston University (home) · Sun 1:00 PM
-   Best +1.5 (-114) BetRivers
+   Best +1.5 (-110) Bovada
    Torvik -2.1 (edge 3.6)
    KenPom -1.0 (edge 2.5)
+
+𝐀𝐥𝐜𝐨𝐫𝐧 𝐒𝐭. +36
+   at Minnesota · Sun 2:00 PM
+   Best +36.5 (-115) BetMGM
+   Torvik +33.3 (edge 2.7)
+   KenPom +30.0 (edge 6.0)
 
 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 𝐂𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐜𝐮𝐭 +18.5
    at Fordham · Sun 2:00 PM
@@ -92,13 +92,13 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐋𝐞𝐡𝐢𝐠𝐡 +11.5
    at FIU · Sun 2:00 PM
-   Best +11.5 (-110) Bovada
+   Best +11.5 (-111) LowVig.ag
    Torvik +9.5 (edge 2.0)
    KenPom +8.0 (edge 3.5)
 
 𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 +23.5
    at California · Sun 3:00 PM
-   Best +23.5 (-101) LowVig.ag
+   Best +24 (-110) Bovada
    Torvik +21.1 (edge 2.4)
    KenPom +19.0 (edge 4.5)
 
@@ -188,7 +188,7 @@ Delaware at Bryant (Conference USA at America East)
 
 Vermont at Robert Morris (America East at Horizon)
    Sun 2:00 PM · Robert Morris +1.5
-   ML: Vermont -119 / Robert Morris -101
+   ML: Vermont -115 / Robert Morris -104
 
 ────────────────────────
 📈 RESULTS
