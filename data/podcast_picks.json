@@ -22012,6 +22012,705 @@
       "episode_date": "2026-12-20",
       "skipped": "same picks as 3-5967-99f8-405b50dbe01b",
       "games": []
+    },
+    "c-55bf-a209-f2895a7028ed": {
+      "title": "College Basketball Best Bets For December 20th - Spread & Moneyline Betting Picks | TCE Trims (Ep. 1337)",
+      "episode_date": "2026-12-20",
+      "skipped": "same picks as 3-5967-99f8-405b50dbe01b",
+      "games": []
+    },
+    "0-5abd-8c7d-a6f070f53b0f": {
+      "title": "College Basketball Picks For December 21st - NCAA Basketball Banter & Best Bets (Ep. 1338)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/21/college-basketball-picks-for-december-21st-ncaa-basketball-banter-best-bets-ep-1338/",
+      "episode_date": "2026-12-21",
+      "hosts": [
+        "Colby (moderator)",
+        "Noah (Bieniek)",
+        "Troy Choudy (filling in for Moneyline Mac)"
+      ],
+      "processed_utc": "2026-12-21T11:28:27Z",
+      "notes": "3-host show with Troy filling in for Mac. VMI kept as 2/3 (show called it a double lock on the points; Troy played first-half ML and listed VMI 4th in best bets). SFA lock count unclear in transcript, only Noah's lock counted.",
+      "games": [
+        {
+          "date": "2026-12-21",
+          "away": "Appalachian St.",
+          "home": "Grambling St.",
+          "pick": "Appalachian St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah",
+            "Troy"
+          ],
+          "line": "-4.5",
+          "quote": "[0:57:23] 'I'm locking up ... App State laid four and a half' / [0:58:10] 'Double lock' / [0:58:34] Troy: 'We can triple lock this'; Colby best bet [2:14:33]"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "Eastern Kentucky",
+          "home": "Air Force",
+          "pick": "Air Force",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah",
+            "Troy"
+          ],
+          "line": "-5.5",
+          "quote": "[1:03:21] 'Lay the five and a half with Air Force' / [1:03:26] 'a lock for me' / [1:04:08] Troy: 'we're tripping this for sure'; Troy best bet [2:18:31]"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "San Francisco",
+          "home": "Tulsa",
+          "pick": "Tulsa",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah",
+            "Troy"
+          ],
+          "line": "-3.5",
+          "quote": "[1:06:57] 'I do have a lock here... I'll lay the three and a half with Tulsa' / [1:07:14] 'Locking up Tulsa' / [1:08:02] 'Trip a lock on the golden hurricane'"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "Tarleton St.",
+          "home": "Stetson",
+          "pick": "Tarleton St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah",
+            "Troy"
+          ],
+          "line": "-1.5",
+          "quote": "[1:41:45] 'I'll bet Tarleton' / [1:42:07] 'I'm locking this... I'll lock it with you too' / [1:42:12] Troy: 'we're off three on this... lock up the Texans'"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "Quinnipiac",
+          "home": "Pepperdine",
+          "pick": "Quinnipiac",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah",
+            "Troy"
+          ],
+          "line": "+15.5",
+          "quote": "[1:49:28] 'Triple lock on Quinnipiac here'; Troy best bet [2:18:17]"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "SIU Edwardsville",
+          "home": "UMKC",
+          "pick": "UMKC",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Troy"
+          ],
+          "line": "-3.5",
+          "quote": "[1:01:40] 'I'm going in... Troy, are you going in?' / [1:01:47] 'Yeah, I'm on. Double lock UMKC lay at three and a half'"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "Boise St.",
+          "home": "Santa Clara",
+          "pick": "Santa Clara",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Troy"
+          ],
+          "line": "+4.5",
+          "quote": "[1:12:11] 'I'm going to bet Santa Clara... Give me the four and a half' / [1:13:21] Troy: 'I'm with you, Dundee' / [1:13:35] 'Double lock on the Broncos of Santa Clara'; Colby dog ML [2:15:05]"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "VMI",
+          "home": "Virginia Tech",
+          "pick": "VMI",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah"
+          ],
+          "line": "+26.5",
+          "quote": "[1:15:23] 'Give me these Keydets plus 26 and a half. Lock it up' / [1:15:31] Noah: 'This is a lock of mine' / [1:16:47] 'double lock on the points, first half moneyline' (Troy 1H ML only)"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "George Washington",
+          "home": "Utah St.",
+          "pick": "Utah St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Noah",
+            "Troy"
+          ],
+          "line": "-9.5",
+          "quote": "[1:18:04] Noah: 'I'm locking up Utah State' / [1:19:42] Troy: 'I'm with Noah. Double lock from us. Double lock on Utah State'; Noah best bet [2:16:44]"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "Queens",
+          "home": "West Georgia",
+          "pick": "Queens",
+          "category": "2/3 lock",
+          "hosts": [
+            "Noah",
+            "Troy"
+          ],
+          "line": "-6.5",
+          "quote": "[1:28:14] Noah: 'I am going to lock up Queens' / [1:30:30] 'Double lock on the Royals with Queens from Troy and Benic'"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "Duke",
+          "home": "Texas Tech",
+          "pick": "Texas Tech",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Troy"
+          ],
+          "line": "+3.5",
+          "quote": "[1:34:44] Troy: 'Texas Tech money line here' / [1:35:30] Colby: 'I'll go to Texas Tech too' / [1:36:08] 'We have a battle. Troy and Dundee on the Red Raiders' (Noah locked Duke)"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "Loyola MD",
+          "home": "High Point",
+          "pick": "High Point",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Troy"
+          ],
+          "line": "-31.5",
+          "quote": "[1:36:32] 'We got to lock that too' / [1:36:55] 'I'll lay 31 and a half' / [1:37:12] 'Dundee and Chooting, locking up the Panthers'"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "Cornell",
+          "home": "Monmouth",
+          "pick": "Monmouth",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Troy"
+          ],
+          "line": "-1.5",
+          "quote": "[1:42:56] 'Lock me up, Monmouth. Laid one and a half' / [1:43:55] 'Double lock on King Rice and Monmouth'; Colby best bet [2:14:52]"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "Abilene Christian",
+          "home": "Florida Gulf Coast",
+          "pick": "Abilene Christian",
+          "category": "2/3 lock",
+          "hosts": [
+            "Noah",
+            "Troy"
+          ],
+          "line": "+5.5",
+          "quote": "[1:44:54] 'I'm locking up the Wildcats' / [1:45:20] Troy: 'definitely locking up the points' / [1:45:28] 'Double lock on the Wildcats of Abilene'"
+        },
+        {
+          "date": "2026-12-21",
+          "away": "New Mexico",
+          "home": "Oregon St.",
+          "pick": "Oregon St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Troy"
+          ],
+          "line": "+1.5",
+          "quote": "[2:09:47] Troy: 'I'll go Beavs' / [2:09:57] Colby: 'Let's just do it' / [2:10:05] 'Double lock on the Beavs'"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Appalachian St. at Grambling St.",
+          "host": "Colby",
+          "team": "Appalachian St.",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Appalachian St. at Grambling St.",
+          "host": "Noah",
+          "team": "Appalachian St.",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Appalachian St. at Grambling St.",
+          "host": "Troy",
+          "team": "Appalachian St.",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Eastern Kentucky at Air Force",
+          "host": "Colby",
+          "team": "Air Force",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Eastern Kentucky at Air Force",
+          "host": "Noah",
+          "team": "Air Force",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Eastern Kentucky at Air Force",
+          "host": "Troy",
+          "team": "Air Force",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "San Francisco at Tulsa",
+          "host": "Colby",
+          "team": "Tulsa",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "San Francisco at Tulsa",
+          "host": "Noah",
+          "team": "Tulsa",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "San Francisco at Tulsa",
+          "host": "Troy",
+          "team": "Tulsa",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Tarleton St. at Stetson",
+          "host": "Colby",
+          "team": "Tarleton St.",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Tarleton St. at Stetson",
+          "host": "Noah",
+          "team": "Tarleton St.",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Tarleton St. at Stetson",
+          "host": "Troy",
+          "team": "Tarleton St.",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Quinnipiac at Pepperdine",
+          "host": "Colby",
+          "team": "Quinnipiac",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Quinnipiac at Pepperdine",
+          "host": "Noah",
+          "team": "Quinnipiac",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Quinnipiac at Pepperdine",
+          "host": "Troy",
+          "team": "Quinnipiac",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "SIU Edwardsville at UMKC",
+          "host": "Colby",
+          "team": "UMKC",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "SIU Edwardsville at UMKC",
+          "host": "Troy",
+          "team": "UMKC",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Boise St. at Santa Clara",
+          "host": "Colby",
+          "team": "Santa Clara",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Boise St. at Santa Clara",
+          "host": "Troy",
+          "team": "Santa Clara",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "VMI at Virginia Tech",
+          "host": "Colby",
+          "team": "VMI",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "VMI at Virginia Tech",
+          "host": "Noah",
+          "team": "VMI",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "George Washington at Utah St.",
+          "host": "Noah",
+          "team": "Utah St.",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "George Washington at Utah St.",
+          "host": "Troy",
+          "team": "Utah St.",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Queens at West Georgia",
+          "host": "Noah",
+          "team": "Queens",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Queens at West Georgia",
+          "host": "Troy",
+          "team": "Queens",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Duke at Texas Tech",
+          "host": "Colby",
+          "team": "Texas Tech",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Duke at Texas Tech",
+          "host": "Troy",
+          "team": "Texas Tech",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Loyola MD at High Point",
+          "host": "Colby",
+          "team": "High Point",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Loyola MD at High Point",
+          "host": "Troy",
+          "team": "High Point",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Cornell at Monmouth",
+          "host": "Colby",
+          "team": "Monmouth",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Cornell at Monmouth",
+          "host": "Troy",
+          "team": "Monmouth",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Abilene Christian at Florida Gulf Coast",
+          "host": "Noah",
+          "team": "Abilene Christian",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "Abilene Christian at Florida Gulf Coast",
+          "host": "Troy",
+          "team": "Abilene Christian",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "New Mexico at Oregon St.",
+          "host": "Colby",
+          "team": "Oregon St.",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "New Mexico at Oregon St.",
+          "host": "Troy",
+          "team": "Oregon St.",
+          "lock": true,
+          "quote": ""
+        },
+        {
+          "game": "SIU Edwardsville at UMKC",
+          "host": "Noah",
+          "team": "UMKC",
+          "lock": false,
+          "quote": "[1:00:55] 'I'll go with you on UMKC laying three and a half' (not called a lock)"
+        },
+        {
+          "game": "Boise St. at Santa Clara",
+          "host": "Noah",
+          "team": "Boise St.",
+          "lock": false,
+          "quote": "[1:12:43] 'I am going to take Boise... wait and see'"
+        },
+        {
+          "game": "VMI at Virginia Tech",
+          "host": "Troy",
+          "team": "VMI",
+          "lock": false,
+          "quote": "[1:16:47] Troy played VMI first-half moneyline, not the points"
+        },
+        {
+          "game": "George Washington at Utah St.",
+          "host": "Colby",
+          "team": "George Washington",
+          "lock": false,
+          "quote": "[1:17:54] 'Give me the Colonials to stay within the number'"
+        },
+        {
+          "game": "Queens at West Georgia",
+          "host": "Colby",
+          "team": "Queens",
+          "lock": false,
+          "quote": "[1:30:34] 'I'll take Queens. No bet'"
+        },
+        {
+          "game": "Duke at Texas Tech",
+          "host": "Noah",
+          "team": "Duke",
+          "lock": true,
+          "quote": "[1:35:49] 'I'm going to bet the Blue Devils'; best bet [2:17:25]"
+        },
+        {
+          "game": "Loyola MD at High Point",
+          "host": "Noah",
+          "team": "High Point",
+          "lock": false,
+          "quote": "[1:37:07] 'I'll take High Point now'"
+        },
+        {
+          "game": "Cornell at Monmouth",
+          "host": "Noah",
+          "team": "Cornell",
+          "lock": false,
+          "quote": "[1:43:21] 'Big Red for me'"
+        },
+        {
+          "game": "Abilene Christian at Florida Gulf Coast",
+          "host": "Colby",
+          "team": "Abilene Christian",
+          "lock": false,
+          "quote": "[1:44:15] 'I'll take Abilene in the points... No bet'"
+        },
+        {
+          "game": "New Mexico at Oregon St.",
+          "host": "Noah",
+          "team": "Oregon St.",
+          "lock": false,
+          "quote": "[2:09:01] 'Beavs are my pick. I am not betting this'"
+        },
+        {
+          "game": "Merrimack at Maine",
+          "host": "Troy",
+          "team": "Maine",
+          "lock": true,
+          "quote": "[0:55:02] 'I'm going to take the six and a half here... give me the cocaine bears' / 'Troy, log it up'"
+        },
+        {
+          "game": "Merrimack at Maine",
+          "host": "Colby",
+          "team": "Merrimack",
+          "lock": false,
+          "quote": "no bet"
+        },
+        {
+          "game": "Merrimack at Maine",
+          "host": "Noah",
+          "team": "Merrimack",
+          "lock": false,
+          "quote": "no bet"
+        },
+        {
+          "game": "Alabama at Iowa",
+          "host": "Colby",
+          "team": "Alabama",
+          "lock": true,
+          "quote": "[1:24:58] 'I'll bet Alabama. Give me Alabama laying two and a half'"
+        },
+        {
+          "game": "Alabama at Iowa",
+          "host": "Noah",
+          "team": "Iowa",
+          "lock": true,
+          "quote": "[1:26:14] 'It's a money line call for me. A lock'; best bet [2:16:08]"
+        },
+        {
+          "game": "Alabama at Iowa",
+          "host": "Troy",
+          "team": "Iowa",
+          "lock": false,
+          "quote": "[1:27:45] 'I'll take the points'"
+        },
+        {
+          "game": "Lafayette at Richmond",
+          "host": "Colby",
+          "team": "Lafayette",
+          "lock": true,
+          "quote": "[1:32:52] 'give me Lafayette in 13 and a half... lock it up'"
+        },
+        {
+          "game": "Lafayette at Richmond",
+          "host": "Noah",
+          "team": "Lafayette",
+          "lock": false,
+          "quote": "no bet"
+        },
+        {
+          "game": "Lafayette at Richmond",
+          "host": "Troy",
+          "team": "Richmond",
+          "lock": false,
+          "quote": "no bet"
+        },
+        {
+          "game": "South Carolina St. at West Virginia",
+          "host": "Troy",
+          "team": "South Carolina St.",
+          "lock": true,
+          "quote": "[1:39:01] 'Lock it up. The Bulldogs of South Carolina State'"
+        },
+        {
+          "game": "Jacksonville St. at Wichita St.",
+          "host": "Colby",
+          "team": "Jacksonville St.",
+          "lock": true,
+          "quote": "[1:40:27] 'I'll fly solo. Jack State the points' (+17.5)"
+        },
+        {
+          "game": "McNeese St. at East Texas A&M",
+          "host": "Noah",
+          "team": "East Texas A&M",
+          "lock": true,
+          "quote": "[1:53:20] 'lock it up Commerce'"
+        },
+        {
+          "game": "McNeese St. at East Texas A&M",
+          "host": "Colby",
+          "team": "McNeese St.",
+          "lock": false,
+          "quote": "no bet"
+        },
+        {
+          "game": "McNeese St. at East Texas A&M",
+          "host": "Troy",
+          "team": "East Texas A&M",
+          "lock": false,
+          "quote": "no bet"
+        },
+        {
+          "game": "Southeastern Louisiana at Northwestern St.",
+          "host": "Troy",
+          "team": "Northwestern St.",
+          "lock": true,
+          "quote": "[1:55:24] 'Troy, lock it up. The Demons laid two and a half'"
+        },
+        {
+          "game": "Southeastern Louisiana at Northwestern St.",
+          "host": "Colby",
+          "team": "Northwestern St.",
+          "lock": false,
+          "quote": "no bet"
+        },
+        {
+          "game": "Southeastern Louisiana at Northwestern St.",
+          "host": "Noah",
+          "team": "Southeastern Louisiana",
+          "lock": false,
+          "quote": "no bet"
+        },
+        {
+          "game": "Lamar at UT Rio Grande Valley",
+          "host": "Colby",
+          "team": "UT Rio Grande Valley",
+          "lock": true,
+          "quote": "[1:56:17] 'I will lock up UTRGV... laying one and a half'"
+        },
+        {
+          "game": "Lamar at UT Rio Grande Valley",
+          "host": "Troy",
+          "team": "Lamar",
+          "lock": true,
+          "quote": "[1:57:13] 'I'm going to play Lamar. Lock it up'"
+        },
+        {
+          "game": "Lamar at UT Rio Grande Valley",
+          "host": "Noah",
+          "team": "Lamar",
+          "lock": false,
+          "quote": "no bet"
+        },
+        {
+          "game": "Stephen F. Austin at Texas A&M Corpus Chris",
+          "host": "Noah",
+          "team": "Stephen F. Austin",
+          "lock": true,
+          "quote": "[2:07:36] 'lock up the Lumberjacks'"
+        },
+        {
+          "game": "Stephen F. Austin at Texas A&M Corpus Chris",
+          "host": "Colby",
+          "team": "Stephen F. Austin",
+          "lock": false,
+          "quote": "[2:06:58] 'I'm definitely picking them'; then raised an injury worry; transcript unclear ('French lock') so not counted"
+        },
+        {
+          "game": "Stephen F. Austin at Texas A&M Corpus Chris",
+          "host": "Troy",
+          "team": "Stephen F. Austin",
+          "lock": false,
+          "quote": "[2:07:58] 'I think they zag back the other way' (lock unclear)"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
