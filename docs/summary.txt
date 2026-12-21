@@ -1,203 +1,184 @@
 🏀 CBB SCREENER · Sun Dec 20
-22 plays · 3 with podcast lock · 0 conf home dogs · 4 non-conf home dogs
+20 plays · 0 with podcast lock · 2 conf home dogs · 6 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-🔥 TOP PLAYS — models + podcast lock
-────────────────────────
-𝐃𝐞𝐥𝐚𝐰𝐚𝐫𝐞 -2.5
-   at Bryant · Sun 1:00 PM
-   Best -2.5 (-105) Bovada
-   Torvik -4.8 (edge 2.3)
-   KenPom -6.0 (edge 3.5)
-   🎙 Podcast AGREES: 2/2 agree Delaware
-
-𝐍𝐞𝐰 𝐇𝐚𝐦𝐩𝐬𝐡𝐢𝐫𝐞 -1.5
-   vs Manhattan (home) · Sun 1:00 PM
-   Best -1.5 (-106) LowVig.ag
-   Torvik -6.2 (edge 4.7)
-   KenPom -3.0 (edge 1.5)
-   🎙 Podcast AGREES: 2/2 agree New Hampshire
-
-𝐕𝐢𝐫𝐠𝐢𝐧𝐢𝐚 +3.5
-   vs Connecticut (neutral) · Sun 3:00 PM
-   Best +3.5 (-110) FanDuel
-   Torvik +0.2 (edge 3.3)
-   KenPom +1.0 (edge 2.5)
-   🎙 Podcast AGREES: 2/2 agree Virginia
-
-────────────────────────
-📊 OTHER PLAYS (19)
+📊 PLAYS (20)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐑𝐮𝐭𝐠𝐞𝐫𝐬 -21
-   vs Army (home) · Sun 12:00 PM
-   Best -20.5 (-118) FanDuel
-   Torvik -25.7 (edge 4.7)
-   KenPom -25.0 (edge 4.0)
-
-★ 𝐍𝐞𝐰 𝐇𝐚𝐯𝐞𝐧 +25.5
-   at Boston College · Sun 12:00 PM
-   Best +25.5 (-106) FanDuel
-   Torvik +20.0 (edge 5.5)
-   KenPom +21.0 (edge 4.5)
-
-★ 𝐑𝐨𝐛𝐞𝐫𝐭 𝐌𝐨𝐫𝐫𝐢𝐬 +1.5
-   vs Vermont (home) · Sun 2:00 PM
-   Best +1.5 (-108) BetRivers
-   Torvik -2.5 (edge 4.0)
-   KenPom -2.0 (edge 3.5)
-
-★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +30.5
-   at Saint Louis · Sun 3:00 PM
-   Best +30.5 (-106) LowVig.ag
-   Torvik +26.7 (edge 3.8)
-   KenPom +24.0 (edge 6.5)
-
-★ 𝐒𝐚𝐧 𝐃𝐢𝐞𝐠𝐨 +13.5
-   at Arizona St. · Sun 7:00 PM
-   Best +13.5 (-104) LowVig.ag
-   Torvik +8.1 (edge 5.4)
-   KenPom +9.0 (edge 4.5)
-
-𝐂𝐨𝐥𝐠𝐚𝐭𝐞 +4.5
-   vs Siena (home) · Sun 12:00 PM
-   Best +4.5 (-110) Bovada
-   Torvik +1.6 (edge 2.9)
-   KenPom +1.0 (edge 3.5)
-
-𝐔𝐌𝐚𝐬𝐬 𝐋𝐨𝐰𝐞𝐥𝐥 +1.5
-   vs Boston University (home) · Sun 1:00 PM
-   Best +1.5 (-110) Bovada
-   Torvik -2.1 (edge 3.6)
-   KenPom -1.0 (edge 2.5)
-
-𝐀𝐥𝐜𝐨𝐫𝐧 𝐒𝐭. +36
-   at Minnesota · Sun 2:00 PM
-   Best +36.5 (-115) BetMGM
-   Torvik +33.3 (edge 2.7)
-   KenPom +30.0 (edge 6.0)
-
-𝐂𝐞𝐧𝐭𝐫𝐚𝐥 𝐂𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐜𝐮𝐭 +18.5
-   at Fordham · Sun 2:00 PM
-   Best +18.5 (-111) LowVig.ag
-   Torvik +15.4 (edge 3.1)
-   KenPom +16.0 (edge 2.5)
-
-𝐃𝐚𝐫𝐭𝐦𝐨𝐮𝐭𝐡 -3.5
-   vs Sacred Heart (home) · Sun 2:00 PM
-   Best -3.5 (-106) LowVig.ag
-   Torvik -5.0 (edge 1.5)
-   KenPom -5.0 (edge 1.5)
-
-𝐋𝐞𝐡𝐢𝐠𝐡 +11.5
-   at FIU · Sun 2:00 PM
-   Best +11.5 (-111) LowVig.ag
-   Torvik +9.5 (edge 2.0)
-   KenPom +8.0 (edge 3.5)
-
-𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 +23.5
-   at California · Sun 3:00 PM
-   Best +24 (-110) Bovada
-   Torvik +21.1 (edge 2.4)
-   KenPom +19.0 (edge 4.5)
-
-𝐁𝐞𝐭𝐡𝐮𝐧𝐞 𝐂𝐨𝐨𝐤𝐦𝐚𝐧 +10.5
-   at North Texas · Sun 4:00 PM
-   Best +10.5 (-106) LowVig.ag
-   Torvik +8.2 (edge 2.3)
-   KenPom +6.0 (edge 4.5)
-
-𝐅𝐚𝐢𝐫𝐥𝐞𝐢𝐠𝐡 𝐃𝐢𝐜𝐤𝐢𝐧𝐬𝐨𝐧 +33.5
-   at Nebraska · Sun 4:00 PM
-   Best +33.5 (-106) LowVig.ag
-   Torvik +30.8 (edge 2.7)
-   KenPom +27.0 (edge 6.5)
-
-𝐌𝐚𝐫𝐢𝐬𝐭 +29
-   at Tennessee · Sun 4:00 PM
-   Best +29.5 (-110) FanDuel
-   Torvik +26.0 (edge 3.0)
-   KenPom +26.0 (edge 3.0)
-
-𝐍𝐞𝐛𝐫𝐚𝐬𝐤𝐚 𝐎𝐦𝐚𝐡𝐚 +9.5
-   vs Kent St. (neutral) · Sun 7:00 PM
-   Best +10.5 (-118) DraftKings
-   Torvik +7.6 (edge 1.9)
-   KenPom +6.0 (edge 3.5)
-
-𝐌𝐢𝐬𝐬𝐨𝐮𝐫𝐢 +19.5
-   vs Illinois (neutral) · Sun 7:30 PM
-   Best +20.5 (-113) BetRivers
-   Torvik +15.8 (edge 3.7)
-   KenPom +17.0 (edge 2.5)
-
-𝐋𝐨𝐲𝐨𝐥𝐚 𝐂𝐡𝐢𝐜𝐚𝐠𝐨 +7.5
-   vs Nevada (neutral) · Sun 8:30 PM
-   Best +7.5 (-106) LowVig.ag
-   Torvik +5.6 (edge 1.9)
-   KenPom +5.0 (edge 2.5)
-
-𝐔𝐂 𝐈𝐫𝐯𝐢𝐧𝐞 +1
+★ 𝐔𝐂 𝐈𝐫𝐯𝐢𝐧𝐞 +1.5
    at Hawaii · Sun 10:00 PM
-   Best +1.5 (-110) Bovada
-   Torvik -1.5 (edge 2.5)
-   KenPom -4.0 (edge 5.0)
+   Best +2 (-106) LowVig.ag
+   Torvik -1.5 (edge 3.0)
+   KenPom -4.0 (edge 5.5)
    🎙 Podcast OPPOSES: 2/2 agree Hawaii
 
+★ 𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐊𝐞𝐧𝐭𝐮𝐜𝐤𝐲 +7.5
+   at Air Force · Mon 3:00 PM
+   Best +7.5 (-111) LowVig.ag
+   Torvik +4.4 (edge 3.1)
+   KenPom +3.6 (edge 3.9)
+
+★ 𝐃𝐞𝐭𝐫𝐨𝐢𝐭 𝐌𝐞𝐫𝐜𝐲 +35.5
+   at Michigan · Mon 4:00 PM
+   Best +36.5 (-110) FanDuel
+   Torvik +31.1 (edge 4.4)
+   KenPom +30.0 (edge 5.5)
+
+★ 𝐍𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐈𝐨𝐰𝐚 -4.5
+   vs Bradley (home) · Mon 7:00 PM
+   Best -4.5 (-106) LowVig.ag
+   Torvik -8.4 (edge 3.9)
+   KenPom -8.4 (edge 3.9)
+
+★ 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 𝐀&𝐌 +50
+   at Florida · Mon 7:00 PM
+   Best +50 (-106) LowVig.ag
+   Torvik +42.6 (edge 7.2)
+   KenPom +41.0 (edge 8.7)
+
+★ 𝐐𝐮𝐢𝐧𝐧𝐢𝐩𝐢𝐚𝐜 +15
+   at Pepperdine · Mon 7:00 PM
+   Best +15.5 (-110) FanDuel
+   Torvik +12.0 (edge 3.3)
+   KenPom +11.9 (edge 3.4)
+
+★ 𝐆𝐫𝐞𝐞𝐧 𝐁𝐚𝐲 +6.5
+   vs South Dakota St. (neutral) · Mon 8:00 PM
+   Best +7.5 (-115) FanDuel
+   Torvik +2.2 (edge 4.3)
+   KenPom +3.0 (edge 3.5)
+
+★ 𝐏𝐫𝐚𝐢𝐫𝐢𝐞 𝐕𝐢𝐞𝐰 𝐀&𝐌 +39
+   at Texas · Mon 8:00 PM
+   Best +39.5 (-115) FanDuel
+   Torvik +30.5 (edge 8.5)
+   KenPom +31.8 (edge 7.2)
+
+𝐌𝐚𝐢𝐧𝐞 +6.5
+   vs Merrimack (home) · Mon 2:00 PM
+   Best +7.5 (-114) FanDuel
+   Torvik +3.5 (edge 3.0)
+   KenPom +4.4 (edge 2.1)
+
+𝐍𝐨𝐫𝐭𝐡 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 +31.5
+   at Texas A&M · Mon 2:00 PM
+   Best +32.5 (-108) BetRivers
+   Torvik +30.0 (edge 1.5)
+   KenPom +27.3 (edge 4.2)
+
+𝐌𝐢𝐬𝐬𝐨𝐮𝐫𝐢 𝐒𝐭. +8.5
+   vs Illinois Chicago (home) · Mon 3:00 PM
+   Best +8.5 (-106) LowVig.ag
+   Torvik +6.1 (edge 2.4)
+   KenPom +5.9 (edge 2.6)
+
+𝐔𝐌𝐊𝐂 -3
+   vs SIU Edwardsville (home) · Mon 3:00 PM
+   Best -1.5 (-129) BetRivers
+   Torvik -5.2 (edge 2.2)
+   KenPom -5.0 (edge 2.0)
+
+𝐔𝐍𝐂 𝐀𝐬𝐡𝐞𝐯𝐢𝐥𝐥𝐞 +13.5
+   at UAB · Mon 3:00 PM
+   Best +13.5 (-114) BetRivers
+   Torvik +10.9 (edge 2.6)
+   KenPom +9.6 (edge 3.9)
+
+𝐂𝐚𝐥 𝐁𝐚𝐩𝐭𝐢𝐬𝐭 +25
+   at Purdue · Mon 6:00 PM
+   Best +25 (-106) LowVig.ag
+   Torvik +22.9 (edge 1.9)
+   KenPom +20.3 (edge 4.5)
+
+𝐍𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐀𝐫𝐢𝐳𝐨𝐧𝐚 +28.5
+   at Iowa St. · Mon 6:00 PM
+   Best +28.5 (-104) FanDuel
+   Torvik +25.9 (edge 2.6)
+   KenPom +23.1 (edge 5.4)
+
+𝐇𝐨𝐟𝐬𝐭𝐫𝐚 -6.5
+   vs Bucknell (home) · Mon 7:00 PM
+   Best -6.5 (-106) LowVig.ag
+   Torvik -8.4 (edge 1.9)
+   KenPom -8.9 (edge 2.4)
+
+𝐋𝐨𝐲𝐨𝐥𝐚 𝐌𝐃 +31.5
+   at High Point · Mon 7:00 PM
+   Best +31.5 (-108) FanDuel
+   Torvik +29.5 (edge 2.0)
+   KenPom +26.3 (edge 5.2)
+
+𝐍𝐨𝐫𝐭𝐡 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 -4.5
+   vs West Florida (home) · Mon 7:00 PM
+   Best -4.5 (-101) LowVig.ag
+   Torvik -8.1 (edge 3.6)
+   KenPom -6.2 (edge 1.7)
+
+𝐒𝐨𝐮𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐒𝐭. +34.5
+   at West Virginia · Mon 7:00 PM
+   Best +35 (-106) LowVig.ag
+   Torvik +31.8 (edge 2.7)
+   KenPom +31.4 (edge 3.1)
+
+𝐎𝐫𝐞𝐠𝐨𝐧 𝐒𝐭. +1.5
+   vs New Mexico (neutral) · Mon 8:00 PM
+   Best +1.5 (-103) LowVig.ag
+   Torvik -0.0 (edge 1.5)
+   KenPom -0.8 (edge 2.3)
+
 ────────────────────────
-🎙 PODCAST LOCKS (6)
+🎙 PODCAST LOCKS (1)
 ────────────────────────
-2/2 agree: Delaware -2.5
-   Sun 1:00 PM · ✅ models agree
-
-2/2 agree: Houston -12.5
-   Sun 1:00 PM · models: Torvik +0.8, KenPom -0.5
-
-2/2 agree: New Hampshire -1.5
-   Sun 1:00 PM · ✅ models agree
-
-2/2 agree: Virginia +3.5
-   Sun 3:00 PM · ✅ models agree
-
-2/2 agree: Portland St. +13.5
-   Sun 4:30 PM · models: Torvik +0.2, KenPom -0.5
-
-2/2 agree: Hawaii -1
+2/2 agree: Hawaii -1.5
    Sun 10:00 PM · ❌ models on other side
 
 ────────────────────────
-🏠 CONF GAMES, HOME UNDERDOG (0)
+🏠 CONF GAMES, HOME UNDERDOG (2)
 ────────────────────────
-None on today's slate.
+McNeese St. at East Texas A&M (Southland)
+   Mon 7:30 PM · East Texas A&M +10
+   ML: McNeese St. -565 / East Texas A&M +415
+
+Stephen F. Austin at Texas A&M Corpus Chris (Southland)
+   Mon 8:00 PM · Texas A&M Corpus Chris +1
+   ML: Stephen F. Austin -112 / Texas A&M Corpus Chris -108
 
 ────────────────────────
-🏠 NON-CONF HOME UNDERDOG (4)
+🏠 NON-CONF HOME UNDERDOG (6)
 ────────────────────────
-Siena at Colgate (MAAC at Patriot League)
-   Sun 12:00 PM · Colgate +4.5
-   ML: Siena -182 / Colgate +153
+Appalachian St. at Grambling St. (Sun Belt at SWAC)
+   Mon 2:00 PM · Grambling St. +4.5
+   ML: Appalachian St. -182 / Grambling St. +150
 
-Boston University at UMass Lowell (Patriot League at America East)
-   Sun 1:00 PM · UMass Lowell +1.5
-   ML: Boston University -115 / UMass Lowell -105
+Merrimack at Maine (MAAC at America East)
+   Mon 2:00 PM · Maine +6.5
+   ML: Merrimack -300 / Maine +240
 
-Delaware at Bryant (Conference USA at America East)
-   Sun 1:00 PM · Bryant +2.5
-   ML: Delaware -146 / Bryant +125
+Illinois Chicago at Missouri St. (Missouri Valley at Conference USA)
+   Mon 3:00 PM · Missouri St. +8.5
+   ML: Illinois Chicago -385 / Missouri St. +303
 
-Vermont at Robert Morris (America East at Horizon)
-   Sun 2:00 PM · Robert Morris +1.5
-   ML: Vermont -115 / Robert Morris -104
+Cornell at Monmouth (Ivy League at CAA)
+   Mon 7:00 PM · Monmouth +1.5
+   ML: Cornell -114 / Monmouth -106
+
+Queens at West Georgia (ASUN at United Athletic)
+   Mon 7:00 PM · West Georgia +8
+   ML: Queens -350 / West Georgia +278
+
+Tarleton St. at Stetson (United Athletic at ASUN)
+   Mon 7:00 PM · Stetson +1.5
+   ML: Tarleton St. -120 / Stetson +100
 
 ────────────────────────
 📈 RESULTS
 ────────────────────────
-Season: 395-365 · -5.94u
-Since 11/15/2026: 334-292-5 (53%) · +11.61u
-GAS games since 11/17/2026: 65-51 (56%) · +8.09u
+Season: 402-376 · -10.58u
+Since 11/15/2026: 341-303-6 (53%) · +6.97u
+GAS games since 11/17/2026: 66-53 (55%) · +6.99u
    3/3 lock: 24-18 (57%) · +3.82u
-   2/2 agree: 14-9 (61%) · +3.73u
+   2/2 agree: 15-11 (58%) · +2.64u
    2/3 lock: 27-24 (53%) · +0.54u
 Yesterday: 21-12 · +7.09u
 ✅ Gonzaga +2.5 (74-76) · 🎙 3/3 lock
@@ -234,3 +215,6 @@ Yesterday: 21-12 · +7.09u
 ✅ Arizona -7 (72-81) · 🎙 vs 3/3 lock
 ✅ Cincinnati -7.5 (63-50) · 🎙 vs 2/3 lock
 
+Notes:
+• Unmatched game: South Carolina Upstate Spartans at Miami Hurricanes (add to data/aliases.json if needed)
+• Unmatched game: GW Revolutionaries at Utah State Aggies (add to data/aliases.json if needed)
