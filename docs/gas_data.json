@@ -1,6 +1,378 @@
 {
- "generated_utc": "2026-12-21T01:59+00:00",
+ "generated_utc": "2026-12-21T11:29+00:00",
  "max_games": 15,
  "omitted": 0,
- "games": []
+ "games": [
+  {
+   "id": "f05fe87da9ad31c24d662a696c147236",
+   "priority": [
+    0,
+    0
+   ],
+   "date": "2026-12-21",
+   "tip_et": "Mon Dec 21, 7:00 PM ET",
+   "away": "Quinnipiac",
+   "home": "Pepperdine",
+   "neutral": false,
+   "venue": {
+    "name": "The Mountain at Mullin Park",
+    "city": "Malibu, CA",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Waves Arena, Malibu, CA",
+   "pick": {
+    "team": "Quinnipiac",
+    "team_bold": "\ud835\udc10\ud835\udc2e\ud835\udc22\ud835\udc27\ud835\udc27\ud835\udc22\ud835\udc29\ud835\udc22\ud835\udc1a\ud835\udc1c",
+    "side": "away",
+    "market_line": 15.5,
+    "best": [
+     15.5,
+     -111,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": 12.0,
+    "torvik_edge": 3.5,
+    "kenpom_line": 11.0,
+    "kenpom_edge": 4.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 146.3,
+    "kenpom_total": 147.0,
+    "market_total": null,
+    "torvik_tempo": 66.7,
+    "kenpom_tempo": 67.0,
+    "kenpom_home_win_prob": 83.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "away",
+    "team": "Quinnipiac",
+    "hosts": [
+     "Colby",
+     "Noah",
+     "Troy"
+    ],
+    "line": "+15.5",
+    "label": "3/3 lock: Quinnipiac"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Quinnipiac",
+     "kenpom_url": "https://kenpom.com/team.php?team=Quinnipiac",
+     "record": "4-8",
+     "coach": "Tom Pecora",
+     "conf": "MC",
+     "arena": "M&T Bank Arena, Hamden, CT",
+     "ratings": {
+      "AdjEM": -12.2264,
+      "RankAdjEM": 298,
+      "AdjOE": 100.873,
+      "RankAdjOE": 292,
+      "AdjDE": 113.099,
+      "RankAdjDE": 280,
+      "AdjTempo": 68.0368,
+      "RankAdjTempo": 177,
+      "SOS": -3.917,
+      "RankSOS": 279,
+      "Luck": -0.0263
+     },
+     "four_factors": {
+      "eFG_Pct": 44.1617,
+      "RankeFG_Pct": 336,
+      "TO_Pct": 16.6095,
+      "RankTO_Pct": 117,
+      "OR_Pct": 31.3539,
+      "RankOR_Pct": 189,
+      "FT_Rate": 32.0359,
+      "RankFT_Rate": 253,
+      "DeFG_Pct": 54.3171,
+      "RankDeFG_Pct": 300,
+      "DTO_Pct": 14.764,
+      "RankDTO_Pct": 326,
+      "DOR_Pct": 32.9609,
+      "RankDOR_Pct": 222,
+      "DFT_Rate": 40.5024,
+      "RankDFT_Rate": 288
+     },
+     "shooting": {
+      "FG3Pct": 32.4324,
+      "RankFG3Pct": 216,
+      "FG2Pct": 41.3203,
+      "FTPct": 68.2243,
+      "F3GRate": 38.7725,
+      "RankF3GRate": 240,
+      "OppFG3Pct": 37.3984,
+      "RankOppFG3Pct": 320,
+      "BlockPct": 8.9514,
+      "StlRate": 0.0817,
+      "ARate": 52.1739
+     },
+     "size": {
+      "AvgHgt": 77.99,
+      "AvgHgtRank": 92,
+      "HgtEff": 0.45,
+      "Exp": 0.6371,
+      "ExpRank": 337,
+      "Bench": 30.06,
+      "Continuity": 0.2548
+     }
+    },
+    "home": {
+     "name": "Pepperdine",
+     "kenpom_url": "https://kenpom.com/team.php?team=Pepperdine",
+     "record": "10-4",
+     "coach": "Griff Aldrich",
+     "conf": "WCC",
+     "arena": "Waves Arena, Malibu, CA",
+     "ratings": {
+      "AdjEM": 0.7009,
+      "RankAdjEM": 145,
+      "AdjOE": 111.038,
+      "RankAdjOE": 119,
+      "AdjDE": 110.337,
+      "RankAdjDE": 221,
+      "AdjTempo": 67.1609,
+      "RankAdjTempo": 239,
+      "SOS": -4.408,
+      "RankSOS": 290,
+      "Luck": -0.0101
+     },
+     "four_factors": {
+      "eFG_Pct": 54.5763,
+      "RankeFG_Pct": 71,
+      "TO_Pct": 17.246,
+      "RankTO_Pct": 149,
+      "OR_Pct": 32.6705,
+      "RankOR_Pct": 150,
+      "FT_Rate": 50,
+      "RankFT_Rate": 9,
+      "DeFG_Pct": 51.2882,
+      "RankDeFG_Pct": 190,
+      "DTO_Pct": 16.1765,
+      "RankDTO_Pct": 251,
+      "DOR_Pct": 25.9358,
+      "RankDOR_Pct": 19,
+      "DFT_Rate": 36.2319,
+      "RankDFT_Rate": 201
+     },
+     "shooting": {
+      "FG3Pct": 32.3741,
+      "RankFG3Pct": 220,
+      "FG2Pct": 59.9359,
+      "FTPct": 69.1525,
+      "F3GRate": 47.1186,
+      "RankF3GRate": 53,
+      "OppFG3Pct": 36.3296,
+      "RankOppFG3Pct": 301,
+      "BlockPct": 5.6497,
+      "StlRate": 0.0976,
+      "ARate": 54.1516
+     },
+     "size": {
+      "AvgHgt": 77.04,
+      "AvgHgtRank": 251,
+      "HgtEff": -0.12,
+      "Exp": 1.698,
+      "ExpRank": 114,
+      "Bench": 27.41,
+      "Continuity": 0.0014
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "0470c3ebf82eda785761a3d43ebc6fc3",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-21",
+   "tip_et": "Mon Dec 21, 8:00 PM ET",
+   "away": "New Mexico",
+   "home": "Oregon St.",
+   "neutral": true,
+   "venue": {
+    "name": "Pavilion (CA)",
+    "city": "San Juan Capistrano, CA",
+    "neutral": true,
+    "tv": [
+     "MW+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Gill Coliseum, Corvallis, OR",
+   "pick": {
+    "team": "Oregon St.",
+    "team_bold": "\ud835\udc0e\ud835\udc2b\ud835\udc1e\ud835\udc20\ud835\udc28\ud835\udc27 \ud835\udc12\ud835\udc2d.",
+    "side": "home",
+    "market_line": 1.5,
+    "best": [
+     1.5,
+     -106,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": -0.1,
+    "torvik_edge": 1.6,
+    "kenpom_line": -1.0,
+    "kenpom_edge": 2.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 168.6,
+    "kenpom_total": 167.0,
+    "market_total": null,
+    "torvik_tempo": 73.8,
+    "kenpom_tempo": 73.0,
+    "kenpom_home_win_prob": 54.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "home",
+    "team": "Oregon St.",
+    "hosts": [
+     "Colby",
+     "Troy"
+    ],
+    "line": "+1.5",
+    "label": "2/3 lock: Oregon St."
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "New Mexico",
+     "kenpom_url": "https://kenpom.com/team.php?team=New+Mexico",
+     "record": "8-3",
+     "coach": "Eric Olen",
+     "conf": "MWC",
+     "arena": "The Pit, Albuquerque, NM",
+     "ratings": {
+      "AdjEM": 11.6968,
+      "RankAdjEM": 83,
+      "AdjOE": 115.836,
+      "RankAdjOE": 66,
+      "AdjDE": 104.139,
+      "RankAdjDE": 109,
+      "AdjTempo": 70.2194,
+      "RankAdjTempo": 88,
+      "SOS": 0.8892,
+      "RankSOS": 146,
+      "Luck": 0.0276
+     },
+     "four_factors": {
+      "eFG_Pct": 55.3303,
+      "RankeFG_Pct": 53,
+      "TO_Pct": 14.8074,
+      "RankTO_Pct": 32,
+      "OR_Pct": 31.5385,
+      "RankOR_Pct": 180,
+      "FT_Rate": 43.2432,
+      "RankFT_Rate": 48,
+      "DeFG_Pct": 51.9562,
+      "RankDeFG_Pct": 217,
+      "DTO_Pct": 19.1994,
+      "RankDTO_Pct": 96,
+      "DOR_Pct": 28.4238,
+      "RankDOR_Pct": 78,
+      "DFT_Rate": 37.5587,
+      "RankDFT_Rate": 238
+     },
+     "shooting": {
+      "FG3Pct": 34.4482,
+      "RankFG3Pct": 141,
+      "FG2Pct": 58.3106,
+      "FTPct": 72.2222,
+      "F3GRate": 44.8949,
+      "RankF3GRate": 100,
+      "OppFG3Pct": 37.276,
+      "RankOppFG3Pct": 318,
+      "BlockPct": 15.2778,
+      "StlRate": 0.1267,
+      "ARate": 56.1514
+     },
+     "size": {
+      "AvgHgt": 77.1,
+      "AvgHgtRank": 243,
+      "HgtEff": 0.03,
+      "Exp": 1.7799,
+      "ExpRank": 100,
+      "Bench": 34.18,
+      "Continuity": 0.3268
+     }
+    },
+    "home": {
+     "name": "Oregon St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Oregon+St.",
+     "record": "13-0",
+     "coach": "Justin Joyner",
+     "conf": "P12",
+     "arena": "Gill Coliseum, Corvallis, OR",
+     "ratings": {
+      "AdjEM": 13.1282,
+      "RankAdjEM": 76,
+      "AdjOE": 119.37,
+      "RankAdjOE": 36,
+      "AdjDE": 106.242,
+      "RankAdjDE": 128,
+      "AdjTempo": 71.5902,
+      "RankAdjTempo": 45,
+      "SOS": -8.7438,
+      "RankSOS": 351,
+      "Luck": 0.0669
+     },
+     "four_factors": {
+      "eFG_Pct": 59.6899,
+      "RankeFG_Pct": 8,
+      "TO_Pct": 15.5469,
+      "RankTO_Pct": 56,
+      "OR_Pct": 33.3333,
+      "RankOR_Pct": 139,
+      "FT_Rate": 45.2196,
+      "RankFT_Rate": 31,
+      "DeFG_Pct": 46.4617,
+      "RankDeFG_Pct": 50,
+      "DTO_Pct": 15.86,
+      "RankDTO_Pct": 270,
+      "DOR_Pct": 31.8702,
+      "RankDOR_Pct": 194,
+      "DFT_Rate": 27.7262,
+      "RankDFT_Rate": 37
+     },
+     "shooting": {
+      "FG3Pct": 41.4566,
+      "RankFG3Pct": 3,
+      "FG2Pct": 57.554,
+      "FTPct": 82,
+      "F3GRate": 46.124,
+      "RankF3GRate": 71,
+      "OppFG3Pct": 31.8612,
+      "RankOppFG3Pct": 124,
+      "BlockPct": 11.5596,
+      "StlRate": 0.0762,
+      "ARate": 59.5361
+     },
+     "size": {
+      "AvgHgt": 77.89,
+      "AvgHgtRank": 112,
+      "HgtEff": 1.72,
+      "Exp": 1.434,
+      "ExpRank": 167,
+      "Bench": 33.72,
+      "Continuity": 0.1428
+     }
+    }
+   },
+   "players": null
+  }
+ ]
 }
