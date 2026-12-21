@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T11:29+00:00",
+ "generated_utc": "2026-12-21T16:00+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -7,7 +7,7 @@
    "id": "f05fe87da9ad31c24d662a696c147236",
    "priority": [
     0,
-    0
+    1
    ],
    "date": "2026-12-21",
    "tip_et": "Mon Dec 21, 7:00 PM ET",
@@ -28,18 +28,18 @@
     "team": "Quinnipiac",
     "team_bold": "\ud835\udc10\ud835\udc2e\ud835\udc22\ud835\udc27\ud835\udc27\ud835\udc22\ud835\udc29\ud835\udc22\ud835\udc1a\ud835\udc1c",
     "side": "away",
-    "market_line": 15.5,
+    "market_line": 14.5,
     "best": [
-     15.5,
-     -111,
-     "LowVig.ag"
+     14.5,
+     -102,
+     "FanDuel"
     ]
    },
    "models": {
     "torvik_line": 12.0,
-    "torvik_edge": 3.5,
+    "torvik_edge": 2.5,
     "kenpom_line": 11.0,
-    "kenpom_edge": 4.5,
+    "kenpom_edge": 3.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 146.3,
     "kenpom_total": 147.0,
@@ -49,7 +49,7 @@
     "kenpom_home_win_prob": 83.0
    },
    "flagged": true,
-   "star": true,
+   "star": false,
    "podcast": {
     "category": "3/3 lock",
     "side": "away",
@@ -184,6 +184,376 @@
       "ExpRank": 114,
       "Bench": 27.41,
       "Continuity": 0.0014
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "b061824a6248d7b8fd42d605ad0a625c",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-21",
+   "tip_et": "Mon Dec 21, 5:30 PM ET",
+   "away": "Santa Clara",
+   "home": "Boise St.",
+   "neutral": true,
+   "venue": {
+    "name": "Pavilion (CA)",
+    "city": "San Juan Capistrano, CA",
+    "neutral": true,
+    "tv": [
+     "YouTube"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "ExtraMile Arena, Boise, ID",
+   "pick": {
+    "team": "Santa Clara",
+    "team_bold": "\ud835\udc12\ud835\udc1a\ud835\udc27\ud835\udc2d\ud835\udc1a \ud835\udc02\ud835\udc25\ud835\udc1a\ud835\udc2b\ud835\udc1a",
+    "side": "away",
+    "market_line": 4.5,
+    "best": [
+     4.5,
+     -101,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": 2.1,
+    "torvik_edge": 2.4,
+    "kenpom_line": 3.0,
+    "kenpom_edge": 1.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 171.7,
+    "kenpom_total": 169.0,
+    "market_total": null,
+    "torvik_tempo": 78.4,
+    "kenpom_tempo": 76.0,
+    "kenpom_home_win_prob": 39.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "Santa Clara",
+    "hosts": [
+     "Colby",
+     "Troy"
+    ],
+    "line": "+4.5",
+    "label": "2/3 lock: Santa Clara"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Santa Clara",
+     "kenpom_url": "https://kenpom.com/team.php?team=Santa+Clara",
+     "record": "8-5",
+     "coach": "Herb Sendek",
+     "conf": "WCC",
+     "arena": "Leavey Center, Santa Clara, CA",
+     "ratings": {
+      "AdjEM": 9.7675,
+      "RankAdjEM": 94,
+      "AdjOE": 115.584,
+      "RankAdjOE": 71,
+      "AdjDE": 105.816,
+      "RankAdjDE": 121,
+      "AdjTempo": 71.8435,
+      "RankAdjTempo": 38,
+      "SOS": 3.2182,
+      "RankSOS": 92,
+      "Luck": -0.0042
+     },
+     "four_factors": {
+      "eFG_Pct": 53.3939,
+      "RankeFG_Pct": 106,
+      "TO_Pct": 19.9258,
+      "RankTO_Pct": 293,
+      "OR_Pct": 36.8421,
+      "RankOR_Pct": 52,
+      "FT_Rate": 31.5152,
+      "RankFT_Rate": 266,
+      "DeFG_Pct": 50.3181,
+      "RankDeFG_Pct": 157,
+      "DTO_Pct": 17.2275,
+      "RankDTO_Pct": 194,
+      "DOR_Pct": 30.5955,
+      "RankDOR_Pct": 147,
+      "DFT_Rate": 42.4936,
+      "RankDFT_Rate": 306
+     },
+     "shooting": {
+      "FG3Pct": 36.1979,
+      "RankFG3Pct": 72,
+      "FG2Pct": 52.6077,
+      "FTPct": 78.4615,
+      "F3GRate": 46.5455,
+      "RankF3GRate": 62,
+      "OppFG3Pct": 30.7471,
+      "RankOppFG3Pct": 81,
+      "BlockPct": 12.1005,
+      "StlRate": 0.1038,
+      "ARate": 58.221
+     },
+     "size": {
+      "AvgHgt": 78.18,
+      "AvgHgtRank": 63,
+      "HgtEff": 0.25,
+      "Exp": 1.4965,
+      "ExpRank": 157,
+      "Bench": 41.04,
+      "Continuity": 0.4823
+     }
+    },
+    "home": {
+     "name": "Boise St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Boise+St.",
+     "record": "9-3",
+     "coach": "Leon Rice",
+     "conf": "P12",
+     "arena": "ExtraMile Arena, Boise, ID",
+     "ratings": {
+      "AdjEM": 13.8651,
+      "RankAdjEM": 71,
+      "AdjOE": 115.26,
+      "RankAdjOE": 76,
+      "AdjDE": 101.394,
+      "RankAdjDE": 71,
+      "AdjTempo": 73.5058,
+      "RankAdjTempo": 15,
+      "SOS": -1.3725,
+      "RankSOS": 206,
+      "Luck": 0.0119
+     },
+     "four_factors": {
+      "eFG_Pct": 54.0634,
+      "RankeFG_Pct": 88,
+      "TO_Pct": 13.6864,
+      "RankTO_Pct": 10,
+      "OR_Pct": 30.7876,
+      "RankOR_Pct": 204,
+      "FT_Rate": 34.1598,
+      "RankFT_Rate": 210,
+      "DeFG_Pct": 53.7559,
+      "RankDeFG_Pct": 276,
+      "DTO_Pct": 23.2548,
+      "RankDTO_Pct": 17,
+      "DOR_Pct": 29.0141,
+      "RankDOR_Pct": 97,
+      "DFT_Rate": 31.4554,
+      "RankDFT_Rate": 97
+     },
+     "shooting": {
+      "FG3Pct": 35.1032,
+      "RankFG3Pct": 114,
+      "FG2Pct": 55.2972,
+      "FTPct": 73.7903,
+      "F3GRate": 46.6942,
+      "RankF3GRate": 59,
+      "OppFG3Pct": 35.1852,
+      "RankOppFG3Pct": 268,
+      "BlockPct": 8.4011,
+      "StlRate": 0.1163,
+      "ARate": 58.5586
+     },
+     "size": {
+      "AvgHgt": 77.11,
+      "AvgHgtRank": 240,
+      "HgtEff": 0.65,
+      "Exp": 1.9309,
+      "ExpRank": 84,
+      "Bench": 24.13,
+      "Continuity": 0.2715
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "6d98a0b108d056f2c16f8dff09a61030",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-21",
+   "tip_et": "Mon Dec 21, 6:00 PM ET",
+   "away": "VMI",
+   "home": "Virginia Tech",
+   "neutral": false,
+   "venue": {
+    "name": "Cassell Coliseum",
+    "city": "Blacksburg, VA",
+    "neutral": false,
+    "tv": [
+     "ACCNX"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Cassell Coliseum, Blacksburg, VA",
+   "pick": {
+    "team": "VMI",
+    "team_bold": "\ud835\udc15\ud835\udc0c\ud835\udc08",
+    "side": "away",
+    "market_line": 28.0,
+    "best": [
+     28.5,
+     -110,
+     "FanDuel"
+    ]
+   },
+   "models": {
+    "torvik_line": 25.4,
+    "torvik_edge": 2.6,
+    "kenpom_line": 22.0,
+    "kenpom_edge": 6.0,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 151.7,
+    "kenpom_total": 150.0,
+    "market_total": null,
+    "torvik_tempo": 69.1,
+    "kenpom_tempo": 68.0,
+    "kenpom_home_win_prob": 98.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "VMI",
+    "hosts": [
+     "Colby",
+     "Noah"
+    ],
+    "line": "+26.5",
+    "label": "2/3 lock: VMI"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "VMI",
+     "kenpom_url": "https://kenpom.com/team.php?team=VMI",
+     "record": "8-5",
+     "coach": "Andrew Wilson",
+     "conf": "SC",
+     "arena": "Cameron Hall, Lexington, VA",
+     "ratings": {
+      "AdjEM": -11.1186,
+      "RankAdjEM": 288,
+      "AdjOE": 102.215,
+      "RankAdjOE": 267,
+      "AdjDE": 113.333,
+      "RankAdjDE": 283,
+      "AdjTempo": 68.551,
+      "RankAdjTempo": 153,
+      "SOS": -8.6781,
+      "RankSOS": 350,
+      "Luck": -0.0143
+     },
+     "four_factors": {
+      "eFG_Pct": 47.3098,
+      "RankeFG_Pct": 289,
+      "TO_Pct": 17.2053,
+      "RankTO_Pct": 145,
+      "OR_Pct": 30.3571,
+      "RankOR_Pct": 211,
+      "FT_Rate": 39.8887,
+      "RankFT_Rate": 91,
+      "DeFG_Pct": 52.9081,
+      "RankDeFG_Pct": 247,
+      "DTO_Pct": 17.9803,
+      "RankDTO_Pct": 158,
+      "DOR_Pct": 29.5455,
+      "RankDOR_Pct": 116,
+      "DFT_Rate": 32.4578,
+      "RankDFT_Rate": 127
+     },
+     "shooting": {
+      "FG3Pct": 31.7992,
+      "RankFG3Pct": 240,
+      "FG2Pct": 47,
+      "FTPct": 76.7442,
+      "F3GRate": 44.3414,
+      "RankF3GRate": 109,
+      "OppFG3Pct": 31.2,
+      "RankOppFG3Pct": 98,
+      "BlockPct": 3.1802,
+      "StlRate": 0.1194,
+      "ARate": 45.1613
+     },
+     "size": {
+      "AvgHgt": 77.66,
+      "AvgHgtRank": 142,
+      "HgtEff": -1.01,
+      "Exp": 1.6204,
+      "ExpRank": 133,
+      "Bench": 28.3,
+      "Continuity": 0.2737
+     }
+    },
+    "home": {
+     "name": "Virginia Tech",
+     "kenpom_url": "https://kenpom.com/team.php?team=Virginia+Tech",
+     "record": "10-3",
+     "coach": "Mike Young",
+     "conf": "ACC",
+     "arena": "Cassell Coliseum, Blacksburg, VA",
+     "ratings": {
+      "AdjEM": 17.3264,
+      "RankAdjEM": 48,
+      "AdjOE": 118.555,
+      "RankAdjOE": 39,
+      "AdjDE": 101.229,
+      "RankAdjDE": 66,
+      "AdjTempo": 67.9556,
+      "RankAdjTempo": 190,
+      "SOS": 0.7279,
+      "RankSOS": 149,
+      "Luck": 0.0193
+     },
+     "four_factors": {
+      "eFG_Pct": 54.1719,
+      "RankeFG_Pct": 82,
+      "TO_Pct": 16.3291,
+      "RankTO_Pct": 98,
+      "OR_Pct": 37.9157,
+      "RankOR_Pct": 37,
+      "FT_Rate": 32.3641,
+      "RankFT_Rate": 244,
+      "DeFG_Pct": 52.0498,
+      "RankDeFG_Pct": 221,
+      "DTO_Pct": 23.3111,
+      "RankDTO_Pct": 16,
+      "DOR_Pct": 29.3233,
+      "RankDOR_Pct": 104,
+      "DFT_Rate": 35.8712,
+      "RankDFT_Rate": 193
+     },
+     "shooting": {
+      "FG3Pct": 38.2263,
+      "RankFG3Pct": 29,
+      "FG2Pct": 51.9397,
+      "FTPct": 73.0469,
+      "F3GRate": 41.3401,
+      "RankF3GRate": 166,
+      "OppFG3Pct": 37.7593,
+      "RankOppFG3Pct": 331,
+      "BlockPct": 8.5973,
+      "StlRate": 0.1194,
+      "ARate": 54.6448
+     },
+     "size": {
+      "AvgHgt": 76.9,
+      "AvgHgtRank": 276,
+      "HgtEff": -0.04,
+      "Exp": 2.3913,
+      "ExpRank": 23,
+      "Bench": 32.92,
+      "Continuity": 0.3679
      }
     }
    },
