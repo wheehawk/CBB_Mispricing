@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T16:00+00:00",
+ "generated_utc": "2026-12-21T20:11+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -31,8 +31,8 @@
     "market_line": 14.5,
     "best": [
      14.5,
-     -102,
-     "FanDuel"
+     -108,
+     "LowVig.ag"
     ]
    },
    "models": {
@@ -72,15 +72,15 @@
      "conf": "MC",
      "arena": "M&T Bank Arena, Hamden, CT",
      "ratings": {
-      "AdjEM": -12.2264,
+      "AdjEM": -12.2261,
       "RankAdjEM": 298,
-      "AdjOE": 100.873,
+      "AdjOE": 100.792,
       "RankAdjOE": 292,
-      "AdjDE": 113.099,
-      "RankAdjDE": 280,
-      "AdjTempo": 68.0368,
-      "RankAdjTempo": 177,
-      "SOS": -3.917,
+      "AdjDE": 113.018,
+      "RankAdjDE": 279,
+      "AdjTempo": 68.053,
+      "RankAdjTempo": 176,
+      "SOS": -3.9182,
       "RankSOS": 279,
       "Luck": -0.0263
      },
@@ -96,9 +96,9 @@
       "DeFG_Pct": 54.3171,
       "RankDeFG_Pct": 300,
       "DTO_Pct": 14.764,
-      "RankDTO_Pct": 326,
+      "RankDTO_Pct": 325,
       "DOR_Pct": 32.9609,
-      "RankDOR_Pct": 222,
+      "RankDOR_Pct": 221,
       "DFT_Rate": 40.5024,
       "RankDFT_Rate": 288
      },
@@ -133,15 +133,15 @@
      "conf": "WCC",
      "arena": "Waves Arena, Malibu, CA",
      "ratings": {
-      "AdjEM": 0.7009,
+      "AdjEM": 0.7002,
       "RankAdjEM": 145,
-      "AdjOE": 111.038,
+      "AdjOE": 110.959,
       "RankAdjOE": 119,
-      "AdjDE": 110.337,
+      "AdjDE": 110.258,
       "RankAdjDE": 221,
-      "AdjTempo": 67.1609,
+      "AdjTempo": 67.1674,
       "RankAdjTempo": 239,
-      "SOS": -4.408,
+      "SOS": -4.4109,
       "RankSOS": 290,
       "Luck": -0.0101
      },
@@ -159,7 +159,7 @@
       "DTO_Pct": 16.1765,
       "RankDTO_Pct": 251,
       "DOR_Pct": 25.9358,
-      "RankDOR_Pct": 19,
+      "RankDOR_Pct": 20,
       "DFT_Rate": 36.2319,
       "RankDFT_Rate": 201
      },
@@ -217,7 +217,7 @@
     "market_line": 4.5,
     "best": [
      4.5,
-     -101,
+     -103,
      "LowVig.ag"
     ]
    },
@@ -230,7 +230,7 @@
     "torvik_total": 171.7,
     "kenpom_total": 169.0,
     "market_total": null,
-    "torvik_tempo": 78.4,
+    "torvik_tempo": 78.3,
     "kenpom_tempo": 76.0,
     "kenpom_home_win_prob": 39.0
    },
@@ -257,15 +257,15 @@
      "conf": "WCC",
      "arena": "Leavey Center, Santa Clara, CA",
      "ratings": {
-      "AdjEM": 9.7675,
+      "AdjEM": 9.7705,
       "RankAdjEM": 94,
-      "AdjOE": 115.584,
+      "AdjOE": 115.504,
       "RankAdjOE": 71,
-      "AdjDE": 105.816,
+      "AdjDE": 105.733,
       "RankAdjDE": 121,
-      "AdjTempo": 71.8435,
+      "AdjTempo": 71.8489,
       "RankAdjTempo": 38,
-      "SOS": 3.2182,
+      "SOS": 3.2222,
       "RankSOS": 92,
       "Luck": -0.0042
      },
@@ -273,13 +273,13 @@
       "eFG_Pct": 53.3939,
       "RankeFG_Pct": 106,
       "TO_Pct": 19.9258,
-      "RankTO_Pct": 293,
+      "RankTO_Pct": 294,
       "OR_Pct": 36.8421,
-      "RankOR_Pct": 52,
+      "RankOR_Pct": 53,
       "FT_Rate": 31.5152,
       "RankFT_Rate": 266,
       "DeFG_Pct": 50.3181,
-      "RankDeFG_Pct": 157,
+      "RankDeFG_Pct": 156,
       "DTO_Pct": 17.2275,
       "RankDTO_Pct": 194,
       "DOR_Pct": 30.5955,
@@ -318,16 +318,16 @@
      "conf": "P12",
      "arena": "ExtraMile Arena, Boise, ID",
      "ratings": {
-      "AdjEM": 13.8651,
+      "AdjEM": 13.8637,
       "RankAdjEM": 71,
-      "AdjOE": 115.26,
+      "AdjOE": 115.179,
       "RankAdjOE": 76,
-      "AdjDE": 101.394,
+      "AdjDE": 101.315,
       "RankAdjDE": 71,
-      "AdjTempo": 73.5058,
+      "AdjTempo": 73.514,
       "RankAdjTempo": 15,
-      "SOS": -1.3725,
-      "RankSOS": 206,
+      "SOS": -1.3754,
+      "RankSOS": 205,
       "Luck": 0.0119
      },
      "four_factors": {
@@ -399,18 +399,18 @@
     "team": "VMI",
     "team_bold": "\ud835\udc15\ud835\udc0c\ud835\udc08",
     "side": "away",
-    "market_line": 28.0,
+    "market_line": 27.8,
     "best": [
-     28.5,
-     -110,
-     "FanDuel"
+     28.0,
+     -109,
+     "LowVig.ag"
     ]
    },
    "models": {
     "torvik_line": 25.4,
-    "torvik_edge": 2.6,
+    "torvik_edge": 2.4,
     "kenpom_line": 22.0,
-    "kenpom_edge": 6.0,
+    "kenpom_edge": 5.8,
     "kenpom_source": "FanMatch",
     "torvik_total": 151.7,
     "kenpom_total": 150.0,
@@ -442,21 +442,21 @@
      "conf": "SC",
      "arena": "Cameron Hall, Lexington, VA",
      "ratings": {
-      "AdjEM": -11.1186,
+      "AdjEM": -11.1141,
       "RankAdjEM": 288,
-      "AdjOE": 102.215,
+      "AdjOE": 102.14,
       "RankAdjOE": 267,
-      "AdjDE": 113.333,
+      "AdjDE": 113.254,
       "RankAdjDE": 283,
-      "AdjTempo": 68.551,
-      "RankAdjTempo": 153,
-      "SOS": -8.6781,
+      "AdjTempo": 68.5644,
+      "RankAdjTempo": 152,
+      "SOS": -8.6729,
       "RankSOS": 350,
       "Luck": -0.0143
      },
      "four_factors": {
       "eFG_Pct": 47.3098,
-      "RankeFG_Pct": 289,
+      "RankeFG_Pct": 290,
       "TO_Pct": 17.2053,
       "RankTO_Pct": 145,
       "OR_Pct": 30.3571,
@@ -470,7 +470,7 @@
       "DOR_Pct": 29.5455,
       "RankDOR_Pct": 116,
       "DFT_Rate": 32.4578,
-      "RankDFT_Rate": 127
+      "RankDFT_Rate": 126
      },
      "shooting": {
       "FG3Pct": 31.7992,
@@ -503,15 +503,15 @@
      "conf": "ACC",
      "arena": "Cassell Coliseum, Blacksburg, VA",
      "ratings": {
-      "AdjEM": 17.3264,
+      "AdjEM": 17.3282,
       "RankAdjEM": 48,
-      "AdjOE": 118.555,
+      "AdjOE": 118.474,
       "RankAdjOE": 39,
-      "AdjDE": 101.229,
+      "AdjDE": 101.145,
       "RankAdjDE": 66,
-      "AdjTempo": 67.9556,
-      "RankAdjTempo": 190,
-      "SOS": 0.7279,
+      "AdjTempo": 67.9688,
+      "RankAdjTempo": 193,
+      "SOS": 0.7296,
       "RankSOS": 149,
       "Luck": 0.0193
      },
@@ -586,9 +586,9 @@
     "side": "home",
     "market_line": 1.5,
     "best": [
-     1.5,
-     -106,
-     "LowVig.ag"
+     2.0,
+     -115,
+     "Bovada"
     ]
    },
    "models": {
@@ -597,7 +597,7 @@
     "kenpom_line": -1.0,
     "kenpom_edge": 2.5,
     "kenpom_source": "FanMatch",
-    "torvik_total": 168.6,
+    "torvik_total": 168.7,
     "kenpom_total": 167.0,
     "market_total": null,
     "torvik_tempo": 73.8,
@@ -627,15 +627,15 @@
      "conf": "MWC",
      "arena": "The Pit, Albuquerque, NM",
      "ratings": {
-      "AdjEM": 11.6968,
+      "AdjEM": 11.6982,
       "RankAdjEM": 83,
-      "AdjOE": 115.836,
+      "AdjOE": 115.755,
       "RankAdjOE": 66,
-      "AdjDE": 104.139,
+      "AdjDE": 104.056,
       "RankAdjDE": 109,
-      "AdjTempo": 70.2194,
-      "RankAdjTempo": 88,
-      "SOS": 0.8892,
+      "AdjTempo": 70.2386,
+      "RankAdjTempo": 86,
+      "SOS": 0.8908,
       "RankSOS": 146,
       "Luck": 0.0276
      },
@@ -643,7 +643,7 @@
       "eFG_Pct": 55.3303,
       "RankeFG_Pct": 53,
       "TO_Pct": 14.8074,
-      "RankTO_Pct": 32,
+      "RankTO_Pct": 33,
       "OR_Pct": 31.5385,
       "RankOR_Pct": 180,
       "FT_Rate": 43.2432,
@@ -651,7 +651,7 @@
       "DeFG_Pct": 51.9562,
       "RankDeFG_Pct": 217,
       "DTO_Pct": 19.1994,
-      "RankDTO_Pct": 96,
+      "RankDTO_Pct": 95,
       "DOR_Pct": 28.4238,
       "RankDOR_Pct": 78,
       "DFT_Rate": 37.5587,
@@ -690,13 +690,13 @@
      "ratings": {
       "AdjEM": 13.1282,
       "RankAdjEM": 76,
-      "AdjOE": 119.37,
+      "AdjOE": 119.288,
       "RankAdjOE": 36,
-      "AdjDE": 106.242,
+      "AdjDE": 106.16,
       "RankAdjDE": 128,
-      "AdjTempo": 71.5902,
+      "AdjTempo": 71.611,
       "RankAdjTempo": 45,
-      "SOS": -8.7438,
+      "SOS": -8.7443,
       "RankSOS": 351,
       "Luck": 0.0669
      },
