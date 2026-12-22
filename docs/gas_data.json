@@ -1,6 +1,1119 @@
 {
- "generated_utc": "2026-12-22T17:56+00:00",
+ "generated_utc": "2026-12-22T19:41+00:00",
  "max_games": 15,
  "omitted": 0,
- "games": []
+ "games": [
+  {
+   "id": "bba3fa5b5786ba1aedb2df35018d0ea1",
+   "priority": [
+    0,
+    0
+   ],
+   "date": "2026-12-22",
+   "tip_et": "Tue Dec 22, 6:30 PM ET",
+   "away": "Providence",
+   "home": "Villanova",
+   "neutral": false,
+   "venue": {
+    "name": "Finneran Pavilion",
+    "city": "Villanova, PA",
+    "neutral": false,
+    "tv": [
+     "FS1"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Finneran Pavilion, Villanova, PA",
+   "pick": {
+    "team": "Villanova",
+    "team_bold": "\ud835\udc15\ud835\udc22\ud835\udc25\ud835\udc25\ud835\udc1a\ud835\udc27\ud835\udc28\ud835\udc2f\ud835\udc1a",
+    "side": "home",
+    "market_line": -1.0,
+    "best": [
+     -1.0,
+     -103,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": -4.2,
+    "torvik_edge": 3.2,
+    "kenpom_line": -4.0,
+    "kenpom_edge": 3.0,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 137.8,
+    "kenpom_total": 136.0,
+    "market_total": null,
+    "torvik_tempo": 67.7,
+    "kenpom_tempo": 67.0,
+    "kenpom_home_win_prob": 62.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "home",
+    "team": "Villanova",
+    "hosts": [
+     "Colby",
+     "Noah",
+     "Troy"
+    ],
+    "line": "-1.5",
+    "label": "3/3 lock: Villanova"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Providence",
+     "kenpom_url": "https://kenpom.com/team.php?team=Providence",
+     "record": "8-5",
+     "coach": "Bryan Hodgson",
+     "conf": "BE",
+     "arena": "Amica Mutual Pavilion, Providence, RI",
+     "ratings": {
+      "AdjEM": 14.9085,
+      "RankAdjEM": 62,
+      "AdjOE": 110.11,
+      "RankAdjOE": 132,
+      "AdjDE": 95.2014,
+      "RankAdjDE": 21,
+      "AdjTempo": 68.9277,
+      "RankAdjTempo": 131,
+      "SOS": 4.0041,
+      "RankSOS": 79,
+      "Luck": -0.0628
+     },
+     "four_factors": {
+      "eFG_Pct": 50.7985,
+      "RankeFG_Pct": 203,
+      "TO_Pct": 19.5679,
+      "RankTO_Pct": 281,
+      "OR_Pct": 38.3475,
+      "RankOR_Pct": 35,
+      "FT_Rate": 26.0442,
+      "RankFT_Rate": 340,
+      "DeFG_Pct": 48.4173,
+      "RankDeFG_Pct": 89,
+      "DTO_Pct": 23.9406,
+      "RankDTO_Pct": 11,
+      "DOR_Pct": 28.6374,
+      "RankDOR_Pct": 82,
+      "DFT_Rate": 38.4173,
+      "RankDFT_Rate": 253
+     },
+     "shooting": {
+      "FG3Pct": 30,
+      "RankFG3Pct": 297,
+      "FG2Pct": 56.1321,
+      "FTPct": 69.3396,
+      "F3GRate": 47.9115,
+      "RankF3GRate": 37,
+      "OppFG3Pct": 33.9683,
+      "RankOppFG3Pct": 222,
+      "BlockPct": 15.5263,
+      "StlRate": 0.1574,
+      "ARate": 58.5915
+     },
+     "size": {
+      "AvgHgt": 77.96,
+      "AvgHgtRank": 100,
+      "HgtEff": 0.25,
+      "Exp": 2.429,
+      "ExpRank": 20,
+      "Bench": 41.87,
+      "Continuity": 0.0899
+     }
+    },
+    "home": {
+     "name": "Villanova",
+     "kenpom_url": "https://kenpom.com/team.php?team=Villanova",
+     "record": "8-4",
+     "coach": "Kevin Willard",
+     "conf": "BE",
+     "arena": "Finneran Pavilion, Villanova, PA",
+     "ratings": {
+      "AdjEM": 15.0587,
+      "RankAdjEM": 60,
+      "AdjOE": 113.525,
+      "RankAdjOE": 94,
+      "AdjDE": 98.4666,
+      "RankAdjDE": 42,
+      "AdjTempo": 66.7554,
+      "RankAdjTempo": 269,
+      "SOS": 4.8551,
+      "RankSOS": 62,
+      "Luck": 0.0119
+     },
+     "four_factors": {
+      "eFG_Pct": 50.8322,
+      "RankeFG_Pct": 201,
+      "TO_Pct": 17.77,
+      "RankTO_Pct": 189,
+      "OR_Pct": 34.5538,
+      "RankOR_Pct": 105,
+      "FT_Rate": 31.068,
+      "RankFT_Rate": 275,
+      "DeFG_Pct": 43.8,
+      "RankDeFG_Pct": 10,
+      "DTO_Pct": 15.1105,
+      "RankDTO_Pct": 314,
+      "DOR_Pct": 29.7571,
+      "RankDOR_Pct": 121,
+      "DFT_Rate": 28.9333,
+      "RankDFT_Rate": 50
+     },
+     "shooting": {
+      "FG3Pct": 33.0128,
+      "RankFG3Pct": 193,
+      "FG2Pct": 51.8337,
+      "FTPct": 74.1071,
+      "F3GRate": 43.2732,
+      "RankF3GRate": 131,
+      "OppFG3Pct": 29.4776,
+      "RankOppFG3Pct": 41,
+      "BlockPct": 12.2407,
+      "StlRate": 0.0919,
+      "ARate": 59.6825
+     },
+     "size": {
+      "AvgHgt": 78.24,
+      "AvgHgtRank": 57,
+      "HgtEff": 1.76,
+      "Exp": 2.5469,
+      "ExpRank": 11,
+      "Bench": 22.35,
+      "Continuity": 0.148
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "26ad0e556610b4bebab6e5cf50686b8c",
+   "priority": [
+    0,
+    1
+   ],
+   "date": "2026-12-22",
+   "tip_et": "Tue Dec 22, 9:00 PM ET",
+   "away": "Southern Utah",
+   "home": "Utah",
+   "neutral": false,
+   "venue": {
+    "name": "Jon M. Huntsman Center",
+    "city": "Salt Lake City, UT",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Huntsman Center, Salt Lake City, UT",
+   "pick": {
+    "team": "Southern Utah",
+    "team_bold": "\ud835\udc12\ud835\udc28\ud835\udc2e\ud835\udc2d\ud835\udc21\ud835\udc1e\ud835\udc2b\ud835\udc27 \ud835\udc14\ud835\udc2d\ud835\udc1a\ud835\udc21",
+    "side": "away",
+    "market_line": 15.0,
+    "best": [
+     15.5,
+     -115,
+     "BetRivers"
+    ]
+   },
+   "models": {
+    "torvik_line": 12.1,
+    "torvik_edge": 2.9,
+    "kenpom_line": 13.0,
+    "kenpom_edge": 2.0,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 144.1,
+    "kenpom_total": 145.0,
+    "market_total": null,
+    "torvik_tempo": 66.4,
+    "kenpom_tempo": 67.0,
+    "kenpom_home_win_prob": 86.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "3/3 lock",
+    "side": "away",
+    "team": "Southern Utah",
+    "hosts": [
+     "Colby",
+     "Noah",
+     "Troy"
+    ],
+    "line": "+15.5",
+    "label": "3/3 lock: Southern Utah"
+   },
+   "label": "KenPom and Torvik mispriced and a triple lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Southern Utah",
+     "kenpom_url": "https://kenpom.com/team.php?team=Southern+Utah",
+     "record": "3-10",
+     "coach": "Rob Jeter",
+     "conf": "BSky",
+     "arena": "America First Event Center, Cedar City, UT",
+     "ratings": {
+      "AdjEM": -13.7561,
+      "RankAdjEM": 311,
+      "AdjOE": 101.873,
+      "RankAdjOE": 272,
+      "AdjDE": 115.63,
+      "RankAdjDE": 339,
+      "AdjTempo": 68.6065,
+      "RankAdjTempo": 146,
+      "SOS": 5.1333,
+      "RankSOS": 57,
+      "Luck": -0.1075
+     },
+     "four_factors": {
+      "eFG_Pct": 47.2315,
+      "RankeFG_Pct": 288,
+      "TO_Pct": 23.089,
+      "RankTO_Pct": 357,
+      "OR_Pct": 39.3701,
+      "RankOR_Pct": 23,
+      "FT_Rate": 33.2215,
+      "RankFT_Rate": 223,
+      "DeFG_Pct": 57.4199,
+      "RankDeFG_Pct": 344,
+      "DTO_Pct": 17.2814,
+      "RankDTO_Pct": 191,
+      "DOR_Pct": 37.4172,
+      "RankDOR_Pct": 338,
+      "DFT_Rate": 37.9427,
+      "RankDFT_Rate": 242
+     },
+     "shooting": {
+      "FG3Pct": 31.5534,
+      "RankFG3Pct": 248,
+      "FG2Pct": 47.1795,
+      "FTPct": 64.6465,
+      "F3GRate": 34.5638,
+      "RankF3GRate": 314,
+      "OppFG3Pct": 29.4393,
+      "RankOppFG3Pct": 40,
+      "BlockPct": 6.3325,
+      "StlRate": 0.0892,
+      "ARate": 53.4137
+     },
+     "size": {
+      "AvgHgt": 77.14,
+      "AvgHgtRank": 232,
+      "HgtEff": 0.29,
+      "Exp": 0.9198,
+      "ExpRank": 288,
+      "Bench": 37.19,
+      "Continuity": 0.2349
+     }
+    },
+    "home": {
+     "name": "Utah",
+     "kenpom_url": "https://kenpom.com/team.php?team=Utah",
+     "record": "6-6",
+     "coach": "Alex Jensen",
+     "conf": "B12",
+     "arena": "Huntsman Center, Salt Lake City, UT",
+     "ratings": {
+      "AdjEM": -1.9242,
+      "RankAdjEM": 178,
+      "AdjOE": 105.386,
+      "RankAdjOE": 220,
+      "AdjDE": 107.31,
+      "RankAdjDE": 151,
+      "AdjTempo": 66.9338,
+      "RankAdjTempo": 252,
+      "SOS": -4.2221,
+      "RankSOS": 283,
+      "Luck": 0.0064
+     },
+     "four_factors": {
+      "eFG_Pct": 51.6296,
+      "RankeFG_Pct": 173,
+      "TO_Pct": 19.7731,
+      "RankTO_Pct": 286,
+      "OR_Pct": 32.2816,
+      "RankOR_Pct": 162,
+      "FT_Rate": 36.4444,
+      "RankFT_Rate": 160,
+      "DeFG_Pct": 53.1298,
+      "RankDeFG_Pct": 252,
+      "DTO_Pct": 19.0362,
+      "RankDTO_Pct": 103,
+      "DOR_Pct": 28.3208,
+      "RankDOR_Pct": 73,
+      "DFT_Rate": 35.8779,
+      "RankDFT_Rate": 196
+     },
+     "shooting": {
+      "FG3Pct": 31.0458,
+      "RankFG3Pct": 265,
+      "FG2Pct": 55.8266,
+      "FTPct": 67.4797,
+      "F3GRate": 45.3333,
+      "RankF3GRate": 89,
+      "OppFG3Pct": 37.4558,
+      "RankOppFG3Pct": 325,
+      "BlockPct": 9.1398,
+      "StlRate": 0.1105,
+      "ARate": 57.8073
+     },
+     "size": {
+      "AvgHgt": 77.97,
+      "AvgHgtRank": 97,
+      "HgtEff": 0.49,
+      "Exp": 2.0099,
+      "ExpRank": 68,
+      "Bench": 31.38,
+      "Continuity": 0.0095
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "07d62fa8655d28174a617a3d6edb5530",
+   "priority": [
+    1,
+    0
+   ],
+   "date": "2026-12-22",
+   "tip_et": "Tue Dec 22, 4:00 PM ET",
+   "away": "Binghamton",
+   "home": "Syracuse",
+   "neutral": false,
+   "venue": {
+    "name": "JMA Wireless Dome",
+    "city": "Syracuse, NY",
+    "neutral": false,
+    "tv": [
+     "ACC Network"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "JMA Wireless Dome, Syracuse, NY",
+   "pick": {
+    "team": "Binghamton",
+    "team_bold": "\ud835\udc01\ud835\udc22\ud835\udc27\ud835\udc20\ud835\udc21\ud835\udc1a\ud835\udc26\ud835\udc2d\ud835\udc28\ud835\udc27",
+    "side": "away",
+    "market_line": 28.0,
+    "best": [
+     28.5,
+     -110,
+     "BetMGM"
+    ]
+   },
+   "models": {
+    "torvik_line": 24.7,
+    "torvik_edge": 3.3,
+    "kenpom_line": 23.0,
+    "kenpom_edge": 5.0,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 144.9,
+    "kenpom_total": 143.0,
+    "market_total": null,
+    "torvik_tempo": 66.1,
+    "kenpom_tempo": 67.0,
+    "kenpom_home_win_prob": 98.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "Binghamton",
+    "hosts": [
+     "Colby",
+     "Troy"
+    ],
+    "line": "+29.5",
+    "label": "2/3 lock: Binghamton"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Binghamton",
+     "kenpom_url": "https://kenpom.com/team.php?team=Binghamton",
+     "record": "8-5",
+     "coach": "Levell Sanders",
+     "conf": "AE",
+     "arena": "Events Center, Vestal, NY",
+     "ratings": {
+      "AdjEM": -14.0378,
+      "RankAdjEM": 317,
+      "AdjOE": 101.024,
+      "RankAdjOE": 288,
+      "AdjDE": 115.062,
+      "RankAdjDE": 322,
+      "AdjTempo": 65.9301,
+      "RankAdjTempo": 298,
+      "SOS": -8.8207,
+      "RankSOS": 354,
+      "Luck": 0.1088
+     },
+     "four_factors": {
+      "eFG_Pct": 49.4215,
+      "RankeFG_Pct": 232,
+      "TO_Pct": 17.5732,
+      "RankTO_Pct": 178,
+      "OR_Pct": 30.663,
+      "RankOR_Pct": 206,
+      "FT_Rate": 34.876,
+      "RankFT_Rate": 196,
+      "DeFG_Pct": 52.1776,
+      "RankDeFG_Pct": 224,
+      "DTO_Pct": 16.0391,
+      "RankDTO_Pct": 257,
+      "DOR_Pct": 29.8883,
+      "RankDOR_Pct": 128,
+      "DFT_Rate": 38.3585,
+      "RankDFT_Rate": 251
+     },
+     "shooting": {
+      "FG3Pct": 36,
+      "RankFG3Pct": 77,
+      "FG2Pct": 47.1605,
+      "FTPct": 72.5118,
+      "F3GRate": 33.0578,
+      "RankF3GRate": 340,
+      "OppFG3Pct": 32.2957,
+      "RankOppFG3Pct": 137,
+      "BlockPct": 4.4118,
+      "StlRate": 0.0739,
+      "ARate": 47.9087
+     },
+     "size": {
+      "AvgHgt": 77.31,
+      "AvgHgtRank": 199,
+      "HgtEff": -0.1,
+      "Exp": 1.58,
+      "ExpRank": 139,
+      "Bench": 33.02,
+      "Continuity": 0.3088
+     }
+    },
+    "home": {
+     "name": "Syracuse",
+     "kenpom_url": "https://kenpom.com/team.php?team=Syracuse",
+     "record": "10-2",
+     "coach": "Gerry McNamara",
+     "conf": "ACC",
+     "arena": "JMA Wireless Dome, Syracuse, NY",
+     "ratings": {
+      "AdjEM": 17.042,
+      "RankAdjEM": 49,
+      "AdjOE": 115.529,
+      "RankAdjOE": 71,
+      "AdjDE": 98.4875,
+      "RankAdjDE": 43,
+      "AdjTempo": 68.6734,
+      "RankAdjTempo": 144,
+      "SOS": -7.481,
+      "RankSOS": 336,
+      "Luck": 0.0247
+     },
+     "four_factors": {
+      "eFG_Pct": 57.5735,
+      "RankeFG_Pct": 18,
+      "TO_Pct": 16.5714,
+      "RankTO_Pct": 118,
+      "OR_Pct": 32.2581,
+      "RankOR_Pct": 164,
+      "FT_Rate": 40.8824,
+      "RankFT_Rate": 76,
+      "DeFG_Pct": 46.0641,
+      "RankDeFG_Pct": 38,
+      "DTO_Pct": 20.2002,
+      "RankDTO_Pct": 61,
+      "DOR_Pct": 26.5446,
+      "RankDOR_Pct": 30,
+      "DFT_Rate": 26.8222,
+      "RankDFT_Rate": 27
+     },
+     "shooting": {
+      "FG3Pct": 35.4086,
+      "RankFG3Pct": 102,
+      "FG2Pct": 60.2837,
+      "FTPct": 74.1007,
+      "F3GRate": 37.7941,
+      "RankF3GRate": 259,
+      "OppFG3Pct": 30.3249,
+      "RankOppFG3Pct": 69,
+      "BlockPct": 16.1369,
+      "StlRate": 0.1318,
+      "ARate": 56.0694
+     },
+     "size": {
+      "AvgHgt": 78.2,
+      "AvgHgtRank": 62,
+      "HgtEff": 0.66,
+      "Exp": 1.8026,
+      "ExpRank": 98,
+      "Bench": 39.1,
+      "Continuity": 0.1543
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "ef1cd0ff04fbc72990ac6ce518ffbcf2",
+   "priority": [
+    1,
+    0
+   ],
+   "date": "2026-12-22",
+   "tip_et": "Tue Dec 22, 8:00 PM ET",
+   "away": "Houston Christian",
+   "home": "TCU",
+   "neutral": false,
+   "venue": {
+    "name": "Schollmaier Arena",
+    "city": "Fort Worth, TX",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Schollmaier Arena, Fort Worth, TX",
+   "pick": {
+    "team": "Houston Christian",
+    "team_bold": "\ud835\udc07\ud835\udc28\ud835\udc2e\ud835\udc2c\ud835\udc2d\ud835\udc28\ud835\udc27 \ud835\udc02\ud835\udc21\ud835\udc2b\ud835\udc22\ud835\udc2c\ud835\udc2d\ud835\udc22\ud835\udc1a\ud835\udc27",
+    "side": "away",
+    "market_line": 23.5,
+    "best": [
+     24.0,
+     -101,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": 20.3,
+    "torvik_edge": 3.2,
+    "kenpom_line": 20.0,
+    "kenpom_edge": 3.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 154.9,
+    "kenpom_total": 154.0,
+    "market_total": null,
+    "torvik_tempo": 68.5,
+    "kenpom_tempo": 68.0,
+    "kenpom_home_win_prob": 96.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "Houston Christian",
+    "hosts": [
+     "Colby",
+     "Noah"
+    ],
+    "line": "+24.5",
+    "label": "2/3 lock: Houston Christian"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Houston Christian",
+     "kenpom_url": "https://kenpom.com/team.php?team=Houston+Christian",
+     "record": "9-3",
+     "coach": "Craig Doty",
+     "conf": "Slnd",
+     "arena": "Sharp Gym, Houston, TX",
+     "ratings": {
+      "AdjEM": -2.0491,
+      "RankAdjEM": 179,
+      "AdjOE": 109.801,
+      "RankAdjOE": 137,
+      "AdjDE": 111.85,
+      "RankAdjDE": 255,
+      "AdjTempo": 68.0384,
+      "RankAdjTempo": 183,
+      "SOS": -11.1073,
+      "RankSOS": 363,
+      "Luck": 0.0076
+     },
+     "four_factors": {
+      "eFG_Pct": 58.0172,
+      "RankeFG_Pct": 16,
+      "TO_Pct": 16.7684,
+      "RankTO_Pct": 127,
+      "OR_Pct": 30.2632,
+      "RankOR_Pct": 219,
+      "FT_Rate": 28.6207,
+      "RankFT_Rate": 315,
+      "DeFG_Pct": 51.7857,
+      "RankDeFG_Pct": 210,
+      "DTO_Pct": 18.5335,
+      "RankDTO_Pct": 130,
+      "DOR_Pct": 31.9149,
+      "RankDOR_Pct": 197,
+      "DFT_Rate": 36.7857,
+      "RankDFT_Rate": 220
+     },
+     "shooting": {
+      "FG3Pct": 38.0734,
+      "RankFG3Pct": 28,
+      "FG2Pct": 58.5635,
+      "FTPct": 74.6988,
+      "F3GRate": 37.5862,
+      "RankF3GRate": 263,
+      "OppFG3Pct": 34.9057,
+      "RankOppFG3Pct": 260,
+      "BlockPct": 13.5057,
+      "StlRate": 0.1147,
+      "ARate": 53.2203
+     },
+     "size": {
+      "AvgHgt": 75.99,
+      "AvgHgtRank": 354,
+      "HgtEff": -2.36,
+      "Exp": 1.3336,
+      "ExpRank": 187,
+      "Bench": 34.39,
+      "Continuity": 0.2075
+     }
+    },
+    "home": {
+     "name": "TCU",
+     "kenpom_url": "https://kenpom.com/team.php?team=TCU",
+     "record": "10-2",
+     "coach": "Jamie Dixon",
+     "conf": "B12",
+     "arena": "Schollmaier Arena, Fort Worth, TX",
+     "ratings": {
+      "AdjEM": 20.4205,
+      "RankAdjEM": 35,
+      "AdjOE": 119.712,
+      "RankAdjOE": 33,
+      "AdjDE": 99.2915,
+      "RankAdjDE": 49,
+      "AdjTempo": 68.6847,
+      "RankAdjTempo": 142,
+      "SOS": -0.9698,
+      "RankSOS": 197,
+      "Luck": -0.0042
+     },
+     "four_factors": {
+      "eFG_Pct": 53.9672,
+      "RankeFG_Pct": 88,
+      "TO_Pct": 15.6451,
+      "RankTO_Pct": 62,
+      "OR_Pct": 35.5353,
+      "RankOR_Pct": 78,
+      "FT_Rate": 48.5636,
+      "RankFT_Rate": 17,
+      "DeFG_Pct": 50.7757,
+      "RankDeFG_Pct": 172,
+      "DTO_Pct": 23.5247,
+      "RankDTO_Pct": 15,
+      "DOR_Pct": 31.8396,
+      "RankDOR_Pct": 196,
+      "DFT_Rate": 26.9394,
+      "RankDFT_Rate": 30
+     },
+     "shooting": {
+      "FG3Pct": 38.9286,
+      "RankFG3Pct": 14,
+      "FG2Pct": 51.2195,
+      "FTPct": 74.6479,
+      "F3GRate": 38.3037,
+      "RankF3GRate": 245,
+      "OppFG3Pct": 32.5424,
+      "RankOppFG3Pct": 156,
+      "BlockPct": 11.8357,
+      "StlRate": 0.1393,
+      "ARate": 67.9412
+     },
+     "size": {
+      "AvgHgt": 77.65,
+      "AvgHgtRank": 145,
+      "HgtEff": 0.43,
+      "Exp": 2.2515,
+      "ExpRank": 38,
+      "Bench": 30.19,
+      "Continuity": 0.5061
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "87a59824750126fc2461b59544cae583",
+   "priority": [
+    1,
+    0
+   ],
+   "date": "2026-12-22",
+   "tip_et": "Tue Dec 22, 9:00 PM ET",
+   "away": "Evansville",
+   "home": "Valparaiso",
+   "neutral": false,
+   "venue": {
+    "name": "Athletics-Recreation Center",
+    "city": "Valparaiso, IN",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Athletics Recreation Center, Valparaiso, IN",
+   "pick": {
+    "team": "Evansville",
+    "team_bold": "\ud835\udc04\ud835\udc2f\ud835\udc1a\ud835\udc27\ud835\udc2c\ud835\udc2f\ud835\udc22\ud835\udc25\ud835\udc25\ud835\udc1e",
+    "side": "away",
+    "market_line": 10.5,
+    "best": [
+     10.5,
+     -106,
+     "LowVig.ag"
+    ]
+   },
+   "models": {
+    "torvik_line": 7.3,
+    "torvik_edge": 3.2,
+    "kenpom_line": 6.0,
+    "kenpom_edge": 4.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 152.1,
+    "kenpom_total": 150.0,
+    "market_total": null,
+    "torvik_tempo": 70.6,
+    "kenpom_tempo": 70.0,
+    "kenpom_home_win_prob": 72.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "Evansville",
+    "hosts": [
+     "Colby",
+     "Troy"
+    ],
+    "line": "+10.5",
+    "label": "2/3 lock: Evansville"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "Evansville",
+     "kenpom_url": "https://kenpom.com/team.php?team=Evansville",
+     "record": "7-5",
+     "coach": "David Ragland",
+     "conf": "MVC",
+     "arena": "Ford Center, Evansville, IN",
+     "ratings": {
+      "AdjEM": -4.9107,
+      "RankAdjEM": 212,
+      "AdjOE": 105.807,
+      "RankAdjOE": 213,
+      "AdjDE": 110.718,
+      "RankAdjDE": 231,
+      "AdjTempo": 67.9133,
+      "RankAdjTempo": 198,
+      "SOS": -2.2918,
+      "RankSOS": 238,
+      "Luck": 0.0214
+     },
+     "four_factors": {
+      "eFG_Pct": 53.2316,
+      "RankeFG_Pct": 116,
+      "TO_Pct": 18.4728,
+      "RankTO_Pct": 237,
+      "OR_Pct": 28.9398,
+      "RankOR_Pct": 264,
+      "FT_Rate": 39.6768,
+      "RankFT_Rate": 99,
+      "DeFG_Pct": 52.8961,
+      "RankDeFG_Pct": 243,
+      "DTO_Pct": 16.0193,
+      "RankDTO_Pct": 258,
+      "DOR_Pct": 28.125,
+      "RankDOR_Pct": 66,
+      "DFT_Rate": 35.0937,
+      "RankDFT_Rate": 174
+     },
+     "shooting": {
+      "FG3Pct": 36.5314,
+      "RankFG3Pct": 61,
+      "FG2Pct": 51.7483,
+      "FTPct": 69.2308,
+      "F3GRate": 48.6535,
+      "RankF3GRate": 27,
+      "OppFG3Pct": 34.252,
+      "RankOppFG3Pct": 235,
+      "BlockPct": 8.4084,
+      "StlRate": 0.0765,
+      "ARate": 64.7773
+     },
+     "size": {
+      "AvgHgt": 78,
+      "AvgHgtRank": 88,
+      "HgtEff": -0.08,
+      "Exp": 0.799,
+      "ExpRank": 310,
+      "Bench": 24.38,
+      "Continuity": 0.2402
+     }
+    },
+    "home": {
+     "name": "Valparaiso",
+     "kenpom_url": "https://kenpom.com/team.php?team=Valparaiso",
+     "record": "8-4",
+     "coach": "Roger Powell",
+     "conf": "MVC",
+     "arena": "Athletics Recreation Center, Valparaiso, IN",
+     "ratings": {
+      "AdjEM": 0.1211,
+      "RankAdjEM": 153,
+      "AdjOE": 106.968,
+      "RankAdjOE": 192,
+      "AdjDE": 106.847,
+      "RankAdjDE": 142,
+      "AdjTempo": 70.3709,
+      "RankAdjTempo": 82,
+      "SOS": -4.5628,
+      "RankSOS": 293,
+      "Luck": 0.0105
+     },
+     "four_factors": {
+      "eFG_Pct": 47.0978,
+      "RankeFG_Pct": 293,
+      "TO_Pct": 14.9826,
+      "RankTO_Pct": 42,
+      "OR_Pct": 33.3333,
+      "RankOR_Pct": 137,
+      "FT_Rate": 50.7463,
+      "RankFT_Rate": 6,
+      "DeFG_Pct": 51.1649,
+      "RankDeFG_Pct": 188,
+      "DTO_Pct": 18.7282,
+      "RankDTO_Pct": 119,
+      "DOR_Pct": 26.9795,
+      "RankDOR_Pct": 41,
+      "DFT_Rate": 44.2652,
+      "RankDFT_Rate": 325
+     },
+     "shooting": {
+      "FG3Pct": 27.8261,
+      "RankFG3Pct": 340,
+      "FG2Pct": 50.4021,
+      "FTPct": 69.281,
+      "F3GRate": 38.1426,
+      "RankF3GRate": 248,
+      "OppFG3Pct": 37.4302,
+      "RankOppFG3Pct": 322,
+      "BlockPct": 10.5541,
+      "StlRate": 0.086,
+      "ARate": 42.8571
+     },
+     "size": {
+      "AvgHgt": 78,
+      "AvgHgtRank": 89,
+      "HgtEff": 0.48,
+      "Exp": 1.1398,
+      "ExpRank": 233,
+      "Bench": 31.1,
+      "Continuity": 0.4758
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "c1b1c97cb9335f319d1636e418f92e57",
+   "priority": [
+    1,
+    1
+   ],
+   "date": "2026-12-22",
+   "tip_et": "Tue Dec 22, 10:00 PM ET",
+   "away": "UC Davis",
+   "home": "Seattle",
+   "neutral": false,
+   "venue": {
+    "name": "Redhawk Center",
+    "city": "Seattle, WA",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Redhawk Center, Seattle, WA",
+   "pick": {
+    "team": "UC Davis",
+    "team_bold": "\ud835\udc14\ud835\udc02 \ud835\udc03\ud835\udc1a\ud835\udc2f\ud835\udc22\ud835\udc2c",
+    "side": "away",
+    "market_line": 15.5,
+    "best": [
+     16.5,
+     -118,
+     "BetRivers"
+    ]
+   },
+   "models": {
+    "torvik_line": 12.7,
+    "torvik_edge": 2.8,
+    "kenpom_line": 13.0,
+    "kenpom_edge": 2.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 139.8,
+    "kenpom_total": 139.0,
+    "market_total": null,
+    "torvik_tempo": 69.5,
+    "kenpom_tempo": 69.0,
+    "kenpom_home_win_prob": 87.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/3 lock",
+    "side": "away",
+    "team": "UC Davis",
+    "hosts": [
+     "Colby",
+     "Troy"
+    ],
+    "line": "+15.5",
+    "label": "2/3 lock: UC Davis"
+   },
+   "label": "KenPom and Torvik mispriced and a double lock per TCE",
+   "teams": {
+    "away": {
+     "name": "UC Davis",
+     "kenpom_url": "https://kenpom.com/team.php?team=UC+Davis",
+     "record": "8-4",
+     "coach": "Jim Les",
+     "conf": "MWC",
+     "arena": "University Credit Union Center, Davis, CA",
+     "ratings": {
+      "AdjEM": -4.0172,
+      "RankAdjEM": 201,
+      "AdjOE": 102.528,
+      "RankAdjOE": 264,
+      "AdjDE": 106.545,
+      "RankAdjDE": 133,
+      "AdjTempo": 69.1312,
+      "RankAdjTempo": 125,
+      "SOS": -10.8946,
+      "RankSOS": 362,
+      "Luck": 0.0145
+     },
+     "four_factors": {
+      "eFG_Pct": 52.3349,
+      "RankeFG_Pct": 147,
+      "TO_Pct": 18.9297,
+      "RankTO_Pct": 255,
+      "OR_Pct": 29.4906,
+      "RankOR_Pct": 244,
+      "FT_Rate": 37.1981,
+      "RankFT_Rate": 137,
+      "DeFG_Pct": 46.1659,
+      "RankDeFG_Pct": 39,
+      "DTO_Pct": 16.9849,
+      "RankDTO_Pct": 213,
+      "DOR_Pct": 28.4038,
+      "RankDOR_Pct": 76,
+      "DFT_Rate": 41.784,
+      "RankDFT_Rate": 301
+     },
+     "shooting": {
+      "FG3Pct": 37.1212,
+      "RankFG3Pct": 46,
+      "FG2Pct": 49.8599,
+      "FTPct": 73.5931,
+      "F3GRate": 42.5121,
+      "RankF3GRate": 141,
+      "OppFG3Pct": 27.5093,
+      "RankOppFG3Pct": 11,
+      "BlockPct": 7.2973,
+      "StlRate": 0.0895,
+      "ARate": 65.5797
+     },
+     "size": {
+      "AvgHgt": 77.74,
+      "AvgHgtRank": 127,
+      "HgtEff": -0.12,
+      "Exp": 1.1784,
+      "ExpRank": 225,
+      "Bench": 37.85,
+      "Continuity": 0.4093
+     }
+    },
+    "home": {
+     "name": "Seattle",
+     "kenpom_url": "https://kenpom.com/team.php?team=Seattle",
+     "record": "10-3",
+     "coach": "Chris Victor",
+     "conf": "WCC",
+     "arena": "Redhawk Center, Seattle, WA",
+     "ratings": {
+      "AdjEM": 10.5451,
+      "RankAdjEM": 90,
+      "AdjOE": 108.232,
+      "RankAdjOE": 162,
+      "AdjDE": 97.6873,
+      "RankAdjDE": 33,
+      "AdjTempo": 68.5875,
+      "RankAdjTempo": 149,
+      "SOS": -5.575,
+      "RankSOS": 311,
+      "Luck": -0.0265
+     },
+     "four_factors": {
+      "eFG_Pct": 50.5666,
+      "RankeFG_Pct": 210,
+      "TO_Pct": 16.2662,
+      "RankTO_Pct": 96,
+      "OR_Pct": 33.8028,
+      "RankOR_Pct": 128,
+      "FT_Rate": 44.051,
+      "RankFT_Rate": 40,
+      "DeFG_Pct": 46.0156,
+      "RankDeFG_Pct": 36,
+      "DTO_Pct": 24.5774,
+      "RankDTO_Pct": 8,
+      "DOR_Pct": 30.6954,
+      "RankDOR_Pct": 150,
+      "DFT_Rate": 39.0625,
+      "RankDFT_Rate": 264
+     },
+     "shooting": {
+      "FG3Pct": 33.4545,
+      "RankFG3Pct": 175,
+      "FG2Pct": 50.8121,
+      "FTPct": 72.0257,
+      "F3GRate": 38.9518,
+      "RankF3GRate": 235,
+      "OppFG3Pct": 29.2373,
+      "RankOppFG3Pct": 34,
+      "BlockPct": 14.1089,
+      "StlRate": 0.1211,
+      "ARate": 47.91
+     },
+     "size": {
+      "AvgHgt": 77.41,
+      "AvgHgtRank": 183,
+      "HgtEff": 0.25,
+      "Exp": 1.6949,
+      "ExpRank": 115,
+      "Bench": 34.68,
+      "Continuity": 0.3203
+     }
+    }
+   },
+   "players": null
+  }
+ ]
 }
