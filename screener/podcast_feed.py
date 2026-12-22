@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -27,6 +28,14 @@ APPLE_ID = "1567990327"  # Apple Podcasts id of the same show (audio fallback)
 AUDIO_MAX_AGE_HOURS = 30  # audio is slow to transcribe, so only the newest episodes
 AUDIO_MAX_EPISODES = 2
 WHISPER_MODEL = "base.en"
+# Optional: a Netscape-format cookies.txt from a signed-in YouTube session. YouTube often blocks
+# GitHub's servers with "Sign in to confirm you're not a bot"; signed-in cookies get past that.
+# The workflow writes the YOUTUBE_COOKIES secret to this file; without it nothing changes.
+COOKIES = Path(os.environ.get("YOUTUBE_COOKIES_FILE", "")) if os.environ.get("YOUTUBE_COOKIES_FILE") else None
+
+
+def _cookies() -> Path | None:
+    return COOKIES if COOKIES and COOKIES.is_file() and COOKIES.stat().st_size > 0 else None
 
 
 def log(msg):
@@ -49,7 +58,16 @@ def recent_episodes() -> list[dict]:
 def _via_api(vid: str) -> str:
     from youtube_transcript_api import YouTubeTranscriptApi
 
-    api = YouTubeTranscriptApi()
+    session = None
+    if _cookies():
+        from http.cookiejar import MozillaCookieJar
+
+        jar = MozillaCookieJar(str(_cookies()))
+        jar.load(ignore_discard=True, ignore_expires=True)
+        session = requests.Session()
+        session.cookies = jar
+        session.headers["User-Agent"] = UA
+    api = YouTubeTranscriptApi(http_client=session) if session else YouTubeTranscriptApi()
     fetched = api.fetch(vid, languages=["en", "en-US"])
     lines = []
     for s in fetched:
@@ -67,6 +85,8 @@ def _via_ytdlp(vid: str) -> str:
         opts = {"skip_download": True, "writeautomaticsub": True, "writesubtitles": True,
                 "subtitleslangs": ["en.*", "en"], "subtitlesformat": "vtt", "quiet": True,
                 "outtmpl": f"{d}/%(id)s.%(ext)s"}
+        if _cookies():
+            opts["cookiefile"] = str(_cookies())
         with yt_dlp.YoutubeDL(opts) as y:
             y.download([f"https://www.youtube.com/watch?v={vid}"])
         files = sorted(Path(d).glob("*.vtt"))
@@ -168,6 +188,7 @@ def _have(ep_id: str) -> bool:
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     got_youtube = False
+    log("YouTube cookies: " + ("using signed-in cookies" if _cookies() else "none (set the YOUTUBE_COOKIES secret to get past bot checks)"))
     try:
         eps = recent_episodes()
         log(f"YouTube: {len(eps)} episode(s) in the last {MAX_AGE_DAYS} days")

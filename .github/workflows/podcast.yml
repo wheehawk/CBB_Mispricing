@@ -39,7 +39,16 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install requests youtube-transcript-api yt-dlp faster-whisper
       - name: Fetch new transcripts
-        run: python -m screener.podcast_feed
+        env:
+          # Optional repo secret: a Netscape cookies.txt from a signed-in YouTube session.
+          YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
+        run: |
+          if [ -n "$YOUTUBE_COOKIES" ]; then
+            printf '%s\n' "$YOUTUBE_COOKIES" > "$RUNNER_TEMP/yt_cookies.txt"
+            export YOUTUBE_COOKIES_FILE="$RUNNER_TEMP/yt_cookies.txt"
+          fi
+          python -m screener.podcast_feed
+          rm -f "$RUNNER_TEMP/yt_cookies.txt"
       - name: Save
         run: |
           git config user.name "screener-bot"
