@@ -23827,6 +23827,192 @@
         "Tarleton St. at UCF (not in Torvik copy; Troy single lock UCF)",
         "Unclear double/triple locks left out of games: Tennessee Martin at Davidson ('double lock of the Skyhawks', hosts unclear), Buffalo at Rhode Island (Colby locked Rhode Island; others unclear), Western Carolina at Wofford (lock on Wofford, hosts unclear), Southern Illinois at Drake (Noah best-bet dog + Troy money line; Colby unclear)"
       ]
+    },
+    "5-5540-aab7-249754de0086": {
+      "title": "College Basketball PICKS ONLY - Tuesday, December 22nd | TCE Trims (Ep. 1342)",
+      "episode_date": "2026-12-22",
+      "skipped": "same picks as 9-5028-9f57-b0c507b7073b",
+      "games": []
+    },
+    "8-5499-8d02-bb86a9ebd6be": {
+      "title": "College Basketball Picks For December 23rd - NCAA Basketball Banter & Best Bets (Ep. 1343)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/22/college-basketball-picks-for-december-23rd-ncaa-basketball-banter-best-bets-ep-1343/",
+      "episode_date": "2026-12-23",
+      "hosts": [
+        "Moneyline Mac (moderator)",
+        "Noah (Bieniek)"
+      ],
+      "processed_utc": "2026-12-23T11:19:56+00:00",
+      "games": [
+        {
+          "date": "2026-12-23",
+          "away": "Boise St.",
+          "home": "New Mexico",
+          "pick": "New Mexico",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah"
+          ],
+          "line": "-3",
+          "quote": "[0:31:30] 'I'm locking up new mexico' / [0:32:18] 'I'm gonna lock up the lobos ... Let's go double lock'; Noah best bets ML parlay NM/Oregon St [0:42:48]"
+        },
+        {
+          "date": "2026-12-23",
+          "away": "Oregon St.",
+          "home": "Santa Clara",
+          "pick": "Oregon St.",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah"
+          ],
+          "line": "-2.5",
+          "quote": "[0:33:40] 'i'm locking up the bees [Beavers] here' / [0:34:06] 'I'll take organ state. Let's go double lock'"
+        },
+        {
+          "date": "2026-12-23",
+          "away": "St. John's",
+          "home": "Seton Hall",
+          "pick": "Seton Hall",
+          "category": "2/2 agree",
+          "hosts": [
+            "Mac",
+            "Noah"
+          ],
+          "line": "+9.5",
+          "quote": "[0:39:53] 'I'm gonna take the pirates and lock it up' / [0:40:38] 'Double lock seat in hall pirates'; Noah best bet Seton Hall +9.5 [0:43:44]"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "NJIT at Wagner",
+          "host": "Noah",
+          "team": "Wagner",
+          "lock": true,
+          "quote": "[0:24:38] 'lock up wagner'"
+        },
+        {
+          "game": "NJIT at Wagner",
+          "host": "Mac",
+          "team": "NJIT",
+          "lock": true,
+          "quote": "[0:24:42] 'We'll do battle. Give me the highlanders'"
+        },
+        {
+          "game": "Ohio at Robert Morris",
+          "host": "Mac",
+          "team": "Robert Morris",
+          "lock": true,
+          "quote": "[0:26:27] 'I'll take bobbing mo'; best bet Robert Morris +220 ML [0:44:36]"
+        },
+        {
+          "game": "Ohio at Robert Morris",
+          "host": "Noah",
+          "team": "Ohio",
+          "lock": true,
+          "quote": "[0:44:05] best bet 'Bobcats minus five and a half ... second lock of the day'"
+        },
+        {
+          "game": "Georgetown at Connecticut",
+          "host": "Mac",
+          "team": "Georgetown",
+          "lock": true,
+          "quote": "[0:42:13] best bet 'I will lock up georgetown getting 15 and a half'"
+        },
+        {
+          "game": "Georgetown at Connecticut",
+          "host": "Noah",
+          "team": "Georgetown",
+          "lock": false,
+          "quote": "[0:29:22] 'going with georgetown ... not grabbing a piece of'"
+        },
+        {
+          "game": "Boise St. at New Mexico",
+          "host": "Mac",
+          "team": "New Mexico",
+          "lock": true,
+          "quote": "double lock [0:32:18]"
+        },
+        {
+          "game": "Boise St. at New Mexico",
+          "host": "Noah",
+          "team": "New Mexico",
+          "lock": true,
+          "quote": "double lock [0:31:30]"
+        },
+        {
+          "game": "Oregon St. at Santa Clara",
+          "host": "Mac",
+          "team": "Oregon St.",
+          "lock": true,
+          "quote": "double lock [0:34:06]"
+        },
+        {
+          "game": "Oregon St. at Santa Clara",
+          "host": "Noah",
+          "team": "Oregon St.",
+          "lock": true,
+          "quote": "double lock [0:33:40]"
+        },
+        {
+          "game": "Marquette at Butler",
+          "host": "Mac",
+          "team": "Butler",
+          "lock": true,
+          "quote": "[0:42:26] best bet 'I'll lock up butler ... seven and a half as a home dog'"
+        },
+        {
+          "game": "Marquette at Butler",
+          "host": "Noah",
+          "team": "Butler",
+          "lock": false,
+          "quote": "[0:35:08] 'I'll take the points no bet'"
+        },
+        {
+          "game": "Southeastern Louisiana at Dayton",
+          "host": "Mac",
+          "team": "Southeastern Louisiana",
+          "lock": false,
+          "quote": "[0:36:01] 'I'm taking the SELA'"
+        },
+        {
+          "game": "Southeastern Louisiana at Dayton",
+          "host": "Noah",
+          "team": "Southeastern Louisiana",
+          "lock": true,
+          "quote": "[0:36:25] 'Do I lock it? I'm there' / [0:42:21] 'locked up four favorites and two dogs'"
+        },
+        {
+          "game": "Idaho at Arizona St.",
+          "host": "Mac",
+          "team": "Arizona St.",
+          "lock": false,
+          "quote": "[0:38:09] 'I'll lay it ... I'm not gonna play'"
+        },
+        {
+          "game": "Idaho at Arizona St.",
+          "host": "Noah",
+          "team": "Arizona St.",
+          "lock": false,
+          "quote": "[0:38:16] 'Sun devils for me'"
+        },
+        {
+          "game": "St. John's at Seton Hall",
+          "host": "Mac",
+          "team": "Seton Hall",
+          "lock": true,
+          "quote": "double lock [0:40:38]"
+        },
+        {
+          "game": "St. John's at Seton Hall",
+          "host": "Noah",
+          "team": "Seton Hall",
+          "lock": true,
+          "quote": "double lock [0:39:53]"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
