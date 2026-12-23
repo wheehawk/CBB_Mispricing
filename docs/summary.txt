@@ -7,7 +7,7 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 ────────────────────────
 𝐒𝐞𝐭𝐨𝐧 𝐇𝐚𝐥𝐥 +7.5
    vs St. John's (home) · Wed 8:00 PM
-   Best +7.5 (-105) Bovada
+   Best +8 (-101) LowVig.ag
    Torvik +5.2 (edge 2.3)
    KenPom +4.0 (edge 3.5)
    🎙 Podcast AGREES: 2/2 agree Seton Hall
@@ -16,36 +16,36 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 📊 OTHER PLAYS (4)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐈𝐝𝐚𝐡𝐨 +21
-   at Arizona St. · Wed 8:00 PM
-   Best +21.5 (-110) Bovada
-   Torvik +16.2 (edge 5.1)
-   KenPom +16.0 (edge 5.2)
-
-𝐁𝐨𝐢𝐬𝐞 𝐒𝐭. +3
+★ 𝐁𝐨𝐢𝐬𝐞 𝐒𝐭. +3.5
    vs New Mexico (neutral) · Wed 3:30 PM
-   Best +3.5 (-113) DraftKings
-   Torvik +0.2 (edge 2.8)
-   KenPom -1.0 (edge 4.0)
+   Best +3.5 (-110) FanDuel
+   Torvik +0.2 (edge 3.3)
+   KenPom -1.0 (edge 4.5)
    🎙 Podcast OPPOSES: 2/2 agree New Mexico
+
+★ 𝐈𝐝𝐚𝐡𝐨 +21.5
+   at Arizona St. · Wed 8:00 PM
+   Best +21.5 (-106) LowVig.ag
+   Torvik +16.2 (edge 5.3)
+   KenPom +16.0 (edge 5.5)
 
 𝐒𝐚𝐧𝐭𝐚 𝐂𝐥𝐚𝐫𝐚 +2.5
    vs Oregon St. (neutral) · Wed 6:00 PM
-   Best +2.5 (-106) LowVig.ag
+   Best +2.5 (-105) FanDuel
    Torvik +0.2 (edge 2.3)
    KenPom +1.0 (edge 1.5)
    🎙 Podcast OPPOSES: 2/2 agree Oregon St.
 
-𝐒𝐨𝐮𝐭𝐡𝐞𝐚𝐬𝐭𝐞𝐫𝐧 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 +16.5
+𝐒𝐨𝐮𝐭𝐡𝐞𝐚𝐬𝐭𝐞𝐫𝐧 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 +17
    at Dayton · Wed 7:00 PM
-   Best +17 (-110) Bovada
-   Torvik +14.9 (edge 1.6)
-   KenPom +13.0 (edge 3.5)
+   Best +17.5 (-117) DraftKings
+   Torvik +14.9 (edge 2.1)
+   KenPom +13.0 (edge 4.0)
 
 ────────────────────────
 🎙 PODCAST LOCKS (3)
 ────────────────────────
-2/2 agree: New Mexico -3
+2/2 agree: New Mexico -3.5
    Wed 3:30 PM · ❌ models on other side
 
 2/2 agree: Oregon St. -2.5
@@ -58,19 +58,19 @@ Both models 1.5+ off · ★ = both 3+
 🏠 CONF GAMES, HOME UNDERDOG (2)
 ────────────────────────
 Marquette at Butler (Big East)
-   Wed 6:00 PM · Butler +8
-   ML: Marquette -335 / Butler +263
+   Wed 6:00 PM · Butler +8.5
+   ML: Marquette -382 / Butler +303
 
 St. John's at Seton Hall (Big East)
    Wed 8:00 PM · Seton Hall +7.5
-   ML: St. John's -325 / Seton Hall +263
+   ML: St. John's -350 / Seton Hall +275
 
 ────────────────────────
 🏠 NON-CONF HOME UNDERDOG (1)
 ────────────────────────
 Ohio at Robert Morris (MAC at Horizon)
-   Wed 2:00 PM · Robert Morris +6
-   ML: Ohio -255 / Robert Morris +211
+   Wed 2:00 PM · Robert Morris +6.5
+   ML: Ohio -265 / Robert Morris +215
 
 ────────────────────────
 📈 RESULTS

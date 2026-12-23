@@ -9996,3 +9996,12 @@ run_utc,event_id,start_utc,away,home,neutral,spread,total,torvik_margin,torvik_t
 2026-12-23T15:56+00:00,eb0ecf30584c1b24bc08a8b7cbbfbeb0,2026-12-24T00:00:00+00:00,SE Louisiana Lions,Dayton Flyers,0,-16.5,,14.91,142.89,13.0,145.0,FanMatch,7
 2026-12-23T15:56+00:00,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00+00:00,Idaho Vandals,Arizona St Sun Devils,0,-21.25,,16.16,144.38,16.0,144.0,FanMatch,8
 2026-12-23T15:56+00:00,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00+00:00,St. John's Red Storm,Seton Hall Pirates,0,7.5,,-5.16,141.12,-4.0,142.0,FanMatch,9
+2026-12-23T17:50+00:00,c5b1174bdca532ceb0d71703e9d99fcb,2026-12-23T18:00:00+00:00,NJIT Highlanders,Wagner Seahawks,0,-5.0,,1.65,128.94,5.0,129.0,FanMatch,7
+2026-12-23T17:50+00:00,cd2bcb6ae9f9859c55a181aef0ea047d,2026-12-23T19:00:00+00:00,Ohio Bobcats,Robert Morris Colonials,0,6.5,,-3.16,146.41,-7.0,147.0,FanMatch,9
+2026-12-23T17:50+00:00,421553b70393fe0baa93a7183df6d592,2026-12-23T20:00:00+00:00,Georgetown Hoyas,UConn Huskies,0,-13.5,,13.01,149.13,14.0,156.0,FanMatch,9
+2026-12-23T17:50+00:00,f90ab791968432700ab792d579fad387,2026-12-23T20:30:00+00:00,Boise State Broncos,New Mexico Lobos,1,-3.5,,0.18,159.76,-1.0,165.0,FanMatch,9
+2026-12-23T17:50+00:00,29f48346f66ef6cd9d2bb37e496a54ce,2026-12-23T23:00:00+00:00,Marquette Golden Eagles,Butler Bulldogs,0,8.5,,-9.13,144.64,-6.0,142.0,FanMatch,9
+2026-12-23T17:50+00:00,d04896219d57dc57b3b2e237fcec9223,2026-12-23T23:00:00+00:00,Santa Clara Broncos,Oregon St Beavers,1,-2.5,,0.24,168.01,1.0,171.0,FanMatch,9
+2026-12-23T17:50+00:00,eb0ecf30584c1b24bc08a8b7cbbfbeb0,2026-12-24T00:00:00+00:00,SE Louisiana Lions,Dayton Flyers,0,-17.0,,14.91,142.89,13.0,145.0,FanMatch,7
+2026-12-23T17:50+00:00,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00+00:00,Idaho Vandals,Arizona St Sun Devils,0,-21.5,,16.16,144.38,16.0,144.0,FanMatch,8
+2026-12-23T17:50+00:00,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00+00:00,St. John's Red Storm,Seton Hall Pirates,0,7.5,,-5.16,141.12,-4.0,142.0,FanMatch,9
