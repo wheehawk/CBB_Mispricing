@@ -1,252 +1,45 @@
 🏀 CBB SCREENER · Tue Dec 22
-27 plays · 6 with podcast lock · 2 conf home dogs · 5 non-conf home dogs
+5 plays · 0 with podcast lock · 2 conf home dogs · 1 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-🔥 TOP PLAYS — models + podcast lock
-────────────────────────
-★ 𝐕𝐢𝐥𝐥𝐚𝐧𝐨𝐯𝐚 -1
-   vs Providence (home) · Tue 6:30 PM
-   Best -1 (-103) LowVig.ag
-   Torvik -4.2 (edge 3.2)
-   KenPom -4.0 (edge 3.0)
-   🎙 Podcast AGREES: 3/3 lock Villanova
-
-𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 𝐔𝐭𝐚𝐡 +15
-   at Utah · Tue 9:00 PM
-   Best +15.5 (-115) BetRivers
-   Torvik +12.1 (edge 2.9)
-   KenPom +13.0 (edge 2.0)
-   🎙 Podcast AGREES: 3/3 lock Southern Utah
-
-★ 𝐁𝐢𝐧𝐠𝐡𝐚𝐦𝐭𝐨𝐧 +28
-   at Syracuse · Tue 4:00 PM
-   Best +28.5 (-110) BetMGM
-   Torvik +24.7 (edge 3.3)
-   KenPom +23.0 (edge 5.0)
-   🎙 Podcast AGREES: 2/3 lock Binghamton
-
-★ 𝐇𝐨𝐮𝐬𝐭𝐨𝐧 𝐂𝐡𝐫𝐢𝐬𝐭𝐢𝐚𝐧 +23.5
-   at TCU · Tue 8:00 PM
-   Best +24 (-101) LowVig.ag
-   Torvik +20.3 (edge 3.2)
-   KenPom +20.0 (edge 3.5)
-   🎙 Podcast AGREES: 2/3 lock Houston Christian
-
-★ 𝐄𝐯𝐚𝐧𝐬𝐯𝐢𝐥𝐥𝐞 +10.5
-   at Valparaiso · Tue 9:00 PM
-   Best +10.5 (-106) LowVig.ag
-   Torvik +7.3 (edge 3.2)
-   KenPom +6.0 (edge 4.5)
-   🎙 Podcast AGREES: 2/3 lock Evansville
-
-𝐔𝐂 𝐃𝐚𝐯𝐢𝐬 +15.5
-   at Seattle · Tue 10:00 PM
-   Best +16.5 (-118) BetRivers
-   Torvik +12.7 (edge 2.8)
-   KenPom +13.0 (edge 2.5)
-   🎙 Podcast AGREES: 2/3 lock UC Davis
-
-────────────────────────
-📊 OTHER PLAYS (21)
+📊 PLAYS (5)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐁𝐞𝐭𝐡𝐮𝐧𝐞 𝐂𝐨𝐨𝐤𝐦𝐚𝐧 +21.5
-   at Florida St. · Tue 6:00 PM
-   Best +22 (-101) LowVig.ag
-   Torvik +15.5 (edge 6.0)
-   KenPom +15.0 (edge 6.5)
-
-★ 𝐒𝐭𝐨𝐧𝐞𝐡𝐢𝐥𝐥 +23.5
-   at Boston College · Tue 7:00 PM
-   Best +23.5 (-107) DraftKings
-   Torvik +19.3 (edge 4.2)
-   KenPom +19.0 (edge 4.5)
-
-★ 𝐂𝐚𝐧𝐢𝐬𝐢𝐮𝐬 +36
-   at DePaul · Tue 8:00 PM
-   Best +36 (-108) LowVig.ag
-   Torvik +28.6 (edge 7.1)
-   KenPom +30.0 (edge 5.8)
-
-★ 𝐂𝐡𝐢𝐜𝐚𝐠𝐨 𝐒𝐭. +28.5
-   at Missouri · Tue 8:00 PM
-   Best +29 (-115) Bovada
-   Torvik +24.1 (edge 4.4)
-   KenPom +23.0 (edge 5.5)
-   🎙 Podcast OPPOSES: 2/3 lock Missouri
-
-★ 𝐏𝐮𝐫𝐝𝐮𝐞 𝐅𝐨𝐫𝐭 𝐖𝐚𝐲𝐧𝐞 +25.5
-   at Wisconsin · Tue 8:00 PM
-   Best +26.5 (-120) BetRivers
-   Torvik +22.5 (edge 3.0)
-   KenPom +22.0 (edge 3.5)
-
-★ 𝐋𝐞𝐡𝐢𝐠𝐡 +31.5
-   at Auburn · Tue 8:30 PM
-   Best +31.5 (-106) LowVig.ag
-   Torvik +26.7 (edge 4.8)
-   KenPom +27.0 (edge 4.5)
-
 ★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +22.5
    at Hawaii · Tue 11:59 PM
-   Best +22.5 (-106) LowVig.ag
+   Best +23 (-106) LowVig.ag
    Torvik +14.4 (edge 8.1)
    KenPom +13.0 (edge 9.5)
    🎙 Podcast OPPOSES: 2/3 lock Hawaii
 
-𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +12
-   at Louisiana Tech · Tue 3:00 PM
-   Best +12.5 (-114) DraftKings
-   Torvik +9.9 (edge 2.1)
-   KenPom +10.0 (edge 2.0)
-   🎙 Podcast OPPOSES: 2/3 lock Louisiana Tech
-
-𝐌𝐢𝐬𝐬𝐢𝐬𝐬𝐢𝐩𝐩𝐢 𝐕𝐚𝐥𝐥𝐞𝐲 𝐒𝐭. +32.5
-   at Ohio St. · Tue 4:00 PM
-   Best +33.5 (-117) BetRivers
-   Torvik +30.7 (edge 1.8)
-   KenPom +30.0 (edge 2.5)
-
-𝐍𝐨𝐫𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 +27
-   at South Carolina · Tue 4:00 PM
-   Best +27.5 (-109) BetRivers
-   Torvik +25.4 (edge 1.6)
-   KenPom +25.0 (edge 2.0)
-
-𝐃𝐫𝐞𝐱𝐞𝐥 -7.5
-   vs Norfolk St. (home) · Tue 6:00 PM
-   Best -6.5 (-120) BetRivers
-   Torvik -10.9 (edge 3.4)
-   KenPom -10.0 (edge 2.5)
-
-𝐂𝐞𝐧𝐭𝐫𝐚𝐥 𝐌𝐢𝐜𝐡𝐢𝐠𝐚𝐧 +29
-   at Arkansas · Tue 7:00 PM
-   Best +29.5 (-106) LowVig.ag
-   Torvik +27.2 (edge 2.0)
-   KenPom +25.0 (edge 4.2)
-
-𝐌𝐚𝐫𝐢𝐬𝐭 +29.5
-   at Cincinnati · Tue 7:00 PM
-   Best +30.5 (-114) FanDuel
-   Torvik +25.5 (edge 4.0)
-   KenPom +27.0 (edge 2.5)
-
-𝐅𝐮𝐫𝐦𝐚𝐧 +1.5
-   at East Tennessee St. · Tue 7:00 PM
-   Best +1.5 (-106) LowVig.ag
-   Torvik -2.0 (edge 3.5)
-   KenPom -1.0 (edge 2.5)
-
-𝐋𝐨𝐧𝐠𝐰𝐨𝐨𝐝 +10.5
-   at Georgia Tech · Tue 7:00 PM
-   Best +10.5 (-101) LowVig.ag
-   Torvik +8.9 (edge 1.6)
-   KenPom +8.0 (edge 2.5)
-
-𝐌𝐨𝐫𝐠𝐚𝐧 𝐒𝐭. +34.5
-   at VCU · Tue 7:00 PM
-   Best +34.5 (-105) BetRivers
-   Torvik +32.2 (edge 2.3)
-   KenPom +31.0 (edge 3.5)
-
-𝐌𝐞𝐦𝐩𝐡𝐢𝐬 -16.5
-   vs Little Rock (home) · Tue 8:00 PM
-   Best -16.5 (-106) LowVig.ag
-   Torvik -19.8 (edge 3.3)
-   KenPom -19.0 (edge 2.5)
-
-𝐋𝐚 𝐒𝐚𝐥𝐥𝐞 +27.5
-   at BYU · Tue 9:00 PM
-   Best +27.5 (-105) Bovada
-   Torvik +24.2 (edge 3.3)
-   KenPom +25.0 (edge 2.5)
-   🎙 Podcast OPPOSES: 2/3 lock BYU
-
-𝐒𝐚𝐢𝐧𝐭 𝐌𝐚𝐫𝐲'𝐬 -17.5
-   vs Harvard (home) · Tue 9:00 PM
-   Best -17.5 (-106) LowVig.ag
-   Torvik -19.1 (edge 1.6)
-   KenPom -19.0 (edge 1.5)
-
-𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐌𝐢𝐜𝐡𝐢𝐠𝐚𝐧 +21.5
-   at USC · Tue 10:00 PM
+★ 𝐈𝐝𝐚𝐡𝐨 +22
+   at Arizona St. · Wed 8:00 PM
    Best +22.5 (-114) BetRivers
-   Torvik +18.6 (edge 2.9)
-   KenPom +20.0 (edge 1.5)
+   Torvik +16.3 (edge 5.5)
+   KenPom +16.3 (edge 5.4)
 
-𝐁𝐨𝐢𝐬𝐞 𝐒𝐭. +2.5
+★ 𝐒𝐞𝐭𝐨𝐧 𝐇𝐚𝐥𝐥 +8.5
+   vs St. John's (home) · Wed 8:00 PM
+   Best +8.5 (-106) LowVig.ag
+   Torvik +5.1 (edge 3.4)
+   KenPom +3.2 (edge 5.3)
+
+𝐁𝐨𝐢𝐬𝐞 𝐒𝐭. +3
    vs New Mexico (neutral) · Wed 3:30 PM
-   Best +2.5 (-110) FanDuel
-   Torvik +0.2 (edge 2.3)
-   KenPom -0.8 (edge 3.3)
+   Best +3.5 (-110) MyBookie.ag
+   Torvik +0.2 (edge 2.8)
+   KenPom -0.7 (edge 3.7)
+
+𝐒𝐨𝐮𝐭𝐡𝐞𝐚𝐬𝐭𝐞𝐫𝐧 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 +17
+   at Dayton · Wed 7:00 PM
+   Best +17.5 (-112) DraftKings
+   Torvik +14.8 (edge 2.2)
+   KenPom +12.4 (edge 4.6)
 
 ────────────────────────
-🎙 PODCAST LOCKS (22)
+🎙 PODCAST LOCKS (1)
 ────────────────────────
-3/3 lock: Northeastern +16.5
-   Tue 6:00 PM · models: Torvik +1.4, KenPom +0.5
-
-3/3 lock: Oakland +27.5
-   Tue 6:00 PM · models: Torvik -1.0, KenPom +0.5
-
-3/3 lock: Villanova -1
-   Tue 6:30 PM · ✅ models agree
-
-3/3 lock: Mercer +14
-   Tue 7:30 PM · models: Torvik -0.2, KenPom +2.0
-
-3/3 lock: Southern Utah +15
-   Tue 9:00 PM · ✅ models agree
-
-3/3 lock: Cal St. Northridge -5.5
-   Tue 10:00 PM · models: Torvik +1.5, KenPom +0.5
-
-3/3 lock: Cal Poly +11.5
-   Tue 10:00 PM · models: Torvik +0.7, KenPom -0.5
-
-3/3 lock: Pacific -2
-   Tue 10:00 PM · models: Torvik -1.6, KenPom +1.0
-
-2/3 lock: Louisiana Tech -12
-   Tue 3:00 PM · ❌ models on other side
-
-2/3 lock: Binghamton +28
-   Tue 4:00 PM · ✅ models agree
-
-2/3 lock: Stony Brook -5.5
-   Tue 4:00 PM · models: Torvik -1.4, KenPom +0.5
-
-2/3 lock: Penn -5
-   Tue 6:00 PM · models: Torvik +1.8, KenPom -0.0
-
-2/3 lock: Wyoming -6
-   Tue 6:00 PM · models: Torvik -2.4, KenPom +1.0
-
-2/3 lock: Fresno St. +5.5
-   Tue 7:00 PM · models: Torvik -0.5, KenPom -3.5
-
-2/3 lock: Temple +1.5
-   Tue 7:00 PM · models: Torvik -0.5, KenPom -0.5
-
-2/3 lock: Missouri -28.5
-   Tue 8:00 PM · ❌ models on other side
-
-2/3 lock: Houston Christian +23.5
-   Tue 8:00 PM · ✅ models agree
-
-2/3 lock: Stanford -9.5
-   Tue 8:00 PM · models: Torvik +0.2, KenPom +0.5
-
-2/3 lock: BYU -27.5
-   Tue 9:00 PM · ❌ models on other side
-
-2/3 lock: Evansville +10.5
-   Tue 9:00 PM · ✅ models agree
-
-2/3 lock: UC Davis +15.5
-   Tue 10:00 PM · ✅ models agree
-
 2/3 lock: Hawaii -22.5
    Tue 11:59 PM · ❌ models on other side
 
@@ -254,35 +47,19 @@ Both models 1.5+ off · ★ = both 3+
 🏠 CONF GAMES, HOME UNDERDOG (2)
 ────────────────────────
 Marquette at Butler (Big East)
-   Wed 6:00 PM · Butler +6.5
-   ML: Marquette -265 / Butler +215
+   Wed 6:00 PM · Butler +8
+   ML: Marquette -340 / Butler +260
 
 St. John's at Seton Hall (Big East)
-   Wed 8:00 PM · Seton Hall +6.5
-   ML: St. John's -275 / Seton Hall +220
+   Wed 8:00 PM · Seton Hall +8.5
+   ML: St. John's -335 / Seton Hall +265
 
 ────────────────────────
-🏠 NON-CONF HOME UNDERDOG (5)
+🏠 NON-CONF HOME UNDERDOG (1)
 ────────────────────────
-Stony Brook at Brown (CAA at Ivy League)
-   Tue 4:00 PM · Brown +5.5
-   ML: Stony Brook -232 / Brown +189
-
-Wyoming at Loyola Marymount (Mountain West at West Coast)
-   Tue 6:00 PM · Loyola Marymount +6
-   ML: Wyoming -250 / Loyola Marymount +208
-
-South Florida at Charleston (American at CAA)
-   Tue 7:00 PM · Charleston +2.5
-   ML: South Florida -150 / Charleston +129
-
-UC Santa Barbara at Fresno St. (Big West at Pac-12)
-   Tue 7:00 PM · Fresno St. +5.5
-   ML: UC Santa Barbara -225 / Fresno St. +183
-
-Pacific at Sacramento St. (West Coast at Big West)
-   Tue 10:00 PM · Sacramento St. +2
-   ML: Pacific -138 / Sacramento St. +116
+Ohio at Robert Morris (MAC at Horizon)
+   Wed 2:00 PM · Robert Morris +5.5
+   ML: Ohio -260 / Robert Morris +212
 
 ────────────────────────
 📈 RESULTS
