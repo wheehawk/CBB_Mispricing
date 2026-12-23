@@ -1,99 +1,130 @@
-🏀 CBB SCREENER · Tue Dec 22
-5 plays · 0 with podcast lock · 2 conf home dogs · 1 non-conf home dogs
+🏀 CBB SCREENER · Wed Dec 23
+6 plays · 1 with podcast lock · 2 conf home dogs · 1 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (5)
-Both models 1.5+ off · ★ = both 3+
+🔥 TOP PLAYS — models + podcast lock
 ────────────────────────
-★ 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐒𝐭. +22.5
-   at Hawaii · Tue 11:59 PM
-   Best +23 (-106) LowVig.ag
-   Torvik +14.4 (edge 8.1)
-   KenPom +13.0 (edge 9.5)
-   🎙 Podcast OPPOSES: 2/3 lock Hawaii
-
-★ 𝐈𝐝𝐚𝐡𝐨 +22
-   at Arizona St. · Wed 8:00 PM
-   Best +22.5 (-114) BetRivers
-   Torvik +16.3 (edge 5.5)
-   KenPom +16.3 (edge 5.4)
-
 ★ 𝐒𝐞𝐭𝐨𝐧 𝐇𝐚𝐥𝐥 +8.5
    vs St. John's (home) · Wed 8:00 PM
-   Best +8.5 (-106) LowVig.ag
-   Torvik +5.1 (edge 3.4)
-   KenPom +3.2 (edge 5.3)
+   Best +8.5 (-104) FanDuel
+   Torvik +5.2 (edge 3.3)
+   KenPom +4.0 (edge 4.5)
+   🎙 Podcast AGREES: 2/2 agree Seton Hall
 
-𝐁𝐨𝐢𝐬𝐞 𝐒𝐭. +3
+────────────────────────
+📊 OTHER PLAYS (5)
+Both models 1.5+ off · ★ = both 3+
+────────────────────────
+★ 𝐈𝐝𝐚𝐡𝐨 +21.5
+   at Arizona St. · Wed 8:00 PM
+   Best +21.5 (-106) FanDuel
+   Torvik +16.2 (edge 5.3)
+   KenPom +16.0 (edge 5.5)
+
+𝐆𝐞𝐨𝐫𝐠𝐞𝐭𝐨𝐰𝐧 +15.5
+   at Connecticut · Wed 3:00 PM
+   Best +15.5 (-110) BetMGM
+   Torvik +13.0 (edge 2.5)
+   KenPom +14.0 (edge 1.5)
+
+𝐁𝐨𝐢𝐬𝐞 𝐒𝐭. +2.5
    vs New Mexico (neutral) · Wed 3:30 PM
-   Best +3.5 (-110) MyBookie.ag
-   Torvik +0.2 (edge 2.8)
-   KenPom -0.7 (edge 3.7)
+   Best +2.5 (-105) FanDuel
+   Torvik +0.2 (edge 2.3)
+   KenPom -1.0 (edge 3.5)
+   🎙 Podcast OPPOSES: 2/2 agree New Mexico
 
-𝐒𝐨𝐮𝐭𝐡𝐞𝐚𝐬𝐭𝐞𝐫𝐧 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 +17
+𝐒𝐚𝐧𝐭𝐚 𝐂𝐥𝐚𝐫𝐚 +2.5
+   vs Oregon St. (neutral) · Wed 6:00 PM
+   Best +2.5 (-104) LowVig.ag
+   Torvik +0.2 (edge 2.3)
+   KenPom +1.0 (edge 1.5)
+   🎙 Podcast OPPOSES: 2/2 agree Oregon St.
+
+𝐒𝐨𝐮𝐭𝐡𝐞𝐚𝐬𝐭𝐞𝐫𝐧 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 +17.5
    at Dayton · Wed 7:00 PM
-   Best +17.5 (-112) DraftKings
-   Torvik +14.8 (edge 2.2)
-   KenPom +12.4 (edge 4.6)
+   Best +17.5 (-106) LowVig.ag
+   Torvik +14.9 (edge 2.6)
+   KenPom +13.0 (edge 4.5)
 
 ────────────────────────
-🎙 PODCAST LOCKS (1)
+🎙 PODCAST LOCKS (3)
 ────────────────────────
-2/3 lock: Hawaii -22.5
-   Tue 11:59 PM · ❌ models on other side
+2/2 agree: New Mexico -2.5
+   Wed 3:30 PM · ❌ models on other side
+
+2/2 agree: Oregon St. -2.5
+   Wed 6:00 PM · ❌ models on other side
+
+2/2 agree: Seton Hall +8.5
+   Wed 8:00 PM · ✅ models agree
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (2)
 ────────────────────────
 Marquette at Butler (Big East)
    Wed 6:00 PM · Butler +8
-   ML: Marquette -340 / Butler +260
+   ML: Marquette -350 / Butler +270
 
 St. John's at Seton Hall (Big East)
    Wed 8:00 PM · Seton Hall +8.5
-   ML: St. John's -335 / Seton Hall +265
+   ML: St. John's -350 / Seton Hall +280
 
 ────────────────────────
 🏠 NON-CONF HOME UNDERDOG (1)
 ────────────────────────
 Ohio at Robert Morris (MAC at Horizon)
-   Wed 2:00 PM · Robert Morris +5.5
-   ML: Ohio -260 / Robert Morris +212
+   Wed 2:00 PM · Robert Morris +6
+   ML: Ohio -260 / Robert Morris +210
 
 ────────────────────────
 📈 RESULTS
 ────────────────────────
-Season: 419-389 · -8.13u
-Since 11/15/2026: 358-316-6 (53%) · +9.42u
-GAS games since 11/17/2026: 69-55 (56%) · +7.72u
-   3/3 lock: 24-19 (56%) · +2.82u
+Season: 443-403 · -0.31u
+Since 11/15/2026: 382-330-7 (54%) · +17.24u
+GAS games since 11/17/2026: 76-56 (58%) · +13.08u
+   3/3 lock: 27-19 (59%) · +5.54u
    2/2 agree: 15-11 (58%) · +2.64u
-   2/3 lock: 30-25 (55%) · +2.27u
-Yesterday: 13-12 · -0.18u
-❌ Maine +6.5 (72-56)
-✅ North Florida +31.5 (73-95)
-❌ Eastern Kentucky +7.5 (95-111) · 🎙 vs 3/3 lock
-❌ Missouri St. +8.5 (71-49)
-✅ UMKC -3 (60-64) · 🎙 2/3 lock
-✅ UNC Asheville +13.5 (55-65)
-✅ Detroit Mercy +35.5 (74-106)
-❌ Cal Baptist +24.75 (70-108)
-✅ Northern Arizona +28.5 (52-75)
-❌ Northern Iowa -4.5 (66-69)
-❌ Hofstra -6.5 (72-68)
-❌ Florida A&M +49.75 (48-109)
-✅ Loyola MD +31.5 (66-88) · 🎙 vs 2/3 lock
-✅ North Alabama -4.5 (77-87)
-❌ Quinnipiac +15.25 (63-88) · 🎙 3/3 lock
-✅ South Carolina St. +34.5 (64-89)
-✅ Green Bay +6.5 (76-77)
-❌ Oregon St. +1.5 (83-79) · 🎙 2/3 lock
-❌ Prairie View A&M +39 (55-117)
-✅ USC Upstate +41.5 (69-97)
-❌ Cleveland St. +25.5 (49-92)
-✅ Texas A&M Corpus Chris +1.5 (78-81)
-✅ Santa Clara +4.5 (83-75) · 🎙 2/3 lock
-✅ VMI +28 (54-77) · 🎙 2/3 lock
-❌ Wichita St. -15 (80-79)
+   2/3 lock: 34-26 (57%) · +4.91u
+Yesterday: 24-14 · +7.82u
+✅ Tulane +10.5 (93-88)
+✅ Davidson -8.5 (79-98)
+❌ UC Riverside +31 (50-82)
+✅ Northeastern +17.5 (57-73) · 🎙 3/3 lock
+➖ Kansas -30 (61-91)
+✅ Louisiana +28 (66-83)
+✅ Villanova +0 (64-73) · 🎙 3/3 lock
+❌ Penn St. +1 (66-55)
+❌ La Salle +27.5 (49-78) · 🎙 vs 2/3 lock
+❌ Alabama A&M +28.5 (42-88)
+❌ New Hampshire +3.5 (70-66)
+✅ Colgate +13.5 (61-72)
+✅ Jackson St. +13.75 (52-65) · 🎙 vs 2/3 lock
+❌ Binghamton +29.25 (44-92) · 🎙 2/3 lock
+✅ Mississippi Valley St. +36.5 (55-74)
+✅ Penn -3.5 (57-73) · 🎙 2/3 lock
+✅ Bethune Cookman +22.25 (73-76)
+❌ Central Michigan +29 (57-88)
+✅ Stonehill +24 (55-57)
+✅ Marist +30.5 (55-73)
+❌ Furman +1.5 (84-86)
+✅ Fairleigh Dickinson +35 (61-92)
+✅ Morgan St. +35.25 (71-100)
+✅ Memphis -16.5 (67-102)
+❌ Canisius +36 (44-81)
+✅ Chicago St. +29.25 (48-71) · 🎙 vs 2/3 lock
+❌ Purdue Fort Wayne +26 (40-71)
+✅ Houston Christian +24.25 (79-99) · 🎙 2/3 lock
+✅ Lehigh +31.5 (59-90)
+✅ Evansville +10 (75-82) · 🎙 2/3 lock
+✅ Southern Utah +16 (58-68) · 🎙 3/3 lock
+✅ UC Davis +14.5 (71-85) · 🎙 2/3 lock
+✅ Western Michigan +22 (62-82)
+✅ Alabama St. +19 (67-79) · 🎙 vs 2/3 lock
+❌ North Carolina Central +28.5 (62-98)
+❌ Drexel -7.5 (73-77)
+✅ Longwood +10.5 (74-84)
+❌ Princeton +0 (78-67) · 🎙 vs 2/3 lock
+❌ Saint Mary's -17.5 (72-87)
 
