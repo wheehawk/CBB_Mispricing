@@ -35,3 +35,5 @@ Yesterday: 3-2 · +0.73u
 ❌ Georgetown +15.5 (63-87)
 ✅ Santa Clara +2.5 (100-85) · 🎙 vs 2/2 agree
 
+Notes:
+• WARNING: stored Torvik copy is 16 hours old (the scheduled refresh may have failed); projections may be stale.
