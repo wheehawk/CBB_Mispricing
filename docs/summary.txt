@@ -1,4 +1,4 @@
-🏀 CBB SCREENER · Thu Dec 24
+🏀 CBB SCREENER · Fri Dec 25
 0 plays · 0 with podcast lock · 0 conf home dogs · 0 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
@@ -27,13 +27,6 @@ GAS games since 11/17/2026: 77-56 (58%) · +13.99u
    3/3 lock: 27-19 (59%) · +5.54u
    2/2 agree: 16-11 (59%) · +3.54u
    2/3 lock: 34-26 (57%) · +4.91u
-Yesterday: 3-2 · +0.73u
-❌ Boise St. +2.5 (61-73) · 🎙 vs 2/2 agree
-➖ Southeastern Louisiana +17 (54-71)
-✅ Idaho +21.75 (60-72)
-✅ Seton Hall +8.5 (75-68) · 🎙 2/2 agree
-❌ Georgetown +15.5 (63-87)
-✅ Santa Clara +2.5 (100-85) · 🎙 vs 2/2 agree
 
 Notes:
-• WARNING: stored Torvik copy is 16 hours old (the scheduled refresh may have failed); projections may be stale.
+• WARNING: stored Torvik copy is 30 hours old (the scheduled refresh may have failed); projections may be stale.
