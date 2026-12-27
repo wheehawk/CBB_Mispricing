@@ -1,12 +1,34 @@
-🏀 CBB SCREENER · Sat Dec 26
-0 plays · 0 with podcast lock · 0 conf home dogs · 0 non-conf home dogs
+🏀 CBB SCREENER · Sun Dec 27
+4 plays · 0 with podcast lock · 0 conf home dogs · 0 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (0)
+📊 PLAYS (4)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-No plays clear the thresholds.
+★ 𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +34.5
+   at Mississippi · Mon 7:00 PM
+   Best +34.5 (-106) LowVig.ag
+   Torvik +30.2 (edge 4.3)
+   KenPom +31.2 (edge 3.3)
+
+★ 𝐌𝐢𝐬𝐬𝐢𝐬𝐬𝐢𝐩𝐩𝐢 𝐕𝐚𝐥𝐥𝐞𝐲 𝐒𝐭. +36.5
+   at Texas Tech · Mon 7:30 PM
+   Best +36.5 (-110) DraftKings
+   Torvik +31.5 (edge 5.0)
+   KenPom +28.5 (edge 8.0)
+
+★ 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 𝐌𝐨𝐧𝐫𝐨𝐞 +26.5
+   at Oklahoma · Mon 8:00 PM
+   Best +26.5 (-101) LowVig.ag
+   Torvik +21.7 (edge 4.8)
+   KenPom +19.9 (edge 6.6)
+
+𝐓𝐚𝐫𝐥𝐞𝐭𝐨𝐧 𝐒𝐭. -7.5
+   vs West Florida (home) · Mon 8:00 PM
+   Best -7.5 (-111) LowVig.ag
+   Torvik -12.7 (edge 5.2)
+   KenPom -10.3 (edge 2.8)
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (0)
@@ -28,5 +50,3 @@ GAS games since 11/17/2026: 77-56 (58%) · +13.99u
    2/2 agree: 16-11 (59%) · +3.54u
    2/3 lock: 34-26 (57%) · +4.91u
 
-Notes:
-• WARNING: stored Torvik copy is 63 hours old (the scheduled refresh may have failed); projections may be stale.
