@@ -24025,6 +24025,227 @@
       "episode_date": "2026-12-23",
       "skipped": "same picks as 8-5499-8d02-bb86a9ebd6be",
       "games": []
+    },
+    "5-5bf0-835e-1b35a6026c39": {
+      "title": "College Basketball Picks For December 28th - NCAA Basketball Banter & Best Bets (Ep. 1346)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/27/college-basketball-picks-for-december-28th-ncaa-basketball-banter-best-bets-ep-1346/",
+      "episode_date": "2026-12-28",
+      "hosts": [
+        "Noah",
+        "Troy"
+      ],
+      "processed_utc": "2026-12-28T12:04:58+00:00",
+      "games": [
+        {
+          "date": "2026-12-28",
+          "away": "Gardner Webb",
+          "home": "Kentucky",
+          "pick": "Kentucky",
+          "category": "2/2 agree",
+          "hosts": [
+            "Troy",
+            "Noah"
+          ],
+          "line": "-30.5",
+          "quote": "[0:06:46] Troy: 'I'm going to lock up the cats' / [0:07:33] 'Double lock on the cats'"
+        },
+        {
+          "date": "2026-12-28",
+          "away": "Stetson",
+          "home": "Central Arkansas",
+          "pick": "Central Arkansas",
+          "category": "2/2 agree",
+          "hosts": [
+            "Noah",
+            "Troy"
+          ],
+          "line": "-13.5",
+          "quote": "[0:21:02] Noah: 'Give me UCA. I'll lock it up' / [0:21:06] Troy: 'locking up the Bears with you... double lock'"
+        },
+        {
+          "date": "2026-12-28",
+          "away": "Louisiana Monroe",
+          "home": "Oklahoma",
+          "pick": "Louisiana Monroe",
+          "category": "2/2 agree",
+          "hosts": [
+            "Noah",
+            "Troy"
+          ],
+          "line": "+27.5",
+          "quote": "[0:26:00] Noah: 'I'll lock up the Warhawks' / [0:26:30] 'We will double lock the Warhawks'"
+        },
+        {
+          "date": "2026-12-28",
+          "away": "West Florida",
+          "home": "Tarleton St.",
+          "pick": "Tarleton St.",
+          "category": "2/2 agree",
+          "hosts": [
+            "Noah",
+            "Troy"
+          ],
+          "line": "-7.5",
+          "quote": "[0:28:25] Noah: 'I will take the Texans and I will lock this one up' / [0:28:33] Troy: 'This is a major lock'"
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Charleston Southern at Old Dominion",
+          "host": "Troy",
+          "team": "Old Dominion",
+          "lock": true,
+          "quote": "[0:04:13] lay the points with ODU; [0:05:14] 'lock battle'"
+        },
+        {
+          "game": "Charleston Southern at Old Dominion",
+          "host": "Noah",
+          "team": "Charleston Southern",
+          "lock": true,
+          "quote": "[0:05:11] 'I'll lock up the 13 and a half'"
+        },
+        {
+          "game": "Gardner Webb at Kentucky",
+          "host": "Troy",
+          "team": "Kentucky",
+          "lock": true,
+          "quote": "[0:06:46] 'I'm going to lock up the cats'"
+        },
+        {
+          "game": "Gardner Webb at Kentucky",
+          "host": "Noah",
+          "team": "Kentucky",
+          "lock": true,
+          "quote": "[0:07:29] 'let's lock up Kentucky'"
+        },
+        {
+          "game": "Jackson St. at Mississippi",
+          "host": "Troy",
+          "team": "Jackson St.",
+          "lock": false,
+          "quote": "[0:08:46] 'I'll take the points, but this is no bet'"
+        },
+        {
+          "game": "Jackson St. at Mississippi",
+          "host": "Noah",
+          "team": "Mississippi",
+          "lock": false,
+          "quote": "[0:09:14] 'I'll lay it' (stayed off)"
+        },
+        {
+          "game": "Mississippi Valley St. at Texas Tech",
+          "host": "Troy",
+          "team": "Texas Tech",
+          "lock": false,
+          "quote": "[0:15:34] 'Red Raiders from me' (no confidence)"
+        },
+        {
+          "game": "Mississippi Valley St. at Texas Tech",
+          "host": "Noah",
+          "team": "Mississippi Valley St.",
+          "lock": false,
+          "quote": "[0:16:04] '37 and a half with a no bet'"
+        },
+        {
+          "game": "Campbell at Mississippi St.",
+          "host": "Troy",
+          "team": "Mississippi St.",
+          "lock": true,
+          "quote": "[0:17:27] 'lay it with Mississippi State'; [0:18:31] 'locked battle'"
+        },
+        {
+          "game": "Campbell at Mississippi St.",
+          "host": "Noah",
+          "team": "Campbell",
+          "lock": true,
+          "quote": "[0:19:31] 'I will lock up the camels'"
+        },
+        {
+          "game": "Stetson at Central Arkansas",
+          "host": "Troy",
+          "team": "Central Arkansas",
+          "lock": true,
+          "quote": "[0:21:06] 'locking up the Bears with you'"
+        },
+        {
+          "game": "Stetson at Central Arkansas",
+          "host": "Noah",
+          "team": "Central Arkansas",
+          "lock": true,
+          "quote": "[0:21:02] 'Give me UCA. I'll lock it up'"
+        },
+        {
+          "game": "Washington St. at LSU",
+          "host": "Troy",
+          "team": "Washington St.",
+          "lock": false,
+          "quote": "[0:22:56] 'I'll take the points here'"
+        },
+        {
+          "game": "Washington St. at LSU",
+          "host": "Noah",
+          "team": "LSU",
+          "lock": false,
+          "quote": "[0:23:48] 'I will take LSU here' (doesn't feel great)"
+        },
+        {
+          "game": "Louisiana Monroe at Oklahoma",
+          "host": "Noah",
+          "team": "Louisiana Monroe",
+          "lock": true,
+          "quote": "[0:26:00] 'I'll lock up the Warhawks'"
+        },
+        {
+          "game": "Louisiana Monroe at Oklahoma",
+          "host": "Troy",
+          "team": "Louisiana Monroe",
+          "lock": true,
+          "quote": "[0:26:30] 'We will double lock the Warhawks'"
+        },
+        {
+          "game": "West Florida at Tarleton St.",
+          "host": "Noah",
+          "team": "Tarleton St.",
+          "lock": true,
+          "quote": "[0:28:25] 'I will lock this one up too'"
+        },
+        {
+          "game": "West Florida at Tarleton St.",
+          "host": "Troy",
+          "team": "Tarleton St.",
+          "lock": true,
+          "quote": "[0:28:33] 'This is a major lock'"
+        },
+        {
+          "game": "Incarnate Word at Arizona",
+          "host": "Troy",
+          "team": "Arizona",
+          "lock": true,
+          "quote": "[0:29:55] 'I'm going to lay the points and lock it up'"
+        },
+        {
+          "game": "Incarnate Word at Arizona",
+          "host": "Noah",
+          "team": "Arizona",
+          "lock": false,
+          "quote": "[0:30:16] 'I'm going to lay it, but I'm not convinced' (no clear lock / no double-lock call)"
+        },
+        {
+          "game": "Cornell at Washington",
+          "host": "Noah",
+          "team": "Washington",
+          "lock": false,
+          "quote": "[0:33:27] 'No bet from me'"
+        },
+        {
+          "game": "Cornell at Washington",
+          "host": "Troy",
+          "team": "Cornell",
+          "lock": false,
+          "quote": "[0:33:47] 'the lean is all I feel'"
+        }
+      ],
+      "unmatched": []
     }
   }
 }
