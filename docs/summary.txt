@@ -1,5 +1,5 @@
 🏀 CBB SCREENER · Mon Dec 28
-6 plays · 2 with podcast lock · 2 conf home dogs · 0 non-conf home dogs
+7 plays · 2 with podcast lock · 2 conf home dogs · 0 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
@@ -7,45 +7,51 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 ────────────────────────
 ★ 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 𝐌𝐨𝐧𝐫𝐨𝐞 +27.5
    at Oklahoma · Mon 8:00 PM
-   Best +27.5 (-106) LowVig.ag
+   Best +27.5 (-110) BetUS
    Torvik +21.7 (edge 5.8)
    KenPom +21.0 (edge 6.5)
    🎙 Podcast AGREES: 2/2 agree Louisiana Monroe
 
-★ 𝐓𝐚𝐫𝐥𝐞𝐭𝐨𝐧 𝐒𝐭. -7.5
+𝐓𝐚𝐫𝐥𝐞𝐭𝐨𝐧 𝐒𝐭. -8.5
    vs West Florida (home) · Mon 8:00 PM
-   Best -7.5 (+104) BetRivers
-   Torvik -12.6 (edge 5.1)
-   KenPom -11.0 (edge 3.5)
+   Best -8.5 (-110) FanDuel
+   Torvik -12.6 (edge 4.1)
+   KenPom -11.0 (edge 2.5)
    🎙 Podcast AGREES: 2/2 agree Tarleton St.
 
 ────────────────────────
-📊 OTHER PLAYS (4)
+📊 OTHER PLAYS (5)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐌𝐢𝐬𝐬𝐢𝐬𝐬𝐢𝐩𝐩𝐢 𝐕𝐚𝐥𝐥𝐞𝐲 𝐒𝐭. +38.5
+★ 𝐌𝐢𝐬𝐬𝐢𝐬𝐬𝐢𝐩𝐩𝐢 𝐕𝐚𝐥𝐥𝐞𝐲 𝐒𝐭. +37.5
    at Texas Tech · Mon 7:30 PM
-   Best +38.5 (-111) LowVig.ag
-   Torvik +31.5 (edge 7.0)
-   KenPom +31.0 (edge 7.5)
+   Best +38.5 (-118) BetRivers
+   Torvik +31.5 (edge 6.0)
+   KenPom +31.0 (edge 6.5)
 
-𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +34.5
+𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +34
    at Mississippi · Mon 7:00 PM
-   Best +34.5 (-106) LowVig.ag
-   Torvik +30.1 (edge 4.4)
-   KenPom +32.0 (edge 2.5)
+   Best +34.5 (-118) BetRivers
+   Torvik +30.1 (edge 3.9)
+   KenPom +32.0 (edge 2.0)
 
-𝐂𝐚𝐦𝐩𝐛𝐞𝐥𝐥 +18
+𝐂𝐚𝐦𝐩𝐛𝐞𝐥𝐥 +18.5
    at Mississippi St. · Mon 7:30 PM
-   Best +18.5 (-109) DraftKings
-   Torvik +16.4 (edge 1.6)
-   KenPom +15.0 (edge 3.0)
+   Best +19.5 (-114) BetRivers
+   Torvik +16.4 (edge 2.1)
+   KenPom +15.0 (edge 3.5)
 
 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 𝐒𝐭. +1.5
    vs Syracuse (home) · Tue 6:00 PM
-   Best +1.5 (-110) MyBookie.ag
+   Best +1.5 (-112) DraftKings
    Torvik -0.9 (edge 2.4)
    KenPom -0.1 (edge 1.6)
+
+𝐒𝐚𝐧 𝐃𝐢𝐞𝐠𝐨 𝐒𝐭. +9.5
+   at UCLA · Tue 10:00 PM
+   Best +9.5 (-112) DraftKings
+   Torvik +6.9 (edge 2.6)
+   KenPom +7.5 (edge 2.0)
 
 ────────────────────────
 🎙 PODCAST LOCKS (4)
@@ -53,13 +59,13 @@ Both models 1.5+ off · ★ = both 3+
 2/2 agree: Kentucky -30.5
    Mon 7:00 PM · models: Torvik -0.2, KenPom -2.5
 
-2/2 agree: Central Arkansas -14
-   Mon 7:30 PM · models: Torvik -2.6, KenPom -0.0
+2/2 agree: Central Arkansas -13.5
+   Mon 7:30 PM · models: Torvik -2.1, KenPom +0.5
 
 2/2 agree: Louisiana Monroe +27.5
    Mon 8:00 PM · ✅ models agree
 
-2/2 agree: Tarleton St. -7.5
+2/2 agree: Tarleton St. -8.5
    Mon 8:00 PM · ✅ models agree
 
 ────────────────────────
@@ -67,11 +73,11 @@ Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 Virginia at Clemson (ACC)
    Tue 12:00 PM · Clemson +10.5
-   ML: Virginia -732 / Clemson +485
+   ML: Virginia -650 / Clemson +485
 
 Syracuse at Florida St. (ACC)
    Tue 6:00 PM · Florida St. +1.5
-   ML: Syracuse -119 / Florida St. -102
+   ML: Syracuse -120 / Florida St. -101
 
 ────────────────────────
 🏠 NON-CONF HOME UNDERDOG (0)
