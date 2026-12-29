@@ -1,178 +1,204 @@
 🏀 CBB SCREENER · Mon Dec 28
-17 plays · 2 with podcast lock · 9 conf home dogs · 1 non-conf home dogs
+24 plays · 0 with podcast lock · 9 conf home dogs · 2 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-🔥 TOP PLAYS — models + podcast lock
-────────────────────────
-★ 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 𝐌𝐨𝐧𝐫𝐨𝐞 +27.5
-   at Oklahoma · Mon 8:00 PM
-   Best +27.5 (-109) LowVig.ag
-   Torvik +21.7 (edge 5.8)
-   KenPom +21.0 (edge 6.5)
-   🎙 Podcast AGREES: 2/2 agree Louisiana Monroe
-
-𝐓𝐚𝐫𝐥𝐞𝐭𝐨𝐧 𝐒𝐭. -8.5
-   vs West Florida (home) · Mon 8:00 PM
-   Best -8 (-115) Bovada
-   Torvik -12.6 (edge 4.1)
-   KenPom -11.0 (edge 2.5)
-   🎙 Podcast AGREES: 2/2 agree Tarleton St.
-
-────────────────────────
-📊 OTHER PLAYS (15)
+📊 PLAYS (24)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-★ 𝐌𝐢𝐬𝐬𝐢𝐬𝐬𝐢𝐩𝐩𝐢 𝐕𝐚𝐥𝐥𝐞𝐲 𝐒𝐭. +38
-   at Texas Tech · Mon 7:30 PM
-   Best +38.5 (-118) BetRivers
-   Torvik +31.5 (edge 6.5)
-   KenPom +31.0 (edge 7.0)
+★ 𝐓𝐞𝐱𝐚𝐬 𝐀&𝐌 𝐂𝐨𝐫𝐩𝐮𝐬 𝐂𝐡𝐫𝐢𝐬 +35.5
+   at Houston · Tue 2:00 PM
+   Best +35.5 (-108) BetRivers
+   Torvik +27.8 (edge 7.7)
+   KenPom +27.7 (edge 7.8)
 
-★ 𝐒𝐚𝐦𝐟𝐨𝐫𝐝 +27
-   at Alabama · Tue 10:00 PM
-   Best +27.5 (-114) DraftKings
-   Torvik +22.8 (edge 4.2)
-   KenPom +23.5 (edge 3.5)
+★ 𝐁𝐞𝐭𝐡𝐮𝐧𝐞 𝐂𝐨𝐨𝐤𝐦𝐚𝐧 +24.5
+   at Cincinnati · Tue 5:00 PM
+   Best +25.5 (-120) BetRivers
+   Torvik +19.4 (edge 5.1)
+   KenPom +17.2 (edge 7.3)
 
-𝐎𝐥𝐝 𝐃𝐨𝐦𝐢𝐧𝐢𝐨𝐧 -11.5
-   vs Charleston Southern (home) · Mon 5:00 PM
-   Best -10.5 (-106) LowVig.ag
-   Torvik -14.4 (edge 2.9)
-   KenPom -13.0 (edge 1.5)
+★ 𝐋𝐈𝐔 +42
+   at Florida · Tue 6:00 PM
+   Best +42.5 (-113) DraftKings
+   Torvik +35.3 (edge 6.7)
+   KenPom +30.6 (edge 11.4)
 
-𝐉𝐚𝐜𝐤𝐬𝐨𝐧 𝐒𝐭. +33.5
-   at Mississippi · Mon 7:00 PM
-   Best +33.5 (-110) BetMGM
-   Torvik +30.1 (edge 3.4)
-   KenPom +32.0 (edge 1.5)
+★ 𝐌𝐢𝐬𝐬𝐢𝐬𝐬𝐢𝐩𝐩𝐢 𝐕𝐚𝐥𝐥𝐞𝐲 𝐒𝐭. +38.5
+   at Baylor · Tue 7:00 PM
+   Best +38.5 (-106) DraftKings
+   Torvik +32.1 (edge 6.4)
+   KenPom +29.4 (edge 9.1)
 
-𝐂𝐚𝐦𝐩𝐛𝐞𝐥𝐥 +18.5
-   at Mississippi St. · Mon 7:30 PM
-   Best +18.5 (-108) LowVig.ag
-   Torvik +16.4 (edge 2.1)
-   KenPom +15.0 (edge 3.5)
+★ 𝐒𝐞𝐚𝐭𝐭𝐥𝐞 +28.5
+   at Illinois · Tue 7:00 PM
+   Best +28.5 (-110) FanDuel
+   Torvik +24.9 (edge 3.6)
+   KenPom +22.5 (edge 6.0)
+
+★ 𝐔𝐓 𝐑𝐢𝐨 𝐆𝐫𝐚𝐧𝐝𝐞 𝐕𝐚𝐥𝐥𝐞𝐲 +23.5
+   at Arkansas · Tue 8:00 PM
+   Best +24 (-106) LowVig.ag
+   Torvik +20.1 (edge 3.4)
+   KenPom +20.3 (edge 3.2)
+
+★ 𝐂𝐡𝐢𝐜𝐚𝐠𝐨 𝐒𝐭. +16.5
+   at Northwestern · Tue 8:00 PM
+   Best +17 (-106) LowVig.ag
+   Torvik +13.3 (edge 3.2)
+   KenPom +12.9 (edge 3.6)
+
+★ 𝐄𝐚𝐬𝐭 𝐓𝐞𝐱𝐚𝐬 𝐀&𝐌 +37.5
+   at Texas · Tue 8:00 PM
+   Best +37.5 (-106) LowVig.ag
+   Torvik +34.0 (edge 3.5)
+   KenPom +31.6 (edge 5.9)
+
+★ 𝐍𝐞𝐰 𝐇𝐚𝐦𝐩𝐬𝐡𝐢𝐫𝐞 +36.5
+   at Iowa St. · Tue 8:00 PM
+   Best +37 (-106) LowVig.ag
+   Torvik +29.4 (edge 7.1)
+   KenPom +28.4 (edge 8.1)
+
+★ 𝐏𝐞𝐧𝐧 +24.5
+   at Michigan St. · Tue 8:00 PM
+   Best +25 (-106) LowVig.ag
+   Torvik +20.8 (edge 3.7)
+   KenPom +20.5 (edge 4.0)
+
+★ 𝐏𝐫𝐚𝐢𝐫𝐢𝐞 𝐕𝐢𝐞𝐰 𝐀&𝐌 +36.5
+   at Texas A&M · Tue 8:00 PM
+   Best +36.5 (-105) Bovada
+   Torvik +27.3 (edge 9.2)
+   KenPom +29.8 (edge 6.7)
+
+★ 𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 𝐈𝐥𝐥𝐢𝐧𝐨𝐢𝐬 +17.5
+   at Arizona St. · Tue 9:00 PM
+   Best +18 (-106) LowVig.ag
+   Torvik +14.1 (edge 3.4)
+   KenPom +13.1 (edge 4.4)
+
+𝐃𝐞𝐥𝐚𝐰𝐚𝐫𝐞 𝐒𝐭. +28.5
+   at Rutgers · Tue 6:00 PM
+   Best +28.5 (-106) LowVig.ag
+   Torvik +25.6 (edge 2.9)
+   KenPom +25.6 (edge 2.9)
 
 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 𝐒𝐭. +1.5
    vs Syracuse (home) · Tue 6:00 PM
-   Best +1.5 (-118) DraftKings
+   Best +2.5 (-122) FanDuel
    Torvik -0.9 (edge 2.4)
-   KenPom -0.1 (edge 1.6)
+   KenPom -0.2 (edge 1.7)
 
-𝐒𝐞𝐚𝐭𝐭𝐥𝐞 +27.5
-   at Illinois · Tue 7:00 PM
-   Best +27.5 (-106) LowVig.ag
-   Torvik +24.9 (edge 2.6)
-   KenPom +22.5 (edge 5.0)
+𝐒𝐨𝐮𝐭𝐡 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 𝐒𝐭. +25.5
+   at South Carolina · Tue 6:00 PM
+   Best +25.5 (-114) DraftKings
+   Torvik +22.7 (edge 2.8)
+   KenPom +22.4 (edge 3.1)
 
-𝐃𝐞𝐧𝐯𝐞𝐫 +17
+𝐍𝐨𝐫𝐭𝐡 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 +25.5
+   at Georgia · Tue 7:00 PM
+   Best +25.5 (-105) FanDuel
+   Torvik +23.3 (edge 2.2)
+   KenPom +19.5 (edge 6.0)
+
+𝐀𝐥𝐜𝐨𝐫𝐧 𝐒𝐭. +49
+   at Vanderbilt · Tue 8:00 PM
+   Best +49.5 (-109) DraftKings
+   Torvik +46.5 (edge 2.7)
+   KenPom +43.7 (edge 5.5)
+
+𝐃𝐞𝐧𝐯𝐞𝐫 +16.5
    at Colorado · Tue 8:00 PM
-   Best +17 (-106) LowVig.ag
-   Torvik +13.8 (edge 2.9)
-   KenPom +14.4 (edge 2.4)
-
-𝐄𝐯𝐚𝐧𝐬𝐯𝐢𝐥𝐥𝐞 +7
-   vs Illinois St. (home) · Tue 8:00 PM
-   Best +7.5 (-120) FanDuel
-   Torvik +5.2 (edge 1.8)
-   KenPom +4.0 (edge 3.0)
-
-𝐍𝐞𝐛𝐫𝐚𝐬𝐤𝐚 𝐎𝐦𝐚𝐡𝐚 +18.5
-   at Kansas St. · Tue 8:00 PM
-   Best +18.5 (-110) DraftKings
-   Torvik +16.2 (edge 2.3)
-   KenPom +13.2 (edge 5.3)
-
-𝐏𝐞𝐧𝐧 +23.5
-   at Michigan St. · Tue 8:00 PM
-   Best +24 (-106) LowVig.ag
-   Torvik +20.8 (edge 2.7)
-   KenPom +20.5 (edge 3.0)
+   Best +16.5 (-106) LowVig.ag
+   Torvik +13.8 (edge 2.7)
+   KenPom +14.3 (edge 2.2)
 
 𝐎𝐫𝐚𝐥 𝐑𝐨𝐛𝐞𝐫𝐭𝐬 +23.5
    at TCU · Tue 8:00 PM
-   Best +26.5 (-167) BetRivers
+   Best +23.5 (-102) FanDuel
    Torvik +19.8 (edge 3.7)
-   KenPom +20.7 (edge 2.8)
+   KenPom +20.9 (edge 2.6)
 
-𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 𝐈𝐥𝐥𝐢𝐧𝐨𝐢𝐬 +16.5
-   at Arizona St. · Tue 9:00 PM
-   Best +16.5 (-106) LowVig.ag
-   Torvik +14.1 (edge 2.4)
-   KenPom +13.1 (edge 3.4)
-
-𝐏𝐚𝐜𝐢𝐟𝐢𝐜 +22
+𝐏𝐚𝐜𝐢𝐟𝐢𝐜 +22.5
    at Utah St. · Tue 9:00 PM
-   Best +22 (-106) LowVig.ag
-   Torvik +19.6 (edge 2.2)
-   KenPom +18.3 (edge 3.5)
+   Best +22.5 (-110) FanDuel
+   Torvik +19.6 (edge 2.9)
+   KenPom +18.3 (edge 4.2)
+
+𝐒𝐚𝐦𝐟𝐨𝐫𝐝 +25.5
+   at Alabama · Tue 10:00 PM
+   Best +27.5 (-143) BetRivers
+   Torvik +22.8 (edge 2.7)
+   KenPom +23.5 (edge 2.0)
+
+𝐋𝐨𝐲𝐨𝐥𝐚 𝐌𝐚𝐫𝐲𝐦𝐨𝐮𝐧𝐭 +2
+   vs Pepperdine (home) · Tue 10:00 PM
+   Best +2.5 (-112) DraftKings
+   Torvik -0.0 (edge 2.0)
+   KenPom +0.1 (edge 1.9)
+
+𝐒𝐨𝐮𝐭𝐡 𝐃𝐚𝐤𝐨𝐭𝐚 𝐒𝐭. +19.5
+   at Nevada · Tue 10:00 PM
+   Best +19.5 (-110) FanDuel
+   Torvik +17.9 (edge 1.6)
+   KenPom +14.2 (edge 5.3)
 
 𝐒𝐚𝐧 𝐃𝐢𝐞𝐠𝐨 𝐒𝐭. +9.5
    at UCLA · Tue 10:00 PM
-   Best +10 (-111) LowVig.ag
+   Best +9.5 (-106) LowVig.ag
    Torvik +6.9 (edge 2.6)
    KenPom +7.5 (edge 2.0)
-
-────────────────────────
-🎙 PODCAST LOCKS (4)
-────────────────────────
-2/2 agree: Kentucky -30.5
-   Mon 7:00 PM · models: Torvik -0.2, KenPom -2.5
-
-2/2 agree: Central Arkansas -14
-   Mon 7:30 PM · models: Torvik -2.6, KenPom -0.0
-
-2/2 agree: Louisiana Monroe +27.5
-   Mon 8:00 PM · ✅ models agree
-
-2/2 agree: Tarleton St. -8.5
-   Mon 8:00 PM · ✅ models agree
 
 ────────────────────────
 🏠 CONF GAMES, HOME UNDERDOG (9)
 ────────────────────────
 Virginia at Clemson (ACC)
-   Tue 12:00 PM · Clemson +9.5
-   ML: Virginia -625 / Clemson +452
+   Tue 12:00 PM · Clemson +10.5
+   ML: Virginia -550 / Clemson +415
 
 Syracuse at Florida St. (ACC)
    Tue 6:00 PM · Florida St. +1.5
-   ML: Syracuse -110 / Florida St. -108
+   ML: Syracuse -125 / Florida St. +105
 
 Drake at Indiana St. (Missouri Valley)
-   Tue 7:00 PM · Indiana St. +4.5
-   ML: Drake -210 / Indiana St. +172
+   Tue 7:00 PM · Indiana St. +4
+   ML: Drake -181 / Indiana St. +155
 
 Siena at Fairfield (MAAC)
    Tue 7:00 PM · Fairfield +3.5
-   ML: Siena -165 / Fairfield +136
+   ML: Siena -164 / Fairfield +141
 
 Marist at Mount St. Mary's (MAAC)
    Tue 7:00 PM · Mount St. Mary's +1.5
-   ML: Marist -115 / Mount St. Mary's -104
+   ML: Marist -118 / Mount St. Mary's -102
 
 Quinnipiac at Rider (MAAC)
-   Tue 7:00 PM · Rider +5
-   ML: Quinnipiac -210 / Rider +174
+   Tue 7:00 PM · Rider +5.5
+   ML: Quinnipiac -220 / Rider +184
 
 Illinois St. at Evansville (Missouri Valley)
-   Tue 8:00 PM · Evansville +7
-   ML: Illinois St. -295 / Evansville +240
+   Tue 8:00 PM · Evansville +6.5
+   ML: Illinois St. -300 / Evansville +246
 
 Valparaiso at Bradley (Missouri Valley)
-   Tue 9:00 PM · Bradley +4
-   ML: Valparaiso -176 / Bradley +146
+   Tue 9:00 PM · Bradley +5
+   ML: Valparaiso -210 / Bradley +178
 
 Pepperdine at Loyola Marymount (West Coast)
-   Tue 10:00 PM · Loyola Marymount +1
-   ML: Pepperdine -111 / Loyola Marymount -108
+   Tue 10:00 PM · Loyola Marymount +2
+   ML: Pepperdine -131 / Loyola Marymount +110
 
 ────────────────────────
-🏠 NON-CONF HOME UNDERDOG (1)
+🏠 NON-CONF HOME UNDERDOG (2)
 ────────────────────────
 Harvard at Bryant (Ivy League at America East)
-   Tue 2:00 PM · Bryant +2
-   ML: Harvard -136 / Bryant +111
+   Tue 2:00 PM · Bryant +1.5
+   ML: Harvard -125 / Bryant +105
+
+Columbia at Albany (Ivy League at America East)
+   Tue 6:30 PM · Albany +6.5
+   ML: Columbia -264 / Albany +215
 
 ────────────────────────
 📈 RESULTS
