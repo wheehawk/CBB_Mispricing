@@ -1,193 +1,8 @@
 {
- "generated_utc": "2026-12-29T11:26+00:00",
+ "generated_utc": "2026-12-29T16:00+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
-  {
-   "id": "0b8173b1fe345d3ee0f3a8527d357455",
-   "priority": [
-    2,
-    0
-   ],
-   "date": "2026-12-29",
-   "tip_et": "Tue Dec 29, 5:00 PM ET",
-   "away": "Bethune Cookman",
-   "home": "Cincinnati",
-   "neutral": false,
-   "venue": {
-    "name": "Fifth Third Arena (OH)",
-    "city": "Cincinnati, OH",
-    "neutral": false,
-    "tv": [
-     "ESPN+"
-    ],
-    "note": ""
-   },
-   "home_arena_kenpom": "Fifth Third Arena, Cincinnati, OH",
-   "pick": {
-    "team": "Bethune Cookman",
-    "team_bold": "\ud835\udc01\ud835\udc1e\ud835\udc2d\ud835\udc21\ud835\udc2e\ud835\udc27\ud835\udc1e \ud835\udc02\ud835\udc28\ud835\udc28\ud835\udc24\ud835\udc26\ud835\udc1a\ud835\udc27",
-    "side": "away",
-    "market_line": 24.5,
-    "best": [
-     24.5,
-     -114,
-     "DraftKings"
-    ]
-   },
-   "models": {
-    "torvik_line": 19.5,
-    "torvik_edge": 5.0,
-    "kenpom_line": 18.0,
-    "kenpom_edge": 6.5,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 149.5,
-    "kenpom_total": 146.0,
-    "market_total": null,
-    "torvik_tempo": 70.4,
-    "kenpom_tempo": 69.0,
-    "kenpom_home_win_prob": 95.0
-   },
-   "flagged": true,
-   "star": true,
-   "podcast": {
-    "category": "2/2 agree",
-    "side": "away",
-    "team": "Bethune Cookman",
-    "hosts": [
-     "Colby",
-     "Mac"
-    ],
-    "line": "+24.5",
-    "label": "2/2 agree: Bethune Cookman"
-   },
-   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
-   "teams": {
-    "away": {
-     "name": "Bethune Cookman",
-     "kenpom_url": "https://kenpom.com/team.php?team=Bethune+Cookman",
-     "record": "2-11",
-     "coach": "Reggie Theus",
-     "conf": "SWAC",
-     "arena": "Moore Gym, Daytona Beach, FL",
-     "ratings": {
-      "AdjEM": -0.0293,
-      "RankAdjEM": 154,
-      "AdjOE": 106.74,
-      "RankAdjOE": 195,
-      "AdjDE": 106.769,
-      "RankAdjDE": 140,
-      "AdjTempo": 69.0089,
-      "RankAdjTempo": 137,
-      "SOS": 17.1995,
-      "RankSOS": 4,
-      "Luck": -0.0234
-     },
-     "four_factors": {
-      "eFG_Pct": 47.5446,
-      "RankeFG_Pct": 279,
-      "TO_Pct": 20.8212,
-      "RankTO_Pct": 319,
-      "OR_Pct": 27.9703,
-      "RankOR_Pct": 288,
-      "FT_Rate": 34.2262,
-      "RankFT_Rate": 207,
-      "DeFG_Pct": 53.2258,
-      "RankDeFG_Pct": 258,
-      "DTO_Pct": 17.9658,
-      "RankDTO_Pct": 157,
-      "DOR_Pct": 36.215,
-      "RankDOR_Pct": 312,
-      "DFT_Rate": 38.0084,
-      "RankDFT_Rate": 243
-     },
-     "shooting": {
-      "FG3Pct": 31.2217,
-      "RankFG3Pct": 254,
-      "FG2Pct": 47.8936,
-      "FTPct": 76.5217,
-      "F3GRate": 32.8869,
-      "RankF3GRate": 343,
-      "OppFG3Pct": 33.9161,
-      "RankOppFG3Pct": 218,
-      "BlockPct": 11.4754,
-      "StlRate": 0.1107,
-      "ARate": 46.3158
-     },
-     "size": {
-      "AvgHgt": 77.79,
-      "AvgHgtRank": 121,
-      "HgtEff": -0.25,
-      "Exp": 2.0291,
-      "ExpRank": 64,
-      "Bench": 39.05,
-      "Continuity": 0.1104
-     }
-    },
-    "home": {
-     "name": "Cincinnati",
-     "kenpom_url": "https://kenpom.com/team.php?team=Cincinnati",
-     "record": "12-1",
-     "coach": "Jerrod Calhoun",
-     "conf": "B12",
-     "arena": "Fifth Third Arena, Cincinnati, OH",
-     "ratings": {
-      "AdjEM": 20.569,
-      "RankAdjEM": 34,
-      "AdjOE": 117.088,
-      "RankAdjOE": 55,
-      "AdjDE": 96.5189,
-      "RankAdjDE": 26,
-      "AdjTempo": 68.8472,
-      "RankAdjTempo": 142,
-      "SOS": -2.6053,
-      "RankSOS": 239,
-      "Luck": -0.0289
-     },
-     "four_factors": {
-      "eFG_Pct": 55.9896,
-      "RankeFG_Pct": 43,
-      "TO_Pct": 17.1748,
-      "RankTO_Pct": 145,
-      "OR_Pct": 35.2217,
-      "RankOR_Pct": 88,
-      "FT_Rate": 30.3385,
-      "RankFT_Rate": 289,
-      "DeFG_Pct": 45.1591,
-      "RankDeFG_Pct": 23,
-      "DTO_Pct": 23.1243,
-      "RankDTO_Pct": 19,
-      "DOR_Pct": 31.7125,
-      "RankDOR_Pct": 190,
-      "DFT_Rate": 33.195,
-      "RankDFT_Rate": 137
-     },
-     "shooting": {
-      "FG3Pct": 35.0318,
-      "RankFG3Pct": 111,
-      "FG2Pct": 58.37,
-      "FTPct": 74.2489,
-      "F3GRate": 40.8854,
-      "RankF3GRate": 180,
-      "OppFG3Pct": 30.3681,
-      "RankOppFG3Pct": 73,
-      "BlockPct": 14.1058,
-      "StlRate": 0.1268,
-      "ARate": 59.4667
-     },
-     "size": {
-      "AvgHgt": 78.23,
-      "AvgHgtRank": 58,
-      "HgtEff": 1.05,
-      "Exp": 2.5754,
-      "ExpRank": 10,
-      "Bench": 44.43,
-      "Continuity": 0
-     }
-    }
-   },
-   "players": null
-  },
   {
    "id": "c4b75d40451085981ea3c9761d263944",
    "priority": [
@@ -213,7 +28,7 @@
     "team": "Penn",
     "team_bold": "\ud835\udc0f\ud835\udc1e\ud835\udc27\ud835\udc27",
     "side": "away",
-    "market_line": 24.5,
+    "market_line": 24.8,
     "best": [
      25.0,
      -106,
@@ -222,9 +37,9 @@
    },
    "models": {
     "torvik_line": 20.8,
-    "torvik_edge": 3.7,
+    "torvik_edge": 3.9,
     "kenpom_line": 20.0,
-    "kenpom_edge": 4.5,
+    "kenpom_edge": 4.8,
     "kenpom_source": "FanMatch",
     "torvik_total": 152.8,
     "kenpom_total": 154.0,
@@ -368,6 +183,191 @@
       "ExpRank": 149,
       "Bench": 38.9,
       "Continuity": 0.5515
+     }
+    }
+   },
+   "players": null
+  },
+  {
+   "id": "b6d7ce44215aa8fdd9415f3187699695",
+   "priority": [
+    2,
+    0
+   ],
+   "date": "2026-12-29",
+   "tip_et": "Tue Dec 29, 9:00 PM ET",
+   "away": "Southern Illinois",
+   "home": "Arizona St.",
+   "neutral": false,
+   "venue": {
+    "name": "Desert Financial Arena",
+    "city": "Tempe, AZ",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Desert Financial Arena, Tempe, AZ",
+   "pick": {
+    "team": "Southern Illinois",
+    "team_bold": "\ud835\udc12\ud835\udc28\ud835\udc2e\ud835\udc2d\ud835\udc21\ud835\udc1e\ud835\udc2b\ud835\udc27 \ud835\udc08\ud835\udc25\ud835\udc25\ud835\udc22\ud835\udc27\ud835\udc28\ud835\udc22\ud835\udc2c",
+    "side": "away",
+    "market_line": 17.5,
+    "best": [
+     18.5,
+     -115,
+     "BetRivers"
+    ]
+   },
+   "models": {
+    "torvik_line": 14.1,
+    "torvik_edge": 3.4,
+    "kenpom_line": 13.0,
+    "kenpom_edge": 4.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 146.5,
+    "kenpom_total": 149.0,
+    "market_total": null,
+    "torvik_tempo": 66.7,
+    "kenpom_tempo": 67.0,
+    "kenpom_home_win_prob": 88.0
+   },
+   "flagged": true,
+   "star": true,
+   "podcast": {
+    "category": "2/2 agree",
+    "side": "away",
+    "team": "Southern Illinois",
+    "hosts": [
+     "Colby",
+     "Mac"
+    ],
+    "line": "+17.5",
+    "label": "2/2 agree: Southern Illinois"
+   },
+   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
+   "teams": {
+    "away": {
+     "name": "Southern Illinois",
+     "kenpom_url": "https://kenpom.com/team.php?team=Southern+Illinois",
+     "record": "7-6",
+     "coach": "Scott Nagy",
+     "conf": "MVC",
+     "arena": "Banterra Center, Carbondale, IL",
+     "ratings": {
+      "AdjEM": -0.0953,
+      "RankAdjEM": 155,
+      "AdjOE": 110.416,
+      "RankAdjOE": 132,
+      "AdjDE": 110.511,
+      "RankAdjDE": 221,
+      "AdjTempo": 69.8198,
+      "RankAdjTempo": 101,
+      "SOS": -4.3164,
+      "RankSOS": 288,
+      "Luck": -0.1204
+     },
+     "four_factors": {
+      "eFG_Pct": 52.7197,
+      "RankeFG_Pct": 126,
+      "TO_Pct": 16.8754,
+      "RankTO_Pct": 126,
+      "OR_Pct": 36.0382,
+      "RankOR_Pct": 67,
+      "FT_Rate": 38.9121,
+      "RankFT_Rate": 103,
+      "DeFG_Pct": 50.2725,
+      "RankDeFG_Pct": 158,
+      "DTO_Pct": 15.9179,
+      "RankDTO_Pct": 267,
+      "DOR_Pct": 34.7253,
+      "RankDOR_Pct": 276,
+      "DFT_Rate": 35.1499,
+      "RankDFT_Rate": 177
+     },
+     "shooting": {
+      "FG3Pct": 36.1111,
+      "RankFG3Pct": 70,
+      "FG2Pct": 51.7483,
+      "FTPct": 73.4767,
+      "F3GRate": 40.1674,
+      "RankF3GRate": 205,
+      "OppFG3Pct": 34.5763,
+      "RankOppFG3Pct": 244,
+      "BlockPct": 12.9841,
+      "StlRate": 0.073,
+      "ARate": 53.3742
+     },
+     "size": {
+      "AvgHgt": 77.9,
+      "AvgHgtRank": 109,
+      "HgtEff": 0.75,
+      "Exp": 1.3427,
+      "ExpRank": 185,
+      "Bench": 27.35,
+      "Continuity": 0.3294
+     }
+    },
+    "home": {
+     "name": "Arizona St.",
+     "kenpom_url": "https://kenpom.com/team.php?team=Arizona+St.",
+     "record": "10-3",
+     "coach": "Randy Bennett",
+     "conf": "B12",
+     "arena": "Desert Financial Arena, Tempe, AZ",
+     "ratings": {
+      "AdjEM": 14.6284,
+      "RankAdjEM": 67,
+      "AdjOE": 115.066,
+      "RankAdjOE": 76,
+      "AdjDE": 100.438,
+      "RankAdjDE": 61,
+      "AdjTempo": 65.8317,
+      "RankAdjTempo": 307,
+      "SOS": -3.1416,
+      "RankSOS": 253,
+      "Luck": -0.0826
+     },
+     "four_factors": {
+      "eFG_Pct": 51.6129,
+      "RankeFG_Pct": 180,
+      "TO_Pct": 14.3573,
+      "RankTO_Pct": 21,
+      "OR_Pct": 38.75,
+      "RankOR_Pct": 28,
+      "FT_Rate": 32.6303,
+      "RankFT_Rate": 234,
+      "DeFG_Pct": 45.9974,
+      "RankDeFG_Pct": 41,
+      "DTO_Pct": 14.7019,
+      "RankDTO_Pct": 329,
+      "DOR_Pct": 25.8197,
+      "RankDOR_Pct": 21,
+      "DFT_Rate": 29.6588,
+      "RankDFT_Rate": 70
+     },
+     "shooting": {
+      "FG3Pct": 31.1475,
+      "RankFG3Pct": 259,
+      "FG2Pct": 55.6818,
+      "FTPct": 73.384,
+      "F3GRate": 45.4094,
+      "RankF3GRate": 84,
+      "OppFG3Pct": 33.9695,
+      "RankOppFG3Pct": 221,
+      "BlockPct": 10.4,
+      "StlRate": 0.077,
+      "ARate": 59.3315
+     },
+     "size": {
+      "AvgHgt": 78.78,
+      "AvgHgtRank": 24,
+      "HgtEff": 1.74,
+      "Exp": 2.0101,
+      "ExpRank": 69,
+      "Bench": 24.18,
+      "Continuity": 0.0479
      }
     }
    },
@@ -559,6 +559,191 @@
    "players": null
   },
   {
+   "id": "0b8173b1fe345d3ee0f3a8527d357455",
+   "priority": [
+    2,
+    1
+   ],
+   "date": "2026-12-29",
+   "tip_et": "Tue Dec 29, 5:00 PM ET",
+   "away": "Bethune Cookman",
+   "home": "Cincinnati",
+   "neutral": false,
+   "venue": {
+    "name": "Fifth Third Arena (OH)",
+    "city": "Cincinnati, OH",
+    "neutral": false,
+    "tv": [
+     "ESPN+"
+    ],
+    "note": ""
+   },
+   "home_arena_kenpom": "Fifth Third Arena, Cincinnati, OH",
+   "pick": {
+    "team": "Bethune Cookman",
+    "team_bold": "\ud835\udc01\ud835\udc1e\ud835\udc2d\ud835\udc21\ud835\udc2e\ud835\udc27\ud835\udc1e \ud835\udc02\ud835\udc28\ud835\udc28\ud835\udc24\ud835\udc26\ud835\udc1a\ud835\udc27",
+    "side": "away",
+    "market_line": 22.5,
+    "best": [
+     23.5,
+     -117,
+     "BetRivers"
+    ]
+   },
+   "models": {
+    "torvik_line": 19.5,
+    "torvik_edge": 3.0,
+    "kenpom_line": 18.0,
+    "kenpom_edge": 4.5,
+    "kenpom_source": "FanMatch",
+    "torvik_total": 149.5,
+    "kenpom_total": 146.0,
+    "market_total": null,
+    "torvik_tempo": 70.4,
+    "kenpom_tempo": 69.0,
+    "kenpom_home_win_prob": 95.0
+   },
+   "flagged": true,
+   "star": false,
+   "podcast": {
+    "category": "2/2 agree",
+    "side": "away",
+    "team": "Bethune Cookman",
+    "hosts": [
+     "Colby",
+     "Mac"
+    ],
+    "line": "+24.5",
+    "label": "2/2 agree: Bethune Cookman"
+   },
+   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
+   "teams": {
+    "away": {
+     "name": "Bethune Cookman",
+     "kenpom_url": "https://kenpom.com/team.php?team=Bethune+Cookman",
+     "record": "2-11",
+     "coach": "Reggie Theus",
+     "conf": "SWAC",
+     "arena": "Moore Gym, Daytona Beach, FL",
+     "ratings": {
+      "AdjEM": -0.0293,
+      "RankAdjEM": 154,
+      "AdjOE": 106.74,
+      "RankAdjOE": 195,
+      "AdjDE": 106.769,
+      "RankAdjDE": 140,
+      "AdjTempo": 69.0089,
+      "RankAdjTempo": 137,
+      "SOS": 17.1995,
+      "RankSOS": 4,
+      "Luck": -0.0234
+     },
+     "four_factors": {
+      "eFG_Pct": 47.5446,
+      "RankeFG_Pct": 279,
+      "TO_Pct": 20.8212,
+      "RankTO_Pct": 319,
+      "OR_Pct": 27.9703,
+      "RankOR_Pct": 288,
+      "FT_Rate": 34.2262,
+      "RankFT_Rate": 207,
+      "DeFG_Pct": 53.2258,
+      "RankDeFG_Pct": 258,
+      "DTO_Pct": 17.9658,
+      "RankDTO_Pct": 157,
+      "DOR_Pct": 36.215,
+      "RankDOR_Pct": 312,
+      "DFT_Rate": 38.0084,
+      "RankDFT_Rate": 243
+     },
+     "shooting": {
+      "FG3Pct": 31.2217,
+      "RankFG3Pct": 254,
+      "FG2Pct": 47.8936,
+      "FTPct": 76.5217,
+      "F3GRate": 32.8869,
+      "RankF3GRate": 343,
+      "OppFG3Pct": 33.9161,
+      "RankOppFG3Pct": 218,
+      "BlockPct": 11.4754,
+      "StlRate": 0.1107,
+      "ARate": 46.3158
+     },
+     "size": {
+      "AvgHgt": 77.79,
+      "AvgHgtRank": 121,
+      "HgtEff": -0.25,
+      "Exp": 2.0291,
+      "ExpRank": 64,
+      "Bench": 39.05,
+      "Continuity": 0.1104
+     }
+    },
+    "home": {
+     "name": "Cincinnati",
+     "kenpom_url": "https://kenpom.com/team.php?team=Cincinnati",
+     "record": "12-1",
+     "coach": "Jerrod Calhoun",
+     "conf": "B12",
+     "arena": "Fifth Third Arena, Cincinnati, OH",
+     "ratings": {
+      "AdjEM": 20.569,
+      "RankAdjEM": 34,
+      "AdjOE": 117.088,
+      "RankAdjOE": 55,
+      "AdjDE": 96.5189,
+      "RankAdjDE": 26,
+      "AdjTempo": 68.8472,
+      "RankAdjTempo": 142,
+      "SOS": -2.6053,
+      "RankSOS": 239,
+      "Luck": -0.0289
+     },
+     "four_factors": {
+      "eFG_Pct": 55.9896,
+      "RankeFG_Pct": 43,
+      "TO_Pct": 17.1748,
+      "RankTO_Pct": 145,
+      "OR_Pct": 35.2217,
+      "RankOR_Pct": 88,
+      "FT_Rate": 30.3385,
+      "RankFT_Rate": 289,
+      "DeFG_Pct": 45.1591,
+      "RankDeFG_Pct": 23,
+      "DTO_Pct": 23.1243,
+      "RankDTO_Pct": 19,
+      "DOR_Pct": 31.7125,
+      "RankDOR_Pct": 190,
+      "DFT_Rate": 33.195,
+      "RankDFT_Rate": 137
+     },
+     "shooting": {
+      "FG3Pct": 35.0318,
+      "RankFG3Pct": 111,
+      "FG2Pct": 58.37,
+      "FTPct": 74.2489,
+      "F3GRate": 40.8854,
+      "RankF3GRate": 180,
+      "OppFG3Pct": 30.3681,
+      "RankOppFG3Pct": 73,
+      "BlockPct": 14.1058,
+      "StlRate": 0.1268,
+      "ARate": 59.4667
+     },
+     "size": {
+      "AvgHgt": 78.23,
+      "AvgHgtRank": 58,
+      "HgtEff": 1.05,
+      "Exp": 2.5754,
+      "ExpRank": 10,
+      "Bench": 44.43,
+      "Continuity": 0
+     }
+    }
+   },
+   "players": null
+  },
+  {
    "id": "789fc672a7e1bc02e67870a13c325d88",
    "priority": [
     2,
@@ -586,8 +771,8 @@
     "market_line": 9.5,
     "best": [
      9.5,
-     -102,
-     "FanDuel"
+     -106,
+     "LowVig.ag"
     ]
    },
    "models": {
@@ -770,9 +955,9 @@
     "side": "away",
     "market_line": 25.5,
     "best": [
-     25.5,
-     -114,
-     "DraftKings"
+     26.0,
+     -104,
+     "LowVig.ag"
     ]
    },
    "models": {
@@ -929,185 +1114,185 @@
    "players": null
   },
   {
-   "id": "b6d7ce44215aa8fdd9415f3187699695",
+   "id": "681cf916ab7113a00794853dc5ecf510",
    "priority": [
     2,
     1
    ],
    "date": "2026-12-29",
    "tip_et": "Tue Dec 29, 9:00 PM ET",
-   "away": "Southern Illinois",
-   "home": "Arizona St.",
+   "away": "Valparaiso",
+   "home": "Bradley",
    "neutral": false,
    "venue": {
-    "name": "Desert Financial Arena",
-    "city": "Tempe, AZ",
+    "name": "Carver Arena",
+    "city": "Peoria, IL",
     "neutral": false,
     "tv": [
      "ESPN+"
     ],
     "note": ""
    },
-   "home_arena_kenpom": "Desert Financial Arena, Tempe, AZ",
+   "home_arena_kenpom": "Carver Arena, Peoria, IL",
    "pick": {
-    "team": "Southern Illinois",
-    "team_bold": "\ud835\udc12\ud835\udc28\ud835\udc2e\ud835\udc2d\ud835\udc21\ud835\udc1e\ud835\udc2b\ud835\udc27 \ud835\udc08\ud835\udc25\ud835\udc25\ud835\udc22\ud835\udc27\ud835\udc28\ud835\udc22\ud835\udc2c",
-    "side": "away",
-    "market_line": 17.0,
+    "team": "Bradley",
+    "team_bold": "\ud835\udc01\ud835\udc2b\ud835\udc1a\ud835\udc1d\ud835\udc25\ud835\udc1e\ud835\udc32",
+    "side": "home",
+    "market_line": 6.0,
     "best": [
-     17.5,
-     -115,
-     "Bovada"
+     6.5,
+     -110,
+     "BetUS"
     ]
    },
    "models": {
-    "torvik_line": 14.1,
-    "torvik_edge": 2.9,
-    "kenpom_line": 13.0,
-    "kenpom_edge": 4.0,
+    "torvik_line": 3.0,
+    "torvik_edge": 3.0,
+    "kenpom_line": 4.0,
+    "kenpom_edge": 2.0,
     "kenpom_source": "FanMatch",
-    "torvik_total": 146.5,
-    "kenpom_total": 149.0,
+    "torvik_total": 140.4,
+    "kenpom_total": 138.0,
     "market_total": null,
-    "torvik_tempo": 66.7,
+    "torvik_tempo": 67.7,
     "kenpom_tempo": 67.0,
-    "kenpom_home_win_prob": 88.0
+    "kenpom_home_win_prob": 35.0
    },
    "flagged": true,
    "star": false,
    "podcast": {
     "category": "2/2 agree",
-    "side": "away",
-    "team": "Southern Illinois",
+    "side": "home",
+    "team": "Bradley",
     "hosts": [
      "Colby",
      "Mac"
     ],
-    "line": "+17.5",
-    "label": "2/2 agree: Southern Illinois"
+    "line": "+5",
+    "label": "2/2 agree: Bradley"
    },
    "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
    "teams": {
     "away": {
-     "name": "Southern Illinois",
-     "kenpom_url": "https://kenpom.com/team.php?team=Southern+Illinois",
-     "record": "7-6",
-     "coach": "Scott Nagy",
+     "name": "Valparaiso",
+     "kenpom_url": "https://kenpom.com/team.php?team=Valparaiso",
+     "record": "9-4",
+     "coach": "Roger Powell",
      "conf": "MVC",
-     "arena": "Banterra Center, Carbondale, IL",
+     "arena": "Athletics Recreation Center, Valparaiso, IN",
      "ratings": {
-      "AdjEM": -0.0953,
-      "RankAdjEM": 155,
-      "AdjOE": 110.416,
-      "RankAdjOE": 132,
-      "AdjDE": 110.511,
-      "RankAdjDE": 221,
-      "AdjTempo": 69.8198,
-      "RankAdjTempo": 101,
-      "SOS": -4.3164,
-      "RankSOS": 288,
-      "Luck": -0.1204
+      "AdjEM": 0.0589,
+      "RankAdjEM": 152,
+      "AdjOE": 106.736,
+      "RankAdjOE": 196,
+      "AdjDE": 106.677,
+      "RankAdjDE": 137,
+      "AdjTempo": 71.0784,
+      "RankAdjTempo": 60,
+      "SOS": -5.1897,
+      "RankSOS": 311,
+      "Luck": 0.0336
      },
      "four_factors": {
-      "eFG_Pct": 52.7197,
-      "RankeFG_Pct": 126,
-      "TO_Pct": 16.8754,
-      "RankTO_Pct": 126,
-      "OR_Pct": 36.0382,
-      "RankOR_Pct": 67,
-      "FT_Rate": 38.9121,
-      "RankFT_Rate": 103,
-      "DeFG_Pct": 50.2725,
-      "RankDeFG_Pct": 158,
-      "DTO_Pct": 15.9179,
-      "RankDTO_Pct": 267,
-      "DOR_Pct": 34.7253,
-      "RankDOR_Pct": 276,
-      "DFT_Rate": 35.1499,
-      "RankDFT_Rate": 177
+      "eFG_Pct": 46.997,
+      "RankeFG_Pct": 290,
+      "TO_Pct": 14.692,
+      "RankTO_Pct": 33,
+      "OR_Pct": 32.8767,
+      "RankOR_Pct": 143,
+      "FT_Rate": 50.7508,
+      "RankFT_Rate": 5,
+      "DeFG_Pct": 50.4847,
+      "RankDeFG_Pct": 169,
+      "DTO_Pct": 18.3336,
+      "RankDTO_Pct": 140,
+      "DOR_Pct": 26.9129,
+      "RankDOR_Pct": 38,
+      "DFT_Rate": 44.2649,
+      "RankDFT_Rate": 326
      },
      "shooting": {
-      "FG3Pct": 36.1111,
-      "RankFG3Pct": 70,
-      "FG2Pct": 51.7483,
-      "FTPct": 73.4767,
-      "F3GRate": 40.1674,
-      "RankF3GRate": 205,
-      "OppFG3Pct": 34.5763,
-      "RankOppFG3Pct": 244,
-      "BlockPct": 12.9841,
-      "StlRate": 0.073,
-      "ARate": 53.3742
+      "FG3Pct": 27.9835,
+      "RankFG3Pct": 334,
+      "FG2Pct": 49.8818,
+      "FTPct": 69.8225,
+      "F3GRate": 36.4865,
+      "RankF3GRate": 281,
+      "OppFG3Pct": 35.8586,
+      "RankOppFG3Pct": 291,
+      "BlockPct": 10.4513,
+      "StlRate": 0.0866,
+      "ARate": 41.9355
      },
      "size": {
-      "AvgHgt": 77.9,
-      "AvgHgtRank": 109,
-      "HgtEff": 0.75,
-      "Exp": 1.3427,
-      "ExpRank": 185,
-      "Bench": 27.35,
-      "Continuity": 0.3294
+      "AvgHgt": 78.06,
+      "AvgHgtRank": 80,
+      "HgtEff": 0.53,
+      "Exp": 1.1293,
+      "ExpRank": 238,
+      "Bench": 32.74,
+      "Continuity": 0.476
      }
     },
     "home": {
-     "name": "Arizona St.",
-     "kenpom_url": "https://kenpom.com/team.php?team=Arizona+St.",
-     "record": "10-3",
-     "coach": "Randy Bennett",
-     "conf": "B12",
-     "arena": "Desert Financial Arena, Tempe, AZ",
+     "name": "Bradley",
+     "kenpom_url": "https://kenpom.com/team.php?team=Bradley",
+     "record": "4-9",
+     "coach": "Brian Wardle",
+     "conf": "MVC",
+     "arena": "Carver Arena, Peoria, IL",
      "ratings": {
-      "AdjEM": 14.6284,
-      "RankAdjEM": 67,
-      "AdjOE": 115.066,
-      "RankAdjOE": 76,
-      "AdjDE": 100.438,
-      "RankAdjDE": 61,
-      "AdjTempo": 65.8317,
-      "RankAdjTempo": 307,
-      "SOS": -3.1416,
-      "RankSOS": 253,
-      "Luck": -0.0826
+      "AdjEM": -12.5492,
+      "RankAdjEM": 299,
+      "AdjOE": 96.7625,
+      "RankAdjOE": 332,
+      "AdjDE": 109.312,
+      "RankAdjDE": 190,
+      "AdjTempo": 64.5695,
+      "RankAdjTempo": 343,
+      "SOS": -3.7382,
+      "RankSOS": 277,
+      "Luck": 0.0065
      },
      "four_factors": {
-      "eFG_Pct": 51.6129,
-      "RankeFG_Pct": 180,
-      "TO_Pct": 14.3573,
-      "RankTO_Pct": 21,
-      "OR_Pct": 38.75,
-      "RankOR_Pct": 28,
-      "FT_Rate": 32.6303,
-      "RankFT_Rate": 234,
-      "DeFG_Pct": 45.9974,
-      "RankDeFG_Pct": 41,
-      "DTO_Pct": 14.7019,
-      "RankDTO_Pct": 329,
-      "DOR_Pct": 25.8197,
-      "RankDOR_Pct": 21,
-      "DFT_Rate": 29.6588,
-      "RankDFT_Rate": 70
+      "eFG_Pct": 45.2668,
+      "RankeFG_Pct": 322,
+      "TO_Pct": 21.9776,
+      "RankTO_Pct": 342,
+      "OR_Pct": 29.6875,
+      "RankOR_Pct": 237,
+      "FT_Rate": 27.7108,
+      "RankFT_Rate": 325,
+      "DeFG_Pct": 50.1736,
+      "RankDeFG_Pct": 154,
+      "DTO_Pct": 19.5357,
+      "RankDTO_Pct": 77,
+      "DOR_Pct": 31.6667,
+      "RankDOR_Pct": 187,
+      "DFT_Rate": 35.7639,
+      "RankDFT_Rate": 190
      },
      "shooting": {
-      "FG3Pct": 31.1475,
-      "RankFG3Pct": 259,
-      "FG2Pct": 55.6818,
-      "FTPct": 73.384,
-      "F3GRate": 45.4094,
-      "RankF3GRate": 84,
-      "OppFG3Pct": 33.9695,
-      "RankOppFG3Pct": 221,
-      "BlockPct": 10.4,
-      "StlRate": 0.077,
-      "ARate": 59.3315
+      "FG3Pct": 29.4314,
+      "RankFG3Pct": 313,
+      "FG2Pct": 46.4539,
+      "FTPct": 72.0497,
+      "F3GRate": 51.463,
+      "RankF3GRate": 13,
+      "OppFG3Pct": 35.6808,
+      "RankOppFG3Pct": 286,
+      "BlockPct": 9.3664,
+      "StlRate": 0.0934,
+      "ARate": 58.4475
      },
      "size": {
       "AvgHgt": 78.78,
-      "AvgHgtRank": 24,
-      "HgtEff": 1.74,
-      "Exp": 2.0101,
-      "ExpRank": 69,
-      "Bench": 24.18,
-      "Continuity": 0.0479
+      "AvgHgtRank": 26,
+      "HgtEff": 0.05,
+      "Exp": 0.6841,
+      "ExpRank": 332,
+      "Bench": 39.73,
+      "Continuity": 0.1089
      }
     }
    },
