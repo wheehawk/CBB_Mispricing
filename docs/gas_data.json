@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30T11:26+00:00",
+ "generated_utc": "2026-12-30T16:11+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -30,9 +30,9 @@
     "side": "away",
     "market_line": 24.5,
     "best": [
-     24.5,
-     -106,
-     "LowVig.ag"
+     25.5,
+     -110,
+     "BetUS"
     ]
    },
    "models": {
@@ -189,368 +189,6 @@
    "players": null
   },
   {
-   "id": "08e77b553fb4b5de101f719cc9f75643",
-   "priority": [
-    2,
-    1
-   ],
-   "date": "2026-12-30",
-   "tip_et": "Wed Dec 30, 2:00 PM ET",
-   "away": "Army",
-   "home": "Holy Cross",
-   "neutral": false,
-   "venue": {
-    "name": "Hart Center Arena",
-    "city": "Worcester, MA",
-    "neutral": false,
-    "tv": [
-     "ESPN+"
-    ],
-    "note": ""
-   },
-   "home_arena_kenpom": "Hart Center Arena, Worcester, MA",
-   "pick": {
-    "team": "Holy Cross",
-    "team_bold": "\ud835\udc07\ud835\udc28\ud835\udc25\ud835\udc32 \ud835\udc02\ud835\udc2b\ud835\udc28\ud835\udc2c\ud835\udc2c",
-    "side": "home",
-    "market_line": 3.5,
-    "best": [
-     3.5,
-     -110,
-     "FanDuel"
-    ]
-   },
-   "models": {
-    "torvik_line": -0.6,
-    "torvik_edge": 4.1,
-    "kenpom_line": 1.0,
-    "kenpom_edge": 2.5,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 140.7,
-    "kenpom_total": 137.0,
-    "market_total": null,
-    "torvik_tempo": 67.1,
-    "kenpom_tempo": 68.0,
-    "kenpom_home_win_prob": 49.0
-   },
-   "flagged": true,
-   "star": false,
-   "podcast": {
-    "category": "2/2 agree",
-    "side": "home",
-    "team": "Holy Cross",
-    "hosts": [
-     "Colby",
-     "Mac"
-    ],
-    "line": "+3.5",
-    "label": "2/2 agree: Holy Cross"
-   },
-   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
-   "teams": {
-    "away": {
-     "name": "Army",
-     "kenpom_url": "https://kenpom.com/team.php?team=Army",
-     "record": "6-8",
-     "coach": "Kevin Kuwik",
-     "conf": "PL",
-     "arena": "Christl Arena, West Point, NY",
-     "ratings": {
-      "AdjEM": -17.2161,
-      "RankAdjEM": 340,
-      "AdjOE": 98.3318,
-      "RankAdjOE": 319,
-      "AdjDE": 115.548,
-      "RankAdjDE": 332,
-      "AdjTempo": 65.6325,
-      "RankAdjTempo": 314,
-      "SOS": -7.9386,
-      "RankSOS": 347,
-      "Luck": 0.0452
-     },
-     "four_factors": {
-      "eFG_Pct": 48.1994,
-      "RankeFG_Pct": 258,
-      "TO_Pct": 17.301,
-      "RankTO_Pct": 158,
-      "OR_Pct": 27.13,
-      "RankOR_Pct": 301,
-      "FT_Rate": 23.2687,
-      "RankFT_Rate": 356,
-      "DeFG_Pct": 52.726,
-      "RankDeFG_Pct": 242,
-      "DTO_Pct": 14.7424,
-      "RankDTO_Pct": 326,
-      "DOR_Pct": 27.182,
-      "RankDOR_Pct": 39,
-      "DFT_Rate": 33.142,
-      "RankDFT_Rate": 133
-     },
-     "shooting": {
-      "FG3Pct": 30.3406,
-      "RankFG3Pct": 287,
-      "FG2Pct": 50.3759,
-      "FTPct": 66.6667,
-      "F3GRate": 44.7368,
-      "RankF3GRate": 105,
-      "OppFG3Pct": 33.2237,
-      "RankOppFG3Pct": 179,
-      "BlockPct": 6.3613,
-      "StlRate": 0.0694,
-      "ARate": 57.1906
-     },
-     "size": {
-      "AvgHgt": 75.36,
-      "AvgHgtRank": 365,
-      "HgtEff": -1.8,
-      "Exp": 1.6575,
-      "ExpRank": 124,
-      "Bench": 32.74,
-      "Continuity": 0.5373
-     }
-    },
-    "home": {
-     "name": "Holy Cross",
-     "kenpom_url": "https://kenpom.com/team.php?team=Holy+Cross",
-     "record": "3-11",
-     "coach": "Dave Paulsen",
-     "conf": "PL",
-     "arena": "Hart Center Arena, Worcester, MA",
-     "ratings": {
-      "AdjEM": -20.7593,
-      "RankAdjEM": 357,
-      "AdjOE": 91.7981,
-      "RankAdjOE": 361,
-      "AdjDE": 112.557,
-      "RankAdjDE": 269,
-      "AdjTempo": 70.1298,
-      "RankAdjTempo": 92,
-      "SOS": -1.1325,
-      "RankSOS": 199,
-      "Luck": -0.0478
-     },
-     "four_factors": {
-      "eFG_Pct": 46.7153,
-      "RankeFG_Pct": 296,
-      "TO_Pct": 21.6579,
-      "RankTO_Pct": 336,
-      "OR_Pct": 24.612,
-      "RankOR_Pct": 338,
-      "FT_Rate": 30.073,
-      "RankFT_Rate": 296,
-      "DeFG_Pct": 50.7398,
-      "RankDeFG_Pct": 170,
-      "DTO_Pct": 12.3925,
-      "RankDTO_Pct": 363,
-      "DOR_Pct": 30.7856,
-      "RankDOR_Pct": 159,
-      "DFT_Rate": 24.6609,
-      "RankDFT_Rate": 11
-     },
-     "shooting": {
-      "FG3Pct": 30.9434,
-      "RankFG3Pct": 265,
-      "FG2Pct": 46.9048,
-      "FTPct": 63.1068,
-      "F3GRate": 38.6861,
-      "RankF3GRate": 240,
-      "OppFG3Pct": 29.2453,
-      "RankOppFG3Pct": 34,
-      "BlockPct": 6.288,
-      "StlRate": 0.0649,
-      "ARate": 54.4803
-     },
-     "size": {
-      "AvgHgt": 77.01,
-      "AvgHgtRank": 258,
-      "HgtEff": -0.76,
-      "Exp": 0.7056,
-      "ExpRank": 328,
-      "Bench": 30.79,
-      "Continuity": 0.29
-     }
-    }
-   },
-   "players": null
-  },
-  {
-   "id": "690daf178d311ddb8c22afa08abb374d",
-   "priority": [
-    2,
-    1
-   ],
-   "date": "2026-12-30",
-   "tip_et": "Wed Dec 30, 2:00 PM ET",
-   "away": "Boston University",
-   "home": "Loyola MD",
-   "neutral": false,
-   "venue": null,
-   "home_arena_kenpom": "Reitz Arena, Baltimore, MD",
-   "pick": {
-    "team": "Loyola MD",
-    "team_bold": "\ud835\udc0b\ud835\udc28\ud835\udc32\ud835\udc28\ud835\udc25\ud835\udc1a \ud835\udc0c\ud835\udc03",
-    "side": "home",
-    "market_line": 11.0,
-    "best": [
-     11.5,
-     -115,
-     "BetRivers"
-    ]
-   },
-   "models": {
-    "torvik_line": 8.7,
-    "torvik_edge": 2.3,
-    "kenpom_line": 9.0,
-    "kenpom_edge": 2.0,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 140.1,
-    "kenpom_total": 137.0,
-    "market_total": null,
-    "torvik_tempo": 65.7,
-    "kenpom_tempo": 66.0,
-    "kenpom_home_win_prob": 19.0
-   },
-   "flagged": true,
-   "star": false,
-   "podcast": {
-    "category": "2/2 agree",
-    "side": "home",
-    "team": "Loyola MD",
-    "hosts": [
-     "Colby",
-     "Mac"
-    ],
-    "line": "+10.5",
-    "label": "2/2 agree: Loyola MD"
-   },
-   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
-   "teams": {
-    "away": {
-     "name": "Boston University",
-     "kenpom_url": "https://kenpom.com/team.php?team=Boston+University",
-     "record": "9-4",
-     "coach": "Joe Jones",
-     "conf": "PL",
-     "arena": "Case Gym, Boston, MA",
-     "ratings": {
-      "AdjEM": -2.194,
-      "RankAdjEM": 180,
-      "AdjOE": 107.894,
-      "RankAdjOE": 170,
-      "AdjDE": 110.088,
-      "RankAdjDE": 207,
-      "AdjTempo": 66.8366,
-      "RankAdjTempo": 256,
-      "SOS": -3.9138,
-      "RankSOS": 285,
-      "Luck": 0.0508
-     },
-     "four_factors": {
-      "eFG_Pct": 51.949,
-      "RankeFG_Pct": 160,
-      "TO_Pct": 19.9174,
-      "RankTO_Pct": 292,
-      "OR_Pct": 38.2716,
-      "RankOR_Pct": 35,
-      "FT_Rate": 41.2294,
-      "RankFT_Rate": 65,
-      "DeFG_Pct": 50.0749,
-      "RankDeFG_Pct": 146,
-      "DTO_Pct": 15.9587,
-      "RankDTO_Pct": 260,
-      "DOR_Pct": 23.8916,
-      "RankDOR_Pct": 6,
-      "DFT_Rate": 35.6287,
-      "RankDFT_Rate": 191
-     },
-     "shooting": {
-      "FG3Pct": 34.1379,
-      "RankFG3Pct": 143,
-      "FG2Pct": 52.5199,
-      "FTPct": 69.4545,
-      "F3GRate": 43.4783,
-      "RankF3GRate": 129,
-      "OppFG3Pct": 32.2917,
-      "RankOppFG3Pct": 146,
-      "BlockPct": 9.7368,
-      "StlRate": 0.0816,
-      "ARate": 56.229
-     },
-     "size": {
-      "AvgHgt": 77.99,
-      "AvgHgtRank": 92,
-      "HgtEff": 0.04,
-      "Exp": 1.4134,
-      "ExpRank": 170,
-      "Bench": 32.19,
-      "Continuity": 0.2958
-     }
-    },
-    "home": {
-     "name": "Loyola MD",
-     "kenpom_url": "https://kenpom.com/team.php?team=Loyola+MD",
-     "record": "4-9",
-     "coach": "Josh Loeffler",
-     "conf": "PL",
-     "arena": "Reitz Arena, Baltimore, MD",
-     "ratings": {
-      "AdjEM": -19.8132,
-      "RankAdjEM": 354,
-      "AdjOE": 93.2872,
-      "RankAdjOE": 353,
-      "AdjDE": 113.1,
-      "RankAdjDE": 280,
-      "AdjTempo": 66.7221,
-      "RankAdjTempo": 266,
-      "SOS": -3.546,
-      "RankSOS": 267,
-      "Luck": -0.0659
-     },
-     "four_factors": {
-      "eFG_Pct": 45.3435,
-      "RankeFG_Pct": 320,
-      "TO_Pct": 20.6982,
-      "RankTO_Pct": 316,
-      "OR_Pct": 27.561,
-      "RankOR_Pct": 294,
-      "FT_Rate": 16.6412,
-      "RankFT_Rate": 365,
-      "DeFG_Pct": 53.0461,
-      "RankDeFG_Pct": 254,
-      "DTO_Pct": 14.3812,
-      "RankDTO_Pct": 336,
-      "DOR_Pct": 30.8483,
-      "RankDOR_Pct": 162,
-      "DFT_Rate": 25.1114,
-      "RankDFT_Rate": 16
-     },
-     "shooting": {
-      "FG3Pct": 30.3797,
-      "RankFG3Pct": 285,
-      "FG2Pct": 45.1327,
-      "FTPct": 68.8073,
-      "F3GRate": 48.2443,
-      "RankF3GRate": 34,
-      "OppFG3Pct": 33.8346,
-      "RankOppFG3Pct": 220,
-      "BlockPct": 6.3882,
-      "StlRate": 0.0726,
-      "ARate": 53.8153
-     },
-     "size": {
-      "AvgHgt": 76.74,
-      "AvgHgtRank": 300,
-      "HgtEff": -1.46,
-      "Exp": 0.5223,
-      "ExpRank": 348,
-      "Bench": 35.83,
-      "Continuity": 0.2004
-     }
-    }
-   },
-   "players": null
-  },
-  {
    "id": "86b43b2b0e29d05060cbbaba86e76dea",
    "priority": [
     2,
@@ -578,7 +216,7 @@
     "market_line": 5.0,
     "best": [
      5.5,
-     -115,
+     -118,
      "BetMGM"
     ]
    },
@@ -762,9 +400,9 @@
     "side": "away",
     "market_line": -3.5,
     "best": [
-     -2.5,
-     -134,
-     "BetRivers"
+     -3.5,
+     -105,
+     "Bovada"
     ]
    },
    "models": {
@@ -945,18 +583,18 @@
     "team": "Richmond",
     "team_bold": "\ud835\udc11\ud835\udc22\ud835\udc1c\ud835\udc21\ud835\udc26\ud835\udc28\ud835\udc27\ud835\udc1d",
     "side": "away",
-    "market_line": 8.5,
+    "market_line": 9.0,
     "best": [
-     9.5,
-     -118,
-     "DraftKings"
+     9.0,
+     -105,
+     "Bovada"
     ]
    },
    "models": {
     "torvik_line": 6.5,
-    "torvik_edge": 2.0,
+    "torvik_edge": 2.5,
     "kenpom_line": 6.0,
-    "kenpom_edge": 2.5,
+    "kenpom_edge": 3.0,
     "kenpom_source": "FanMatch",
     "torvik_total": 145.2,
     "kenpom_total": 144.0,
@@ -1133,8 +771,8 @@
     "market_line": -3.5,
     "best": [
      -3.5,
-     -101,
-     "LowVig.ag"
+     -110,
+     "MyBookie.ag"
     ]
    },
    "models": {
