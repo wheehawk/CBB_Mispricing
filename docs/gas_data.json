@@ -1,193 +1,8 @@
 {
- "generated_utc": "2026-12-30T16:11+00:00",
+ "generated_utc": "2026-12-30T18:23+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
-  {
-   "id": "b0732a47646e91d377edad67fded109c",
-   "priority": [
-    2,
-    0
-   ],
-   "date": "2026-12-30",
-   "tip_et": "Wed Dec 30, 12:00 PM ET",
-   "away": "Toledo",
-   "home": "Michigan",
-   "neutral": false,
-   "venue": {
-    "name": "Crisler Center",
-    "city": "Ann Arbor, MI",
-    "neutral": false,
-    "tv": [
-     "BTN"
-    ],
-    "note": ""
-   },
-   "home_arena_kenpom": "Crisler Center, Ann Arbor, MI",
-   "pick": {
-    "team": "Toledo",
-    "team_bold": "\ud835\udc13\ud835\udc28\ud835\udc25\ud835\udc1e\ud835\udc1d\ud835\udc28",
-    "side": "away",
-    "market_line": 24.5,
-    "best": [
-     25.5,
-     -110,
-     "BetUS"
-    ]
-   },
-   "models": {
-    "torvik_line": 17.8,
-    "torvik_edge": 6.7,
-    "kenpom_line": 18.0,
-    "kenpom_edge": 6.5,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 164.4,
-    "kenpom_total": 162.0,
-    "market_total": null,
-    "torvik_tempo": 75.1,
-    "kenpom_tempo": 74.0,
-    "kenpom_home_win_prob": 95.0
-   },
-   "flagged": true,
-   "star": true,
-   "podcast": {
-    "category": "2/2 agree",
-    "side": "away",
-    "team": "Toledo",
-    "hosts": [
-     "Colby",
-     "Mac"
-    ],
-    "line": "+23.5",
-    "label": "2/2 agree: Toledo"
-   },
-   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
-   "teams": {
-    "away": {
-     "name": "Toledo",
-     "kenpom_url": "https://kenpom.com/team.php?team=Toledo",
-     "record": "6-6",
-     "coach": "Tod Kowalczyk",
-     "conf": "MAC",
-     "arena": "Savage Arena, Toledo, OH",
-     "ratings": {
-      "AdjEM": -2.0047,
-      "RankAdjEM": 177,
-      "AdjOE": 106.844,
-      "RankAdjOE": 194,
-      "AdjDE": 108.849,
-      "RankAdjDE": 180,
-      "AdjTempo": 69.3447,
-      "RankAdjTempo": 121,
-      "SOS": -0.3936,
-      "RankSOS": 181,
-      "Luck": 0.0814
-     },
-     "four_factors": {
-      "eFG_Pct": 49,
-      "RankeFG_Pct": 245,
-      "TO_Pct": 13.7578,
-      "RankTO_Pct": 7,
-      "OR_Pct": 25.6637,
-      "RankOR_Pct": 323,
-      "FT_Rate": 29.2,
-      "RankFT_Rate": 307,
-      "DeFG_Pct": 51.1968,
-      "RankDeFG_Pct": 192,
-      "DTO_Pct": 17.6382,
-      "RankDTO_Pct": 176,
-      "DOR_Pct": 35.1931,
-      "RankDOR_Pct": 288,
-      "DFT_Rate": 30.1862,
-      "RankDFT_Rate": 76
-     },
-     "shooting": {
-      "FG3Pct": 28.8703,
-      "RankFG3Pct": 326,
-      "FG2Pct": 51.6634,
-      "FTPct": 67.5799,
-      "F3GRate": 31.8667,
-      "RankF3GRate": 350,
-      "OppFG3Pct": 34.1615,
-      "RankOppFG3Pct": 233,
-      "BlockPct": 10.2326,
-      "StlRate": 0.1035,
-      "ARate": 54.0541
-     },
-     "size": {
-      "AvgHgt": 76.6,
-      "AvgHgtRank": 318,
-      "HgtEff": -0.26,
-      "Exp": 1.361,
-      "ExpRank": 181,
-      "Bench": 27.04,
-      "Continuity": 0.3391
-     }
-    },
-    "home": {
-     "name": "Michigan",
-     "kenpom_url": "https://kenpom.com/team.php?team=Michigan",
-     "record": "8-5",
-     "coach": "Mike Boynton",
-     "conf": "B10",
-     "arena": "Crisler Center, Ann Arbor, MI",
-     "ratings": {
-      "AdjEM": 18.6791,
-      "RankAdjEM": 44,
-      "AdjOE": 118.684,
-      "RankAdjOE": 38,
-      "AdjDE": 100.005,
-      "RankAdjDE": 57,
-      "AdjTempo": 74.3775,
-      "RankAdjTempo": 11,
-      "SOS": 9.2022,
-      "RankSOS": 24,
-      "Luck": -0.0295
-     },
-     "four_factors": {
-      "eFG_Pct": 53.7835,
-      "RankeFG_Pct": 94,
-      "TO_Pct": 17.9905,
-      "RankTO_Pct": 205,
-      "OR_Pct": 37.9098,
-      "RankOR_Pct": 38,
-      "FT_Rate": 33.6438,
-      "RankFT_Rate": 216,
-      "DeFG_Pct": 48.7981,
-      "RankDeFG_Pct": 105,
-      "DTO_Pct": 17.4823,
-      "RankDTO_Pct": 185,
-      "DOR_Pct": 30.5769,
-      "RankDOR_Pct": 149,
-      "DFT_Rate": 34.0144,
-      "RankDFT_Rate": 150
-     },
-     "shooting": {
-      "FG3Pct": 30.5419,
-      "RankFG3Pct": 277,
-      "FG2Pct": 60.9272,
-      "FTPct": 71.9723,
-      "F3GRate": 47.2643,
-      "RankF3GRate": 47,
-      "OppFG3Pct": 35.2941,
-      "RankOppFG3Pct": 271,
-      "BlockPct": 13.4737,
-      "StlRate": 0.0915,
-      "ARate": 64
-     },
-     "size": {
-      "AvgHgt": 78.35,
-      "AvgHgtRank": 48,
-      "HgtEff": 2.08,
-      "Exp": 2.173,
-      "ExpRank": 46,
-      "Bench": 34.51,
-      "Continuity": 0.3585
-     }
-    }
-   },
-   "players": null
-  },
   {
    "id": "86b43b2b0e29d05060cbbaba86e76dea",
    "priority": [
@@ -216,8 +31,8 @@
     "market_line": 5.0,
     "best": [
      5.5,
-     -118,
-     "BetMGM"
+     -110,
+     "BetUS"
     ]
    },
    "models": {
@@ -583,18 +398,18 @@
     "team": "Richmond",
     "team_bold": "\ud835\udc11\ud835\udc22\ud835\udc1c\ud835\udc21\ud835\udc26\ud835\udc28\ud835\udc27\ud835\udc1d",
     "side": "away",
-    "market_line": 9.0,
+    "market_line": 8.5,
     "best": [
      9.0,
-     -105,
-     "Bovada"
+     -106,
+     "LowVig.ag"
     ]
    },
    "models": {
     "torvik_line": 6.5,
-    "torvik_edge": 2.5,
+    "torvik_edge": 2.0,
     "kenpom_line": 6.0,
-    "kenpom_edge": 3.0,
+    "kenpom_edge": 2.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 145.2,
     "kenpom_total": 144.0,
@@ -738,191 +553,6 @@
       "ExpRank": 70,
       "Bench": 35.34,
       "Continuity": 0.1295
-     }
-    }
-   },
-   "players": null
-  },
-  {
-   "id": "a84c7be9c69125bf8407245768bb0ea5",
-   "priority": [
-    2,
-    1
-   ],
-   "date": "2026-12-30",
-   "tip_et": "Wed Dec 30, 8:00 PM ET",
-   "away": "South Florida",
-   "home": "Tulsa",
-   "neutral": false,
-   "venue": {
-    "name": "Reynolds Center",
-    "city": "Tulsa, OK",
-    "neutral": false,
-    "tv": [
-     "ESPN2"
-    ],
-    "note": ""
-   },
-   "home_arena_kenpom": "Reynolds Center, Tulsa, OK",
-   "pick": {
-    "team": "Tulsa",
-    "team_bold": "\ud835\udc13\ud835\udc2e\ud835\udc25\ud835\udc2c\ud835\udc1a",
-    "side": "home",
-    "market_line": -3.5,
-    "best": [
-     -3.5,
-     -110,
-     "MyBookie.ag"
-    ]
-   },
-   "models": {
-    "torvik_line": -6.1,
-    "torvik_edge": 2.6,
-    "kenpom_line": -5.0,
-    "kenpom_edge": 1.5,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 154.8,
-    "kenpom_total": 155.0,
-    "market_total": null,
-    "torvik_tempo": 69.4,
-    "kenpom_tempo": 69.0,
-    "kenpom_home_win_prob": 67.0
-   },
-   "flagged": true,
-   "star": false,
-   "podcast": {
-    "category": "2/2 agree",
-    "side": "home",
-    "team": "Tulsa",
-    "hosts": [
-     "Colby",
-     "Mac"
-    ],
-    "line": "-3.5",
-    "label": "2/2 agree: Tulsa"
-   },
-   "label": "KenPom and Torvik mispriced and a 2-host agree per TCE",
-   "teams": {
-    "away": {
-     "name": "South Florida",
-     "kenpom_url": "https://kenpom.com/team.php?team=South+Florida",
-     "record": "9-5",
-     "coach": "Chris Mack",
-     "conf": "Amer",
-     "arena": "Yuengling Center, Tampa, FL",
-     "ratings": {
-      "AdjEM": 8.378,
-      "RankAdjEM": 98,
-      "AdjOE": 117.619,
-      "RankAdjOE": 51,
-      "AdjDE": 109.241,
-      "RankAdjDE": 186,
-      "AdjTempo": 70.2466,
-      "RankAdjTempo": 89,
-      "SOS": -0.529,
-      "RankSOS": 187,
-      "Luck": -0.0495
-     },
-     "four_factors": {
-      "eFG_Pct": 52.8377,
-      "RankeFG_Pct": 126,
-      "TO_Pct": 14.551,
-      "RankTO_Pct": 27,
-      "OR_Pct": 33.6614,
-      "RankOR_Pct": 129,
-      "FT_Rate": 38.933,
-      "RankFT_Rate": 101,
-      "DeFG_Pct": 50.2894,
-      "RankDeFG_Pct": 152,
-      "DTO_Pct": 16.714,
-      "RankDTO_Pct": 222,
-      "DOR_Pct": 31.391,
-      "RankDOR_Pct": 178,
-      "DFT_Rate": 35.6481,
-      "RankDFT_Rate": 193
-     },
-     "shooting": {
-      "FG3Pct": 34.1108,
-      "RankFG3Pct": 145,
-      "FG2Pct": 53.9033,
-      "FTPct": 77.551,
-      "F3GRate": 38.933,
-      "RankF3GRate": 237,
-      "OppFG3Pct": 32.964,
-      "RankOppFG3Pct": 169,
-      "BlockPct": 9.1451,
-      "StlRate": 0.0944,
-      "ARate": 50.86
-     },
-     "size": {
-      "AvgHgt": 77.28,
-      "AvgHgtRank": 208,
-      "HgtEff": -0.01,
-      "Exp": 2.3677,
-      "ExpRank": 25,
-      "Bench": 24.44,
-      "Continuity": 0.1038
-     }
-    },
-    "home": {
-     "name": "Tulsa",
-     "kenpom_url": "https://kenpom.com/team.php?team=Tulsa",
-     "record": "10-4",
-     "coach": "Eric Konkol",
-     "conf": "Amer",
-     "arena": "Reynolds Center, Tulsa, OK",
-     "ratings": {
-      "AdjEM": 10.5174,
-      "RankAdjEM": 91,
-      "AdjOE": 111.315,
-      "RankAdjOE": 115,
-      "AdjDE": 100.798,
-      "RankAdjDE": 67,
-      "AdjTempo": 67.3488,
-      "RankAdjTempo": 232,
-      "SOS": -1.5162,
-      "RankSOS": 209,
-      "Luck": -0.0655
-     },
-     "four_factors": {
-      "eFG_Pct": 51.8045,
-      "RankeFG_Pct": 170,
-      "TO_Pct": 18.2881,
-      "RankTO_Pct": 230,
-      "OR_Pct": 35.4523,
-      "RankOR_Pct": 80,
-      "FT_Rate": 47.5188,
-      "RankFT_Rate": 18,
-      "DeFG_Pct": 47.2874,
-      "RankDeFG_Pct": 63,
-      "DTO_Pct": 15.8333,
-      "RankDTO_Pct": 272,
-      "DOR_Pct": 26.9585,
-      "RankDOR_Pct": 35,
-      "DFT_Rate": 35.9238,
-      "RankDFT_Rate": 201
-     },
-     "shooting": {
-      "FG3Pct": 33.7461,
-      "RankFG3Pct": 166,
-      "FG2Pct": 52.924,
-      "FTPct": 73.1013,
-      "F3GRate": 48.5714,
-      "RankF3GRate": 28,
-      "OppFG3Pct": 27.6224,
-      "RankOppFG3Pct": 12,
-      "BlockPct": 8.0808,
-      "StlRate": 0.0957,
-      "ARate": 61.0345
-     },
-     "size": {
-      "AvgHgt": 78.07,
-      "AvgHgtRank": 75,
-      "HgtEff": 0.79,
-      "Exp": 2.1177,
-      "ExpRank": 52,
-      "Bench": 35.97,
-      "Continuity": 0.1481
      }
     }
    },
