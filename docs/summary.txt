@@ -1,64 +1,100 @@
-🏀 CBB SCREENER · Tue Dec 29
-11 plays · 0 with podcast lock · 19 conf home dogs · 0 non-conf home dogs
+🏀 CBB SCREENER · Wed Dec 30
+14 plays · 7 with podcast lock · 20 conf home dogs · 0 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (11)
-Both models 1.5+ off · ★ = both 3+
+🔥 TOP PLAYS — models + podcast lock
 ────────────────────────
-★ 𝐓𝐨𝐥𝐞𝐝𝐨 +23.5
+★ 𝐓𝐨𝐥𝐞𝐝𝐨 +24.5
    at Michigan · Wed 12:00 PM
-   Best +23.5 (-101) LowVig.ag
-   Torvik +18.0 (edge 5.5)
-   KenPom +18.6 (edge 4.9)
+   Best +24.5 (-106) LowVig.ag
+   Torvik +17.8 (edge 6.7)
+   KenPom +18.0 (edge 6.5)
+   🎙 Podcast AGREES: 2/2 agree Toledo
 
-★ 𝐇𝐨𝐥𝐲 𝐂𝐫𝐨𝐬𝐬 +3.5
+𝐇𝐨𝐥𝐲 𝐂𝐫𝐨𝐬𝐬 +3.5
    vs Army (home) · Wed 2:00 PM
-   Best +4 (-106) LowVig.ag
-   Torvik -0.4 (edge 3.9)
-   KenPom -0.2 (edge 3.7)
+   Best +3.5 (-110) FanDuel
+   Torvik -0.6 (edge 4.1)
+   KenPom +1.0 (edge 2.5)
+   🎙 Podcast AGREES: 2/2 agree Holy Cross
 
-★ 𝐍𝐞𝐰 𝐇𝐚𝐯𝐞𝐧 +38
-   at Nebraska · Wed 2:00 PM
-   Best +38.5 (-114) DraftKings
-   Torvik +35.1 (edge 3.2)
-   KenPom +33.1 (edge 5.2)
-
-𝐋𝐨𝐲𝐨𝐥𝐚 𝐌𝐃 +10.5
+𝐋𝐨𝐲𝐨𝐥𝐚 𝐌𝐃 +11
    vs Boston University (home) · Wed 2:00 PM
    Best +11.5 (-115) BetRivers
-   Torvik +8.6 (edge 1.9)
-   KenPom +8.7 (edge 1.8)
+   Torvik +8.7 (edge 2.3)
+   KenPom +9.0 (edge 2.0)
+   🎙 Podcast AGREES: 2/2 agree Loyola MD
 
-𝐋𝐚𝐟𝐚𝐲𝐞𝐭𝐭𝐞 +1.5
-   at Navy · Wed 4:00 PM
-   Best +1.5 (-120) BetMGM
-   Torvik -2.3 (edge 3.8)
-   KenPom -1.2 (edge 2.7)
+𝐒𝐞𝐭𝐨𝐧 𝐇𝐚𝐥𝐥 +5
+   at DePaul · Wed 4:00 PM
+   Best +5.5 (-115) BetMGM
+   Torvik +2.2 (edge 2.8)
+   KenPom +3.0 (edge 2.0)
+   🎙 Podcast AGREES: 2/2 agree Seton Hall
 
-𝐃𝐞𝐭𝐫𝐨𝐢𝐭 𝐌𝐞𝐫𝐜𝐲 +4
-   vs Milwaukee (home) · Wed 7:00 PM
-   Best +4.5 (-107) BetRivers
-   Torvik +1.3 (edge 2.7)
-   KenPom +1.9 (edge 2.1)
-
-𝐅𝐨𝐫𝐝𝐡𝐚𝐦 +5.5
-   vs Saint Louis (home) · Wed 7:00 PM
-   Best +5.5 (-106) LowVig.ag
-   Torvik +3.2 (edge 2.3)
-   KenPom +2.9 (edge 2.6)
+𝐒𝐭. 𝐉𝐨𝐡𝐧'𝐬 -3.5
+   at Providence · Wed 6:00 PM
+   Best -2.5 (-134) BetRivers
+   Torvik -5.6 (edge 2.1)
+   KenPom -5.0 (edge 1.5)
+   🎙 Podcast AGREES: 2/2 agree St. John's
 
 𝐑𝐢𝐜𝐡𝐦𝐨𝐧𝐝 +8.5
    at George Mason · Wed 7:00 PM
-   Best +8.5 (-101) LowVig.ag
-   Torvik +6.6 (edge 1.9)
-   KenPom +6.4 (edge 2.1)
+   Best +9.5 (-118) DraftKings
+   Torvik +6.5 (edge 2.0)
+   KenPom +6.0 (edge 2.5)
+   🎙 Podcast AGREES: 2/2 agree Richmond
+
+𝐓𝐮𝐥𝐬𝐚 -3.5
+   vs South Florida (home) · Wed 8:00 PM
+   Best -3.5 (-101) LowVig.ag
+   Torvik -6.1 (edge 2.6)
+   KenPom -5.0 (edge 1.5)
+   🎙 Podcast AGREES: 2/2 agree Tulsa
+
+────────────────────────
+📊 OTHER PLAYS (7)
+Both models 1.5+ off · ★ = both 3+
+────────────────────────
+★ 𝐌𝐨𝐫𝐞𝐡𝐞𝐚𝐝 𝐒𝐭. +10.5
+   at Tennessee Martin · Wed 9:00 PM
+   Best +11.5 (-143) BetRivers
+   Torvik +7.0 (edge 3.5)
+   KenPom +7.0 (edge 3.5)
+
+𝐍𝐞𝐰 𝐇𝐚𝐯𝐞𝐧 +38
+   at Nebraska · Wed 2:00 PM
+   Best +38.5 (-117) BetRivers
+   Torvik +35.1 (edge 2.9)
+   KenPom +34.0 (edge 4.0)
+
+𝐃𝐞𝐭𝐫𝐨𝐢𝐭 𝐌𝐞𝐫𝐜𝐲 +4
+   vs Milwaukee (home) · Wed 7:00 PM
+   Best +4.5 (-114) FanDuel
+   Torvik +1.2 (edge 2.8)
+   KenPom +2.0 (edge 2.0)
+   🎙 Podcast OPPOSES: 2/2 agree Milwaukee
+
+𝐅𝐨𝐫𝐝𝐡𝐚𝐦 +5.5
+   vs Saint Louis (home) · Wed 7:00 PM
+   Best +5.5 (-105) Bovada
+   Torvik +3.2 (edge 2.3)
+   KenPom +4.0 (edge 1.5)
+
+𝐑𝐡𝐨𝐝𝐞 𝐈𝐬𝐥𝐚𝐧𝐝 +7
+   at Saint Joseph's · Wed 7:00 PM
+   Best +7.5 (-118) DraftKings
+   Torvik +5.3 (edge 1.7)
+   KenPom +4.0 (edge 3.0)
 
 𝐕𝐢𝐫𝐠𝐢𝐧𝐢𝐚 𝐓𝐞𝐜𝐡 +1.5
    vs Louisville (home) · Wed 8:00 PM
-   Best +1.5 (-110) DraftKings
-   Torvik -1.2 (edge 2.7)
-   KenPom -0.6 (edge 2.1)
+   Best +1.5 (-110) FanDuel
+   Torvik -1.3 (edge 2.8)
+   KenPom -1.0 (edge 2.5)
+   🎙 Podcast OPPOSES: 2/2 agree Louisville
 
 𝐋𝐢𝐧𝐝𝐞𝐧𝐰𝐨𝐨𝐝 +6
    at SIU Edwardsville · Wed 9:00 PM
@@ -66,38 +102,99 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +3.4 (edge 2.6)
    KenPom +4.0 (edge 2.0)
 
-𝐌𝐨𝐫𝐞𝐡𝐞𝐚𝐝 𝐒𝐭. +11
-   at Tennessee Martin · Wed 9:00 PM
-   Best +11.5 (-122) BetRivers
-   Torvik +7.0 (edge 4.0)
-   KenPom +8.2 (edge 2.8)
+────────────────────────
+🎙 PODCAST LOCKS (20)
+────────────────────────
+2/2 agree: Toledo +24.5
+   Wed 12:00 PM · ✅ models agree
+
+2/2 agree: Chattanooga +2.5
+   Wed 1:00 PM · models: Torvik -1.1, KenPom -1.5
+
+2/2 agree: Holy Cross +3.5
+   Wed 2:00 PM · ✅ models agree
+
+2/2 agree: Loyola MD +11
+   Wed 2:00 PM · ✅ models agree
+
+2/2 agree: Notre Dame -5.5
+   Wed 2:00 PM · models: Torvik +1.6, KenPom +0.5
+
+2/2 agree: Rice +1.5
+   Wed 2:00 PM · models: Torvik +0.8, KenPom +3.5
+
+2/2 agree: North Carolina -5.5
+   Wed 4:00 PM · models: Torvik +1.9, KenPom -1.5
+
+2/2 agree: Seton Hall +5
+   Wed 4:00 PM · ✅ models agree
+
+2/2 agree: Mercer PK
+   Wed 6:00 PM · models: Torvik +1.2, KenPom +2.0
+
+2/2 agree: St. John's -3.5
+   Wed 6:00 PM · ✅ models agree
+
+2/2 agree: Milwaukee -4
+   Wed 7:00 PM · ❌ models on other side
+
+2/2 agree: Purdue Fort Wayne -1.5
+   Wed 7:00 PM · models: Torvik +0.2, KenPom +1.5
+
+2/2 agree: Richmond +8.5
+   Wed 7:00 PM · ✅ models agree
+
+2/2 agree: Oakland -3
+   Wed 7:00 PM · models: Torvik -0.7, KenPom -2.0
+
+2/2 agree: Georgia Tech +20.5
+   Wed 7:30 PM · models: Torvik +2.6, KenPom +0.5
+
+2/2 agree: Tulane +4.5
+   Wed 7:30 PM · models: Torvik +1.2, KenPom +2.5
+
+2/2 agree: Loyola Chicago +4
+   Wed 8:00 PM · models: Torvik +0.7, KenPom +2.0
+
+2/2 agree: Louisville -1.5
+   Wed 8:00 PM · ❌ models on other side
+
+2/2 agree: Tulsa -3.5
+   Wed 8:00 PM · ✅ models agree
+
+2/2 agree: East Carolina +17.5
+   Wed 9:30 PM · models: Torvik -1.4, KenPom -3.5
 
 ────────────────────────
-🏠 CONF GAMES, HOME UNDERDOG (19)
+🏠 CONF GAMES, HOME UNDERDOG (20)
 ────────────────────────
 Army at Holy Cross (Patriot League)
    Wed 2:00 PM · Holy Cross +3.5
-   ML: Army -172 / Holy Cross +142
+   ML: Army -165 / Holy Cross +135
 
 Boston University at Loyola MD (Patriot League)
-   Wed 2:00 PM · Loyola MD +10.5
-   ML: Boston University -650 / Loyola MD +470
+   Wed 2:00 PM · Loyola MD +11
+   ML: Boston University -650 / Loyola MD +478
 
 Temple at Rice (American)
    Wed 2:00 PM · Rice +1.5
    ML: Temple -125 / Rice +105
 
+Lafayette at Navy (Patriot League)
+   Wed 4:00 PM · Navy +1.5
+   ML: Lafayette -125 / Navy +104
+
 American at Lehigh (Patriot League)
-   Wed 4:30 PM · Lehigh +3
-   ML: American -148 / Lehigh +122
+   Wed 4:30 PM · Lehigh +2.5
+   ML: American -145 / Lehigh +120
 
 Akron at Massachusetts (MAC)
-   Wed 6:00 PM · Massachusetts +4
-   ML: Akron -182 / Massachusetts +155
+   Wed 6:00 PM · Massachusetts +3.5
+   ML: Akron -184 / Massachusetts +155
 
 Furman at VMI (Southern (SoCon))
-   Wed 6:00 PM · VMI +7.5
-   ML: Furman -300 / VMI +245
+   Wed 6:00 PM · VMI +7
+   ML: Furman -290 / VMI +235
 
 Northern Illinois at Youngstown St. (Horizon)
    Wed 6:00 PM · Youngstown St. +1.5
@@ -105,51 +202,51 @@ Northern Illinois at Youngstown St. (Horizon)
 
 St. John's at Providence (Big East)
    Wed 6:00 PM · Providence +3.5
-   ML: St. John's -175 / Providence +146
+   ML: St. John's -174 / Providence +145
 
 Tennessee Tech at Wofford (Southern (SoCon))
-   Wed 6:00 PM · Wofford +9.5
-   ML: Tennessee Tech -525 / Wofford +400
+   Wed 6:00 PM · Wofford +10.5
+   ML: Tennessee Tech -523 / Wofford +400
 
 Colgate at Bucknell (Patriot League)
    Wed 7:00 PM · Bucknell +3.5
-   ML: Colgate -155 / Bucknell +127
+   ML: Colgate -160 / Bucknell +130
 
 Wright St. at Cleveland St. (Horizon)
-   Wed 7:00 PM · Cleveland St. +10.5
-   ML: Wright St. -650 / Cleveland St. +475
+   Wed 7:00 PM · Cleveland St. +11.5
+   ML: Wright St. -700 / Cleveland St. +502
 
 Davidson at Duquesne (Atlantic 10)
    Wed 7:00 PM · Duquesne +3
-   ML: Davidson -150 / Duquesne +129
+   ML: Davidson -160 / Duquesne +139
 
 Milwaukee at Detroit Mercy (Horizon)
    Wed 7:00 PM · Detroit Mercy +4
-   ML: Milwaukee -188 / Detroit Mercy +155
+   ML: Milwaukee -180 / Detroit Mercy +152
 
 Saint Louis at Fordham (Atlantic 10)
    Wed 7:00 PM · Fordham +5.5
-   ML: Saint Louis -225 / Fordham +189
+   ML: Saint Louis -228 / Fordham +190
 
 Duke at Georgia Tech (ACC)
-   Wed 7:30 PM · Georgia Tech +19
-   ML: Duke -3800 / Georgia Tech +1400
+   Wed 7:30 PM · Georgia Tech +20.5
+   ML: Duke -5150 / Georgia Tech +1500
 
 George Washington at Loyola Chicago (Atlantic 10)
-   Wed 8:00 PM · Loyola Chicago +3.5
-   ML: George Washington -165 / Loyola Chicago +142
+   Wed 8:00 PM · Loyola Chicago +4
+   ML: George Washington -178 / Loyola Chicago +152
 
 Xavier at Georgetown (Big East)
-   Wed 8:00 PM · Georgetown +3
-   ML: Xavier -145 / Georgetown +122
+   Wed 8:00 PM · Georgetown +2.5
+   ML: Xavier -135 / Georgetown +114
 
 Louisville at Virginia Tech (ACC)
    Wed 8:00 PM · Virginia Tech +1.5
-   ML: Louisville -125 / Virginia Tech +102
+   ML: Louisville -125 / Virginia Tech +104
 
 VCU at St. Bonaventure (Atlantic 10)
    Wed 8:00 PM · St. Bonaventure +6
-   ML: VCU -300 / St. Bonaventure +245
+   ML: VCU -274 / St. Bonaventure +220
 
 ────────────────────────
 🏠 NON-CONF HOME UNDERDOG (0)
@@ -159,17 +256,43 @@ None on today's slate.
 ────────────────────────
 📈 RESULTS
 ────────────────────────
-Season: 447-410 · -3.68u
-Since 11/15/2026: 386-337-8 (53%) · +13.87u
-GAS games since 11/17/2026: 78-57 (58%) · +13.90u
+Season: 463-426 · -5.13u
+Since 11/15/2026: 402-353-8 (53%) · +12.42u
+GAS games since 11/17/2026: 81-64 (56%) · +9.63u
    3/3 lock: 27-19 (59%) · +5.54u
-   2/2 agree: 17-12 (59%) · +3.45u
+   2/2 agree: 20-19 (51%) · -0.82u
    2/3 lock: 34-26 (57%) · +4.91u
-Yesterday: 1-5 · -4.09u
-❌ Jackson St. +34.5 (49-94)
-❌ Mississippi Valley St. +36.5 (55-93)
-✅ Louisiana Monroe +26.5 (60-69) · 🎙 2/2 agree
-❌ Tarleton St. -7.5 (70-77) · 🎙 2/2 agree
-❌ Campbell +18 (67-89)
-❌ Old Dominion -11.5 (83-84)
+Yesterday: 16-16 · -1.46u
+✅ Florida St. +1.5 (53-67) · 🎙 vs 2/2 agree
+✅ San Diego St. +9.5 (84-85) · 🎙 2/2 agree
+✅ Seattle +27.5 (76-99)
+✅ Denver +16.75 (66-73) · 🎙 2/2 agree
+❌ Evansville +7 (82-59) · 🎙 2/2 agree
+✅ Nebraska Omaha +18.5 (59-76)
+❌ Penn +23.5 (65-110) · 🎙 2/2 agree
+✅ Oral Roberts +23.5 (67-78)
+❌ Southern Illinois +16.5 (71-92) · 🎙 2/2 agree
+❌ Pacific +21.75 (53-81) · 🎙 vs 2/2 agree
+✅ Samford +27 (64-82)
+❌ Texas A&M Corpus Chris +35.5 (58-95)
+❌ Bethune Cookman +24.5 (59-94) · 🎙 2/2 agree
+❌ Delaware St. +28.5 (51-104)
+✅ LIU +42 (48-77)
+❌ South Carolina St. +25.5 (63-99) · 🎙 2/2 agree
+❌ Mississippi Valley St. +38.5 (49-112) · 🎙 vs 2/2 agree
+❌ North Florida +25.5 (61-106)
+✅ Alcorn St. +49.25 (71-106)
+✅ UT Rio Grande Valley +23.5 (67-84)
+❌ Chicago St. +16.5 (62-83)
+✅ East Texas A&M +37.5 (66-97)
+❌ New Hampshire +36.5 (41-97)
+❌ Prairie View A&M +36.5 (70-120)
+✅ Loyola Marymount +2 (77-80)
+❌ South Dakota St. +19.5 (64-86) · 🎙 2/2 agree
+❌ Maine +9.5 (46-62) · 🎙 2/2 agree
+✅ Radford +21.5 (53-70)
+✅ Fairleigh Dickinson +27.5 (59-78)
+❌ Rider +6.5 (70-61) · 🎙 vs 2/2 agree
+✅ Bradley +6 (78-82) · 🎙 2/2 agree
+✅ Northwestern St. +8.5 (74-73) · 🎙 vs 2/2 agree
 
