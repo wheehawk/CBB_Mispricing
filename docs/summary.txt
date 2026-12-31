@@ -1,212 +1,101 @@
 🏀 CBB SCREENER · Wed Dec 30
-9 plays · 3 with podcast lock · 20 conf home dogs · 0 non-conf home dogs
+8 plays · 0 with podcast lock · 10 conf home dogs · 0 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-🔥 TOP PLAYS — models + podcast lock
-────────────────────────
-𝐒𝐞𝐭𝐨𝐧 𝐇𝐚𝐥𝐥 +5
-   at DePaul · Wed 4:00 PM
-   Best +5.5 (-110) BetUS
-   Torvik +2.2 (edge 2.8)
-   KenPom +3.0 (edge 2.0)
-   🎙 Podcast AGREES: 2/2 agree Seton Hall
-
-𝐒𝐭. 𝐉𝐨𝐡𝐧'𝐬 -3.5
-   at Providence · Wed 6:00 PM
-   Best -3.5 (-105) Bovada
-   Torvik -5.6 (edge 2.1)
-   KenPom -5.0 (edge 1.5)
-   🎙 Podcast AGREES: 2/2 agree St. John's
-
-𝐑𝐢𝐜𝐡𝐦𝐨𝐧𝐝 +8.5
-   at George Mason · Wed 7:00 PM
-   Best +9 (-106) LowVig.ag
-   Torvik +6.5 (edge 2.0)
-   KenPom +6.0 (edge 2.5)
-   🎙 Podcast AGREES: 2/2 agree Richmond
-
-────────────────────────
-📊 OTHER PLAYS (6)
+📊 PLAYS (8)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-𝐍𝐞𝐰 𝐇𝐚𝐯𝐞𝐧 +37.5
-   at Nebraska · Wed 2:00 PM
-   Best +37.5 (-101) LowVig.ag
-   Torvik +35.1 (edge 2.4)
-   KenPom +34.0 (edge 3.5)
+★ 𝐂𝐚𝐥 𝐒𝐭. 𝐅𝐮𝐥𝐥𝐞𝐫𝐭𝐨𝐧 -5.5
+   vs UC San Diego (home) · Thu 5:00 PM
+   Best -5.5 (-110) BetRivers
+   Torvik -9.9 (edge 4.4)
+   KenPom -9.0 (edge 3.5)
 
-𝐓𝐡𝐞 𝐂𝐢𝐭𝐚𝐝𝐞𝐥 +7.5
-   at UNC Greensboro · Wed 7:00 PM
-   Best +7.5 (-115) FanDuel
-   Torvik +5.2 (edge 2.3)
-   KenPom +5.0 (edge 2.5)
+𝐆𝐞𝐨𝐫𝐠𝐢𝐚 𝐒𝐭. -7
+   vs Southern Miss (home) · Thu 1:00 PM
+   Best -4.5 (-175) BetRivers
+   Torvik -8.6 (edge 1.6)
+   KenPom -9.5 (edge 2.5)
 
-𝐕𝐢𝐫𝐠𝐢𝐧𝐢𝐚 𝐓𝐞𝐜𝐡 +1.5
-   vs Louisville (home) · Wed 8:00 PM
+𝐉𝐚𝐦𝐞𝐬 𝐌𝐚𝐝𝐢𝐬𝐨𝐧 -3.5
+   vs Arkansas St. (home) · Thu 2:00 PM
+   Best -1.5 (-152) BetRivers
+   Torvik -6.2 (edge 2.7)
+   KenPom -6.0 (edge 2.5)
+
+𝐐𝐮𝐞𝐞𝐧𝐬 -6.5
+   vs Austin Peay (home) · Thu 2:00 PM
+   Best -5.5 (-125) BetRivers
+   Torvik -8.1 (edge 1.6)
+   KenPom -8.0 (edge 1.5)
+
+𝐂𝐨𝐚𝐬𝐭𝐚𝐥 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 +1.5
+   vs Louisiana Tech (home) · Thu 3:00 PM
    Best +1.5 (-106) LowVig.ag
    Torvik -1.3 (edge 2.8)
-   KenPom -1.0 (edge 2.5)
-   🎙 Podcast OPPOSES: 2/2 agree Louisville
+   KenPom -1.1 (edge 2.6)
 
-𝐋𝐢𝐧𝐝𝐞𝐧𝐰𝐨𝐨𝐝 +5.5
-   at SIU Edwardsville · Wed 9:00 PM
-   Best +6 (-105) Bovada
-   Torvik +3.4 (edge 2.1)
-   KenPom +4.0 (edge 1.5)
+𝐌𝐚𝐫𝐪𝐮𝐞𝐭𝐭𝐞 +1.5
+   at Creighton · Thu 5:00 PM
+   Best +1.5 (-106) LowVig.ag
+   Torvik -1.8 (edge 3.3)
+   KenPom -0.8 (edge 2.3)
 
-𝐌𝐨𝐫𝐞𝐡𝐞𝐚𝐝 𝐒𝐭. +10
-   at Tennessee Martin · Wed 9:00 PM
-   Best +10.5 (-119) DraftKings
-   Torvik +7.0 (edge 3.0)
-   KenPom +7.0 (edge 3.0)
+𝐄𝐚𝐬𝐭𝐞𝐫𝐧 𝐊𝐞𝐧𝐭𝐮𝐜𝐤𝐲 +1.5
+   at West Florida · Thu 5:00 PM
+   Best +1.5 (-106) LowVig.ag
+   Torvik -0.4 (edge 1.9)
+   KenPom -1.1 (edge 2.6)
 
-𝐌𝐞𝐦𝐩𝐡𝐢𝐬 -16.5
-   vs East Carolina (home) · Wed 9:30 PM
-   Best -16.5 (-108) LowVig.ag
-   Torvik -18.9 (edge 2.4)
-   KenPom -21.0 (edge 4.5)
-   🎙 Podcast OPPOSES: 2/2 agree East Carolina
+𝐂𝐨𝐫𝐧𝐞𝐥𝐥 +32.5
+   at Gonzaga · Thu 8:00 PM
+   Best +33.5 (-137) BetRivers
+   Torvik +30.8 (edge 1.7)
+   KenPom +25.3 (edge 7.2)
 
 ────────────────────────
-🎙 PODCAST LOCKS (18)
+🏠 CONF GAMES, HOME UNDERDOG (10)
 ────────────────────────
-2/2 agree: Holy Cross +1
-   Wed 2:00 PM · models: Torvik +1.9, KenPom +0.2
+Louisiana Tech at Coastal Carolina (Sun Belt)
+   Thu 3:00 PM · Coastal Carolina +1.5
+   ML: Louisiana Tech -116 / Coastal Carolina -106
 
-2/2 agree: Loyola MD +10
-   Wed 2:00 PM · models: Torvik +1.0, KenPom +0.8
+Cal St. Northridge at Sacramento St. (Big West)
+   Thu 4:00 PM · Sacramento St. +1.5
+   ML: Cal St. Northridge -123 / Sacramento St. +102
 
-2/2 agree: Notre Dame -6
-   Wed 2:00 PM · models: Torvik +1.1, KenPom -0.0
+Northern Arizona at Weber St. (Big Sky)
+   Thu 4:00 PM · Weber St. +3.5
+   ML: Northern Arizona -176 / Weber St. +146
 
-2/2 agree: Rice +1.5
-   Wed 2:00 PM · models: Torvik +0.8, KenPom +3.5
+Southeast Missouri St. at Eastern Illinois (Ohio Valley)
+   Thu 4:30 PM · Eastern Illinois +4
+   ML: Southeast Missouri St. -189 / Eastern Illinois +155
 
-2/2 agree: North Carolina -5
-   Wed 4:00 PM · models: Torvik +2.4, KenPom -1.0
+Charlotte at Florida Atlantic (American)
+   Thu 6:00 PM · Florida Atlantic +2
+   ML: Charlotte -143 / Florida Atlantic +118
 
-2/2 agree: Seton Hall +5
-   Wed 4:00 PM · ✅ models agree
+Western Kentucky at Kennesaw St. (Conference USA)
+   Thu 6:00 PM · Kennesaw St. +1.5
+   ML: Western Kentucky -122 / Kennesaw St. +100
 
-2/2 agree: Mercer -1
-   Wed 6:00 PM · models: Torvik +0.2, KenPom +1.0
+UC Irvine at Long Beach St. (Big West)
+   Thu 6:00 PM · Long Beach St. +10.5
+   ML: UC Irvine -500 / Long Beach St. +380
 
-2/2 agree: St. John's -3.5
-   Wed 6:00 PM · ✅ models agree
+Connecticut at Butler (Big East)
+   Thu 7:00 PM · Butler +8.5
+   ML: Connecticut -400 / Butler +298
 
-2/2 agree: Milwaukee -2.5
-   Wed 7:00 PM · models: Torvik -1.3, KenPom -0.5
+Tennessee St. at Southern Indiana (Ohio Valley)
+   Thu 8:30 PM · Southern Indiana +8
+   ML: Tennessee St. -381 / Southern Indiana +298
 
-2/2 agree: Purdue Fort Wayne -1.5
-   Wed 7:00 PM · models: Torvik +0.2, KenPom +1.5
-
-2/2 agree: Richmond +8.5
-   Wed 7:00 PM · ✅ models agree
-
-2/2 agree: Oakland -3
-   Wed 7:00 PM · models: Torvik -0.7, KenPom -2.0
-
-2/2 agree: Georgia Tech +20.5
-   Wed 7:30 PM · models: Torvik +2.6, KenPom +0.5
-
-2/2 agree: Tulane +4.5
-   Wed 7:30 PM · models: Torvik +1.2, KenPom +2.5
-
-2/2 agree: Loyola Chicago +4
-   Wed 8:00 PM · models: Torvik +0.7, KenPom +2.0
-
-2/2 agree: Louisville -1.5
-   Wed 8:00 PM · ❌ models on other side
-
-2/2 agree: Tulsa -4
-   Wed 8:00 PM · models: Torvik +2.1, KenPom +1.0
-
-2/2 agree: East Carolina +16.5
-   Wed 9:30 PM · ❌ models on other side
-
-────────────────────────
-🏠 CONF GAMES, HOME UNDERDOG (20)
-────────────────────────
-Army at Holy Cross (Patriot League)
-   Wed 2:00 PM · Holy Cross +1
-   ML: Army -118 / Holy Cross -103
-
-Boston University at Loyola MD (Patriot League)
-   Wed 2:00 PM · Loyola MD +10
-   ML: Boston University -580 / Loyola MD +427
-
-Temple at Rice (American)
-   Wed 2:00 PM · Rice +1.5
-   ML: Temple -124 / Rice +101
-
-Lafayette at Navy (Patriot League)
-   Wed 4:00 PM · Navy +1
-   ML: Lafayette -111 / Navy -108
-
-American at Lehigh (Patriot League)
-   Wed 4:30 PM · Lehigh +1.5
-   ML: American -127 / Lehigh +105
-
-Akron at Massachusetts (MAC)
-   Wed 6:00 PM · Massachusetts +3.5
-   ML: Akron -170 / Massachusetts +144
-
-Furman at VMI (Southern (SoCon))
-   Wed 6:00 PM · VMI +6.5
-   ML: Furman -275 / VMI +226
-
-Northern Illinois at Youngstown St. (Horizon)
-   Wed 6:00 PM · Youngstown St. +2
-   ML: Northern Illinois -130 / Youngstown St. +110
-
-St. John's at Providence (Big East)
-   Wed 6:00 PM · Providence +3.5
-   ML: St. John's -170 / Providence +144
-
-Tennessee Tech at Wofford (Southern (SoCon))
-   Wed 6:00 PM · Wofford +11
-   ML: Tennessee Tech -600 / Wofford +450
-
-Colgate at Bucknell (Patriot League)
-   Wed 7:00 PM · Bucknell +3
-   ML: Colgate -150 / Bucknell +128
-
-Wright St. at Cleveland St. (Horizon)
-   Wed 7:00 PM · Cleveland St. +11.5
-   ML: Wright St. -700 / Cleveland St. +505
-
-Davidson at Duquesne (Atlantic 10)
-   Wed 7:00 PM · Duquesne +3.5
-   ML: Davidson -172 / Duquesne +145
-
-Milwaukee at Detroit Mercy (Horizon)
-   Wed 7:00 PM · Detroit Mercy +2.5
-   ML: Milwaukee -148 / Detroit Mercy +125
-
-Saint Louis at Fordham (Atlantic 10)
-   Wed 7:00 PM · Fordham +5
-   ML: Saint Louis -224 / Fordham +183
-
-Duke at Georgia Tech (ACC)
-   Wed 7:30 PM · Georgia Tech +20.5
-   ML: Duke -4400 / Georgia Tech +1396
-
-George Washington at Loyola Chicago (Atlantic 10)
-   Wed 8:00 PM · Loyola Chicago +4
-   ML: George Washington -180 / Loyola Chicago +155
-
-Xavier at Georgetown (Big East)
-   Wed 8:00 PM · Georgetown +1.5
-   ML: Xavier -120 / Georgetown +100
-
-Louisville at Virginia Tech (ACC)
-   Wed 8:00 PM · Virginia Tech +1.5
-   ML: Louisville -123 / Virginia Tech +102
-
-VCU at St. Bonaventure (Atlantic 10)
-   Wed 8:00 PM · St. Bonaventure +5.5
-   ML: VCU -245 / St. Bonaventure +200
+UC Santa Barbara at Cal Baptist (Big West)
+   Thu 9:00 PM · Cal Baptist +9
+   ML: UC Santa Barbara -449 / Cal Baptist +342
 
 ────────────────────────
 🏠 NON-CONF HOME UNDERDOG (0)

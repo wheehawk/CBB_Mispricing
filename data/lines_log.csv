@@ -10486,3 +10486,44 @@ run_utc,event_id,start_utc,away,home,neutral,spread,total,torvik_margin,torvik_t
 2026-12-30T18:23+00:00,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00+00:00,Lindenwood Lions,SIU-Edwardsville Cougars,0,-5.5,,3.42,139.02,4.0,132.0,FanMatch,9
 2026-12-30T18:23+00:00,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00+00:00,Morehead St Eagles,Tenn-Martin Skyhawks,0,-10.0,,7.05,142.91,7.0,143.0,FanMatch,9
 2026-12-30T18:23+00:00,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00+00:00,East Carolina Pirates,Memphis Tigers,0,-16.5,,18.92,159.81,21.0,157.0,FanMatch,9
+2026-12-31T03:39+00:00,585deb2b0a8024a5720abcaec350c64c,2026-12-31T18:00:00+00:00,Troy Trojans,Appalachian St Mountaineers,0,-9.0,,9.5,135.8,9.24,130.34,ratings,7
+2026-12-31T03:39+00:00,179d3867fda46f575ed3f59f5714b6d6,2026-12-31T18:00:00+00:00,Southern Miss Golden Eagles,Georgia St Panthers,0,-7.0,,8.58,151.6,9.51,153.57,ratings,7
+2026-12-31T03:39+00:00,03cb08c26d41dbec6d1661db77685caa,2026-12-31T18:00:00+00:00,Monmouth Hawks,Stony Brook Seawolves,0,-7.5,,6.74,138.07,8.87,132.71,ratings,7
+2026-12-31T03:39+00:00,8cb3d1422e624eaf151545fb698c956d,2026-12-31T19:00:00+00:00,Arkansas St Red Wolves,James Madison Dukes,0,-3.5,,6.2,159.13,6.02,161.46,ratings,7
+2026-12-31T03:39+00:00,0015c915bd4e0c5250aa71140c3ef148,2026-12-31T19:00:00+00:00,Austin Peay Governors,Queens University Royals,0,-6.5,,8.11,160.17,8.04,162.58,ratings,6
+2026-12-31T03:39+00:00,2958af830f32a2a42e59cd8e7cc1e643,2026-12-31T19:00:00+00:00,North Alabama Lions,Bellarmine Knights,0,-5.5,,6.95,147.29,7.3,146.48,ratings,6
+2026-12-31T03:39+00:00,c9e00c69a90563d4531b5f964427bde6,2026-12-31T19:00:00+00:00,Campbell Fighting Camels,UNC Wilmington Seahawks,0,-8.5,,9.4,152.97,9.74,156.16,ratings,7
+2026-12-31T03:39+00:00,f52db1f71b4d7adc75f1feab11cb95c0,2026-12-31T19:00:00+00:00,Florida Gulf Coast Eagles,Central Arkansas Bears,0,-7.25,,8.42,152.66,7.83,153.98,ratings,6
+2026-12-31T03:39+00:00,89571dd94cac8926c43436c39203a73c,2026-12-31T19:00:00+00:00,Drexel Dragons,William & Mary Tribe,0,-9.0,,8.61,152.88,8.72,154.8,ratings,7
+2026-12-31T03:39+00:00,97730fb83023e1b378cbd0b44b0a85a4,2026-12-31T19:00:00+00:00,North Carolina A&T Aggies,Elon Phoenix,0,-7.0,,4.45,147.53,8.32,142.74,ratings,7
+2026-12-31T03:39+00:00,263f3330353075c54ec4819e0e756f02,2026-12-31T19:00:00+00:00,UL Monroe Warhawks,Old Dominion Monarchs,0,-14.5,,13.03,139.68,13.42,136.54,ratings,7
+2026-12-31T03:39+00:00,ab943bdba95965878267b133c795cdf4,2026-12-31T20:00:00+00:00,Louisiana Tech Bulldogs,Coastal Carolina Chanticleers,0,1.5,,1.25,135.88,1.08,132.51,ratings,7
+2026-12-31T03:39+00:00,c8d2563c60ca1f6e321faf043b0a7c10,2026-12-31T20:00:00+00:00,Louisiana Ragin' Cajuns,Georgia Southern Eagles,0,-1.5,,-1.93,140.21,0.6,137.72,ratings,7
+2026-12-31T03:39+00:00,8318d0545489d6448ec2f4ebf97fb896,2026-12-31T20:00:00+00:00,Jacksonville Dolphins,UT-Arlington Mavericks,0,-4.5,,3.95,152.16,3.37,152.11,ratings,6
+2026-12-31T03:39+00:00,90d5fb4fb6b33dbdc9fdd350ca7d98b5,2026-12-31T20:00:00+00:00,West Georgia Wolves,Lipscomb Bisons,0,-6.5,,7.32,163.32,6.4,166.35,ratings,6
+2026-12-31T03:39+00:00,a5cf920d91c7a382568ee8079ef6f7ca,2026-12-31T20:30:00+00:00,Missouri St Bears,Sam Houston St Bearkats,0,-15.5,,16.74,143.69,16.1,142.85,ratings,7
+2026-12-31T03:39+00:00,f145d23ede1f1f1443c0b59e897e8b30,2026-12-31T21:00:00+00:00,North Florida Ospreys,Abilene Christian Wildcats,0,-6.5,,5.59,160.17,4.09,162.83,ratings,6
+2026-12-31T03:39+00:00,aa65fbb172ada9e244854dfd761df9b2,2026-12-31T21:00:00+00:00,CSU Bakersfield Roadrunners,Utah Valley Wolverines,0,-5.5,,7.86,152.16,3.23,152.12,ratings,7
+2026-12-31T03:39+00:00,88bac99e478a7b944e09bb8af5b9d141,2026-12-31T21:00:00+00:00,CSU Northridge Matadors,Sacramento St Hornets,0,1.5,,1.91,165.91,-0.62,166.17,ratings,7
+2026-12-31T03:39+00:00,dc83a8422cf53c31693c45e12069ad76,2026-12-31T21:00:00+00:00,Northeastern Huskies,Charleston Cougars,0,-7.5,,7.73,164.84,6.78,168.78,ratings,7
+2026-12-31T03:39+00:00,bd770d90129fb31afe57bceb1c04d3ae,2026-12-31T21:00:00+00:00,Florida Int'l Golden Panthers,New Mexico St Aggies,0,-3.0,,2.76,151.73,3.35,149.11,ratings,7
+2026-12-31T03:39+00:00,14dfe4693bfe67f4f3cd6c93b185d065,2026-12-31T21:00:00+00:00,South Alabama Jaguars,Marshall Thundering Herd,0,-8.5,,8.43,146.79,9.69,143.2,ratings,7
+2026-12-31T03:39+00:00,ee9a6d3217908963b69bd3bb6c35f3f8,2026-12-31T21:00:00+00:00,Portland St Vikings,Montana St Bobcats,0,-7.5,,7.86,149.16,5.98,145.7,ratings,7
+2026-12-31T03:39+00:00,a55332ac3c7c814b83238fffb88c24d1,2026-12-31T21:00:00+00:00,Northern Arizona Lumberjacks,Weber State Wildcats,0,3.5,,-1.38,154.1,-4.25,158.32,ratings,7
+2026-12-31T03:39+00:00,97701826fb0b87b001f928fae465c632,2026-12-31T21:30:00+00:00,SE Missouri St Redhawks,Eastern Illinois Panthers,0,4.0,,-3.08,140.92,-1.42,143.22,ratings,7
+2026-12-31T03:39+00:00,084cf4554960d24d00907cf1016af5c8,2026-12-31T22:00:00+00:00,UC San Diego Tritons,CSU Fullerton Titans,0,-5.5,,9.92,162.55,8.96,169.2,ratings,7
+2026-12-31T03:39+00:00,22ab64e8edd73b42f95a1ef5acc4675c,2026-12-31T22:00:00+00:00,Cal Poly Mustangs,UC Riverside Highlanders,0,-1.0,,-0.79,157.88,0.03,161.06,ratings,7
+2026-12-31T03:39+00:00,61e03c85bd6c12fea4fb57774c1bdfcd,2026-12-31T22:00:00+00:00,Marquette Golden Eagles,Creighton Bluejays,0,-1.5,,-1.75,147.39,-0.83,141.44,ratings,7
+2026-12-31T03:39+00:00,c104514a0d5a1f1723eb1c6e13410a96,2026-12-31T22:00:00+00:00,Eastern Kentucky Colonels,West Florida Argonauts,0,-1.5,,-0.41,145.25,-1.13,145.77,ratings,6
+2026-12-31T03:39+00:00,6c594a435c0f1511508e48aa3e23bc1a,2026-12-31T22:00:00+00:00,Southern Utah Thunderbirds,Eastern Washington Eagles,0,-5.5,,6.57,150.45,8.89,150.6,ratings,7
+2026-12-31T03:39+00:00,590204d89fcaa813a7cbdd5f27df4465,2026-12-31T22:00:00+00:00,Middle Tennessee Blue Raiders,Jacksonville St Gamecocks,0,-1.5,,-0.14,142.14,1.68,141.63,ratings,7
+2026-12-31T03:39+00:00,3de253ddbb2553556bde3adc7a86c49f,2026-12-31T23:00:00+00:00,Charlotte 49ers,Florida Atlantic Owls,0,2.0,,-1.84,152.92,-2.98,155.01,ratings,7
+2026-12-31T03:39+00:00,715781907a3fb75fe8b408631c37fd4b,2026-12-31T23:00:00+00:00,Western Kentucky Hilltoppers,Kennesaw St Owls,0,1.5,,-1.08,157.69,-1.06,156.67,ratings,7
+2026-12-31T03:39+00:00,175001708f68b45d10385cec622aacab,2026-12-31T23:00:00+00:00,UC Irvine Anteaters,Long Beach St 49ers,0,10.5,,-11.87,149.51,-8.96,147.56,ratings,7
+2026-12-31T03:39+00:00,93094f24b56ca93a1279aa6c9f2fd5fb,2026-12-31T23:00:00+00:00,N Colorado Bears,Montana Grizzlies,0,-5.0,,4.39,143.04,4.11,139.89,ratings,7
+2026-12-31T03:39+00:00,1897c2517ad2317c6755043cffe0476f,2027-01-01T00:00:00+00:00,UConn Huskies,Butler Bulldogs,0,8.5,,-6.42,145.41,-7.52,148.39,ratings,7
+2026-12-31T03:39+00:00,448bbe87d3363f80886f5af7939d1f73,2027-01-01T01:00:00+00:00,Cornell Big Red,Gonzaga Bulldogs,0,-32.5,,30.8,164.05,25.3,162.16,ratings,7
+2026-12-31T03:39+00:00,ccec9831ddb47a460a1ec449ee2a0703,2027-01-01T01:00:00+00:00,North Texas Mean Green,Wichita St Shockers,0,-9.5,,7.55,146.99,11.52,143.33,ratings,7
+2026-12-31T03:39+00:00,65842e86ae38e18c9b410e662081fa5b,2027-01-01T01:30:00+00:00,Tennessee St Tigers,Southern Indiana Screaming Eagles,0,8.0,,-9.45,150.28,-6.26,144.59,ratings,7
+2026-12-31T03:39+00:00,68ef9e294ed7c94b4fcaddc125f9327c,2027-01-01T02:00:00+00:00,UC Santa Barbara Gauchos,Cal Baptist Lancers,0,9.0,,-9.81,143.06,-11.18,137.14,ratings,7
+2026-12-31T03:39+00:00,7113db38254fa87ca75fab4587d0f8f7,2027-01-01T02:00:00+00:00,Utah Tech Trailblazers,Idaho Vandals,0,-6.0,,6.13,152.65,4.3,153.81,ratings,7
