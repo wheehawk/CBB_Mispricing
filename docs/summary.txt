@@ -1,5 +1,5 @@
 🏀 CBB SCREENER · Thu Dec 31
-12 plays · 1 with podcast lock · 10 conf home dogs · 0 non-conf home dogs
+15 plays · 1 with podcast lock · 14 conf home dogs · 0 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
@@ -13,7 +13,7 @@ Dashboard: https://wheehawk.github.io/CBB_Mispricing/
    🎙 Podcast AGREES: 2/2 agree Cal St. Fullerton
 
 ────────────────────────
-📊 OTHER PLAYS (11)
+📊 OTHER PLAYS (14)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐉𝐚𝐦𝐞𝐬 𝐌𝐚𝐝𝐢𝐬𝐨𝐧 -2.5
@@ -22,23 +22,24 @@ Both models 1.5+ off · ★ = both 3+
    Torvik -6.2 (edge 3.7)
    KenPom -6.0 (edge 3.5)
 
-𝐀𝐩𝐩𝐚𝐥𝐚𝐜𝐡𝐢𝐚𝐧 𝐒𝐭. -7.5
-   vs Troy (home) · Thu 1:00 PM
-   Best -7.5 (-110) BetRivers
-   Torvik -9.7 (edge 2.2)
-   KenPom -9.0 (edge 1.5)
+𝐁𝐞𝐥𝐥𝐚𝐫𝐦𝐢𝐧𝐞 -4.5
+   vs North Alabama (home) · Thu 2:00 PM
+   Best -4.5 (-106) LowVig.ag
+   Torvik -7.0 (edge 2.5)
+   KenPom -6.0 (edge 1.5)
+   🎙 Podcast OPPOSES: 2/2 agree North Alabama
 
-𝐆𝐞𝐨𝐫𝐠𝐢𝐚 𝐒𝐭. -7
-   vs Southern Miss (home) · Thu 1:00 PM
-   Best -6.5 (-122) BetRivers
-   Torvik -8.6 (edge 1.6)
+𝐔𝐍𝐂 𝐖𝐢𝐥𝐦𝐢𝐧𝐠𝐭𝐨𝐧 -7
+   vs Campbell (home) · Thu 2:00 PM
+   Best -6.5 (-114) DraftKings
+   Torvik -9.4 (edge 2.4)
    KenPom -9.0 (edge 2.0)
 
-𝐔𝐍𝐂 𝐖𝐢𝐥𝐦𝐢𝐧𝐠𝐭𝐨𝐧 -7.5
-   vs Campbell (home) · Thu 2:00 PM
-   Best -7.5 (-108) LowVig.ag
-   Torvik -9.4 (edge 1.9)
-   KenPom -9.0 (edge 1.5)
+𝐃𝐫𝐞𝐱𝐞𝐥 +10.5
+   at William & Mary · Thu 2:00 PM
+   Best +10.5 (-102) LowVig.ag
+   Torvik +8.6 (edge 1.9)
+   KenPom +8.0 (edge 2.5)
 
 𝐂𝐨𝐚𝐬𝐭𝐚𝐥 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐚 +1
    vs Louisiana Tech (home) · Thu 3:00 PM
@@ -46,21 +47,21 @@ Both models 1.5+ off · ★ = both 3+
    Torvik -1.3 (edge 2.3)
    KenPom -1.0 (edge 2.0)
 
-𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 +1.5
-   at Georgia Southern · Thu 3:00 PM
-   Best +2 (-115) Bovada
-   Torvik -2.1 (edge 3.6)
-   KenPom -1.0 (edge 2.5)
-
-𝐒𝐚𝐦 𝐇𝐨𝐮𝐬𝐭𝐨𝐧 𝐒𝐭. -14.5
+𝐒𝐚𝐦 𝐇𝐨𝐮𝐬𝐭𝐨𝐧 𝐒𝐭. -14
    vs Missouri St. (home) · Thu 3:30 PM
-   Best -14.5 (-111) LowVig.ag
-   Torvik -17.0 (edge 2.5)
-   KenPom -16.0 (edge 1.5)
+   Best -13.5 (-115) Bovada
+   Torvik -17.0 (edge 3.0)
+   KenPom -16.0 (edge 2.0)
+
+𝐍𝐨𝐫𝐭𝐡 𝐅𝐥𝐨𝐫𝐢𝐝𝐚 +7.5
+   at Abilene Christian · Thu 4:00 PM
+   Best +7.5 (-111) LowVig.ag
+   Torvik +5.6 (edge 1.9)
+   KenPom +3.0 (edge 4.5)
 
 𝐖𝐞𝐛𝐞𝐫 𝐒𝐭. +4.5
    vs Northern Arizona (home) · Thu 4:00 PM
-   Best +4.5 (-101) LowVig.ag
+   Best +4.5 (-106) LowVig.ag
    Torvik +1.4 (edge 3.1)
    KenPom +3.0 (edge 1.5)
 
@@ -79,15 +80,33 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐂𝐨𝐫𝐧𝐞𝐥𝐥 +32.5
    at Gonzaga · Thu 8:00 PM
-   Best +32.5 (-106) LowVig.ag
+   Best +32.5 (-105) Bovada
    Torvik +30.9 (edge 1.6)
    KenPom +25.0 (edge 7.5)
+
+𝐂𝐚𝐧𝐢𝐬𝐢𝐮𝐬 +11.5
+   at Marist · Fri 2:00 PM
+   Best +11.5 (+104) LowVig.ag
+   Torvik +9.3 (edge 2.2)
+   KenPom +8.4 (edge 3.1)
+
+𝐁𝐞𝐥𝐦𝐨𝐧𝐭 +1
+   vs Illinois Chicago (home) · Fri 5:00 PM
+   Best +1 (-101) LowVig.ag
+   Torvik -1.9 (edge 2.9)
+   KenPom -0.7 (edge 1.7)
+
+𝐑𝐢𝐝𝐞𝐫 +9.5
+   vs Fairfield (home) · Fri 7:00 PM
+   Best +9.5 (-101) LowVig.ag
+   Torvik +7.5 (edge 2.0)
+   KenPom +6.5 (edge 3.0)
 
 ────────────────────────
 🎙 PODCAST LOCKS (9)
 ────────────────────────
-2/2 agree: North Alabama +5.5
-   Thu 2:00 PM · models: Torvik -1.5, KenPom -0.5
+2/2 agree: North Alabama +4.5
+   Thu 2:00 PM · ❌ models on other side
 
 2/2 agree: Cal St. Northridge -1
    Thu 4:00 PM · models: Torvik -2.9, KenPom +0.0
@@ -110,15 +129,19 @@ Both models 1.5+ off · ★ = both 3+
 2/2 agree: North Texas +9.5
    Thu 8:00 PM · models: Torvik +2.2, KenPom -2.5
 
-2/2 agree: Utah Tech +6.5
-   Thu 9:00 PM · models: Torvik +0.3, KenPom +2.5
+2/2 agree: Utah Tech +6
+   Thu 9:00 PM · models: Torvik -0.2, KenPom +2.0
 
 ────────────────────────
-🏠 CONF GAMES, HOME UNDERDOG (10)
+🏠 CONF GAMES, HOME UNDERDOG (14)
 ────────────────────────
 Louisiana Tech at Coastal Carolina (Sun Belt)
    Thu 3:00 PM · Coastal Carolina +1
    ML: Louisiana Tech -118 / Coastal Carolina -102
+
+Louisiana at Georgia Southern (Sun Belt)
+   Thu 3:00 PM · Georgia Southern +1
+   ML: Louisiana -113 / Georgia Southern -108
 
 Cal St. Northridge at Sacramento St. (Big West)
    Thu 4:00 PM · Sacramento St. +1
@@ -126,15 +149,15 @@ Cal St. Northridge at Sacramento St. (Big West)
 
 Northern Arizona at Weber St. (Big Sky)
    Thu 4:00 PM · Weber St. +4.5
-   ML: Northern Arizona -199 / Weber St. +163
+   ML: Northern Arizona -195 / Weber St. +163
 
 Southeast Missouri St. at Eastern Illinois (Ohio Valley)
-   Thu 4:30 PM · Eastern Illinois +4.5
-   ML: Southeast Missouri St. -182 / Eastern Illinois +155
+   Thu 4:30 PM · Eastern Illinois +4
+   ML: Southeast Missouri St. -182 / Eastern Illinois +156
 
 Charlotte at Florida Atlantic (American)
    Thu 6:00 PM · Florida Atlantic +2.5
-   ML: Charlotte -145 / Florida Atlantic +122
+   ML: Charlotte -150 / Florida Atlantic +125
 
 Western Kentucky at Kennesaw St. (Conference USA)
    Thu 6:00 PM · Kennesaw St. +2
@@ -146,7 +169,7 @@ UC Irvine at Long Beach St. (Big West)
 
 Connecticut at Butler (Big East)
    Thu 7:00 PM · Butler +8.5
-   ML: Connecticut -400 / Butler +315
+   ML: Connecticut -400 / Butler +316
 
 Tennessee St. at Southern Indiana (Ohio Valley)
    Thu 8:30 PM · Southern Indiana +8.5
@@ -154,7 +177,19 @@ Tennessee St. at Southern Indiana (Ohio Valley)
 
 UC Santa Barbara at Cal Baptist (Big West)
    Thu 9:00 PM · Cal Baptist +9
-   ML: UC Santa Barbara -450 / Cal Baptist +350
+   ML: UC Santa Barbara -450 / Cal Baptist +342
+
+Merrimack at Manhattan (MAAC)
+   Fri 2:00 PM · Manhattan +3.5
+   ML: Merrimack — / Manhattan —
+
+Illinois Chicago at Belmont (Missouri Valley)
+   Fri 5:00 PM · Belmont +1
+   ML: Illinois Chicago — / Belmont —
+
+Fairfield at Rider (MAAC)
+   Fri 7:00 PM · Rider +9.5
+   ML: Fairfield — / Rider —
 
 ────────────────────────
 🏠 NON-CONF HOME UNDERDOG (0)
