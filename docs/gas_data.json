@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T15:57+00:00",
+ "generated_utc": "2027-01-01T18:49+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -28,18 +28,18 @@
     "team": "Canisius",
     "team_bold": "\ud835\udc02\ud835\udc1a\ud835\udc27\ud835\udc22\ud835\udc2c\ud835\udc22\ud835\udc2e\ud835\udc2c",
     "side": "away",
-    "market_line": 13.0,
+    "market_line": 13.5,
     "best": [
      13.5,
-     -113,
-     "DraftKings"
+     -106,
+     "LowVig.ag"
     ]
    },
    "models": {
     "torvik_line": 9.4,
-    "torvik_edge": 3.6,
+    "torvik_edge": 4.1,
     "kenpom_line": 9.0,
-    "kenpom_edge": 4.0,
+    "kenpom_edge": 4.5,
     "kenpom_source": "FanMatch",
     "torvik_total": 132.8,
     "kenpom_total": 133.0,
