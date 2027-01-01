@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T11:22+00:00",
+ "generated_utc": "2027-01-01T15:57+00:00",
  "max_games": 15,
  "omitted": 0,
  "games": [
@@ -28,18 +28,18 @@
     "team": "Canisius",
     "team_bold": "\ud835\udc02\ud835\udc1a\ud835\udc27\ud835\udc22\ud835\udc2c\ud835\udc22\ud835\udc2e\ud835\udc2c",
     "side": "away",
-    "market_line": 12.5,
+    "market_line": 13.0,
     "best": [
-     13.0,
-     -101,
-     "LowVig.ag"
+     13.5,
+     -113,
+     "DraftKings"
     ]
    },
    "models": {
     "torvik_line": 9.4,
-    "torvik_edge": 3.1,
+    "torvik_edge": 3.6,
     "kenpom_line": 9.0,
-    "kenpom_edge": 3.5,
+    "kenpom_edge": 4.0,
     "kenpom_source": "FanMatch",
     "torvik_total": 132.8,
     "kenpom_total": 133.0,
@@ -183,191 +183,6 @@
       "ExpRank": 189,
       "Bench": 26.78,
       "Continuity": 0.2582
-     }
-    }
-   },
-   "players": null
-  },
-  {
-   "id": "ccf526641364c7061383bd004a3f12f7",
-   "priority": [
-    1,
-    1
-   ],
-   "date": "2027-01-01",
-   "tip_et": "Fri Jan 1, 7:00 PM ET",
-   "away": "Fairfield",
-   "home": "Rider",
-   "neutral": false,
-   "venue": {
-    "name": "Canastra Hammer Arena",
-    "city": "Lawrenceville, NJ",
-    "neutral": false,
-    "tv": [
-     "ESPN+"
-    ],
-    "note": ""
-   },
-   "home_arena_kenpom": "Canastra Hammer Arena, Lawrenceville, NJ",
-   "pick": {
-    "team": "Rider",
-    "team_bold": "\ud835\udc11\ud835\udc22\ud835\udc1d\ud835\udc1e\ud835\udc2b",
-    "side": "home",
-    "market_line": 9.5,
-    "best": [
-     9.5,
-     -110,
-     "BetRivers"
-    ]
-   },
-   "models": {
-    "torvik_line": 7.5,
-    "torvik_edge": 2.0,
-    "kenpom_line": 8.0,
-    "kenpom_edge": 1.5,
-    "kenpom_source": "FanMatch",
-    "torvik_total": 138.4,
-    "kenpom_total": 138.0,
-    "market_total": null,
-    "torvik_tempo": 65.5,
-    "kenpom_tempo": 67.0,
-    "kenpom_home_win_prob": 24.0
-   },
-   "flagged": true,
-   "star": false,
-   "podcast": {
-    "category": "2/3 lock",
-    "side": "home",
-    "team": "Rider",
-    "hosts": [
-     "Noah (Bieniek)",
-     "Colby or Cap (speaker unclear)"
-    ],
-    "line": "+9.5",
-    "label": "2/3 lock: Rider"
-   },
-   "label": "KenPom and Torvik mispriced and a double lock per TCE",
-   "teams": {
-    "away": {
-     "name": "Fairfield",
-     "kenpom_url": "https://kenpom.com/team.php?team=Fairfield",
-     "record": "9-5",
-     "coach": "Chris Casey",
-     "conf": "MC",
-     "arena": "Mahoney Arena, Fairfield, CT",
-     "ratings": {
-      "AdjEM": -7.2835,
-      "RankAdjEM": 239,
-      "AdjOE": 100.498,
-      "RankAdjOE": 290,
-      "AdjDE": 107.781,
-      "RankAdjDE": 163,
-      "AdjTempo": 68.2739,
-      "RankAdjTempo": 187,
-      "SOS": -9.1932,
-      "RankSOS": 358,
-      "Luck": 0.1407
-     },
-     "four_factors": {
-      "eFG_Pct": 45.2685,
-      "RankeFG_Pct": 326,
-      "TO_Pct": 17.1549,
-      "RankTO_Pct": 151,
-      "OR_Pct": 33.4653,
-      "RankOR_Pct": 132,
-      "FT_Rate": 30.9463,
-      "RankFT_Rate": 284,
-      "DeFG_Pct": 49.7226,
-      "RankDeFG_Pct": 136,
-      "DTO_Pct": 20.5632,
-      "RankDTO_Pct": 51,
-      "DOR_Pct": 30.8924,
-      "RankDOR_Pct": 161,
-      "DFT_Rate": 33.4258,
-      "RankDFT_Rate": 141
-     },
-     "shooting": {
-      "FG3Pct": 27.8195,
-      "RankFG3Pct": 340,
-      "FG2Pct": 47.093,
-      "FTPct": 68.595,
-      "F3GRate": 34.0153,
-      "RankF3GRate": 326,
-      "OppFG3Pct": 30.9375,
-      "RankOppFG3Pct": 85,
-      "BlockPct": 9.2269,
-      "StlRate": 0.117,
-      "ARate": 38.4858
-     },
-     "size": {
-      "AvgHgt": 76.46,
-      "AvgHgtRank": 330,
-      "HgtEff": -0.7,
-      "Exp": 1.1021,
-      "ExpRank": 246,
-      "Bench": 32.77,
-      "Continuity": 0.4352
-     }
-    },
-    "home": {
-     "name": "Rider",
-     "kenpom_url": "https://kenpom.com/team.php?team=Rider",
-     "record": "3-11",
-     "coach": "Kevin Baggett",
-     "conf": "MC",
-     "arena": "Canastra Hammer Arena, Lawrenceville, NJ",
-     "ratings": {
-      "AdjEM": -22.3543,
-      "RankAdjEM": 358,
-      "AdjOE": 96.1771,
-      "RankAdjOE": 331,
-      "AdjDE": 118.531,
-      "RankAdjDE": 360,
-      "AdjTempo": 66.5323,
-      "RankAdjTempo": 287,
-      "SOS": -2.7833,
-      "RankSOS": 246,
-      "Luck": -0.0249
-     },
-     "four_factors": {
-      "eFG_Pct": 44.0026,
-      "RankeFG_Pct": 343,
-      "TO_Pct": 17.2975,
-      "RankTO_Pct": 166,
-      "OR_Pct": 28.8889,
-      "RankOR_Pct": 263,
-      "FT_Rate": 28.0313,
-      "RankFT_Rate": 324,
-      "DeFG_Pct": 54.172,
-      "RankDeFG_Pct": 286,
-      "DTO_Pct": 13.5422,
-      "RankDTO_Pct": 352,
-      "DOR_Pct": 37.2727,
-      "RankDOR_Pct": 335,
-      "DFT_Rate": 39.2811,
-      "RankDFT_Rate": 265
-     },
-     "shooting": {
-      "FG3Pct": 30.6202,
-      "RankFG3Pct": 272,
-      "FG2Pct": 43.0255,
-      "FTPct": 64.6512,
-      "F3GRate": 33.6376,
-      "RankF3GRate": 332,
-      "OppFG3Pct": 35.6061,
-      "RankOppFG3Pct": 288,
-      "BlockPct": 7.1845,
-      "StlRate": 0.0717,
-      "ARate": 45.6376
-     },
-     "size": {
-      "AvgHgt": 76.36,
-      "AvgHgtRank": 340,
-      "HgtEff": -1.15,
-      "Exp": 1.5656,
-      "ExpRank": 144,
-      "Bench": 28.06,
-      "Continuity": 0
      }
     }
    },

@@ -1,85 +1,100 @@
 🏀 CBB SCREENER · Fri Jan 1
-4 plays · 2 with podcast lock · 3 conf home dogs · 0 non-conf home dogs
+4 plays · 1 with podcast lock · 7 conf home dogs · 0 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
 🔥 TOP PLAYS — models + podcast lock
 ────────────────────────
-★ 𝐂𝐚𝐧𝐢𝐬𝐢𝐮𝐬 +12.5
+★ 𝐂𝐚𝐧𝐢𝐬𝐢𝐮𝐬 +13
    at Marist · Fri 2:00 PM
-   Best +13 (-101) LowVig.ag
-   Torvik +9.4 (edge 3.1)
-   KenPom +9.0 (edge 3.5)
+   Best +13.5 (-113) DraftKings
+   Torvik +9.4 (edge 3.6)
+   KenPom +9.0 (edge 4.0)
    🎙 Podcast AGREES: 2/3 lock Canisius
 
-𝐑𝐢𝐝𝐞𝐫 +9.5
-   vs Fairfield (home) · Fri 7:00 PM
-   Best +9.5 (-110) BetRivers
-   Torvik +7.5 (edge 2.0)
-   KenPom +8.0 (edge 1.5)
-   🎙 Podcast AGREES: 2/3 lock Rider
-
 ────────────────────────
-📊 OTHER PLAYS (2)
+📊 OTHER PLAYS (3)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
-𝐔𝐍𝐂 𝐀𝐬𝐡𝐞𝐯𝐢𝐥𝐥𝐞 +1.5
+𝐔𝐍𝐂 𝐀𝐬𝐡𝐞𝐯𝐢𝐥𝐥𝐞 +1
    at USC Upstate · Fri 2:00 PM
-   Best +1.5 (-110) FanDuel
-   Torvik -2.2 (edge 3.7)
-   KenPom -1.0 (edge 2.5)
-
-𝐁𝐞𝐥𝐦𝐨𝐧𝐭 +1
-   vs Illinois Chicago (home) · Fri 5:00 PM
-   Best +1.5 (-114) DraftKings
-   Torvik -1.9 (edge 2.9)
+   Best +1.5 (-120) FanDuel
+   Torvik -2.2 (edge 3.2)
    KenPom -1.0 (edge 2.0)
+
+𝐁𝐞𝐥𝐦𝐨𝐧𝐭 +1.5
+   vs Illinois Chicago (home) · Fri 5:00 PM
+   Best +2 (-115) Bovada
+   Torvik -1.9 (edge 3.4)
+   KenPom -1.0 (edge 2.5)
    🎙 Podcast OPPOSES: 3/3 lock Illinois Chicago
+
+𝐀𝐮𝐛𝐮𝐫𝐧 +4.5
+   at Texas A&M · Sat 8:30 PM
+   Best +4.5 (-112) FanDuel
+   Torvik +2.8 (edge 1.7)
+   KenPom +2.2 (edge 2.3)
 
 ────────────────────────
 🎙 PODCAST LOCKS (9)
 ────────────────────────
-3/3 lock: Merrimack -3.5
-   Fri 2:00 PM · models: Torvik +0.5, KenPom -0.5
+3/3 lock: Merrimack -4
+   Fri 2:00 PM · models: Torvik +0.0, KenPom -1.0
 
-3/3 lock: Illinois Chicago -1
+3/3 lock: Illinois Chicago -1.5
    Fri 5:00 PM · ❌ models on other side
 
-3/3 lock: Charleston Southern +3.5
-   Fri 5:00 PM · models: Torvik -3.5, KenPom -0.5
+3/3 lock: Charleston Southern +4
+   Fri 5:00 PM · models: Torvik -3.0, KenPom +0.0
 
-2/3 lock: Canisius +12.5
+2/3 lock: Canisius +13
    Fri 2:00 PM · ✅ models agree
 
-2/3 lock: Niagara +5
-   Fri 2:00 PM · models: Torvik +0.2, KenPom +2.0
+2/3 lock: Niagara +5.5
+   Fri 2:00 PM · models: Torvik +0.7, KenPom +2.5
 
 2/3 lock: Saint Peter's +3.5
    Fri 2:00 PM · models: Torvik -0.9, KenPom -1.5
 
-2/3 lock: Iona +8.5
-   Fri 3:00 PM · models: Torvik -0.2, KenPom +1.5
+2/3 lock: Iona +8
+   Fri 3:00 PM · models: Torvik -0.7, KenPom +1.0
 
 2/3 lock: Radford -1.5
    Fri 4:00 PM · models: Torvik -1.5, KenPom +0.5
 
-2/3 lock: Rider +9.5
-   Fri 7:00 PM · ✅ models agree
+2/3 lock: Rider +9
+   Fri 7:00 PM · models: Torvik +1.5, KenPom +1.0
 
 ────────────────────────
-🏠 CONF GAMES, HOME UNDERDOG (3)
+🏠 CONF GAMES, HOME UNDERDOG (7)
 ────────────────────────
 Merrimack at Manhattan (MAAC)
-   Fri 2:00 PM · Manhattan +3.5
-   ML: Merrimack -174 / Manhattan +148
+   Fri 2:00 PM · Manhattan +4
+   ML: Merrimack -179 / Manhattan +153
 
 Illinois Chicago at Belmont (Missouri Valley)
-   Fri 5:00 PM · Belmont +1
-   ML: Illinois Chicago -114 / Belmont -106
+   Fri 5:00 PM · Belmont +1.5
+   ML: Illinois Chicago -120 / Belmont +100
 
 Fairfield at Rider (MAAC)
-   Fri 7:00 PM · Rider +9.5
-   ML: Fairfield -485 / Rider +370
+   Fri 7:00 PM · Rider +9
+   ML: Fairfield -450 / Rider +350
+
+Kentucky at Oklahoma (SEC)
+   Sat 4:00 PM · Oklahoma +1.5
+   ML: Kentucky -115 / Oklahoma -104
+
+Alabama at Mississippi St. (SEC)
+   Sat 6:00 PM · Mississippi St. +1.5
+   ML: Alabama -110 / Mississippi St. -108
+
+Vanderbilt at Tennessee (SEC)
+   Sat 8:00 PM · Tennessee +2.5
+   ML: Vanderbilt -144 / Tennessee +120
+
+BYU at Arizona St. (Big 12)
+   Sat 10:00 PM · Arizona St. +1.5
+   ML: BYU -122 / Arizona St. +104
 
 ────────────────────────
 🏠 NON-CONF HOME UNDERDOG (0)
