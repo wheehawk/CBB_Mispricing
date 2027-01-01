@@ -26178,6 +26178,379 @@
       "episode_date": "2026-12-31",
       "skipped": "same picks as 7-594a-abf6-994dc2e2fb10",
       "games": []
+    },
+    "f-5cac-a461-d6e677376ba3": {
+      "title": "College Basketball Best Bets For December 31st - Spread & Moneyline Betting Picks | TCE Trims (Ep. 1356)",
+      "episode_date": "2026-12-31",
+      "skipped": "same picks as 7-594a-abf6-994dc2e2fb10",
+      "games": []
+    },
+    "3-5096-85f3-422d413b5bd5": {
+      "title": "College Basketball Picks For January 1st - NCAA Basketball Banter & Best Bets (Ep. 1357)",
+      "url": "https://www.sportsgamblingpodcast.com/2027/01/01/college-basketball-picks-for-january-1st-ncaa-basketball-banter-best-bets-ep-1357/",
+      "episode_date": "2027-01-01",
+      "hosts": [
+        "Colby (moderator)",
+        "Noah (Bieniek)",
+        "Cap (guest, filling in for Mac)"
+      ],
+      "processed_utc": "2027-01-01T11:21:56Z",
+      "games": [
+        {
+          "date": "2027-01-01",
+          "away": "Merrimack",
+          "home": "Manhattan",
+          "pick": "Merrimack",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah (Bieniek)",
+            "Cap"
+          ],
+          "line": "-3.5",
+          "quote": "[0:38:19] Noah: \"I'm locking up the Warriors\" / [0:42:04] \"Triple lock on Mary Mac. First triple lock of 2027\""
+        },
+        {
+          "date": "2027-01-01",
+          "away": "Illinois Chicago",
+          "home": "Belmont",
+          "pick": "Illinois Chicago",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah (Bieniek)",
+            "Cap"
+          ],
+          "line": "-1.5",
+          "quote": "[1:10:13] \"We're going to lock this, me and Cap\" / [1:10:45] \"triple lock on the Flames\""
+        },
+        {
+          "date": "2027-01-01",
+          "away": "Charleston Southern",
+          "home": "Longwood",
+          "pick": "Charleston Southern",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah (Bieniek)",
+            "Cap"
+          ],
+          "line": "+5.5",
+          "quote": "[1:13:04] \"It's a quadruple lock\" (Cap +5.5 & ML, Colby alt -5.5, Noah ML best bet)"
+        },
+        {
+          "date": "2027-01-01",
+          "away": "Saint Peter's",
+          "home": "Quinnipiac",
+          "pick": "Saint Peter's",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Noah (Bieniek)"
+          ],
+          "line": "+3.5",
+          "quote": "[0:37:01] \"double locked up Peacocks getting three and a half\" / [1:17:15] Colby: \"Saint Pete's money line play\""
+        },
+        {
+          "date": "2027-01-01",
+          "away": "Canisius",
+          "home": "Marist",
+          "pick": "Canisius",
+          "category": "2/3 lock",
+          "hosts": [
+            "Cap",
+            "Noah (Bieniek)"
+          ],
+          "line": "+13.5",
+          "quote": "[0:50:56] \"Cap, lock it up. Canisius\" / [0:51:06] Noah: \"Canisius, I will bet it too\" / [0:52:02] Colby \"picky Canisius, no lock\""
+        },
+        {
+          "date": "2027-01-01",
+          "away": "Niagara",
+          "home": "Sacred Heart",
+          "pick": "Niagara",
+          "category": "2/3 lock",
+          "hosts": [
+            "Noah (Bieniek)",
+            "Cap"
+          ],
+          "line": "+5",
+          "quote": "[0:53:20] Noah: \"I'll lock up the Purple Eagles\" / [0:54:00] \"battle. Dundee on the Pioneers. Cap and Bieniek on the Purple Eagles\""
+        },
+        {
+          "date": "2027-01-01",
+          "away": "Iona",
+          "home": "Siena",
+          "pick": "Iona",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Cap"
+          ],
+          "line": "+8.5",
+          "quote": "[0:59:38] Colby: \"I'm taking Iona and the points... Are you betting this? Yeah. Okay, I'll ride with you\" / [1:17:26] Colby top play \"Iona plus eight and a half\""
+        },
+        {
+          "date": "2027-01-01",
+          "away": "Presbyterian",
+          "home": "Radford",
+          "pick": "Radford",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Cap"
+          ],
+          "line": "-1.5",
+          "quote": "[1:05:54] Colby: \"Radford... Lock it up\" / [1:05:56] Cap: \"I ride with Dundee, Radford\" / [1:17:56] Cap best bet \"Radford minus one and a half\""
+        },
+        {
+          "date": "2027-01-01",
+          "away": "Fairfield",
+          "home": "Rider",
+          "pick": "Rider",
+          "category": "2/3 lock",
+          "hosts": [
+            "Noah (Bieniek)",
+            "Colby or Cap (speaker unclear)"
+          ],
+          "line": "+9.5",
+          "quote": "[1:14:31] \"Give me Rider plus nine and a half\" / [1:14:34] \"I'll bet Rider with you, Bieniek\""
+        }
+      ],
+      "all_picks": [
+        {
+          "game": "Merrimack at Manhattan",
+          "host": "Colby",
+          "team": "Merrimack",
+          "lock": true,
+          "quote": "[0:38:19] Noah: \"I'm locking up the Warriors\" / [0:42:04] \"Triple lock on Mary Mac. First triple lock of 2027\""
+        },
+        {
+          "game": "Merrimack at Manhattan",
+          "host": "Noah (Bieniek)",
+          "team": "Merrimack",
+          "lock": true,
+          "quote": "[0:38:19] Noah: \"I'm locking up the Warriors\" / [0:42:04] \"Triple lock on Mary Mac. First triple lock of 2027\""
+        },
+        {
+          "game": "Merrimack at Manhattan",
+          "host": "Cap",
+          "team": "Merrimack",
+          "lock": true,
+          "quote": "[0:38:19] Noah: \"I'm locking up the Warriors\" / [0:42:04] \"Triple lock on Mary Mac. First triple lock of 2027\""
+        },
+        {
+          "game": "Illinois Chicago at Belmont",
+          "host": "Colby",
+          "team": "Illinois Chicago",
+          "lock": true,
+          "quote": "[1:10:13] \"We're going to lock this, me and Cap\" / [1:10:45] \"triple lock on the Flames\""
+        },
+        {
+          "game": "Illinois Chicago at Belmont",
+          "host": "Noah (Bieniek)",
+          "team": "Illinois Chicago",
+          "lock": true,
+          "quote": "[1:10:13] \"We're going to lock this, me and Cap\" / [1:10:45] \"triple lock on the Flames\""
+        },
+        {
+          "game": "Illinois Chicago at Belmont",
+          "host": "Cap",
+          "team": "Illinois Chicago",
+          "lock": true,
+          "quote": "[1:10:13] \"We're going to lock this, me and Cap\" / [1:10:45] \"triple lock on the Flames\""
+        },
+        {
+          "game": "Charleston Southern at Longwood",
+          "host": "Colby",
+          "team": "Charleston Southern",
+          "lock": true,
+          "quote": "[1:13:04] \"It's a quadruple lock\" (Cap +5.5 & ML, Colby alt -5.5, Noah ML best bet)"
+        },
+        {
+          "game": "Charleston Southern at Longwood",
+          "host": "Noah (Bieniek)",
+          "team": "Charleston Southern",
+          "lock": true,
+          "quote": "[1:13:04] \"It's a quadruple lock\" (Cap +5.5 & ML, Colby alt -5.5, Noah ML best bet)"
+        },
+        {
+          "game": "Charleston Southern at Longwood",
+          "host": "Cap",
+          "team": "Charleston Southern",
+          "lock": true,
+          "quote": "[1:13:04] \"It's a quadruple lock\" (Cap +5.5 & ML, Colby alt -5.5, Noah ML best bet)"
+        },
+        {
+          "game": "Saint Peter's at Quinnipiac",
+          "host": "Colby",
+          "team": "Saint Peter's",
+          "lock": true,
+          "quote": "[0:37:01] \"double locked up Peacocks getting three and a half\" / [1:17:15] Colby: \"Saint Pete's money line play\""
+        },
+        {
+          "game": "Saint Peter's at Quinnipiac",
+          "host": "Noah (Bieniek)",
+          "team": "Saint Peter's",
+          "lock": true,
+          "quote": "[0:37:01] \"double locked up Peacocks getting three and a half\" / [1:17:15] Colby: \"Saint Pete's money line play\""
+        },
+        {
+          "game": "Canisius at Marist",
+          "host": "Cap",
+          "team": "Canisius",
+          "lock": true,
+          "quote": "[0:50:56] \"Cap, lock it up. Canisius\" / [0:51:06] Noah: \"Canisius, I will bet it too\" / [0:52:02] Colby \"picky Canisius, no lock\""
+        },
+        {
+          "game": "Canisius at Marist",
+          "host": "Noah (Bieniek)",
+          "team": "Canisius",
+          "lock": true,
+          "quote": "[0:50:56] \"Cap, lock it up. Canisius\" / [0:51:06] Noah: \"Canisius, I will bet it too\" / [0:52:02] Colby \"picky Canisius, no lock\""
+        },
+        {
+          "game": "Niagara at Sacred Heart",
+          "host": "Noah (Bieniek)",
+          "team": "Niagara",
+          "lock": true,
+          "quote": "[0:53:20] Noah: \"I'll lock up the Purple Eagles\" / [0:54:00] \"battle. Dundee on the Pioneers. Cap and Bieniek on the Purple Eagles\""
+        },
+        {
+          "game": "Niagara at Sacred Heart",
+          "host": "Cap",
+          "team": "Niagara",
+          "lock": true,
+          "quote": "[0:53:20] Noah: \"I'll lock up the Purple Eagles\" / [0:54:00] \"battle. Dundee on the Pioneers. Cap and Bieniek on the Purple Eagles\""
+        },
+        {
+          "game": "Iona at Siena",
+          "host": "Colby",
+          "team": "Iona",
+          "lock": true,
+          "quote": "[0:59:38] Colby: \"I'm taking Iona and the points... Are you betting this? Yeah. Okay, I'll ride with you\" / [1:17:26] Colby top play \"Iona plus eight and a half\""
+        },
+        {
+          "game": "Iona at Siena",
+          "host": "Cap",
+          "team": "Iona",
+          "lock": true,
+          "quote": "[0:59:38] Colby: \"I'm taking Iona and the points... Are you betting this? Yeah. Okay, I'll ride with you\" / [1:17:26] Colby top play \"Iona plus eight and a half\""
+        },
+        {
+          "game": "Presbyterian at Radford",
+          "host": "Colby",
+          "team": "Radford",
+          "lock": true,
+          "quote": "[1:05:54] Colby: \"Radford... Lock it up\" / [1:05:56] Cap: \"I ride with Dundee, Radford\" / [1:17:56] Cap best bet \"Radford minus one and a half\""
+        },
+        {
+          "game": "Presbyterian at Radford",
+          "host": "Cap",
+          "team": "Radford",
+          "lock": true,
+          "quote": "[1:05:54] Colby: \"Radford... Lock it up\" / [1:05:56] Cap: \"I ride with Dundee, Radford\" / [1:17:56] Cap best bet \"Radford minus one and a half\""
+        },
+        {
+          "game": "Fairfield at Rider",
+          "host": "Noah (Bieniek)",
+          "team": "Rider",
+          "lock": true,
+          "quote": "[1:14:31] \"Give me Rider plus nine and a half\" / [1:14:34] \"I'll bet Rider with you, Bieniek\""
+        },
+        {
+          "game": "Fairfield at Rider",
+          "host": "Colby or Cap (speaker unclear)",
+          "team": "Rider",
+          "lock": true,
+          "quote": "[1:14:31] \"Give me Rider plus nine and a half\" / [1:14:34] \"I'll bet Rider with you, Bieniek\""
+        },
+        {
+          "game": "Saint Peter's at Quinnipiac",
+          "host": "Cap",
+          "team": "Saint Peter's",
+          "lock": false,
+          "quote": "[0:36:01] \"I'll roll with the Peacocks\""
+        },
+        {
+          "game": "Canisius at Marist",
+          "host": "Colby",
+          "team": "Canisius",
+          "lock": false,
+          "quote": "[0:52:02] \"Dundee picky Canisius, no lock\""
+        },
+        {
+          "game": "Niagara at Sacred Heart",
+          "host": "Colby",
+          "team": "Sacred Heart",
+          "lock": true,
+          "quote": "[0:52:31] \"smash play of Sacred Heart\" / [1:17:30] Colby top play \"Sacred Heart in a foxhole spot\""
+        },
+        {
+          "game": "Iona at Siena",
+          "host": "Noah (Bieniek)",
+          "team": "Iona",
+          "lock": false,
+          "quote": "[1:00:17] \"No, I have no bet here. Iona is my pick\""
+        },
+        {
+          "game": "Presbyterian at Radford",
+          "host": "Noah (Bieniek)",
+          "team": "Radford",
+          "lock": false,
+          "quote": "[1:06:50] \"Radford's my pick... no bet for me\""
+        },
+        {
+          "game": "Gardner Webb at Winthrop",
+          "host": "Cap",
+          "team": "Gardner Webb",
+          "lock": true,
+          "quote": "[0:56:06] \"Give me the Running Bulldogs plus the five and a half\" / [1:17:45] Cap best bet Gardner-Webb +5.5"
+        },
+        {
+          "game": "Gardner Webb at Winthrop",
+          "host": "Colby",
+          "team": "Winthrop",
+          "lock": false,
+          "quote": "[0:55:02] \"I'm actually gonna take Winthrop but no bet\" / [0:56:26] battle"
+        },
+        {
+          "game": "UNC Asheville at USC Upstate",
+          "host": "Colby",
+          "team": "USC Upstate",
+          "lock": false,
+          "quote": "[0:57:32] \"I'll take Upstate, no bet\""
+        },
+        {
+          "game": "UNC Asheville at USC Upstate",
+          "host": "Noah (Bieniek)",
+          "team": "UNC Asheville",
+          "lock": false,
+          "quote": "[0:59:01] \"I'm on Asheville, but no bet\""
+        },
+        {
+          "game": "Drake at Murray St.",
+          "host": "Colby",
+          "team": "Murray St.",
+          "lock": false,
+          "quote": "[1:01:22] \"Lay the 15 and a half with Murray State\" (not betting)"
+        },
+        {
+          "game": "Drake at Murray St.",
+          "host": "Noah (Bieniek)",
+          "team": "Murray St.",
+          "lock": false,
+          "quote": "[1:02:20] \"I'll ride with Murray State. I'm not betting\""
+        },
+        {
+          "game": "Drake at Murray St.",
+          "host": "Cap",
+          "team": "Murray St.",
+          "lock": false,
+          "quote": "[1:02:28] \"I'm not betting it either\""
+        }
+      ],
+      "unmatched": []
     }
   }
 }
