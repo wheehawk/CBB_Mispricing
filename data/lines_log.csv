@@ -10667,3 +10667,15 @@ run_utc,event_id,start_utc,away,home,neutral,spread,total,torvik_margin,torvik_t
 2027-01-01T03:45+00:00,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00+00:00,UIC Flames,Belmont Bruins,0,1.0,,1.95,138.92,0.68,133.94,ratings,9
 2027-01-01T03:45+00:00,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00+00:00,Charleston Southern Buccaneers,Longwood Lancers,0,-5.5,,6.92,161.07,4.89,161.98,ratings,5
 2027-01-01T03:45+00:00,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00+00:00,Fairfield Stags,Rider Broncs,0,9.5,,-7.52,138.45,-6.52,137.2,ratings,9
+2027-01-01T11:22+00:00,8c4029dc5c2b1627434fddf5d274ec73,2027-01-01T19:00:00+00:00,Canisius Golden Griffins,Marist Red Foxes,0,-12.5,,9.43,132.81,9.0,133.0,FanMatch,9
+2027-01-01T11:22+00:00,7368957faaec1b4bf8524ebfb168a02f,2027-01-01T19:00:00+00:00,Gardner-Webb Bulldogs,Winthrop Eagles,0,-5.5,,7.31,154.47,6.0,160.0,FanMatch,7
+2027-01-01T11:22+00:00,7d65fa032a7a74195bb104295a1f07c5,2027-01-01T19:00:00+00:00,Merrimack Warriors,Manhattan Jaspers,0,3.5,,-4.0,136.25,-3.0,135.0,FanMatch,8
+2027-01-01T11:22+00:00,8ac5a8398bd1a495f71ebd50357ecf93,2027-01-01T19:00:00+00:00,Niagara Purple Eagles,Sacred Heart Pioneers,0,-5.0,,4.83,155.05,3.0,161.0,FanMatch,9
+2027-01-01T11:22+00:00,f46cf046471187472bcfddb6cfd70b0b,2027-01-01T19:00:00+00:00,Saint Peter's Peacocks,Quinnipiac Bobcats,0,-3.5,,4.38,130.93,5.0,129.0,FanMatch,9
+2027-01-01T11:22+00:00,306adbec2cbf01e7840bccf442acfb2d,2027-01-01T19:00:00+00:00,UNC Asheville Bulldogs,South Carolina Upstate Spartans,0,-1.5,,-2.25,141.65,-1.0,141.0,FanMatch,7
+2027-01-01T11:22+00:00,706ddd597f8bd6c7e362ef0d510b126f,2027-01-01T20:00:00+00:00,Iona Gaels,Siena Saints,0,-8.5,,8.74,158.91,7.0,159.0,FanMatch,9
+2027-01-01T11:22+00:00,9eb85c17dc63339be5ac93ef340d328c,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray St Racers,0,-16.5,,16.86,152.87,18.0,152.0,FanMatch,9
+2027-01-01T11:22+00:00,68af42c668fabc145b027991b4bf6b3b,2027-01-01T21:00:00+00:00,Presbyterian Blue Hose,Radford Highlanders,0,-1.5,,0.04,141.92,2.0,144.0,FanMatch,7
+2027-01-01T11:22+00:00,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00+00:00,UIC Flames,Belmont Bruins,0,1.0,,1.9,138.88,1.0,135.0,FanMatch,9
+2027-01-01T11:22+00:00,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00+00:00,Charleston Southern Buccaneers,Longwood Lancers,0,-3.5,,6.96,161.03,4.0,160.0,FanMatch,7
+2027-01-01T11:22+00:00,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00+00:00,Fairfield Stags,Rider Broncs,0,9.5,,-7.52,138.43,-8.0,138.0,FanMatch,9
