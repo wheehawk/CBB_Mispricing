@@ -26,7 +26,7 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 MAX_AGE_DAYS = 3  # only look at recent episodes
 APPLE_ID = "1567990327"  # Apple Podcasts id of the same show (audio fallback)
 AUDIO_MAX_AGE_HOURS = 30  # audio is slow to transcribe, so only the newest episodes
-AUDIO_MAX_EPISODES = 2
+AUDIO_MAX_EPISODES = 1
 WHISPER_MODEL = "base.en"
 # Optional: a Netscape-format cookies.txt from a signed-in YouTube session. YouTube often blocks
 # GitHub's servers with "Sign in to confirm you're not a bot"; signed-in cookies get past that.
