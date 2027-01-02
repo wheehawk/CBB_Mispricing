@@ -1,9 +1,9 @@
 🏀 CBB SCREENER · Sat Jan 2
-40 plays · 0 with podcast lock · 40 conf home dogs · 1 non-conf home dogs
+39 plays · 0 with podcast lock · 40 conf home dogs · 1 non-conf home dogs
 Dashboard: https://wheehawk.github.io/CBB_Mispricing/
 
 ────────────────────────
-📊 PLAYS (40)
+📊 PLAYS (39)
 Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 ★ 𝐂𝐢𝐧𝐜𝐢𝐧𝐧𝐚𝐭𝐢 +1
@@ -18,11 +18,23 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +2.1 (edge 5.4)
    KenPom +3.0 (edge 4.5)
 
+★ 𝐁𝐞𝐥𝐥𝐚𝐫𝐦𝐢𝐧𝐞 -2.5
+   vs West Georgia (home) · Sat 2:00 PM
+   Best -2.5 (-110) FanDuel
+   Torvik -6.1 (edge 3.6)
+   KenPom -7.0 (edge 4.5)
+
 ★ 𝐁𝐢𝐧𝐠𝐡𝐚𝐦𝐭𝐨𝐧 +8.5
    vs Vermont (home) · Sat 2:00 PM
    Best +9.5 (-120) FanDuel
    Torvik +3.7 (edge 4.8)
    KenPom +3.0 (edge 5.5)
+
+★ 𝐖𝐚𝐬𝐡𝐢𝐧𝐠𝐭𝐨𝐧 +14
+   at Michigan · Sat 2:00 PM
+   Best +14.5 (-110) FanDuel
+   Torvik +9.5 (edge 4.5)
+   KenPom +11.0 (edge 3.0)
 
 ★ 𝐒𝐚𝐦 𝐇𝐨𝐮𝐬𝐭𝐨𝐧 𝐒𝐭. -2
    vs FIU (home) · Sat 3:30 PM
@@ -62,7 +74,7 @@ Both models 1.5+ off · ★ = both 3+
 
 ★ 𝐔𝐓𝐄𝐏 +11
    vs New Mexico (home) · Sat 8:00 PM
-   Best +11.5 (-110) MyBookie.ag
+   Best +11.5 (-120) FanDuel
    Torvik +5.2 (edge 5.8)
    KenPom +5.0 (edge 6.0)
 
@@ -80,13 +92,13 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐑𝐮𝐭𝐠𝐞𝐫𝐬 +8.5
    at Purdue · Sat 12:00 PM
-   Best +8.5 (-110) FanDuel
+   Best +9 (-101) LowVig.ag
    Torvik +6.6 (edge 1.9)
    KenPom +5.0 (edge 3.5)
 
 𝐀𝐩𝐩𝐚𝐥𝐚𝐜𝐡𝐢𝐚𝐧 𝐒𝐭. -5.5
    vs South Alabama (home) · Sat 1:00 PM
-   Best -5.5 (-106) LowVig.ag
+   Best -5 (-106) LowVig.ag
    Torvik -7.2 (edge 1.7)
    KenPom -7.0 (edge 1.5)
 
@@ -98,7 +110,7 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 𝐌𝐨𝐧𝐫𝐨𝐞 +9.5
    at Coastal Carolina · Sat 1:00 PM
-   Best +9.5 (-110) BetUS
+   Best +10 (-110) BetUS
    Torvik +7.8 (edge 1.7)
    KenPom +6.0 (edge 3.5)
 
@@ -110,15 +122,9 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐌𝐢𝐜𝐡𝐢𝐠𝐚𝐧 +9
    at Akron · Sat 2:00 PM
-   Best +9.5 (-108) DraftKings
+   Best +9.5 (-114) DraftKings
    Torvik +7.5 (edge 1.5)
    KenPom +7.0 (edge 2.0)
-
-𝐁𝐞𝐥𝐥𝐚𝐫𝐦𝐢𝐧𝐞 -3.5
-   vs West Georgia (home) · Sat 2:00 PM
-   Best -3.5 (-103) BetRivers
-   Torvik -6.1 (edge 2.6)
-   KenPom -7.0 (edge 3.5)
 
 𝐁𝐮𝐜𝐤𝐧𝐞𝐥𝐥 +2.5
    at Navy · Sat 2:00 PM
@@ -131,12 +137,6 @@ Both models 1.5+ off · ★ = both 3+
    Best +7.5 (-115) BetMGM
    Torvik +4.9 (edge 2.1)
    KenPom +5.0 (edge 2.0)
-
-𝐖𝐚𝐬𝐡𝐢𝐧𝐠𝐭𝐨𝐧 +13.5
-   at Michigan · Sat 2:00 PM
-   Best +13.5 (-101) LowVig.ag
-   Torvik +9.5 (edge 4.0)
-   KenPom +11.0 (edge 2.5)
 
 𝐒𝐭𝐨𝐧𝐞𝐡𝐢𝐥𝐥 -1.5
    vs Wagner (home) · Sat 2:00 PM
@@ -170,9 +170,9 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐌𝐚𝐢𝐧𝐞 +9
    at Bryant · Sat 4:00 PM
-   Best +9.5 (-110) FanDuel
-   Torvik +5.4 (edge 3.8)
-   KenPom +7.0 (edge 2.2)
+   Best +9.5 (-121) BetRivers
+   Torvik +5.4 (edge 3.3)
+   KenPom +7.0 (edge 1.8)
 
 𝐔𝐂 𝐒𝐚𝐧𝐭𝐚 𝐁𝐚𝐫𝐛𝐚𝐫𝐚 -8
    at UC Riverside · Sat 4:00 PM
@@ -180,11 +180,11 @@ Both models 1.5+ off · ★ = both 3+
    Torvik -10.8 (edge 2.8)
    KenPom -10.0 (edge 2.0)
 
-𝐇𝐨𝐮𝐬𝐭𝐨𝐧 𝐂𝐡𝐫𝐢𝐬𝐭𝐢𝐚𝐧 -7.5
+𝐇𝐨𝐮𝐬𝐭𝐨𝐧 𝐂𝐡𝐫𝐢𝐬𝐭𝐢𝐚𝐧 -8
    vs Incarnate Word (home) · Sat 4:30 PM
-   Best -7.5 (-112) FanDuel
-   Torvik -10.0 (edge 2.5)
-   KenPom -11.0 (edge 3.5)
+   Best -7.5 (-115) DraftKings
+   Torvik -10.0 (edge 2.0)
+   KenPom -11.0 (edge 3.0)
 
 𝐀𝐥𝐚𝐛𝐚𝐦𝐚 𝐀&𝐌 -12.5
    vs Arkansas Pine Bluff (home) · Sat 5:00 PM
@@ -200,7 +200,7 @@ Both models 1.5+ off · ★ = both 3+
 
 𝐒𝐨𝐮𝐭𝐡𝐞𝐫𝐧 +3.5
    at Texas Southern · Sat 5:00 PM
-   Best +4 (-111) LowVig.ag
+   Best +3.5 (-102) FanDuel
    Torvik +1.2 (edge 2.3)
    KenPom +1.0 (edge 2.5)
 
@@ -234,12 +234,6 @@ Both models 1.5+ off · ★ = both 3+
    Torvik +5.5 (edge 3.5)
    KenPom +7.0 (edge 2.0)
 
-𝐀𝐮𝐛𝐮𝐫𝐧 +4.5
-   at Texas A&M · Sat 8:30 PM
-   Best +4.5 (-110) BetUS
-   Torvik +2.8 (edge 1.7)
-   KenPom +2.0 (edge 2.5)
-
 𝐒𝐚𝐧 𝐃𝐢𝐞𝐠𝐨 +13
    at Saint Mary's · Sat 10:00 PM
    Best +13.5 (-113) BetRivers
@@ -251,7 +245,7 @@ Both models 1.5+ off · ★ = both 3+
 ────────────────────────
 Texas Tech at Cincinnati (Big 12)
    Sat 12:00 PM · Cincinnati +1
-   ML: Texas Tech -113 / Cincinnati -106
+   ML: Texas Tech -112 / Cincinnati -108
 
 Chattanooga at The Citadel (Southern (SoCon))
    Sat 1:00 PM · The Citadel +6.5
@@ -279,7 +273,7 @@ Drexel at Hampton (CAA)
 
 Stony Brook at Hofstra (CAA)
    Sat 2:00 PM · Hofstra +3.5
-   ML: Stony Brook -173 / Hofstra +145
+   ML: Stony Brook -175 / Hofstra +150
 
 Miami FL at Pittsburgh (ACC)
    Sat 2:00 PM · Pittsburgh +5.5
@@ -295,7 +289,7 @@ Toledo at Central Michigan (MAC)
 
 Bethune Cookman at Florida A&M (SWAC)
    Sat 3:30 PM · Florida A&M +15.5
-   ML: Bethune Cookman -1600 / Florida A&M +910
+   ML: Bethune Cookman -1800 / Florida A&M +920
 
 Jackson St. at Alcorn St. (SWAC)
    Sat 4:00 PM · Alcorn St. +5
@@ -311,7 +305,7 @@ Fordham at La Salle (Atlantic 10)
 
 Tennessee Tech at Furman (Southern (SoCon))
    Sat 4:00 PM · Furman +1.5
-   ML: Tennessee Tech -125 / Furman +105
+   ML: Tennessee Tech -130 / Furman +105
 
 Kentucky at Oklahoma (SEC)
    Sat 4:00 PM · Oklahoma +1.5
@@ -351,7 +345,7 @@ Western Kentucky at Jacksonville St. (Conference USA)
 
 Grambling St. at Prairie View A&M (SWAC)
    Sat 5:30 PM · Prairie View A&M +3.5
-   ML: Grambling St. -170 / Prairie View A&M +145
+   ML: Grambling St. -170 / Prairie View A&M +143
 
 Alabama at Mississippi St. (SEC)
    Sat 6:00 PM · Mississippi St. +1.5
@@ -399,7 +393,7 @@ Vanderbilt at Tennessee (SEC)
 
 Nevada at Wyoming (Mountain West)
    Sat 8:15 PM · Wyoming +0.5
-   ML: Nevada -111 / Wyoming -109
+   ML: Nevada -111 / Wyoming -108
 
 UC San Diego at Long Beach St. (Big West)
    Sat 9:00 PM · Long Beach St. +1.5
