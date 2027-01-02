@@ -26566,153 +26566,2717 @@
     },
     "7-5d0a-8eda-1d981b91ad94": {
       "title": "College Basketball Best Bets For January 2nd - Spread & Moneyline Betting Picks | TCE Trims (Ep. 1362)",
+      "episode_date": "2027-01-02",
+      "skipped": "same picks as b-500e-a727-74f9c9ea795b",
+      "games": []
+    },
+    "b-500e-a727-74f9c9ea795b": {
+      "title": "College Basketball PICKS ONLY - Saturday, January 2nd | TCE Trims (Ep. 1361)",
       "url": "https://www.sportsgamblingpodcast.com",
       "episode_date": "2027-01-02",
       "hosts": [
-        "Host A (unnamed; first best-bets segment)",
-        "Host B (unnamed; doubled Wyoming)",
+        "Colby",
         "Mac",
-        "Colby (moderator, likely)"
+        "Benic"
       ],
-      "processed_utc": "2027-01-02T16:15:21Z",
-      "games": [],
+      "processed_utc": "2027-01-02T16:38:43+00:00",
+      "games": [
+        {
+          "date": "2027-01-02",
+          "away": "Arizona",
+          "home": "Iowa St.",
+          "pick": "Iowa St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "-3",
+          "quote": "Iowa State's a lock... Hilton magic [0:32:56]; 'A cyclone blowout. Is the triple lock...' [0:35:37]; producer: 'Quadlock. Everybody.' [0:36:00]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Texas Tech",
+          "home": "Cincinnati",
+          "pick": "Cincinnati",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "-1.5",
+          "quote": "Benic: 'first conference home game... lock it up' [0:38:06]; 'another quad... Calhoun's got this' [0:38:17]; 'Triple lock, quadruple lock' [0:40:05]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Le Moyne",
+          "home": "LIU",
+          "pick": "LIU",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "-1.5",
+          "quote": "Colby: 'lock of the fucking night' [0:56:46]; Benic: 'that's a great pick' [0:57:53]; 'Triple that's a triple lock on the sharks' [1:01:04]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Louisiana Tech",
+          "home": "Old Dominion",
+          "pick": "Old Dominion",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "-2.5",
+          "quote": "'Give me ODU minus two and a half. Lock it up' [1:12:23]; Mac: 'give me ODU. Lock' [1:12:38]; Benic: 'ODU triple lock' [1:12:41]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Ohio",
+          "home": "Bowling Green",
+          "pick": "Bowling Green",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "-1.5",
+          "quote": "Colby: 'we should lock up the Falcons' [1:20:42]; Mac: 'I'm on Bowling Green... Lock it up' [1:20:58]; Benic: 'they win this game. Lock it up' [1:21:26]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "North Carolina",
+          "home": "Boston College",
+          "pick": "Boston College",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "-1.5 (moved to pk; Benic's best bets called it +1.5)",
+          "quote": "'This is for you Simon, Boston College triple fucking lock' [2:59:45]; Benic best bet 'Boston College plus one and a half' [4:30:41]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Western Kentucky",
+          "home": "Jacksonville St.",
+          "pick": "Jacksonville St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "+6.5",
+          "quote": "'Give me the six and a half double lock it... Benic in on this' [3:25:13]; Benic: 'Jax State and Harper are best as a dog... Go Cocks' [3:25:21]; 'Triple it up' [3:25:39]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Hawaii",
+          "home": "San Jose St.",
+          "pick": "San Jose St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "-3.5",
+          "quote": "Colby: 'Lay the three and a half of San Jose State' [3:28:24]; Mac: 'let's go Sparti' [3:28:33]; Benic: 'San Jose I say here. Let's lock it up... triple lock' [3:28:49]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Northeastern",
+          "home": "UNC Wilmington",
+          "pick": "Northeastern",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "+11.5",
+          "quote": "'This is ridiculous. This is a lock' [3:58:08]; 'double lock or triple lock? Triple, I think. Yeah, I'm with you on the one triple' [3:59:25]; in Colby's best bets [4:32:11]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Santa Clara",
+          "home": "Pacific",
+          "pick": "Pacific",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "+4.5 (later said +7.5 available)",
+          "quote": "'take Pacific getting four and a half at home' [4:01:20]; 'We should bet... Pacific' [4:01:40]; 'Triple lock on Pacific' [4:01:55]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "New Mexico",
+          "home": "UTEP",
+          "pick": "UTEP",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "+11.5",
+          "quote": "Benic: 'I'll join you guys too. Eleven and a half's a lot in a rivalry game' [4:13:12]; 'triple lock UTEP' [4:14:45]; Colby best bet 'UTEP... getting 11.5' [4:32:07]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Virginia Tech",
+          "home": "Wake Forest",
+          "pick": "Virginia Tech",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "dog (number not stated)",
+          "quote": "'I think the Hokies are going to get this one done... Wrong team favored' [4:23:09]; 'So triple lock on the Hokies there' [4:23:24]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "BYU",
+          "home": "Arizona St.",
+          "pick": "Arizona St.",
+          "category": "3/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac",
+            "Benic"
+          ],
+          "line": "+2",
+          "quote": "Colby: 'Arizona State's going to fuck them up' [4:26:43]; Benic: 'Lock. Arizona State' [4:26:56]; Troy: 'I don't trust all three of you' [4:27:13]; in Benic's and Mac's best bets [4:30:24, 4:33:21]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Seton Hall",
+          "home": "Xavier",
+          "pick": "Xavier",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "-7.5",
+          "quote": "'I'll lock up Xavier. We're on the board with the lock. And double lock on the X men' [0:14:32]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Ohio St.",
+          "home": "Iowa",
+          "pick": "Iowa",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "-3.5",
+          "quote": "Colby: 'I'm taking Iowa, lock this up' [0:18:44]; Mac: 'Give me the Hawkeyes lock it' [0:20:03]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Rutgers",
+          "home": "Purdue",
+          "pick": "Rutgers",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+8.5",
+          "quote": "Colby: 'I'm locking Rutgers' [0:21:40]; 'You're locking this Macintosh? Yeah, I think Rutgers is live' [0:23:32]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Louisiana",
+          "home": "Georgia St.",
+          "pick": "Louisiana",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+6.5",
+          "quote": "'give me the Cajuns six and a half' [0:41:05]; 'Double lock on the raging Cajuns' [0:42:27]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Georgia",
+          "home": "Mississippi",
+          "pick": "Georgia",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+9.5",
+          "quote": "'The money line is live with Georgia' [0:49:14]; 'Double lock on them dogs' [0:50:05]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "South Alabama",
+          "home": "Appalachian St.",
+          "pick": "Appalachian St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "-5.5",
+          "quote": "Colby: 'lock up App State minus five and a half' [0:55:23]; Mac: 'I'll lock up our mountaineers' [0:55:34]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Colgate",
+          "home": "Lafayette",
+          "pick": "Colgate",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "not stated",
+          "quote": "'Colgate smash play. I'm with you. Double lock... no triple' [1:02:54]; 'Double lock on the Raiders' [1:03:12]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Ball St.",
+          "home": "Massachusetts",
+          "pick": "Ball St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+8.5",
+          "quote": "'Fuck UMass. Ball State Lock' [1:15:06]; 'I'm in Ball State' [1:15:51]; 'Double lock on the Cardinals' [1:16:04]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Eastern Kentucky",
+          "home": "Queens",
+          "pick": "Eastern Kentucky",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+12.5",
+          "quote": "'EKU lock. 12 and a half' [1:35:17]; 'I'll lock it EKU' [1:35:47]; 'Double lock on the kernels' [1:35:54]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Vermont",
+          "home": "Binghamton",
+          "pick": "Vermont",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "-7.5",
+          "quote": "'Lay it... System lock' [1:37:08]; 'I will lock up Vermont' [1:37:26]; 'Double lock on the cat-em-out' [1:37:38]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Miami FL",
+          "home": "Pittsburgh",
+          "pick": "Miami FL",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "-5.5",
+          "quote": "Colby: 'I will lock up Miami laying five and a half' [1:39:49]; Mac: 'Miami, Lock, lay it' [1:40:28]; Benic: 'Pitt for me. Lock battle' [1:40:32]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "USC",
+          "home": "Indiana",
+          "pick": "USC",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Benic"
+          ],
+          "line": "+6.5 (Indiana -6.5 per Troy)",
+          "quote": "Mac: 'I will lock up the Trojans of USC' [1:49:58]; Benic: 'I'm going to join them on this bet... Trojans lock' [1:51:10]; 'Double lock' [1:51:24]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Washington",
+          "home": "Michigan",
+          "pick": "Washington",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+12.5",
+          "quote": "'I will lock up Washington' [1:52:51]; 'Lock the Washington. There's too many points' [1:53:57]; 'Double lock on the Huskies' [1:54:37]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "East Carolina",
+          "home": "UAB",
+          "pick": "East Carolina",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "not stated",
+          "quote": "'is this a triple lock? No... Mac, myself, we're going to lock this thing up' [2:01:16]; 'double lock on East Carolina' [2:02:57]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Michigan St.",
+          "home": "Nebraska",
+          "pick": "Nebraska",
+          "category": "2/3 lock",
+          "hosts": [
+            "Benic",
+            "Mac"
+          ],
+          "line": "-4.5 (-3.5 also mentioned)",
+          "quote": "Benic pitched Nebraska; 'I'll pick Nebraska no bet for me though' [2:30:56]; Mac: 'I'm on Nebraska. I'm on the mayor... So it's a triple lock on Nebraska' [2:35:52] (triple incl. producer Troy)"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Tennessee Tech",
+          "home": "Furman",
+          "pick": "Furman",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+1.5",
+          "quote": "Colby: 'I'm gonna lock up... Furman plus one and a half' [2:41:23]; Mac: 'I'm with you on Furman' [2:41:49]; 'Double double lock' [2:42:13]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Arkansas St.",
+          "home": "Marshall",
+          "pick": "Marshall",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "not stated",
+          "quote": "'Give me Marshall lock' [2:43:42]; 'I'll join you' [2:43:48]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Missouri",
+          "home": "Arkansas",
+          "pick": "Arkansas",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Benic"
+          ],
+          "line": "-7.5",
+          "quote": "Mac: 'Pig sooie for me, lock it up' [2:46:19]; Benic: 'this is a spot where we lay it... lock' [2:46:23]; 'double lock' [2:46:41]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Portland St.",
+          "home": "Montana",
+          "pick": "Montana",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+1.5",
+          "quote": "'I'll lock up Montana' [2:49:24]; 'I'm on Montana too... lock up the Griz' [2:49:48]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Cal St. Northridge",
+          "home": "Utah Valley",
+          "pick": "Utah Valley",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "-3.5",
+          "quote": "'Valley minus three... lock. Max locking it. I'm locking. Benic, are you? I'm not' [2:50:45]; a third voice then joined 'to make it a triple lock' [2:51:12]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Utah",
+          "home": "UCF",
+          "pick": "UCF",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "not stated",
+          "quote": "'UCF destroys Utah. I will lock it up' [3:07:49]; 'I'll lock up UCF' [3:07:56]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Fordham",
+          "home": "La Salle",
+          "pick": "La Salle",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+4.5",
+          "quote": "'You can talk me into a lock here' [3:12:33]; Mac: 'Let's take this' [3:12:45]; Benic: 'for me though, it's Fordham... double lock' [3:13:15]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Maryland Eastern Shore",
+          "home": "Morgan St.",
+          "pick": "Maryland Eastern Shore",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "+9.5",
+          "quote": "'give me Eastern Shore lock this shit up' [3:13:45]; 'I'm with you' [3:13:54]; 'double lock on Eastern Shore' [3:14:31]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Army",
+          "home": "Loyola MD",
+          "pick": "Loyola MD",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "home dog (number not stated)",
+          "quote": "'I'm locking Loyola' [3:27:14]; 'Give me the Greyhounds... double lock on the Greyhounds' [3:27:26]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "North Florida",
+          "home": "Tarleton St.",
+          "pick": "Tarleton St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "-3.5",
+          "quote": "'lock up Tarleton' [3:32:12]; 'lay it lay it lock it. Yep' [3:32:18]; Benic: 'not there on this one' [3:32:26]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Lamar",
+          "home": "McNeese St.",
+          "pick": "McNeese St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Benic",
+            "Mac"
+          ],
+          "line": "-9.5",
+          "quote": "'Phoenix, lock it up' [4:04:20]; 'I'm with you, Noah. I'm locking up McNeese here too' [4:04:25]; 'double lock on the Cowboys' [4:04:38]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Vanderbilt",
+          "home": "Tennessee",
+          "pick": "Tennessee",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Benic"
+          ],
+          "line": "+2.5",
+          "quote": "Colby: 'Give me Vandy' [4:08:17]; 'I'm battling. Give me Barnes at home' [4:08:25]; 'I'm there as well' [4:08:31]; 'Battle, battle, battle' [4:09:10]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Colorado",
+          "home": "Oklahoma St.",
+          "pick": "Oklahoma St.",
+          "category": "2/3 lock",
+          "hosts": [
+            "Mac",
+            "Benic"
+          ],
+          "line": "-12.5",
+          "quote": "Mac: 'I am in a lock, Poke State' [4:17:32]; Benic: 'Mac, those my exact thinking. I've locked this one up too' [4:17:43]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Nevada",
+          "home": "Wyoming",
+          "pick": "Wyoming",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Benic"
+          ],
+          "line": "-1.5",
+          "quote": "'This is one of the top locks' [4:21:31]; 'Cowboys lock' [4:22:05]; both had it in best bets [4:29:56, 4:32:51]"
+        },
+        {
+          "date": "2027-01-02",
+          "away": "Auburn",
+          "home": "Texas A&M",
+          "pick": "Texas A&M",
+          "category": "2/3 lock",
+          "hosts": [
+            "Colby",
+            "Mac"
+          ],
+          "line": "-4.5",
+          "quote": "'Should we lock A&M? Macintosh. Yeah... A&M rolls' [4:22:23]; Benic: 'My picks A&M' [4:22:44]; 'Double lock then' [4:22:47]"
+        }
+      ],
       "all_picks": [
         {
-          "game": "Texas Tech at Cincinnati",
-          "host": "Host A (unnamed; first best-bets segment)",
-          "team": "Cincinnati",
-          "lock": true,
-          "quote": "[0:00:03] \"Favorite lock of the day... Cincinnati minus one and a half against Texas Tech\" / [0:01:48] \"Bearcats lock minus one and a half\""
+          "game": "New Hampshire at UMass Lowell",
+          "host": "Colby",
+          "team": "New Hampshire",
+          "lock": false,
+          "quote": "give me the Wildcats plus a seven and a half [0:01:34]"
         },
         {
-          "game": "Nevada at Wyoming",
-          "host": "Host A (unnamed; first best-bets segment)",
-          "team": "Wyoming",
-          "lock": true,
-          "quote": "[0:01:50] \"Wyoming minus one and a half against Nevada... I'll lock that up\""
+          "game": "Towson at Campbell",
+          "host": "Colby",
+          "team": "Towson",
+          "lock": false,
+          "quote": "Give me Towson. No bet [0:05:07]"
         },
         {
-          "game": "BYU at Arizona St.",
-          "host": "Host A (unnamed; first best-bets segment)",
-          "team": "Arizona St.",
-          "lock": true,
-          "quote": "[0:02:19] \"Arizona state plus two against BYU... lock it up\""
+          "game": "Towson at Campbell",
+          "host": "Benic",
+          "team": "Campbell",
+          "lock": false,
+          "quote": "I'll take Campbell... first home game since December 5th [0:05:22]"
         },
         {
-          "game": "North Carolina at Boston College",
-          "host": "Host A (unnamed; first best-bets segment)",
-          "team": "Boston College",
+          "game": "Georgia Tech at Syracuse",
+          "host": "Colby",
+          "team": "Georgia Tech",
           "lock": true,
-          "quote": "[0:02:37] best bet: \"Boston College plus one and a half\""
+          "quote": "give me a 16 and a half of the jackets. I'll lock this up [0:08:29]"
         },
         {
-          "game": "Toledo at Central Michigan",
-          "host": "Host A (unnamed; first best-bets segment)",
-          "team": "Toledo",
-          "lock": true,
-          "quote": "[0:02:56] best bet: \"Toledo minus three and a half\""
+          "game": "Georgia Tech at Syracuse",
+          "host": "Mac",
+          "team": "Syracuse",
+          "lock": false,
+          "quote": "Give me the Cuse. Lay it. I don't want to force this bet though [0:08:55]"
         },
         {
-          "game": "George Mason at Rhode Island",
-          "host": "Host A (unnamed; first best-bets segment)",
-          "team": "Rhode Island",
-          "lock": true,
-          "quote": "[0:03:13] \"The money line for me is Rhode Island plus 185\" (ML)"
+          "game": "Georgia Tech at Syracuse",
+          "host": "Benic",
+          "team": "Syracuse",
+          "lock": false,
+          "quote": "I agree with Mac ultimately. I'm not locking it [0:09:49]"
         },
         {
-          "game": "Nevada at Wyoming",
-          "host": "Host B (unnamed; doubled Wyoming)",
-          "team": "Wyoming",
+          "game": "Seton Hall at Xavier",
+          "host": "Colby",
+          "team": "Xavier",
           "lock": true,
-          "quote": "[0:03:49] \"I will double up... give me Wyoming one of my five\""
+          "quote": "double lock on the X men [0:14:32]"
         },
         {
-          "game": "Texas A&M Corpus Chris at UT Rio Grande Valley",
-          "host": "Host B (unnamed; doubled Wyoming)",
-          "team": "UT Rio Grande Valley",
+          "game": "Seton Hall at Xavier",
+          "host": "Mac",
+          "team": "Xavier",
           "lock": true,
-          "quote": "[0:03:58] \"UT[RG] Valley it's number two\" (garbled)"
+          "quote": "I'll lock up Xavier [0:14:32]"
         },
         {
-          "game": "New Mexico at UTEP",
-          "host": "Host B (unnamed; doubled Wyoming)",
-          "team": "UTEP",
+          "game": "Ohio St. at Iowa",
+          "host": "Colby",
+          "team": "Iowa",
           "lock": true,
-          "quote": "[0:03:58] \"UTEP is number three getting eleven and a half\""
+          "quote": "I'm taking Iowa, lock this up [0:18:44]"
         },
         {
-          "game": "Northeastern (opponent unclear)",
-          "host": "Host B (unnamed; doubled Wyoming)",
-          "team": "Northeastern",
+          "game": "Ohio St. at Iowa",
+          "host": "Mac",
+          "team": "Iowa",
           "lock": true,
-          "quote": "[0:04:06] \"Four will be Northeastern\""
+          "quote": "Give me the Hawkeyes lock it [0:19:57]"
         },
         {
-          "game": "Texas Tech at Cincinnati",
-          "host": "Host B (unnamed; doubled Wyoming)",
-          "team": "Cincinnati",
-          "lock": true,
-          "quote": "[0:04:10] \"I do agree with your Cincinnati play\" (garbled; likely one of five)"
+          "game": "Ohio St. at Iowa",
+          "host": "Benic",
+          "team": "Iowa",
+          "lock": false,
+          "quote": "I'll take Iowa, but I don't love it [0:19:32]"
         },
         {
-          "game": "Ball St. vs UMass",
-          "host": "Host B (unnamed; doubled Wyoming)",
-          "team": "Ball St.",
+          "game": "Rutgers at Purdue",
+          "host": "Colby",
+          "team": "Rutgers",
           "lock": true,
-          "quote": "[0:04:23] \"I will take Ball State money line to beat UMass\" (ML)"
+          "quote": "I'm locking Rutgers [0:21:50]"
+        },
+        {
+          "game": "Rutgers at Purdue",
+          "host": "Mac",
+          "team": "Rutgers",
+          "lock": true,
+          "quote": "You're locking this Macintosh? Yeah, I think Rutgers is live [0:23:32]"
+        },
+        {
+          "game": "Rutgers at Purdue",
+          "host": "Benic",
+          "team": "Rutgers",
+          "lock": false,
+          "quote": "Not going to lock it though [0:25:26]"
+        },
+        {
+          "game": "Kansas St. at Baylor",
+          "host": "Colby",
+          "team": "Baylor",
+          "lock": true,
+          "quote": "I'm locking up Baylor minus 14 and a half [0:27:11]"
+        },
+        {
+          "game": "Kansas St. at Baylor",
+          "host": "Mac",
+          "team": "Kansas St.",
+          "lock": true,
+          "quote": "I will battle you... Give me K-State [0:27:15]"
+        },
+        {
+          "game": "Kansas St. at Baylor",
+          "host": "Benic",
+          "team": "Baylor",
+          "lock": false,
+          "quote": "Mac on K-State. The rest of us are on Baylor [0:28:33]"
+        },
+        {
+          "game": "Arizona at Iowa St.",
+          "host": "Colby",
+          "team": "Iowa St.",
+          "lock": true,
+          "quote": "Iowa State's a lock [0:32:56]"
         },
         {
           "game": "Arizona at Iowa St.",
           "host": "Mac",
           "team": "Iowa St.",
           "lock": true,
-          "quote": "[0:04:34] \"five home teams for the locks... Hilton magic, lay the points with the Clones\""
+          "quote": "triple lock [0:35:37]; best bets 'lay the points with the clones' [4:32:44]"
+        },
+        {
+          "game": "Arizona at Iowa St.",
+          "host": "Benic",
+          "team": "Iowa St.",
+          "lock": true,
+          "quote": "triple lock [0:35:37]"
+        },
+        {
+          "game": "Texas Tech at Cincinnati",
+          "host": "Colby",
+          "team": "Cincinnati",
+          "lock": true,
+          "quote": "I'm all over Cincinnati [0:37:48]; best bets [4:32:19]"
         },
         {
           "game": "Texas Tech at Cincinnati",
           "host": "Mac",
           "team": "Cincinnati",
           "lock": true,
-          "quote": "[0:04:40] \"lay the number with Calhoun\""
+          "quote": "another quad... Calhoun's got this [0:38:17]; best bets [4:32:47]"
+        },
+        {
+          "game": "Texas Tech at Cincinnati",
+          "host": "Benic",
+          "team": "Cincinnati",
+          "lock": true,
+          "quote": "Let's go lock it up [0:38:06]; best bets [4:29:29]"
+        },
+        {
+          "game": "Duquesne at VCU",
+          "host": "Colby",
+          "team": "VCU",
+          "lock": false,
+          "quote": "I will lay the 14 and a half. No lock here [0:40:20]"
+        },
+        {
+          "game": "Duquesne at VCU",
+          "host": "Mac",
+          "team": "VCU",
+          "lock": false,
+          "quote": "I'll just lay up a no bet [0:40:41]"
+        },
+        {
+          "game": "Duquesne at VCU",
+          "host": "Benic",
+          "team": "VCU",
+          "lock": false,
+          "quote": "I'm laying, I think I agree with Mac [0:40:49]"
+        },
+        {
+          "game": "Louisiana at Georgia St.",
+          "host": "Colby",
+          "team": "Louisiana",
+          "lock": true,
+          "quote": "give me the Cajuns six and a half [0:41:05]; double lock [0:42:27]"
+        },
+        {
+          "game": "Louisiana at Georgia St.",
+          "host": "Mac",
+          "team": "Louisiana",
+          "lock": true,
+          "quote": "This is way too many [0:41:14]; double lock [0:42:27]"
+        },
+        {
+          "game": "Louisiana at Georgia St.",
+          "host": "Benic",
+          "team": "Louisiana",
+          "lock": false,
+          "quote": "I'm no lock, but that is the angle for me too. Louisiana [0:42:15]"
+        },
+        {
+          "game": "Louisiana Monroe at Coastal Carolina",
+          "host": "Colby",
+          "team": "Louisiana Monroe",
+          "lock": false,
+          "quote": "Give me ULM 11 and a half... I'm not going to lock it [0:43:10]"
+        },
+        {
+          "game": "Louisiana Monroe at Coastal Carolina",
+          "host": "Mac",
+          "team": "Louisiana Monroe",
+          "lock": false,
+          "quote": "I'm taking the nine and a half with the Indians (speaker inferred) [0:43:37]"
+        },
+        {
+          "game": "NJIT at UMBC",
+          "host": "Colby",
+          "team": "UMBC",
+          "lock": false,
+          "quote": "I will lay it, I guess. No bet [0:44:15]"
+        },
+        {
+          "game": "NJIT at UMBC",
+          "host": "Mac",
+          "team": "NJIT",
+          "lock": false,
+          "quote": "I will take the point. No way you could bet this [0:44:15]"
+        },
+        {
+          "game": "NJIT at UMBC",
+          "host": "Benic",
+          "team": "UMBC",
+          "lock": false,
+          "quote": "I'll go UMBC here to pass [0:44:26]"
+        },
+        {
+          "game": "Georgia at Mississippi",
+          "host": "Colby",
+          "team": "Georgia",
+          "lock": true,
+          "quote": "Nine and a half. It's too many... money line is live [0:49:14]; double lock [0:50:05]"
+        },
+        {
+          "game": "Georgia at Mississippi",
+          "host": "Mac",
+          "team": "Georgia",
+          "lock": true,
+          "quote": "I like this Georgia team [0:49:25]"
+        },
+        {
+          "game": "Georgia at Mississippi",
+          "host": "Benic",
+          "team": "Mississippi",
+          "lock": false,
+          "quote": "I'm going Ole Miss. Laying it... Is that a lock? No, it's not [0:49:47]"
+        },
+        {
+          "game": "VMI at Western Carolina",
+          "host": "Colby",
+          "team": "VMI",
+          "lock": true,
+          "quote": "I'm locking up VMI plus eight and a half [0:51:23]"
+        },
+        {
+          "game": "VMI at Western Carolina",
+          "host": "Mac",
+          "team": "Western Carolina",
+          "lock": false,
+          "quote": "I never like VMI... No bet (implied Western Carolina) [0:51:26]"
+        },
+        {
+          "game": "VMI at Western Carolina",
+          "host": "Benic",
+          "team": "VMI",
+          "lock": false,
+          "quote": "VMI. They cover lose by six [0:51:50]"
+        },
+        {
+          "game": "South Alabama at Appalachian St.",
+          "host": "Colby",
+          "team": "Appalachian St.",
+          "lock": true,
+          "quote": "lock up App State minus five and a half [0:55:23]"
+        },
+        {
+          "game": "South Alabama at Appalachian St.",
+          "host": "Mac",
+          "team": "Appalachian St.",
+          "lock": true,
+          "quote": "I'll lock up our mountaineers [0:55:34]"
+        },
+        {
+          "game": "Le Moyne at LIU",
+          "host": "Colby",
+          "team": "LIU",
+          "lock": true,
+          "quote": "lock of the fucking night [0:56:46]"
+        },
+        {
+          "game": "Le Moyne at LIU",
+          "host": "Mac",
+          "team": "LIU",
+          "lock": true,
+          "quote": "triple lock on the sharks [1:01:04]"
+        },
+        {
+          "game": "Le Moyne at LIU",
+          "host": "Benic",
+          "team": "LIU",
+          "lock": true,
+          "quote": "that's a great pick [0:57:53]; triple lock [1:00:17]"
+        },
+        {
+          "game": "Clemson at N.C. State",
+          "host": "Colby",
+          "team": "Clemson",
+          "lock": false,
+          "quote": "Clemson plus eight and a half. No bet [1:01:40]"
+        },
+        {
+          "game": "Clemson at N.C. State",
+          "host": "Mac",
+          "team": "Clemson",
+          "lock": true,
+          "quote": "Clemson lock [1:02:00]"
+        },
+        {
+          "game": "Clemson at N.C. State",
+          "host": "Benic",
+          "team": "Clemson",
+          "lock": false,
+          "quote": "I agree with Mac. I'm not betting it though [1:02:18]"
+        },
+        {
+          "game": "Colgate at Lafayette",
+          "host": "Colby",
+          "team": "Colgate",
+          "lock": true,
+          "quote": "Double lock on the Raiders [1:03:12]"
+        },
+        {
+          "game": "Colgate at Lafayette",
+          "host": "Mac",
+          "team": "Colgate",
+          "lock": true,
+          "quote": "Colgate smash play [1:02:54]"
+        },
+        {
+          "game": "West Virginia at Kansas",
+          "host": "Mac",
+          "team": "West Virginia",
+          "lock": true,
+          "quote": "Keep the points... Money line... Mac's locking up the Mountaineers [1:06:57]; best bets [4:33:29]"
+        },
+        {
+          "game": "West Virginia at Kansas",
+          "host": "Benic",
+          "team": "Kansas",
+          "lock": false,
+          "quote": "This is a foolish play, buddy [1:06:30]"
+        },
+        {
+          "game": "Eastern Michigan at Miami OH",
+          "host": "Colby",
+          "team": "Miami OH",
+          "lock": false,
+          "quote": "I'll actually lay it, but no bet [1:10:46]"
+        },
+        {
+          "game": "Eastern Michigan at Miami OH",
+          "host": "Mac",
+          "team": "Miami OH",
+          "lock": false,
+          "quote": "Agreed. Yeah, I'll lay it [1:10:51]"
+        },
+        {
+          "game": "Eastern Michigan at Miami OH",
+          "host": "Benic",
+          "team": "Miami OH",
+          "lock": false,
+          "quote": "good enough to cover this number. I'm not confident in it. I'll take the RedHawks [1:11:18]"
+        },
+        {
+          "game": "Buffalo at Kent St.",
+          "host": "Colby",
+          "team": "Buffalo",
+          "lock": false,
+          "quote": "I will take the seven and a half... No lock [1:11:41]"
+        },
+        {
+          "game": "Buffalo at Kent St.",
+          "host": "Mac",
+          "team": "Buffalo",
+          "lock": false,
+          "quote": "I'm on Buffalo. No bet [1:11:56]"
+        },
+        {
+          "game": "Buffalo at Kent St.",
+          "host": "Benic",
+          "team": "Kent St.",
+          "lock": false,
+          "quote": "Kent for me... staying off of it [1:12:01]"
+        },
+        {
+          "game": "Louisiana Tech at Old Dominion",
+          "host": "Colby",
+          "team": "Old Dominion",
+          "lock": true,
+          "quote": "Give me ODU minus two and a half. Lock it up [1:12:23]"
+        },
+        {
+          "game": "Louisiana Tech at Old Dominion",
+          "host": "Mac",
+          "team": "Old Dominion",
+          "lock": true,
+          "quote": "give me ODU. Lock [1:12:38]"
+        },
+        {
+          "game": "Louisiana Tech at Old Dominion",
+          "host": "Benic",
+          "team": "Old Dominion",
+          "lock": true,
+          "quote": "ODU triple lock [1:12:41]"
+        },
+        {
+          "game": "Western Michigan at Akron",
+          "host": "Colby",
+          "team": "Western Michigan",
+          "lock": false,
+          "quote": "I'll take the nine and a half of western Michigan. No bet [1:13:42]"
+        },
+        {
+          "game": "Western Michigan at Akron",
+          "host": "Mac",
+          "team": "Western Michigan",
+          "lock": false,
+          "quote": "points no bet [1:13:57]"
+        },
+        {
+          "game": "Western Michigan at Akron",
+          "host": "Benic",
+          "team": "Western Michigan",
+          "lock": false,
+          "quote": "I think I'll take the nine and a half [1:13:59]"
+        },
+        {
+          "game": "Ball St. at Massachusetts",
+          "host": "Colby",
+          "team": "Ball St.",
+          "lock": true,
+          "quote": "Ball State Lock [1:15:06]; Ball St. ML in best bets [4:32:28]"
+        },
+        {
+          "game": "Ball St. at Massachusetts",
+          "host": "Mac",
+          "team": "Ball St.",
+          "lock": true,
+          "quote": "I'm in Ball State [1:15:51]; double lock [1:16:04]"
+        },
+        {
+          "game": "Middle Tennessee at Kennesaw St.",
+          "host": "Colby",
+          "team": "Middle Tennessee",
+          "lock": false,
+          "quote": "I'll just take the points (speaker inferred) [1:17:46]"
+        },
+        {
+          "game": "Middle Tennessee at Kennesaw St.",
+          "host": "Mac",
+          "team": "Kennesaw St.",
+          "lock": false,
+          "quote": "I'm going to lay it. No bet though (speaker inferred) [1:17:48]"
+        },
+        {
+          "game": "Elon at William & Mary",
+          "host": "Colby",
+          "team": "Elon",
+          "lock": false,
+          "quote": "Give me Elon and the points. No bet [1:19:40]"
+        },
+        {
+          "game": "Elon at William & Mary",
+          "host": "Mac",
+          "team": "William & Mary",
+          "lock": false,
+          "quote": "I'll lay it [1:19:43]"
+        },
+        {
+          "game": "Elon at William & Mary",
+          "host": "Benic",
+          "team": "Elon",
+          "lock": false,
+          "quote": "I'll take the points [1:20:13]"
+        },
+        {
+          "game": "Ohio at Bowling Green",
+          "host": "Colby",
+          "team": "Bowling Green",
+          "lock": true,
+          "quote": "I think we should lock up the Falcons [1:20:42]"
+        },
+        {
+          "game": "Ohio at Bowling Green",
+          "host": "Mac",
+          "team": "Bowling Green",
+          "lock": true,
+          "quote": "I'm on Bowling Green... Lock it up [1:20:58]"
+        },
+        {
+          "game": "Ohio at Bowling Green",
+          "host": "Benic",
+          "team": "Bowling Green",
+          "lock": true,
+          "quote": "they win this game. Lock it up [1:21:26]"
+        },
+        {
+          "game": "Stony Brook at Hofstra",
+          "host": "Colby",
+          "team": "Hofstra",
+          "lock": false,
+          "quote": "I'm on Hofstra, Mac on Hofstra. Benic who you on? Hofstra [1:29:35]"
+        },
+        {
+          "game": "Stony Brook at Hofstra",
+          "host": "Mac",
+          "team": "Hofstra",
+          "lock": false,
+          "quote": "I'm on Hofstra [1:29:35]"
+        },
+        {
+          "game": "Stony Brook at Hofstra",
+          "host": "Benic",
+          "team": "Hofstra",
+          "lock": false,
+          "quote": "Hofstra [1:29:39]"
+        },
+        {
+          "game": "Wofford at UNC Greensboro",
+          "host": "Colby",
+          "team": "Wofford",
+          "lock": false,
+          "quote": "Give me Wofford... I will not be locking this [1:29:55]"
+        },
+        {
+          "game": "Wofford at UNC Greensboro",
+          "host": "Mac",
+          "team": "UNC Greensboro",
+          "lock": false,
+          "quote": "I'm on Greensboro. Take the home team [1:31:07]"
+        },
+        {
+          "game": "Central Connecticut at Chicago St.",
+          "host": "Colby",
+          "team": "Chicago St.",
+          "lock": false,
+          "quote": "I don't think Chicago state no bet [1:32:15]"
+        },
+        {
+          "game": "Central Connecticut at Chicago St.",
+          "host": "Mac",
+          "team": "Chicago St.",
+          "lock": false,
+          "quote": "I'll take Chicago state as well. No bet [1:32:18]"
+        },
+        {
+          "game": "Central Connecticut at Chicago St.",
+          "host": "Benic",
+          "team": "Chicago St.",
+          "lock": false,
+          "quote": "I'll take Chicago state too [1:32:24]"
+        },
+        {
+          "game": "Wagner at Stonehill",
+          "host": "Colby",
+          "team": "Stonehill",
+          "lock": false,
+          "quote": "Let me take Stone Hill [1:32:40]"
+        },
+        {
+          "game": "Wagner at Stonehill",
+          "host": "Mac",
+          "team": "Stonehill",
+          "lock": false,
+          "quote": "I'll take Stone Hill. No bet [1:32:50]"
+        },
+        {
+          "game": "Wagner at Stonehill",
+          "host": "Benic",
+          "team": "Wagner",
+          "lock": false,
+          "quote": "I'll take Wagner [1:33:01]"
+        },
+        {
+          "game": "Austin Peay at West Florida",
+          "host": "Colby",
+          "team": "West Florida",
+          "lock": false,
+          "quote": "Give me these Argonauts... No bet [1:33:38]"
+        },
+        {
+          "game": "Austin Peay at West Florida",
+          "host": "Mac",
+          "team": "West Florida",
+          "lock": false,
+          "quote": "Give me West Florida [1:33:57]"
+        },
+        {
+          "game": "Austin Peay at West Florida",
+          "host": "Benic",
+          "team": "Austin Peay",
+          "lock": false,
+          "quote": "I'm going Austin Peay off a loss [1:34:03]"
+        },
+        {
+          "game": "Drexel at Hampton",
+          "host": "Colby",
+          "team": "Hampton",
+          "lock": false,
+          "quote": "Give me Hampton. No bet [1:34:15]"
+        },
+        {
+          "game": "Eastern Kentucky at Queens",
+          "host": "Colby",
+          "team": "Eastern Kentucky",
+          "lock": true,
+          "quote": "EKU lock. 12 and a half [1:35:17]"
+        },
+        {
+          "game": "Eastern Kentucky at Queens",
+          "host": "Mac",
+          "team": "Eastern Kentucky",
+          "lock": true,
+          "quote": "I'll lock it EKU [1:35:47]"
+        },
+        {
+          "game": "Eastern Kentucky at Queens",
+          "host": "Benic",
+          "team": "Eastern Kentucky",
+          "lock": false,
+          "quote": "I got no action here, but I'll take the Colonels with you guys [1:35:50]"
+        },
+        {
+          "game": "Troy at James Madison",
+          "host": "Colby",
+          "team": "Troy",
+          "lock": false,
+          "quote": "I'm still taking the 9 and a half in Troy... I'm not locking this [1:36:16]"
+        },
+        {
+          "game": "Troy at James Madison",
+          "host": "Mac",
+          "team": "Troy",
+          "lock": true,
+          "quote": "give me Troy [1:36:28]; 'Mac's locking up the Trojans' [1:36:56]"
+        },
+        {
+          "game": "Troy at James Madison",
+          "host": "Benic",
+          "team": "Troy",
+          "lock": false,
+          "quote": "I'll take the points with Troy [1:36:47]"
+        },
+        {
+          "game": "Vermont at Binghamton",
+          "host": "Colby",
+          "team": "Vermont",
+          "lock": true,
+          "quote": "I will lock up Vermont [1:37:26]"
+        },
+        {
+          "game": "Vermont at Binghamton",
+          "host": "Mac",
+          "team": "Vermont",
+          "lock": true,
+          "quote": "Lay it... System lock [1:37:08]; double lock [1:37:38]"
+        },
+        {
+          "game": "Vermont at Binghamton",
+          "host": "Benic",
+          "team": "Vermont",
+          "lock": false,
+          "quote": "them being hurt... only helped them cook [1:37:14]"
+        },
+        {
+          "game": "Bucknell at Navy",
+          "host": "Colby",
+          "team": "Bucknell",
+          "lock": false,
+          "quote": "Bucknell, no bet [1:37:58]"
+        },
+        {
+          "game": "Bucknell at Navy",
+          "host": "Mac",
+          "team": "Navy",
+          "lock": false,
+          "quote": "I'll take Navy [1:38:03]"
+        },
+        {
+          "game": "Bucknell at Navy",
+          "host": "Benic",
+          "team": "Bucknell",
+          "lock": false,
+          "quote": "I am going to go with Bucknell [1:38:34]"
+        },
+        {
+          "game": "Holy Cross at American",
+          "host": "Mac",
+          "team": "Holy Cross",
+          "lock": true,
+          "quote": "Give me the 16 and a half of the Crusaders. Lock it up (speaker inferred) [1:39:20]"
+        },
+        {
+          "game": "Holy Cross at American",
+          "host": "Benic",
+          "team": "Holy Cross",
+          "lock": false,
+          "quote": "I'll go Crusaders [1:39:25]"
+        },
+        {
+          "game": "Miami FL at Pittsburgh",
+          "host": "Colby",
+          "team": "Miami FL",
+          "lock": true,
+          "quote": "I will lock up Miami laying five and a half [1:39:49]"
+        },
+        {
+          "game": "Miami FL at Pittsburgh",
+          "host": "Mac",
+          "team": "Miami FL",
+          "lock": true,
+          "quote": "Miami, Lock, lay it [1:40:28]"
+        },
+        {
+          "game": "Miami FL at Pittsburgh",
+          "host": "Benic",
+          "team": "Pittsburgh",
+          "lock": true,
+          "quote": "Pitt for me. Lock battle [1:40:32]"
+        },
+        {
+          "game": "UT Arlington at Stetson",
+          "host": "Colby",
+          "team": "UT Arlington",
+          "lock": false,
+          "quote": "Give me Arlington. I don't have conviction here [1:41:29]"
+        },
+        {
+          "game": "UT Arlington at Stetson",
+          "host": "Benic",
+          "team": "Stetson",
+          "lock": false,
+          "quote": "I'm going to go with Stetson [1:41:36]"
+        },
+        {
+          "game": "Boston University at Lehigh",
+          "host": "Colby",
+          "team": "Boston University",
+          "lock": false,
+          "quote": "I'm going to lay in three and a half with Boston. No bet though [1:42:30]"
+        },
+        {
+          "game": "Boston University at Lehigh",
+          "host": "Mac",
+          "team": "Lehigh",
+          "lock": false,
+          "quote": "Give me Lehigh. No bet [1:43:26]"
+        },
+        {
+          "game": "Boston University at Lehigh",
+          "host": "Benic",
+          "team": "Boston University",
+          "lock": false,
+          "quote": "I'm on BU. No bet [1:43:29]"
+        },
+        {
+          "game": "West Georgia at Bellarmine",
+          "host": "Colby",
+          "team": "Bellarmine",
+          "lock": false,
+          "quote": "I'll take Bellarmine. No bet [1:43:54]"
+        },
+        {
+          "game": "Providence at DePaul",
+          "host": "Colby",
+          "team": "DePaul",
+          "lock": false,
+          "quote": "We got to bet DePaul... Give me DePaul laying one and a half (no explicit lock) [1:44:22]"
+        },
+        {
+          "game": "Providence at DePaul",
+          "host": "Mac",
+          "team": "DePaul",
+          "lock": true,
+          "quote": "I love DePaul. Lock it up [1:44:58]"
+        },
+        {
+          "game": "Oregon at Penn St.",
+          "host": "Colby",
+          "team": "Oregon",
+          "lock": false,
+          "quote": "Give me Oregon... No bet [1:47:41]"
+        },
+        {
+          "game": "Oregon at Penn St.",
+          "host": "Mac",
+          "team": "Penn St.",
+          "lock": true,
+          "quote": "I'm bet Penn State [1:47:47]; 'Mac, lock it up. Penn State' [1:48:45]"
+        },
+        {
+          "game": "Oregon at Penn St.",
+          "host": "Benic",
+          "team": "Penn St.",
+          "lock": false,
+          "quote": "I'm not betting this, but I agree with Mac [1:48:08]"
+        },
+        {
+          "game": "USC at Indiana",
+          "host": "Colby",
+          "team": "Indiana",
+          "lock": false,
+          "quote": "give me Indiana a little bit [1:50:32]"
+        },
+        {
+          "game": "USC at Indiana",
+          "host": "Mac",
+          "team": "USC",
+          "lock": true,
+          "quote": "I will lock up the Trojans of USC [1:49:58]"
+        },
+        {
+          "game": "USC at Indiana",
+          "host": "Benic",
+          "team": "USC",
+          "lock": true,
+          "quote": "I'm going to join them on this bet... Trojans lock [1:51:10]"
+        },
+        {
+          "game": "Washington at Michigan",
+          "host": "Colby",
+          "team": "Washington",
+          "lock": true,
+          "quote": "I will lock up Washington [1:52:51]"
+        },
+        {
+          "game": "Washington at Michigan",
+          "host": "Mac",
+          "team": "Washington",
+          "lock": true,
+          "quote": "Lock the Washington. There's too many points [1:53:57]"
+        },
+        {
+          "game": "Washington at Michigan",
+          "host": "Benic",
+          "team": "Michigan",
+          "lock": false,
+          "quote": "Michigan for me [1:55:10]"
+        },
+        {
+          "game": "Evansville at Northern Iowa",
+          "host": "Colby",
+          "team": "Evansville",
+          "lock": false,
+          "quote": "I will take the purple aces [1:56:01]"
+        },
+        {
+          "game": "Evansville at Northern Iowa",
+          "host": "Mac",
+          "team": "Northern Iowa",
+          "lock": false,
+          "quote": "I'll take UNI at home no bet [1:56:08]"
+        },
+        {
+          "game": "North Carolina Central at Norfolk St.",
+          "host": "Colby",
+          "team": "North Carolina Central",
+          "lock": false,
+          "quote": "I'm going in... Central plus eight and a half (no explicit lock) [1:56:36]"
+        },
+        {
+          "game": "East Carolina at UAB",
+          "host": "Colby",
+          "team": "East Carolina",
+          "lock": true,
+          "quote": "We should lock ECU [2:00:47]"
+        },
+        {
+          "game": "East Carolina at UAB",
+          "host": "Mac",
+          "team": "East Carolina",
+          "lock": true,
+          "quote": "Mac, myself, we're going to lock this thing up [2:01:23]"
+        },
+        {
+          "game": "UTSA at Temple",
+          "host": "Colby",
+          "team": "Temple",
+          "lock": false,
+          "quote": "I'm actually going to lay it with Temple [2:03:22]"
+        },
+        {
+          "game": "UTSA at Temple",
+          "host": "Mac",
+          "team": "Temple",
+          "lock": false,
+          "quote": "I'll lay it. Sure [2:03:45]"
+        },
+        {
+          "game": "California at Duke",
+          "host": "Colby",
+          "team": "Duke",
+          "lock": false,
+          "quote": "Duke, don't feel great about it... I didn't say lock either [2:08:11]"
+        },
+        {
+          "game": "California at Duke",
+          "host": "Mac",
+          "team": "California",
+          "lock": true,
+          "quote": "Is that a lock Mac? Yeah [2:07:48]; 'Max lock it up. Cal' [2:08:01]"
+        },
+        {
+          "game": "Dayton at Davidson",
+          "host": "Colby",
+          "team": "Dayton",
+          "lock": false,
+          "quote": "Give me Dayton plus four and a half. But I will not bet this [2:08:26]"
+        },
+        {
+          "game": "Dayton at Davidson",
+          "host": "Mac",
+          "team": "Dayton",
+          "lock": false,
+          "quote": "give me Anthony Grant as a dog. No bet [2:08:38]"
+        },
+        {
+          "game": "Dayton at Davidson",
+          "host": "Benic",
+          "team": "Davidson",
+          "lock": true,
+          "quote": "Conference home opener, lock, Wildcats [2:08:54]"
+        },
+        {
+          "game": "Southern Miss at Georgia Southern",
+          "host": "Colby",
+          "team": "Georgia Southern",
+          "lock": false,
+          "quote": "Georgia Southern laying three and a half... No bet [2:09:37]"
+        },
+        {
+          "game": "Toledo at Central Michigan",
+          "host": "Colby",
+          "team": "Central Michigan",
+          "lock": false,
+          "quote": "Give me central [2:11:38]; 'I want central actually' [2:17:25]"
+        },
+        {
+          "game": "Toledo at Central Michigan",
+          "host": "Benic",
+          "team": "Toledo",
+          "lock": true,
+          "quote": "Toledo. Lock [2:12:04]; best bets Toledo -3.5 [4:31:01] (Mac offline for this game)"
+        },
+        {
+          "game": "Southern Illinois at Valparaiso",
+          "host": "Colby",
+          "team": "Valparaiso",
+          "lock": false,
+          "quote": "we should bet Valpo actually (lock status unclear) [2:19:20]"
+        },
+        {
+          "game": "Southern Illinois at Valparaiso",
+          "host": "Benic",
+          "team": "Southern Illinois",
+          "lock": false,
+          "quote": "Jalen... something that I try to avoid fading [2:20:05]"
+        },
+        {
+          "game": "South Carolina at LSU",
+          "host": "Colby",
+          "team": "LSU",
+          "lock": false,
+          "quote": "I'll take LSU. No bet [2:20:59]"
+        },
+        {
+          "game": "South Carolina at LSU",
+          "host": "Benic",
+          "team": "LSU",
+          "lock": true,
+          "quote": "Benic, locking up LSU... win by 15 plus [2:21:22]"
+        },
+        {
+          "game": "FIU at Sam Houston St.",
+          "host": "Colby",
+          "team": "Sam Houston St.",
+          "lock": false,
+          "quote": "I want Sam Houston [2:24:24]"
+        },
+        {
+          "game": "Bethune Cookman at Florida A&M",
+          "host": "Colby",
+          "team": "Florida A&M",
+          "lock": true,
+          "quote": "Give me the 15 and a half. Lock [2:29:04]; 'Double lock on the rattlers' [2:29:37] (second locker not clearly identified; Mac was offline)"
+        },
+        {
+          "game": "Michigan St. at Nebraska",
+          "host": "Colby",
+          "team": "Nebraska",
+          "lock": false,
+          "quote": "I'll pick Nebraska no bet for me though [2:30:56]"
+        },
+        {
+          "game": "Michigan St. at Nebraska",
+          "host": "Benic",
+          "team": "Nebraska",
+          "lock": true,
+          "quote": "So you're saying we should load up on Nebraska? Absolutely [2:30:46]; double lock [2:31:22]"
+        },
+        {
+          "game": "Michigan St. at Nebraska",
+          "host": "Mac",
+          "team": "Nebraska",
+          "lock": true,
+          "quote": "I'm on Nebraska. I'm on the mayor [2:35:46]; best bets [4:32:54]"
+        },
+        {
+          "game": "Kentucky at Oklahoma",
+          "host": "Colby",
+          "team": "Kentucky",
+          "lock": false,
+          "quote": "Will take Kentucky no bet [2:35:40]"
+        },
+        {
+          "game": "Kentucky at Oklahoma",
+          "host": "Mac",
+          "team": "Kentucky",
+          "lock": true,
+          "quote": "Max lock it up Kentucky [2:38:32]"
+        },
+        {
+          "game": "Missouri St. at New Mexico St.",
+          "host": "Colby",
+          "team": "Missouri St.",
+          "lock": false,
+          "quote": "Give me the points all day here [2:40:47]"
+        },
+        {
+          "game": "Tennessee Tech at Furman",
+          "host": "Colby",
+          "team": "Furman",
+          "lock": true,
+          "quote": "I'm gonna lock up... Furman plus one and a half [2:41:23]"
+        },
+        {
+          "game": "Tennessee Tech at Furman",
+          "host": "Mac",
+          "team": "Furman",
+          "lock": true,
+          "quote": "I'm with you on Furman [2:41:49]"
+        },
+        {
+          "game": "Tennessee Tech at Furman",
+          "host": "Benic",
+          "team": "Furman",
+          "lock": false,
+          "quote": "I agree with you guys. I'm just not betting against Tennessee Tech [2:41:57]"
+        },
+        {
+          "game": "Arkansas St. at Marshall",
+          "host": "Colby",
+          "team": "Marshall",
+          "lock": true,
+          "quote": "Give me Marshall lock [2:43:42]"
+        },
+        {
+          "game": "Arkansas St. at Marshall",
+          "host": "Mac",
+          "team": "Marshall",
+          "lock": true,
+          "quote": "I'll join you [2:43:48]"
+        },
+        {
+          "game": "Arkansas St. at Marshall",
+          "host": "Benic",
+          "team": "Marshall",
+          "lock": false,
+          "quote": "I'll take the thundering herd [2:44:09]"
+        },
+        {
+          "game": "Missouri at Arkansas",
+          "host": "Colby",
+          "team": "Arkansas",
+          "lock": false,
+          "quote": "I'm gonna take Arkansas. I'm not gonna bet it [2:46:12]"
+        },
+        {
+          "game": "Missouri at Arkansas",
+          "host": "Mac",
+          "team": "Arkansas",
+          "lock": true,
+          "quote": "Pig sooie for me, lock it up [2:46:19]"
+        },
+        {
+          "game": "Missouri at Arkansas",
+          "host": "Benic",
+          "team": "Arkansas",
+          "lock": true,
+          "quote": "I think this is a spot where we lay it... lock [2:46:23]"
+        },
+        {
+          "game": "North Carolina A&T at Charleston",
+          "host": "Colby",
+          "team": "North Carolina A&T",
+          "lock": false,
+          "quote": "give me A&T the points. No bet [2:48:34]"
+        },
+        {
+          "game": "North Carolina A&T at Charleston",
+          "host": "Mac",
+          "team": "North Carolina A&T",
+          "lock": false,
+          "quote": "give me A&T no bet [2:48:44]"
+        },
+        {
+          "game": "North Carolina A&T at Charleston",
+          "host": "Benic",
+          "team": "Charleston",
+          "lock": false,
+          "quote": "I think I like Charleston [2:48:48]"
+        },
+        {
+          "game": "Portland St. at Montana",
+          "host": "Colby",
+          "team": "Montana",
+          "lock": true,
+          "quote": "I'll lock up Montana [2:49:24]"
+        },
+        {
+          "game": "Portland St. at Montana",
+          "host": "Mac",
+          "team": "Montana",
+          "lock": true,
+          "quote": "I'm on Montana too... lock up the Griz [2:49:48]"
+        },
+        {
+          "game": "Portland St. at Montana",
+          "host": "Benic",
+          "team": "Montana",
+          "lock": false,
+          "quote": "Griz for me no bet [2:50:01]"
+        },
+        {
+          "game": "Maine at Bryant",
+          "host": "Colby",
+          "team": "Bryant",
+          "lock": false,
+          "quote": "Lay it no bet [2:50:23]"
+        },
+        {
+          "game": "Maine at Bryant",
+          "host": "Mac",
+          "team": "Maine",
+          "lock": false,
+          "quote": "points no bet [2:50:23]"
+        },
+        {
+          "game": "Maine at Bryant",
+          "host": "Benic",
+          "team": "Maine",
+          "lock": false,
+          "quote": "Maine [2:50:28]"
+        },
+        {
+          "game": "Cal St. Northridge at Utah Valley",
+          "host": "Colby",
+          "team": "Utah Valley",
+          "lock": true,
+          "quote": "Valley minus three and a half lock [2:50:45]; best bets [4:31:59]"
+        },
+        {
+          "game": "Cal St. Northridge at Utah Valley",
+          "host": "Mac",
+          "team": "Utah Valley",
+          "lock": true,
+          "quote": "Max locking it [2:50:48]"
+        },
+        {
+          "game": "Cal St. Northridge at Utah Valley",
+          "host": "Benic",
+          "team": "Utah Valley",
+          "lock": false,
+          "quote": "I am not in front of that train, but I do think Valley's the pick [2:50:53] (a voice — Benic or producer Troy — then said 'go in on UV... triple lock' [2:51:12])"
+        },
+        {
+          "game": "UC Santa Barbara at UC Riverside",
+          "host": "Colby",
+          "team": "UC Santa Barbara",
+          "lock": false,
+          "quote": "give me the Gauchos. But no bet [2:56:42]"
+        },
+        {
+          "game": "UC Santa Barbara at UC Riverside",
+          "host": "Mac",
+          "team": "UC Riverside",
+          "lock": false,
+          "quote": "I'll take Riverside. No bet [2:56:47]"
+        },
+        {
+          "game": "UC Santa Barbara at UC Riverside",
+          "host": "Benic",
+          "team": "UC Santa Barbara",
+          "lock": false,
+          "quote": "I think the gauchos are my pick here [2:56:53]"
+        },
+        {
+          "game": "Mississippi Valley St. at Alabama St.",
+          "host": "Colby",
+          "team": "Mississippi Valley St.",
+          "lock": false,
+          "quote": "I think Valley State's gonna win this game [2:57:03]"
+        },
+        {
+          "game": "North Carolina at Boston College",
+          "host": "Colby",
+          "team": "Boston College",
+          "lock": true,
+          "quote": "Boston College triple fucking lock [2:59:45]"
+        },
+        {
+          "game": "North Carolina at Boston College",
+          "host": "Mac",
+          "team": "Boston College",
+          "lock": true,
+          "quote": "triple lock [2:59:45]"
+        },
+        {
+          "game": "North Carolina at Boston College",
+          "host": "Benic",
+          "team": "Boston College",
+          "lock": true,
+          "quote": "best bets 'Boston College plus one and a half' [4:30:41]"
+        },
+        {
+          "game": "Jackson St. at Alcorn St.",
+          "host": "Colby",
+          "team": "Alcorn St.",
+          "lock": false,
+          "quote": "Give me Alcorn in the five and a half [3:03:19]"
+        },
+        {
+          "game": "Jackson St. at Alcorn St.",
+          "host": "Mac",
+          "team": "Alcorn St.",
+          "lock": false,
+          "quote": "Points no bet [3:07:10]"
+        },
+        {
+          "game": "Utah at UCF",
+          "host": "Colby",
+          "team": "UCF",
+          "lock": true,
+          "quote": "UCF destroys Utah. I will lock it up [3:07:49]"
+        },
+        {
+          "game": "Utah at UCF",
+          "host": "Mac",
+          "team": "UCF",
+          "lock": true,
+          "quote": "I'll lock up UCF [3:07:56]"
+        },
+        {
+          "game": "St. Bonaventure at Saint Louis",
+          "host": "Colby",
+          "team": "St. Bonaventure",
+          "lock": false,
+          "quote": "I'll take the Bonnies, but no bet [3:10:18]"
+        },
+        {
+          "game": "St. Bonaventure at Saint Louis",
+          "host": "Mac",
+          "team": "Saint Louis",
+          "lock": false,
+          "quote": "I'll take St. Louis, but no bet [3:10:42]"
+        },
+        {
+          "game": "St. Bonaventure at Saint Louis",
+          "host": "Benic",
+          "team": "St. Bonaventure",
+          "lock": false,
+          "quote": "So yeah, I'm on the Bonnies [3:10:48]"
+        },
+        {
+          "game": "Saint Joseph's at George Washington",
+          "host": "Colby",
+          "team": "Saint Joseph's",
+          "lock": false,
+          "quote": "give me the points of St. Joe's [3:11:45]"
+        },
+        {
+          "game": "Saint Joseph's at George Washington",
+          "host": "Mac",
+          "team": "Saint Joseph's",
+          "lock": true,
+          "quote": "I'm gonna bet St. Joe's [3:11:45]; 'Mac lock it up' [3:12:18]"
+        },
+        {
+          "game": "Saint Joseph's at George Washington",
+          "host": "Benic",
+          "team": "Saint Joseph's",
+          "lock": false,
+          "quote": "8.5 a bit too much. So I like the Hawks here [3:12:02]"
+        },
+        {
+          "game": "Fordham at La Salle",
+          "host": "Colby",
+          "team": "La Salle",
+          "lock": true,
+          "quote": "You can talk me into a lock here fellas [3:12:33]; double lock [3:13:15]"
+        },
+        {
+          "game": "Fordham at La Salle",
+          "host": "Mac",
+          "team": "La Salle",
+          "lock": true,
+          "quote": "I like taking La Salle when they're a dog... Let's take this [3:12:38]"
+        },
+        {
+          "game": "Fordham at La Salle",
+          "host": "Benic",
+          "team": "Fordham",
+          "lock": false,
+          "quote": "for me though, it's Fordham [3:13:12]"
+        },
+        {
+          "game": "Maryland Eastern Shore at Morgan St.",
+          "host": "Colby",
+          "team": "Maryland Eastern Shore",
+          "lock": true,
+          "quote": "give me eastern shore lock this shit up [3:13:45]"
+        },
+        {
+          "game": "Maryland Eastern Shore at Morgan St.",
+          "host": "Mac",
+          "team": "Maryland Eastern Shore",
+          "lock": true,
+          "quote": "I'm with you. I'm with you [3:13:54]"
+        },
+        {
+          "game": "Incarnate Word at Houston Christian",
+          "host": "Colby",
+          "team": "Houston Christian",
+          "lock": false,
+          "quote": "I'm just gonna lay it but I'm not gonna bet it [3:14:53]"
+        },
+        {
+          "game": "Incarnate Word at Houston Christian",
+          "host": "Mac",
+          "team": "Houston Christian",
+          "lock": true,
+          "quote": "I'm gonna lock it (speaker inferred; iPad died) [3:14:57]"
+        },
+        {
+          "game": "Incarnate Word at Houston Christian",
+          "host": "Benic",
+          "team": "Houston Christian",
+          "lock": false,
+          "quote": "Houston Christian [3:15:58]"
+        },
+        {
+          "game": "Southern Indiana at Southeast Missouri St.",
+          "host": "Colby",
+          "team": "Southern Indiana",
+          "lock": false,
+          "quote": "plus eight and a half no bet [3:16:15]"
+        },
+        {
+          "game": "Southern Indiana at Southeast Missouri St.",
+          "host": "Mac",
+          "team": "Southeast Missouri St.",
+          "lock": false,
+          "quote": "give me SEMO [3:16:36]"
+        },
+        {
+          "game": "Southern Indiana at Southeast Missouri St.",
+          "host": "Benic",
+          "team": "Southeast Missouri St.",
+          "lock": false,
+          "quote": "SEMO [3:16:41]"
+        },
+        {
+          "game": "SIU Edwardsville at Western Illinois",
+          "host": "Colby",
+          "team": "SIU Edwardsville",
+          "lock": false,
+          "quote": "lay it not bad [3:16:53]"
+        },
+        {
+          "game": "New Orleans at Northwestern St.",
+          "host": "Colby",
+          "team": "New Orleans",
+          "lock": false,
+          "quote": "I'll take New Orleans plus the eight and a half [3:17:09] (producer later: 'I'm on Northwestern State with Dundee' [4:34:00])"
+        },
+        {
+          "game": "Tennessee St. at Eastern Illinois",
+          "host": "Colby",
+          "team": "Eastern Illinois",
+          "lock": false,
+          "quote": "I'll take the points just on general principle [3:19:09]"
+        },
+        {
+          "game": "George Mason at Rhode Island",
+          "host": "Benic",
+          "team": "Rhode Island",
+          "lock": true,
+          "quote": "we got to go in on Rhode Island. Lock [3:21:05]; best bets ML +185 [4:31:17]"
+        },
+        {
+          "game": "George Mason at Rhode Island",
+          "host": "Colby",
+          "team": "Rhode Island",
+          "lock": false,
+          "quote": "Kind of like Rhode Island. Yeah, this is a lock for me (speaker uncertain) [3:20:49]"
+        },
+        {
+          "game": "South Carolina St. at Howard",
+          "host": "Colby",
+          "team": "South Carolina St.",
+          "lock": false,
+          "quote": "I like the points, but this isn't a lock [3:23:04]"
+        },
+        {
+          "game": "East Tennessee St. at Samford",
+          "host": "Colby",
+          "team": "East Tennessee St.",
+          "lock": false,
+          "quote": "I'm gonna take ETSU... but I'm not locking this [3:24:32]"
+        },
+        {
+          "game": "Western Kentucky at Jacksonville St.",
+          "host": "Colby",
+          "team": "Jacksonville St.",
+          "lock": true,
+          "quote": "Give me the six and a half double lock it [3:25:13]"
+        },
+        {
+          "game": "Western Kentucky at Jacksonville St.",
+          "host": "Mac",
+          "team": "Jacksonville St.",
+          "lock": true,
+          "quote": "We got a lock Jacksonville State, right? Yeah [3:25:07]"
+        },
+        {
+          "game": "Western Kentucky at Jacksonville St.",
+          "host": "Benic",
+          "team": "Jacksonville St.",
+          "lock": true,
+          "quote": "Jack State and Harper are best as a dog... Go Cocks [3:25:21]; 'Triple it up' [3:25:39]"
+        },
+        {
+          "game": "Southern Utah at Idaho",
+          "host": "Colby",
+          "team": "Southern Utah",
+          "lock": false,
+          "quote": "give me the eight and a half and the T-birds no bet [3:26:06]"
+        },
+        {
+          "game": "North Alabama at Lipscomb",
+          "host": "Colby",
+          "team": "Lipscomb",
+          "lock": false,
+          "quote": "Give me Lipscomb no bet [3:26:51]"
+        },
+        {
+          "game": "North Alabama at Lipscomb",
+          "host": "Mac",
+          "team": "North Alabama",
+          "lock": false,
+          "quote": "Mac Bison no bet [3:26:58]"
+        },
+        {
+          "game": "Army at Loyola MD",
+          "host": "Colby",
+          "team": "Loyola MD",
+          "lock": true,
+          "quote": "I'm locking Loyola [3:27:14]"
+        },
+        {
+          "game": "Army at Loyola MD",
+          "host": "Mac",
+          "team": "Loyola MD",
+          "lock": true,
+          "quote": "Give me the Greyhounds [3:27:26]"
+        },
+        {
+          "game": "Southern at Texas Southern",
+          "host": "Colby",
+          "team": "Southern",
+          "lock": false,
+          "quote": "I'll take the points in Southern no bet [3:27:51]"
+        },
+        {
+          "game": "Southern at Texas Southern",
+          "host": "Mac",
+          "team": "Texas Southern",
+          "lock": false,
+          "quote": "I'll take Texas Southern no bet [3:28:04]"
+        },
+        {
+          "game": "Southern at Texas Southern",
+          "host": "Benic",
+          "team": "Texas Southern",
+          "lock": false,
+          "quote": "Tigers for me [3:28:14]"
+        },
+        {
+          "game": "Hawaii at San Jose St.",
+          "host": "Colby",
+          "team": "San Jose St.",
+          "lock": true,
+          "quote": "Lay the three and a half of San Jose State... one of my favorite plays [3:28:24]"
+        },
+        {
+          "game": "Hawaii at San Jose St.",
+          "host": "Mac",
+          "team": "San Jose St.",
+          "lock": true,
+          "quote": "Let's go Sparti [3:28:33]"
+        },
+        {
+          "game": "Hawaii at San Jose St.",
+          "host": "Benic",
+          "team": "San Jose St.",
+          "lock": true,
+          "quote": "San Jose I say here. Let's lock it up... triple lock [3:28:49]"
+        },
+        {
+          "game": "Arkansas Pine Bluff at Alabama A&M",
+          "host": "Colby",
+          "team": "Alabama A&M",
+          "lock": false,
+          "quote": "I'll lay it but no bet [3:31:10]"
+        },
+        {
+          "game": "Arkansas Pine Bluff at Alabama A&M",
+          "host": "Benic",
+          "team": "Alabama A&M",
+          "lock": false,
+          "quote": "I'm gonna take Alabama A&M, trust the line [3:31:25]"
+        },
+        {
+          "game": "Indiana St. at Illinois St.",
+          "host": "Colby",
+          "team": "Indiana St.",
+          "lock": true,
+          "quote": "This is too much. Yeah as a lock (speaker inferred) [3:31:35]"
+        },
+        {
+          "game": "Indiana St. at Illinois St.",
+          "host": "Benic",
+          "team": "Illinois St.",
+          "lock": false,
+          "quote": "I followed the line [3:31:44]"
+        },
+        {
+          "game": "North Florida at Tarleton St.",
+          "host": "Colby",
+          "team": "Tarleton St.",
+          "lock": true,
+          "quote": "lock up Tarleton [3:32:12]"
+        },
+        {
+          "game": "North Florida at Tarleton St.",
+          "host": "Mac",
+          "team": "Tarleton St.",
+          "lock": true,
+          "quote": "lay it lay it lock it [3:32:18]"
+        },
+        {
+          "game": "North Florida at Tarleton St.",
+          "host": "Benic",
+          "team": "North Florida",
+          "lock": false,
+          "quote": "I'm picking the Ospreys, but I'm staying off [3:32:33]"
+        },
+        {
+          "game": "Southeastern Louisiana at Stephen F. Austin",
+          "host": "Colby",
+          "team": "Stephen F. Austin",
+          "lock": false,
+          "quote": "We gotta take SFA [3:33:58]"
+        },
+        {
+          "game": "Texas A&M Corpus Chris at UT Rio Grande Valley",
+          "host": "Colby",
+          "team": "UT Rio Grande Valley",
+          "lock": false,
+          "quote": "we gotta take the [UTRGV], right? [3:34:47]"
+        },
+        {
+          "game": "Texas A&M Corpus Chris at UT Rio Grande Valley",
+          "host": "Mac",
+          "team": "UT Rio Grande Valley",
+          "lock": false,
+          "quote": "no lock though for me [3:34:55]"
+        },
+        {
+          "game": "Texas A&M Corpus Chris at UT Rio Grande Valley",
+          "host": "Benic",
+          "team": "UT Rio Grande Valley",
+          "lock": false,
+          "quote": "I think I'll go Rio Grande too [3:35:01]"
+        },
+        {
+          "game": "Grambling St. at Prairie View A&M",
+          "host": "Colby",
+          "team": "Grambling St.",
+          "lock": false,
+          "quote": "I'm on Grambling [3:39:19]"
+        },
+        {
+          "game": "Grambling St. at Prairie View A&M",
+          "host": "Benic",
+          "team": "Grambling St.",
+          "lock": false,
+          "quote": "Grambling no bet [3:39:27]"
+        },
+        {
+          "game": "Delaware at Liberty",
+          "host": "Colby",
+          "team": "Delaware",
+          "lock": false,
+          "quote": "give me Delaware on the points. I'm not betting this [3:40:02]"
+        },
+        {
+          "game": "Delaware at Liberty",
+          "host": "Benic",
+          "team": "Delaware",
+          "lock": false,
+          "quote": "Delaware for me [3:40:23]"
+        },
+        {
+          "game": "Nicholls St. at East Texas A&M",
+          "host": "Colby",
+          "team": "East Texas A&M",
+          "lock": false,
+          "quote": "I'll just go Commerce no bet [3:40:41]"
+        },
+        {
+          "game": "Alabama at Mississippi St.",
+          "host": "Colby",
+          "team": "Alabama",
+          "lock": false,
+          "quote": "We should bet Alabama [3:41:07]"
+        },
+        {
+          "game": "Alabama at Mississippi St.",
+          "host": "Mac",
+          "team": "Alabama",
+          "lock": false,
+          "quote": "I like Bama here too [3:41:16]"
+        },
+        {
+          "game": "Alabama at Mississippi St.",
+          "host": "Benic",
+          "team": "Alabama",
+          "lock": false,
+          "quote": "No strong feelings either way. I'll go Alabama [3:41:33]"
+        },
+        {
+          "game": "Florida at Texas",
+          "host": "Colby",
+          "team": "Texas",
+          "lock": false,
+          "quote": "I'm gonna remove my lock. I'm just gonna take Texas [3:43:51]"
+        },
+        {
+          "game": "Florida at Texas",
+          "host": "Mac",
+          "team": "Texas",
+          "lock": true,
+          "quote": "Mac. You're still locking this, huh? Yeah [3:44:25]"
+        },
+        {
+          "game": "Florida at Texas",
+          "host": "Benic",
+          "team": "Texas",
+          "lock": false,
+          "quote": "I took Texas [3:46:57]"
+        },
+        {
+          "game": "Northern Arizona at Idaho St.",
+          "host": "Colby",
+          "team": "Idaho St.",
+          "lock": false,
+          "quote": "Idaho St minus one and a half no bet [3:47:18]"
+        },
+        {
+          "game": "SMU at Virginia",
+          "host": "Colby",
+          "team": "SMU",
+          "lock": false,
+          "quote": "I'll take the points by the way. No bet [3:49:39]"
+        },
+        {
+          "game": "Stanford at Louisville",
+          "host": "Colby",
+          "team": "Louisville",
+          "lock": false,
+          "quote": "I'm on the Cards. So I'm gonna lay the 11 and a half [3:52:32]"
+        },
+        {
+          "game": "Stanford at Louisville",
+          "host": "Mac",
+          "team": "Stanford",
+          "lock": true,
+          "quote": "A lock up Stanford. Second leg of the road trip [3:52:39]"
+        },
+        {
+          "game": "Stanford at Louisville",
+          "host": "Benic",
+          "team": "Stanford",
+          "lock": false,
+          "quote": "I'm with him. I just didn't expect him to lock it [3:53:42]"
+        },
+        {
+          "game": "UCLA at Maryland",
+          "host": "Mac",
+          "team": "Maryland",
+          "lock": true,
+          "quote": "I'll bet Maryland. They're going to win outright. I'm at lock [3:55:45]; best bets 'Buzz getting the number' [4:32:59]"
+        },
+        {
+          "game": "UCLA at Maryland",
+          "host": "Benic",
+          "team": "Maryland",
+          "lock": false,
+          "quote": "capable of pulling off something like that... No bet [3:56:41]"
+        },
+        {
+          "game": "Loyola Chicago at Richmond",
+          "host": "Colby",
+          "team": "Loyola Chicago",
+          "lock": false,
+          "quote": "I will take Loyola. I was thinking about locking this [3:57:52]"
+        },
+        {
+          "game": "Loyola Chicago at Richmond",
+          "host": "Mac",
+          "team": "Richmond",
+          "lock": false,
+          "quote": "I'm taking Richmond on the bounce back [3:57:57]"
+        },
+        {
+          "game": "Northeastern at UNC Wilmington",
+          "host": "Colby",
+          "team": "Northeastern",
+          "lock": true,
+          "quote": "This is ridiculous. This is a lock [3:58:08]"
+        },
+        {
+          "game": "Northeastern at UNC Wilmington",
+          "host": "Mac",
+          "team": "Northeastern",
+          "lock": true,
+          "quote": "triple lock [3:59:25]"
+        },
+        {
+          "game": "Northeastern at UNC Wilmington",
+          "host": "Benic",
+          "team": "Northeastern",
+          "lock": true,
+          "quote": "Yeah, I'm with you on the one triple [3:59:32]"
+        },
+        {
+          "game": "Jacksonville at Abilene Christian",
+          "host": "Colby",
+          "team": "Abilene Christian",
+          "lock": false,
+          "quote": "I will lay the five and a half [3:59:44]"
+        },
+        {
+          "game": "Denver at San Francisco",
+          "host": "Colby",
+          "team": "San Francisco",
+          "lock": false,
+          "quote": "I'm gonna lay it [4:01:07]"
+        },
+        {
+          "game": "Denver at San Francisco",
+          "host": "Benic",
+          "team": "Denver",
+          "lock": false,
+          "quote": "That's too many points [4:01:16]"
+        },
+        {
+          "game": "Santa Clara at Pacific",
+          "host": "Colby",
+          "team": "Pacific",
+          "lock": true,
+          "quote": "take Pacific getting four and a half at home [4:01:20]"
+        },
+        {
+          "game": "Santa Clara at Pacific",
+          "host": "Mac",
+          "team": "Pacific",
+          "lock": true,
+          "quote": "We should bet... Pacific [4:01:40]"
+        },
+        {
+          "game": "Santa Clara at Pacific",
+          "host": "Benic",
+          "team": "Pacific",
+          "lock": true,
+          "quote": "Bounce back. Smart, good coach... Triple lock on Pacific [4:01:51]"
+        },
+        {
+          "game": "UC Irvine at Cal St. Fullerton",
+          "host": "Colby",
+          "team": "Cal St. Fullerton",
+          "lock": false,
+          "quote": "I think Fullerton is the play [4:02:52]"
+        },
+        {
+          "game": "Lamar at McNeese St.",
+          "host": "Colby",
+          "team": "McNeese St.",
+          "lock": false,
+          "quote": "I'm not touching anything, but give me McNeese [4:04:16]"
+        },
+        {
+          "game": "Lamar at McNeese St.",
+          "host": "Benic",
+          "team": "McNeese St.",
+          "lock": true,
+          "quote": "Phoenix, lock it up [4:04:20]"
+        },
+        {
+          "game": "Lamar at McNeese St.",
+          "host": "Mac",
+          "team": "McNeese St.",
+          "lock": true,
+          "quote": "I'm with you, Noah. I'm locking up McNeese here too [4:04:25]"
+        },
+        {
+          "game": "North Dakota at UNLV",
+          "host": "Colby",
+          "team": "North Dakota",
+          "lock": true,
+          "quote": "I lock up North Dakota... 16 and a half [4:07:25]"
+        },
+        {
+          "game": "Vanderbilt at Tennessee",
+          "host": "Colby",
+          "team": "Vanderbilt",
+          "lock": true,
+          "quote": "Vandy's gonna fuck them up... Give me Vandy [4:08:15]"
+        },
+        {
+          "game": "Vanderbilt at Tennessee",
+          "host": "Mac",
+          "team": "Tennessee",
+          "lock": true,
+          "quote": "I'm battling. Give me Barnes at home (speaker inferred) [4:08:25]"
+        },
+        {
+          "game": "Vanderbilt at Tennessee",
+          "host": "Benic",
+          "team": "Tennessee",
+          "lock": true,
+          "quote": "I'm there as well... Vandy on the road, 0-2 ATS (joins battle; lock somewhat uncertain) [4:08:31]"
+        },
+        {
+          "game": "Florida Gulf Coast at Little Rock",
+          "host": "Colby",
+          "team": "Florida Gulf Coast",
+          "lock": false,
+          "quote": "Give me Gulf Coast [4:09:19]"
+        },
+        {
+          "game": "Northern Colorado at Montana St.",
+          "host": "Colby",
+          "team": "Northern Colorado",
+          "lock": true,
+          "quote": "I'll lock Northern Colorado [4:10:09]"
+        },
+        {
+          "game": "Northern Colorado at Montana St.",
+          "host": "Benic",
+          "team": "Northern Colorado",
+          "lock": false,
+          "quote": "I'll take the Bears. I don't love it though [4:11:04]"
+        },
+        {
+          "game": "Pepperdine at Portland",
+          "host": "Colby",
+          "team": "Portland",
+          "lock": false,
+          "quote": "Moneyline, Portland, better coach at home [4:11:23]"
+        },
+        {
+          "game": "Cal Poly at Cal Baptist",
+          "host": "Colby",
+          "team": "Cal Poly",
+          "lock": false,
+          "quote": "Give me Poly no bet [4:11:42]"
+        },
+        {
+          "game": "New Mexico at UTEP",
+          "host": "Colby",
+          "team": "UTEP",
+          "lock": true,
+          "quote": "I had this circled... you give me eleven and a half Joe Golding at home [4:13:34]"
+        },
+        {
+          "game": "New Mexico at UTEP",
+          "host": "Mac",
+          "team": "UTEP",
+          "lock": true,
+          "quote": "All I can view is a money line sprinkle [4:12:45]; triple lock [4:14:45]"
+        },
+        {
+          "game": "New Mexico at UTEP",
+          "host": "Benic",
+          "team": "UTEP",
+          "lock": true,
+          "quote": "So yeah, I'll join you guys too [4:13:12]"
+        },
+        {
+          "game": "Grand Canyon at UC Davis",
+          "host": "Colby",
+          "team": "UC Davis",
+          "lock": false,
+          "quote": "It's a big number... I agree (lean Davis) [4:14:57]"
+        },
+        {
+          "game": "Illinois at Wisconsin",
+          "host": "Colby",
+          "team": "Wisconsin",
+          "lock": true,
+          "quote": "We should just blindly bet Wisconsin... Wisconsin covers. Lock Wisconsin [4:15:47, 4:16:51]"
+        },
+        {
+          "game": "Illinois at Wisconsin",
+          "host": "Mac",
+          "team": "Wisconsin",
+          "lock": false,
+          "quote": "This is too many at the Kohl Center [4:15:53]"
+        },
+        {
+          "game": "Illinois at Wisconsin",
+          "host": "Benic",
+          "team": "Illinois",
+          "lock": false,
+          "quote": "They will win and cover in the Kohl Center too [4:17:14]"
+        },
+        {
+          "game": "Colorado at Oklahoma St.",
+          "host": "Colby",
+          "team": "Colorado",
+          "lock": false,
+          "quote": "Give me the buffs [4:17:26]; 'I didn't say I was locking fucking Colorado' [4:18:19]"
+        },
+        {
+          "game": "Colorado at Oklahoma St.",
+          "host": "Mac",
+          "team": "Oklahoma St.",
+          "lock": true,
+          "quote": "I am in a lock, Poke State [4:17:32]"
+        },
+        {
+          "game": "Colorado at Oklahoma St.",
+          "host": "Benic",
+          "team": "Oklahoma St.",
+          "lock": true,
+          "quote": "I've locked this one up too [4:17:45]"
+        },
+        {
+          "game": "TCU at Houston",
+          "host": "Colby",
+          "team": "TCU",
+          "lock": true,
+          "quote": "I will lock TCU plus 13 and a half [4:19:32]"
+        },
+        {
+          "game": "TCU at Houston",
+          "host": "Benic",
+          "team": "TCU",
+          "lock": false,
+          "quote": "They've covered... three matchups (series history) [4:20:21]"
+        },
+        {
+          "game": "Nevada at Wyoming",
+          "host": "Colby",
+          "team": "Wyoming",
+          "lock": true,
+          "quote": "This is one of the top locks [4:21:31]; 'I will double up' [4:31:53]"
+        },
+        {
+          "game": "Nevada at Wyoming",
+          "host": "Benic",
+          "team": "Wyoming",
+          "lock": true,
+          "quote": "Nevada's second true road game... Cowboys lock [4:21:57]; best bets [4:29:56]"
+        },
+        {
+          "game": "Auburn at Texas A&M",
+          "host": "Colby",
+          "team": "Texas A&M",
+          "lock": true,
+          "quote": "I'm going to lay it. Should we lock A&M? [4:22:22]"
         },
         {
           "game": "Auburn at Texas A&M",
           "host": "Mac",
           "team": "Texas A&M",
           "lock": true,
-          "quote": "[0:04:57] \"I like Buzz getting the number\" (garbled; side unclear)"
+          "quote": "better coaching, fraudulent Pearl. A&M rolls [4:22:26]"
+        },
+        {
+          "game": "Auburn at Texas A&M",
+          "host": "Benic",
+          "team": "Texas A&M",
+          "lock": false,
+          "quote": "My picks A&M [4:22:44]"
+        },
+        {
+          "game": "Virginia Tech at Wake Forest",
+          "host": "Colby",
+          "team": "Virginia Tech",
+          "lock": true,
+          "quote": "I think the Hokies are going to get this one done [4:23:09]"
+        },
+        {
+          "game": "Virginia Tech at Wake Forest",
+          "host": "Mac",
+          "team": "Virginia Tech",
+          "lock": true,
+          "quote": "triple lock on the Hokies [4:23:24]"
+        },
+        {
+          "game": "Virginia Tech at Wake Forest",
+          "host": "Benic",
+          "team": "Virginia Tech",
+          "lock": true,
+          "quote": "They are the better team as well [4:23:20]"
+        },
+        {
+          "game": "UC San Diego at Long Beach St.",
+          "host": "Colby",
+          "team": "Long Beach St.",
+          "lock": false,
+          "quote": "I'll take the dirtbags [4:24:07]"
+        },
+        {
+          "game": "UC San Diego at Long Beach St.",
+          "host": "Benic",
+          "team": "Long Beach St.",
+          "lock": true,
+          "quote": "I think I want to lock the dirtbags in the pyramid [4:24:12]"
+        },
+        {
+          "game": "Loyola Marymount at Seattle",
+          "host": "Colby",
+          "team": "Loyola Marymount",
+          "lock": true,
+          "quote": "I'm going to lock up LMU plus 12 and a half [4:24:48]"
+        },
+        {
+          "game": "San Diego at Saint Mary's",
+          "host": "Colby",
+          "team": "Saint Mary's",
+          "lock": false,
+          "quote": "Lay it [4:25:41]"
+        },
+        {
+          "game": "San Diego at Saint Mary's",
+          "host": "Benic",
+          "team": "San Diego",
+          "lock": false,
+          "quote": "give me the Toreros [4:26:05]"
+        },
+        {
+          "game": "Cal St. Bakersfield at Sacramento St.",
+          "host": "Colby",
+          "team": "Cal St. Bakersfield",
+          "lock": true,
+          "quote": "Bakersfield, lock (speaker unclear) [4:26:24]"
+        },
+        {
+          "game": "BYU at Arizona St.",
+          "host": "Colby",
+          "team": "Arizona St.",
+          "lock": true,
+          "quote": "Arizona State's going to fuck them up. Let's go [4:26:43] (implicit; 'all three of you' [4:27:13])"
+        },
+        {
+          "game": "BYU at Arizona St.",
+          "host": "Benic",
+          "team": "Arizona St.",
+          "lock": true,
+          "quote": "Lock. Arizona State [4:26:56]; best bets +2 [4:30:24]"
         },
         {
           "game": "BYU at Arizona St.",
           "host": "Mac",
           "team": "Arizona St.",
           "lock": true,
-          "quote": "[0:05:18] \"Arizona State's gonna put it on BYU, the dog\""
-        },
-        {
-          "game": "West Virginia game",
-          "host": "Mac",
-          "team": "West Virginia",
-          "lock": true,
-          "quote": "[0:05:25] \"Mountaineers win... F KU\" (garbled)"
-        },
-        {
-          "game": "Indiana game",
-          "host": "Colby (moderator, likely)",
-          "team": "Indiana",
-          "lock": true,
-          "quote": "[0:05:43] \"I will give out Indiana minus six and a half\""
-        },
-        {
-          "game": "DePaul game",
-          "host": "Colby (moderator, likely)",
-          "team": "DePaul",
-          "lock": true,
-          "quote": "[0:05:43] \"DePaul minus one and a half is a mortgage play\""
+          "quote": "best bets: 'Arizona State's going to put it on BYU, the dog' [4:33:21]"
         }
       ],
-      "unmatched": [],
-      "note": "Best-bets-only trim with 4 voices giving picks (speakers unlabeled; only Mac and Colby identifiable). Lock categories are defined for 2- or 3-host shows, so no games categorized. Cincinnati (vs Texas Tech) was picked by 3 of the 4 voices; Wyoming and Arizona St. by 2."
+      "unmatched": [
+        "Mercyhurst @ New Haven (0:51:52): no bets",
+        "Chattanooga @ The Citadel (0:54:00): garbled, no clear sides",
+        "Drexel @ Hampton: Mac and Benic sides unclear",
+        "Providence @ DePaul: Benic locked the UNDER (total, ignored)",
+        "Producer Troy (not counted as a host) locked Toledo, went in on the Nebraska double lock, possibly was the third voice on Utah Valley and the second lock on Florida A&M; in the best-bets segment he gave Indiana -6.5, DePaul -1.5 ('mortgage play') and Northwestern St. — so the Indiana/DePaul/Northwestern St. picks in the clip are Troy's, not a host's"
+      ]
     }
   }
 }
