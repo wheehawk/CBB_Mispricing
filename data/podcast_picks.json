@@ -26563,6 +26563,156 @@
       "episode_date": "2027-01-01",
       "skipped": "same picks as 3-5096-85f3-422d413b5bd5",
       "games": []
+    },
+    "7-5d0a-8eda-1d981b91ad94": {
+      "title": "College Basketball Best Bets For January 2nd - Spread & Moneyline Betting Picks | TCE Trims (Ep. 1362)",
+      "url": "https://www.sportsgamblingpodcast.com",
+      "episode_date": "2027-01-02",
+      "hosts": [
+        "Host A (unnamed; first best-bets segment)",
+        "Host B (unnamed; doubled Wyoming)",
+        "Mac",
+        "Colby (moderator, likely)"
+      ],
+      "processed_utc": "2027-01-02T16:15:21Z",
+      "games": [],
+      "all_picks": [
+        {
+          "game": "Texas Tech at Cincinnati",
+          "host": "Host A (unnamed; first best-bets segment)",
+          "team": "Cincinnati",
+          "lock": true,
+          "quote": "[0:00:03] \"Favorite lock of the day... Cincinnati minus one and a half against Texas Tech\" / [0:01:48] \"Bearcats lock minus one and a half\""
+        },
+        {
+          "game": "Nevada at Wyoming",
+          "host": "Host A (unnamed; first best-bets segment)",
+          "team": "Wyoming",
+          "lock": true,
+          "quote": "[0:01:50] \"Wyoming minus one and a half against Nevada... I'll lock that up\""
+        },
+        {
+          "game": "BYU at Arizona St.",
+          "host": "Host A (unnamed; first best-bets segment)",
+          "team": "Arizona St.",
+          "lock": true,
+          "quote": "[0:02:19] \"Arizona state plus two against BYU... lock it up\""
+        },
+        {
+          "game": "North Carolina at Boston College",
+          "host": "Host A (unnamed; first best-bets segment)",
+          "team": "Boston College",
+          "lock": true,
+          "quote": "[0:02:37] best bet: \"Boston College plus one and a half\""
+        },
+        {
+          "game": "Toledo at Central Michigan",
+          "host": "Host A (unnamed; first best-bets segment)",
+          "team": "Toledo",
+          "lock": true,
+          "quote": "[0:02:56] best bet: \"Toledo minus three and a half\""
+        },
+        {
+          "game": "George Mason at Rhode Island",
+          "host": "Host A (unnamed; first best-bets segment)",
+          "team": "Rhode Island",
+          "lock": true,
+          "quote": "[0:03:13] \"The money line for me is Rhode Island plus 185\" (ML)"
+        },
+        {
+          "game": "Nevada at Wyoming",
+          "host": "Host B (unnamed; doubled Wyoming)",
+          "team": "Wyoming",
+          "lock": true,
+          "quote": "[0:03:49] \"I will double up... give me Wyoming one of my five\""
+        },
+        {
+          "game": "Texas A&M Corpus Chris at UT Rio Grande Valley",
+          "host": "Host B (unnamed; doubled Wyoming)",
+          "team": "UT Rio Grande Valley",
+          "lock": true,
+          "quote": "[0:03:58] \"UT[RG] Valley it's number two\" (garbled)"
+        },
+        {
+          "game": "New Mexico at UTEP",
+          "host": "Host B (unnamed; doubled Wyoming)",
+          "team": "UTEP",
+          "lock": true,
+          "quote": "[0:03:58] \"UTEP is number three getting eleven and a half\""
+        },
+        {
+          "game": "Northeastern (opponent unclear)",
+          "host": "Host B (unnamed; doubled Wyoming)",
+          "team": "Northeastern",
+          "lock": true,
+          "quote": "[0:04:06] \"Four will be Northeastern\""
+        },
+        {
+          "game": "Texas Tech at Cincinnati",
+          "host": "Host B (unnamed; doubled Wyoming)",
+          "team": "Cincinnati",
+          "lock": true,
+          "quote": "[0:04:10] \"I do agree with your Cincinnati play\" (garbled; likely one of five)"
+        },
+        {
+          "game": "Ball St. vs UMass",
+          "host": "Host B (unnamed; doubled Wyoming)",
+          "team": "Ball St.",
+          "lock": true,
+          "quote": "[0:04:23] \"I will take Ball State money line to beat UMass\" (ML)"
+        },
+        {
+          "game": "Arizona at Iowa St.",
+          "host": "Mac",
+          "team": "Iowa St.",
+          "lock": true,
+          "quote": "[0:04:34] \"five home teams for the locks... Hilton magic, lay the points with the Clones\""
+        },
+        {
+          "game": "Texas Tech at Cincinnati",
+          "host": "Mac",
+          "team": "Cincinnati",
+          "lock": true,
+          "quote": "[0:04:40] \"lay the number with Calhoun\""
+        },
+        {
+          "game": "Auburn at Texas A&M",
+          "host": "Mac",
+          "team": "Texas A&M",
+          "lock": true,
+          "quote": "[0:04:57] \"I like Buzz getting the number\" (garbled; side unclear)"
+        },
+        {
+          "game": "BYU at Arizona St.",
+          "host": "Mac",
+          "team": "Arizona St.",
+          "lock": true,
+          "quote": "[0:05:18] \"Arizona State's gonna put it on BYU, the dog\""
+        },
+        {
+          "game": "West Virginia game",
+          "host": "Mac",
+          "team": "West Virginia",
+          "lock": true,
+          "quote": "[0:05:25] \"Mountaineers win... F KU\" (garbled)"
+        },
+        {
+          "game": "Indiana game",
+          "host": "Colby (moderator, likely)",
+          "team": "Indiana",
+          "lock": true,
+          "quote": "[0:05:43] \"I will give out Indiana minus six and a half\""
+        },
+        {
+          "game": "DePaul game",
+          "host": "Colby (moderator, likely)",
+          "team": "DePaul",
+          "lock": true,
+          "quote": "[0:05:43] \"DePaul minus one and a half is a mortgage play\""
+        }
+      ],
+      "unmatched": [],
+      "note": "Best-bets-only trim with 4 voices giving picks (speakers unlabeled; only Mac and Colby identifiable). Lock categories are defined for 2- or 3-host shows, so no games categorized. Cincinnati (vs Texas Tech) was picked by 3 of the 4 voices; Wyoming and Arizona St. by 2."
     }
   }
 }
