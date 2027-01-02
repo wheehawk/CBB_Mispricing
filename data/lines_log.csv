@@ -10740,3 +10740,139 @@ run_utc,event_id,start_utc,away,home,neutral,spread,total,torvik_margin,torvik_t
 2027-01-01T18:49+00:00,46bd50afb2f3735587a95f3fd0e879d9,2027-01-03T01:30:00+00:00,Auburn Tigers,Texas A&M Aggies,0,-4.0,,2.83,162.16,2.17,165.29,ratings,2
 2027-01-01T18:49+00:00,6f17e65c6e261052cd7c774ee3d67fef,2027-01-03T03:00:00+00:00,BYU Cougars,Arizona St Sun Devils,0,1.5,,-1.41,149.62,-1.68,150.9,ratings,2
 2027-01-01T18:49+00:00,b4f65ea38b41e00243222d3e41e27112,2027-01-03T03:00:00+00:00,Loyola Marymount Lions,Seattle Redhawks,0,-12.5,,10.91,144.78,12.23,140.69,ratings,1
+2027-01-02T03:22+00:00,e3fb371cf52adbb3dc076d5a23db40c0,2027-01-02T17:00:00+00:00,Arizona Wildcats,Iowa State Cyclones,0,-3.0,,1.55,149.15,1.0,149.0,FanMatch,8
+2027-01-02T03:22+00:00,316c4961586b5dde357ac8f18e0b3703,2027-01-02T17:00:00+00:00,Kansas St Wildcats,Baylor Bears,0,-15.5,,13.14,153.79,14.0,150.0,FanMatch,9
+2027-01-02T03:22+00:00,af1e6d5a721eed6166795064118e8faa,2027-01-02T17:00:00+00:00,Towson Tigers,Campbell Fighting Camels,0,-1.5,,2.0,141.64,1.0,139.0,FanMatch,8
+2027-01-02T03:22+00:00,18a16e48c24998ab3ca114cfaf4a1c2f,2027-01-02T17:00:00+00:00,Texas Tech Red Raiders,Cincinnati Bearcats,0,-1.5,,2.78,138.28,3.0,137.0,FanMatch,9
+2027-01-02T03:22+00:00,374c5029567a4f56a3141cb34e564bb6,2027-01-02T17:00:00+00:00,Georgia Tech Yellow Jackets,Syracuse Orange,0,-16.5,,16.29,149.05,14.0,152.0,FanMatch,8
+2027-01-02T03:22+00:00,85f375e17d4bfc1dfc027094c97ffb32,2027-01-02T17:00:00+00:00,Ohio State Buckeyes,Iowa Hawkeyes,0,-3.5,,3.29,140.77,3.0,147.0,FanMatch,9
+2027-01-02T03:22+00:00,2e01830393ff475ab19aa74e1b2e11b2,2027-01-02T17:00:00+00:00,New Hampshire Wildcats,UMass Lowell River Hawks,0,-8.5,,5.06,137.48,6.0,134.0,FanMatch,4
+2027-01-02T03:22+00:00,35789e9ee7a023ad37b0402edfd5369a,2027-01-02T17:00:00+00:00,Rutgers Scarlet Knights,Purdue Boilermakers,0,-8.5,,6.58,149.03,5.0,149.0,FanMatch,8
+2027-01-02T03:22+00:00,09ef376782057816e748d9eeb6a8bf58,2027-01-02T17:00:00+00:00,Seton Hall Pirates,Xavier Musketeers,0,-7.5,,2.27,140.73,3.0,141.0,FanMatch,9
+2027-01-02T03:22+00:00,d49279669b2b5b78b0cf974c3efb4647,2027-01-02T17:30:00+00:00,Duquesne Dukes,VCU Rams,0,-14.5,,13.6,145.04,14.0,146.0,FanMatch,9
+2027-01-02T03:22+00:00,c614a41e308002b27a03636bff985481,2027-01-02T18:00:00+00:00,South Alabama Jaguars,Appalachian St Mountaineers,0,-5.5,,7.15,134.28,7.0,133.0,FanMatch,8
+2027-01-02T03:22+00:00,ef86d7c11444fd9f5964423ccc9c941d,2027-01-02T18:00:00+00:00,Chattanooga Mocs,The Citadel Bulldogs,0,7.5,,-4.53,144.88,-3.0,147.0,FanMatch,8
+2027-01-02T03:22+00:00,b90d3916e51cb36fb3c4bb793e03ed5e,2027-01-02T18:00:00+00:00,Clemson Tigers,NC State Wolfpack,0,-8.0,,9.17,140.32,9.0,145.0,FanMatch,9
+2027-01-02T03:22+00:00,97a1698e91f15b685657466d098fb963,2027-01-02T18:00:00+00:00,UL Monroe Warhawks,Coastal Carolina Chanticleers,0,-9.5,,7.78,145.16,6.0,144.0,FanMatch,8
+2027-01-02T03:22+00:00,4865c1c9855c83ccc16458a890426168,2027-01-02T18:00:00+00:00,Colgate Raiders,Lafayette Leopards,0,4.25,,-4.4,140.32,-5.0,139.0,FanMatch,4
+2027-01-02T03:22+00:00,036407d4d14118ccc3abb7b63231dd6e,2027-01-02T18:00:00+00:00,Georgia Bulldogs,Ole Miss Rebels,0,-9.5,,8.42,147.82,10.0,146.0,FanMatch,8
+2027-01-02T03:22+00:00,8554dc4cf599ef421e009e7db2f1ff72,2027-01-02T18:00:00+00:00,Louisiana Ragin' Cajuns,Georgia St Panthers,0,-6.0,,6.75,134.57,7.0,133.0,FanMatch,8
+2027-01-02T03:22+00:00,236d61146232c369133422fffc9d9683,2027-01-02T18:00:00+00:00,Le Moyne Dolphins,LIU Sharks,0,-1.75,,4.04,139.59,4.0,140.0,FanMatch,4
+2027-01-02T03:22+00:00,6b954b50e41f1ed547de2341150d34c3,2027-01-02T18:00:00+00:00,Mercyhurst Lakers,New Haven Chargers,0,5.25,,-0.37,126.69,-3.0,125.0,FanMatch,4
+2027-01-02T03:22+00:00,721192c899f4975db5f7f1b977a8caeb,2027-01-02T18:00:00+00:00,NJIT Highlanders,UMBC Retrievers,0,-3.5,,2.63,139.6,4.0,138.0,FanMatch,4
+2027-01-02T03:22+00:00,028454d213edee2b6b27d57d00d4b057,2027-01-02T18:00:00+00:00,VMI Keydets,Western Carolina Catamounts,0,-7.75,,8.07,147.49,7.0,145.0,FanMatch,8
+2027-01-02T03:22+00:00,76fde23562ea5850000d0b6569713241,2027-01-02T18:30:00+00:00,West Virginia Mountaineers,Kansas Jayhawks,0,-8.25,,9.18,146.72,7.0,153.0,FanMatch,8
+2027-01-02T03:22+00:00,f40edfb2c2a5ddf6368f8396f055e866,2027-01-02T19:00:00+00:00,Western Michigan Broncos,Akron Zips,0,-9.5,,7.49,146.87,7.0,143.0,FanMatch,8
+2027-01-02T03:22+00:00,d809cd7878cf032eadb2789830c54cf4,2027-01-02T19:00:00+00:00,Holy Cross Crusaders,American Eagles,0,-14.25,,15.07,141.5,16.0,140.0,FanMatch,4
+2027-01-02T03:22+00:00,e9658e2b547e7b05b09ea929e9036a1e,2027-01-02T19:00:00+00:00,Austin Peay Governors,West Florida Argonauts,0,2.0,,-3.59,141.67,-3.0,143.0,FanMatch,2
+2027-01-02T03:22+00:00,6c50092b8a9b76bbb903f836c090ba56,2027-01-02T19:00:00+00:00,Ball State Cardinals,Massachusetts Minutemen,0,-8.75,,10.98,142.83,9.0,137.0,FanMatch,8
+2027-01-02T03:22+00:00,3afcc43639b87f97ce8268430d94fedd,2027-01-02T19:00:00+00:00,Vermont Catamounts,Binghamton Bearcats,0,9.5,,-3.72,138.85,-3.0,143.0,FanMatch,5
+2027-01-02T03:22+00:00,c1d71cae8b50a826d86be68e4e580fc8,2027-01-02T19:00:00+00:00,Boston Univ. Terriers,Lehigh Mountain Hawks,0,4.75,,-1.09,144.43,-4.0,146.0,FanMatch,4
+2027-01-02T03:22+00:00,5c724c72cb1e898a75fc56d94394522f,2027-01-02T19:00:00+00:00,Ohio Bobcats,Bowling Green Falcons,0,-1.25,,2.57,162.58,1.0,167.0,FanMatch,8
+2027-01-02T03:22+00:00,93febbeb4e26b3658e89cd26fc36727d,2027-01-02T19:00:00+00:00,Bucknell Bison,Navy Midshipmen,0,-2.25,,-0.1,129.26,1.0,129.0,FanMatch,4
+2027-01-02T03:22+00:00,12c396b861e66d52ee80721c28a293d6,2027-01-02T19:00:00+00:00,Buffalo Bulls,Kent State Golden Flashes,0,-7.5,,4.89,141.71,5.0,139.0,FanMatch,8
+2027-01-02T03:22+00:00,4ce1a72c9d468d21f9d3e81e477752c3,2027-01-02T19:00:00+00:00,Central Connecticut St Blue Devils,Chicago St Cougars,0,0.0,,1.37,125.65,4.0,126.0,FanMatch,5
+2027-01-02T03:22+00:00,b14c5a3b46e119078f8ef2183fa16b35,2027-01-02T19:00:00+00:00,Providence Friars,DePaul Blue Demons,0,-1.5,,1.9,139.28,4.0,132.0,FanMatch,9
+2027-01-02T03:22+00:00,173a84e6f67f564af2ca24b5b628b3b3,2027-01-02T19:00:00+00:00,Drexel Dragons,Hampton Pirates,0,0.5,,0.64,138.37,-2.0,134.0,FanMatch,8
+2027-01-02T03:22+00:00,5a4acfc1abe1c8e883fc17ef44f6baed,2027-01-02T19:00:00+00:00,East Carolina Pirates,UAB Blazers,0,-7.0,,6.4,149.89,6.0,152.0,FanMatch,8
+2027-01-02T03:22+00:00,1a89684295980c82e58a9ffc5cb0b803,2027-01-02T19:00:00+00:00,Eastern Kentucky Colonels,Queens University Royals,0,-11.25,,11.12,160.18,10.0,162.0,FanMatch,4
+2027-01-02T03:22+00:00,7b528599a75118f917f35b41fec53640,2027-01-02T19:00:00+00:00,Eastern Michigan Eagles,Miami (OH) RedHawks,0,-8.0,,8.33,142.7,9.0,141.0,FanMatch,8
+2027-01-02T03:22+00:00,e3b4d08bf1a4008d6d0cb267f9046c40,2027-01-02T19:00:00+00:00,Elon Phoenix,William & Mary Tribe,0,-9.0,,6.98,160.17,7.0,159.0,FanMatch,8
+2027-01-02T03:22+00:00,9230f2d2af656a9d9bfac4dd44ff3030,2027-01-02T19:00:00+00:00,Evansville Purple Aces,Northern Iowa Panthers,0,-4.5,,7.66,146.68,5.0,149.0,FanMatch,8
+2027-01-02T03:22+00:00,0e03968bc01703c40b1022fdc5727071,2027-01-02T19:00:00+00:00,Stony Brook Seawolves,Hofstra Pride,0,3.5,,-2.33,130.24,-1.0,131.0,FanMatch,8
+2027-01-02T03:22+00:00,1e0da31aa5da7d131bbf46884ea14104,2027-01-02T19:00:00+00:00,USC Trojans,Indiana Hoosiers,0,-6.75,,8.23,153.46,7.0,157.0,FanMatch,8
+2027-01-02T03:22+00:00,31e5468435ec8e5209dd8aca5673a482,2027-01-02T19:00:00+00:00,Troy Trojans,James Madison Dukes,0,-11.0,,10.0,145.21,11.0,145.0,FanMatch,8
+2027-01-02T03:22+00:00,30a059557a50285df549ecb3548a7b92,2027-01-02T19:00:00+00:00,Middle Tennessee Blue Raiders,Kennesaw St Owls,0,-4.5,,4.93,144.09,6.0,144.0,FanMatch,8
+2027-01-02T03:22+00:00,46acbc467562b749027c2b9790ea7333,2027-01-02T19:00:00+00:00,Louisiana Tech Bulldogs,Old Dominion Monarchs,0,-2.5,,4.4,131.28,5.0,129.0,FanMatch,8
+2027-01-02T03:22+00:00,dd4c69807089784556c3138f4d80c32f,2027-01-02T19:00:00+00:00,Miami Hurricanes,Pittsburgh Panthers,0,5.5,,-5.07,149.36,-4.0,152.0,FanMatch,9
+2027-01-02T03:22+00:00,40691a8b116eff5b082934bd7a5dbe18,2027-01-02T19:00:00+00:00,Washington Huskies,Michigan Wolverines,0,-12.0,,9.74,159.61,11.0,161.0,FanMatch,8
+2027-01-02T03:22+00:00,f0076b86e3b186ae52fbd629b696de55,2027-01-02T19:00:00+00:00,North Carolina Central Eagles,Norfolk St Spartans,0,-7.25,,6.33,141.01,6.0,144.0,FanMatch,4
+2027-01-02T03:22+00:00,7c9760bc3e0e0dfa4a30398154cd1f58,2027-01-02T19:00:00+00:00,Oregon Ducks,Penn State Nittany Lions,0,2.0,,-2.33,155.03,-1.0,155.0,FanMatch,8
+2027-01-02T03:22+00:00,27690bb920a84bad5e425b8f13640650,2027-01-02T19:00:00+00:00,UT-Arlington Mavericks,Stetson Hatters,0,-1.5,,3.91,155.02,1.0,161.0,FanMatch,4
+2027-01-02T03:22+00:00,74374fcf4df23e6799291e003a65dc44,2027-01-02T19:00:00+00:00,Wagner Seahawks,Stonehill Skyhawks,0,-1.5,,4.32,126.34,5.0,125.0,FanMatch,4
+2027-01-02T03:22+00:00,039c792c1441d6699e59dfb56e26f3f8,2027-01-02T19:00:00+00:00,UTSA Roadrunners,Temple Owls,0,-11.5,,13.24,153.07,11.0,155.0,FanMatch,8
+2027-01-02T03:22+00:00,b2b8391bc85864f828c1e503ca1953e8,2027-01-02T19:00:00+00:00,Wofford Terriers,UNC Greensboro Spartans,0,-0.75,,0.39,149.73,2.0,154.0,FanMatch,8
+2027-01-02T03:22+00:00,7997e9c222b145c841ff19c2c23b3e7b,2027-01-02T19:15:00+00:00,California Golden Bears,Duke Blue Devils,0,-16.5,,15.25,144.96,17.0,145.0,FanMatch,9
+2027-01-02T03:22+00:00,43a86cff0e52568723c063b52ae4f333,2027-01-02T19:30:00+00:00,Dayton Flyers,Davidson Wildcats,0,-5.0,,6.23,139.03,8.0,138.0,FanMatch,8
+2027-01-02T03:22+00:00,cb42a92a5efce2a17859599bb1e7d286,2027-01-02T20:00:00+00:00,Toledo Rockets,Central Michigan Chippewas,0,3.75,,-2.74,151.98,-3.0,153.0,FanMatch,8
+2027-01-02T03:22+00:00,3356b4e25003c55ff4b8f4cd2e2c35c5,2027-01-02T20:00:00+00:00,Southern Miss Golden Eagles,Georgia Southern Eagles,0,-3.0,,2.25,157.27,4.0,160.0,FanMatch,8
+2027-01-02T03:22+00:00,7a21a9d39d03082657c11ad3cad0d315,2027-01-02T20:00:00+00:00,Southern Illinois Salukis,Valparaiso Beacons,0,-5.5,,3.68,155.99,2.0,160.0,FanMatch,8
+2027-01-02T03:22+00:00,b1f21964975e5b800588d78a026f8e27,2027-01-02T20:30:00+00:00,Bethune-Cookman Wildcats,Florida A&M Rattlers,0,15.75,,-13.95,145.08,-16.0,144.0,FanMatch,4
+2027-01-02T03:22+00:00,9a8189937c0e36b3af5dc2bebefcbd48,2027-01-02T20:30:00+00:00,Florida Int'l Golden Panthers,Sam Houston St Bearkats,0,-2.5,,6.17,161.86,5.0,163.0,FanMatch,8
+2027-01-02T03:22+00:00,eddc3ecf9aded7eb536550bbf5d8c081,2027-01-02T20:30:00+00:00,South Carolina Gamecocks,LSU Tigers,0,-12.5,,10.43,149.2,12.0,152.0,FanMatch,8
+2027-01-02T03:22+00:00,87d77c9f6714e930e3b453e245a6a4a1,2027-01-02T20:30:00+00:00,Virginia Tech Hokies,Wake Forest Demon Deacons,0,-1.5,,0.42,150.68,3.0,155.0,FanMatch,8
+2027-01-02T03:22+00:00,5748e2238abba91fd89f64d2ed943789,2027-01-02T20:45:00+00:00,Michigan St Spartans,Nebraska Cornhuskers,0,-3.75,,3.19,150.27,4.0,150.0,FanMatch,8
+2027-01-02T03:22+00:00,1f5d47ef99a7a38fe673e780d19362ec,2027-01-02T21:00:00+00:00,Miss Valley St Delta Devils,Alabama St Hornets,0,-3.25,,3.92,139.54,5.0,141.0,FanMatch,4
+2027-01-02T03:22+00:00,a4122daaba3caf7f046b5a9644c8c08b,2027-01-02T21:00:00+00:00,Jackson St Tigers,Alcorn St Braves,0,5.0,,-4.62,149.56,-2.0,154.0,FanMatch,3
+2027-01-02T03:22+00:00,9462bb29f21cdab13bebea22ef84f355,2027-01-02T21:00:00+00:00,Missouri Tigers,Arkansas Razorbacks,0,-7.5,,6.76,150.89,7.0,151.0,FanMatch,8
+2027-01-02T03:22+00:00,f8344c618f85ddf11ceeec6c23487848,2027-01-02T21:00:00+00:00,Arkansas St Red Wolves,Marshall Thundering Herd,0,1.0,,1.7,164.09,2.0,166.0,FanMatch,8
+2027-01-02T03:22+00:00,1fe7d025f68b899e68bafe98caa4b716,2027-01-02T21:00:00+00:00,North Carolina Tar Heels,Boston College Eagles,0,0.5,,-1.3,146.88,-1.0,143.0,FanMatch,8
+2027-01-02T03:22+00:00,4e6308e8e482e73c6a215219aeb267d3,2027-01-02T21:00:00+00:00,Maine Black Bears,Bryant Bulldogs,0,-8.25,,5.39,128.56,7.0,131.0,FanMatch,4
+2027-01-02T03:22+00:00,b9a0b2f114df51dbac13f7a26ca9afd5,2027-01-02T21:00:00+00:00,CSU Northridge Matadors,Utah Valley Wolverines,0,-2.5,,5.25,156.91,3.0,157.0,FanMatch,7
+2027-01-02T03:22+00:00,fe8048f45c0310f3101015b0016a55f3,2027-01-02T21:00:00+00:00,North Carolina A&T Aggies,Charleston Cougars,0,-11.75,,10.29,156.48,10.0,156.0,FanMatch,8
+2027-01-02T03:22+00:00,8409556354a5692c7f3e24c857a6bdbe,2027-01-02T21:00:00+00:00,Fordham Rams,La Salle Explorers,0,4.0,,-4.38,145.95,-7.0,151.0,FanMatch,7
+2027-01-02T03:22+00:00,cce30d6272f8559cd2b4334939bb005f,2027-01-02T21:00:00+00:00,Tennessee Tech Golden Eagles,Furman Paladins,0,2.0,,3.12,168.45,-1.0,177.0,FanMatch,7
+2027-01-02T03:22+00:00,32faa680ca94e0008fc7bd9dfd522aa6,2027-01-02T21:00:00+00:00,Saint Joseph's Hawks,GW Revolutionaries,0,-8.25,,8.23,144.42,9.0,145.0,FanMatch,6
+2027-01-02T03:22+00:00,2365f5b3d396ce5c8b12ee4e0fd47c36,2027-01-02T21:00:00+00:00,Kentucky Wildcats,Oklahoma Sooners,0,1.5,,0.09,143.13,-1.0,141.0,FanMatch,8
+2027-01-02T03:22+00:00,2ff739fb0c28c7aef712db027f719837,2027-01-02T21:00:00+00:00,Maryland-Eastern Shore Hawks,Morgan St Bears,0,-7.75,,8.36,131.89,6.0,132.0,FanMatch,4
+2027-01-02T03:22+00:00,2bf5f163b152db34b4285b684e0bc5a1,2027-01-02T21:00:00+00:00,Missouri St Bears,New Mexico St Aggies,0,-10.0,,8.44,134.89,10.0,130.0,FanMatch,8
+2027-01-02T03:22+00:00,0c77b5646c774c6fc67f4f25781e0083,2027-01-02T21:00:00+00:00,Portland St Vikings,Montana Grizzlies,0,1.75,,-1.37,147.77,-1.0,141.0,FanMatch,8
+2027-01-02T03:22+00:00,187130ec418704ee20464c2cd6610faf,2027-01-02T21:00:00+00:00,St. Bonaventure Bonnies,Saint Louis Billikens,0,-10.0,,7.71,153.24,10.0,152.0,FanMatch,7
+2027-01-02T03:22+00:00,49e12550230f4a583c3896c73f071953,2027-01-02T21:00:00+00:00,UC Santa Barbara Gauchos,UC Riverside Highlanders,0,7.5,,-10.64,141.82,-10.0,138.0,FanMatch,6
+2027-01-02T03:22+00:00,556a9716c939ffd1e78fe7b76cf1c805,2027-01-02T21:00:00+00:00,Utah Utes,UCF Knights,0,-10.5,,13.78,150.4,15.0,149.0,FanMatch,8
+2027-01-02T03:22+00:00,0a4d6932b73ea2ae57dbcce1bf3e66cd,2027-01-02T21:30:00+00:00,Tennessee St Tigers,Eastern Illinois Panthers,0,12.0,,-12.94,145.1,-14.0,146.0,FanMatch,8
+2027-01-02T03:22+00:00,4dbd4049db9479015beaeae5308ddae1,2027-01-02T21:30:00+00:00,George Mason Patriots,Rhode Island Rams,0,4.25,,-1.77,137.81,-1.0,137.0,FanMatch,8
+2027-01-02T03:22+00:00,576a0a19496f5e5fc06b79755f968a98,2027-01-02T21:30:00+00:00,Incarnate Word Cardinals,Houston Christian Huskies,0,-8.0,,10.01,143.19,11.0,147.0,FanMatch,3
+2027-01-02T03:22+00:00,cc83955b72e62c43c7619b3bc8f4337e,2027-01-02T21:30:00+00:00,South Carolina St Bulldogs,Howard Bison,0,-12.5,,12.43,147.51,11.0,139.0,FanMatch,3
+2027-01-02T03:22+00:00,1245f5a1b7951a9ed1de1621cf9dd63e,2027-01-02T21:30:00+00:00,Tenn-Martin Skyhawks,Lindenwood Lions,0,6.5,,-4.58,144.43,-6.0,144.0,FanMatch,7
+2027-01-02T03:22+00:00,7a3012233fbf1675b7753ed86c5d2dde,2027-01-02T21:30:00+00:00,New Orleans Privateers,Northwestern St Demons,0,-8.5,,8.63,139.08,9.0,143.0,FanMatch,3
+2027-01-02T03:22+00:00,67bbb84a0b08bb0bfd95135f9e562cc2,2027-01-02T21:30:00+00:00,Southern Indiana Screaming Eagles,SE Missouri St Redhawks,0,-8.5,,6.37,147.15,5.0,145.0,FanMatch,8
+2027-01-02T03:22+00:00,2d81daa3af207f0c14bb9a0eb76a7bdc,2027-01-02T21:30:00+00:00,SIU-Edwardsville Cougars,Western Illinois Leathernecks,0,5.25,,-3.26,131.31,-4.0,124.0,FanMatch,8
+2027-01-02T03:22+00:00,ec08a5edc569feb1ca51fc9062e834a8,2027-01-02T22:00:00+00:00,Arkansas-Pine Bluff Golden Lions,Alabama A&M Bulldogs,0,-14.5,,15.31,141.05,15.0,143.0,FanMatch,3
+2027-01-02T03:22+00:00,5ab37e74d7d2ad00b4a54429c912580b,2027-01-02T22:00:00+00:00,Army Knights,Loyola (MD) Greyhounds,0,4.0,,-0.08,138.6,-1.0,133.0,FanMatch,3
+2027-01-02T03:22+00:00,af18a5e392d2170a48bb4c3c31d3d061,2027-01-02T22:00:00+00:00,Delaware St Hornets,Coppin St Eagles,0,-1.5,,0.77,135.62,3.0,131.0,FanMatch,3
+2027-01-02T03:22+00:00,45de3fb04f92f1f867218ad27512ce82,2027-01-02T22:00:00+00:00,East Tennessee St Buccaneers,Samford Bulldogs,0,-0.75,,2.33,147.05,1.0,147.0,FanMatch,8
+2027-01-02T03:22+00:00,5877031b6e3f752d4d5208a6561a66cc,2027-01-02T22:00:00+00:00,Utah Tech Trailblazers,Eastern Washington Eagles,0,-4.5,,4.46,159.19,4.0,160.0,FanMatch,7
+2027-01-02T03:22+00:00,0efd92f2b73699430fb881f4e35d91f2,2027-01-02T22:00:00+00:00,Hawai'i Rainbow Warriors,San José St Spartans,0,-2.0,,3.14,147.11,4.0,146.0,FanMatch,8
+2027-01-02T03:22+00:00,6656cd9a44507fa1902fb85a73a1d36e,2027-01-02T22:00:00+00:00,Southern Utah Thunderbirds,Idaho Vandals,0,-8.5,,9.36,152.64,9.0,151.0,FanMatch,7
+2027-01-02T03:22+00:00,d5ade82e60437376af72703131eb51cd,2027-01-02T22:00:00+00:00,Indiana St Sycamores,Illinois St Redbirds,0,-12.5,,13.28,142.4,15.0,143.0,FanMatch,8
+2027-01-02T03:22+00:00,e22c5f703c4020cb1d9ae108c08aa282,2027-01-02T22:00:00+00:00,Western Kentucky Hilltoppers,Jacksonville St Gamecocks,0,7.0,,-5.85,145.27,-5.0,147.0,FanMatch,8
+2027-01-02T03:22+00:00,bbd04f8a4a21f2bafcaef1d26a9e7abc,2027-01-02T22:00:00+00:00,North Alabama Lions,Lipscomb Bisons,0,-5.5,,5.91,159.41,3.0,163.0,FanMatch,3
+2027-01-02T03:22+00:00,6511915e3adc84a78b4e8c500bec2cbc,2027-01-02T22:00:00+00:00,North Florida Ospreys,Tarleton State Texans,0,-4.5,,6.55,158.92,3.0,159.0,FanMatch,3
+2027-01-02T03:22+00:00,7a458551d438c3392eb4856f87f04665,2027-01-02T22:00:00+00:00,Southern Jaguars,Texas Southern Tigers,0,-3.0,,1.19,156.01,1.0,159.0,FanMatch,3
+2027-01-02T03:22+00:00,48404ff83e1c5b9063822c7bc7d08605,2027-01-02T22:30:00+00:00,Grambling St Tigers,Prairie View Panthers,0,4.0,,0.63,147.29,-1.0,143.0,FanMatch,3
+2027-01-02T03:22+00:00,bdba8b48700cc9bef8d4a8b22ed37686,2027-01-02T22:30:00+00:00,SE Louisiana Lions,Stephen F. Austin Lumberjacks,0,-11.5,,11.49,147.65,9.0,149.0,FanMatch,3
+2027-01-02T03:22+00:00,6a052435c01198607bbce09a4f1de4de,2027-01-02T22:30:00+00:00,Texas A&M-CC Islanders,UT Rio Grande Valley Vaqueros,0,-2.5,,0.55,141.51,1.0,141.0,FanMatch,3
+2027-01-02T03:22+00:00,f5c7e1f73ed8fccc4d8db8bc92a8c0e3,2027-01-02T23:00:00+00:00,Alabama Crimson Tide,Mississippi St Bulldogs,0,1.5,,1.09,165.09,-1.0,165.0,FanMatch,8
+2027-01-02T03:22+00:00,6dd9eda7b8e0bc029998c72044ab9fcf,2027-01-02T23:00:00+00:00,Delaware Blue Hens,Liberty Flames,0,-10.5,,5.51,145.52,4.0,146.0,FanMatch,8
+2027-01-02T03:22+00:00,3697d8744c958aef7e7e82ea0f5cc1ea,2027-01-02T23:00:00+00:00,Nicholls St Colonels,East Texas A&M Lions,0,-5.5,,7.0,147.95,5.0,147.0,FanMatch,4
+2027-01-02T03:22+00:00,d09c21f35215b283f7dbe83fbef42919,2027-01-02T23:00:00+00:00,Florida Gators,Texas Longhorns,0,-1.5,,3.19,148.16,3.0,155.0,FanMatch,8
+2027-01-02T03:22+00:00,813132f3a79fa52528a0820191b6fbad,2027-01-02T23:00:00+00:00,Northern Arizona Lumberjacks,Idaho State Bengals,0,1.75,,-2.06,142.85,-5.0,147.0,FanMatch,8
+2027-01-02T03:22+00:00,aac5de0752db9e44754b1d923ec2ac6f,2027-01-02T23:00:00+00:00,Stanford Cardinal,Louisville Cardinals,0,-12.5,,11.91,142.64,11.0,137.0,FanMatch,8
+2027-01-02T03:22+00:00,f306f9bd4c9031f3034e131e372da8f0,2027-01-02T23:00:00+00:00,Loyola (Chi) Ramblers,Richmond Spiders,0,1.0,,2.86,146.48,1.0,147.0,FanMatch,8
+2027-01-02T03:22+00:00,e144b91f0f0dead74eea7de88215275e,2027-01-02T23:00:00+00:00,UCLA Bruins,Maryland Terrapins,0,5.5,,-4.75,147.32,-7.0,149.0,FanMatch,8
+2027-01-02T03:22+00:00,d26e3e111bc725e8c13489f67d564f90,2027-01-02T23:00:00+00:00,SMU Mustangs,Virginia Cavaliers,0,-13.25,,12.64,146.52,13.0,151.0,FanMatch,8
+2027-01-02T03:22+00:00,7fc74160f673db1d53ff42c0b8df3580,2027-01-03T00:00:00+00:00,Jacksonville Dolphins,Abilene Christian Wildcats,0,-3.0,,3.09,144.54,3.0,145.0,FanMatch,3
+2027-01-02T03:22+00:00,0d3840ec5394278159ce1badaf5ffe9d,2027-01-03T00:00:00+00:00,UC Irvine Anteaters,CSU Fullerton Titans,0,2.25,,-7.55,158.46,-4.0,158.0,FanMatch,8
+2027-01-02T03:22+00:00,f646962dbe759efa127c0b2820675c68,2027-01-03T00:00:00+00:00,Denver Pioneers,San Francisco Dons,0,-9.5,,5.58,136.15,7.0,135.0,FanMatch,8
+2027-01-02T03:22+00:00,e5191981b3b81d5d05f188fbe603d593,2027-01-03T00:00:00+00:00,Northeastern Huskies,UNC Wilmington Seahawks,0,-12.0,,12.96,158.6,12.0,162.0,FanMatch,8
+2027-01-02T03:22+00:00,60d511e98eaf4dc9be9e7525d5397841,2027-01-03T00:00:00+00:00,Santa Clara Broncos,Pacific Tigers,0,6.5,,-4.2,150.89,-4.0,150.0,FanMatch,8
+2027-01-02T03:22+00:00,74e8d684bf1ae667a87cf1b6e1cd1e8c,2027-01-03T01:00:00+00:00,Florida Gulf Coast Eagles,Arkansas-Little Rock Trojans,0,-3.25,,2.09,152.9,-1.0,157.0,FanMatch,4
+2027-01-02T03:22+00:00,66da7828922a51ecf7cbfafb81ec5671,2027-01-03T01:00:00+00:00,Cal Poly Mustangs,Cal Baptist Lancers,0,1.25,,-0.64,151.17,-2.0,152.0,FanMatch,6
+2027-01-02T03:22+00:00,456bb0877daa3aa8d29f99a0192c5f62,2027-01-03T01:00:00+00:00,Colorado Buffaloes,Oklahoma St Cowboys,0,-12.25,,12.1,154.2,12.0,154.0,FanMatch,8
+2027-01-02T03:22+00:00,2e0981fde2dab6c77855393fda054ff2,2027-01-03T01:00:00+00:00,Grand Canyon Antelopes,UC Davis Aggies,0,12.5,,-9.96,154.54,-14.0,150.0,FanMatch,8
+2027-01-02T03:22+00:00,bfa9e10a76265eed807082cd868e6030,2027-01-03T01:00:00+00:00,TCU Horned Frogs,Houston Cougars,0,-13.5,,13.46,143.2,13.0,147.0,FanMatch,8
+2027-01-02T03:22+00:00,9b0a93c59de918b4b9abf3cc2fb7aeba,2027-01-03T01:00:00+00:00,Illinois Fighting Illini,Wisconsin Badgers,0,13.75,,-11.86,162.98,-15.0,163.0,FanMatch,8
+2027-01-02T03:22+00:00,39021b7c1982e4df76be9bf3dc43de5b,2027-01-03T01:00:00+00:00,Lamar Cardinals,McNeese Cowboys,0,-9.5,,11.64,161.11,9.0,165.0,FanMatch,4
+2027-01-02T03:22+00:00,942e0a738981874db2df11f6a2c2ebed,2027-01-03T01:00:00+00:00,N Colorado Bears,Montana St Bobcats,0,-13.5,,13.11,149.89,12.0,150.0,FanMatch,7
+2027-01-02T03:22+00:00,9e6ef69c5e5687e122452cab7d68d84f,2027-01-03T01:00:00+00:00,New Mexico Lobos,UTEP Miners,0,11.5,,-5.2,147.06,-5.0,147.0,FanMatch,8
+2027-01-02T03:22+00:00,482dc93f5ff74f6214faf9eaa4ad65aa,2027-01-03T01:00:00+00:00,North Dakota Fighting Hawks,UNLV Rebels,0,-15.5,,14.09,157.49,16.0,158.0,FanMatch,8
+2027-01-02T03:22+00:00,67651421024ad0cffcddfb6d4aed3084,2027-01-03T01:00:00+00:00,Pepperdine Waves,Portland Pilots,0,4.75,,-0.83,152.09,-2.0,152.0,FanMatch,8
+2027-01-02T03:22+00:00,e4ddabb2629fa9bd35287c3711a98e98,2027-01-03T01:00:00+00:00,Vanderbilt Commodores,Tennessee Volunteers,0,3.0,,-1.11,144.42,-5.0,145.0,FanMatch,7
+2027-01-02T03:22+00:00,d20b5f39fb590b795af2f569258e0599,2027-01-03T01:15:00+00:00,Nevada Wolf Pack,Wyoming Cowboys,0,1.0,,0.65,144.41,1.0,147.0,FanMatch,8
+2027-01-02T03:22+00:00,46bd50afb2f3735587a95f3fd0e879d9,2027-01-03T01:30:00+00:00,Auburn Tigers,Texas A&M Aggies,0,-4.5,,2.82,162.24,2.0,164.0,FanMatch,8
+2027-01-02T03:22+00:00,490bf31d52cc5232685915f8d1922b9f,2027-01-03T02:00:00+00:00,UC San Diego Tritons,Long Beach St 49ers,0,1.5,,1.45,147.21,-1.0,151.0,FanMatch,8
+2027-01-02T03:22+00:00,6f17e65c6e261052cd7c774ee3d67fef,2027-01-03T03:00:00+00:00,BYU Cougars,Arizona St Sun Devils,0,1.5,,-1.41,149.79,-2.0,152.0,FanMatch,8
+2027-01-02T03:22+00:00,1ac26b28f70f9f479999a3212edfe283,2027-01-03T03:00:00+00:00,CSU Bakersfield Roadrunners,Sacramento St Hornets,0,-2.5,,2.44,153.72,-1.0,151.0,FanMatch,7
+2027-01-02T03:22+00:00,b4f65ea38b41e00243222d3e41e27112,2027-01-03T03:00:00+00:00,Loyola Marymount Lions,Seattle Redhawks,0,-10.5,,10.9,144.95,12.0,140.0,FanMatch,7
+2027-01-02T03:22+00:00,da0d9cea49ca019f2b1e1cb7e6c111bb,2027-01-03T03:00:00+00:00,San Diego Toreros,Saint Mary's Gaels,0,-12.5,,10.37,153.08,10.0,154.0,FanMatch,8
